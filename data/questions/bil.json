@@ -1,0 +1,952 @@
+[
+  {
+    "id": "bil-01",
+    "topic": "bil",
+    "tier": 1,
+    "answer": 2,
+    "source": "1 - Bilgisayar",
+    "tr": {
+      "q": "Bilgisayarlar tüm veri türlerini (metin, ses, görüntü vb.) sayılara dönüştürdükten sonra iç yapılarında hangi sayı sistemini kullanır?",
+      "o": [
+        "Onluk sayı sistemi",
+        "On altılık sayı sistemi",
+        "İkili sayı sistemi",
+        "Sekizlik sayı sistemi"
+      ],
+      "e": "Bilgisayarın iç yapısı ve çalışma prensipleri gereği dış dünyadan alınan tüm veriler sayılara çevrilir ve yalnızca iki rakamdan oluşan ikili (binary) sayı sistemiyle işlenir.",
+      "h": "Bilgisayarların donanım düzeyinde yalnızca iki durumu (0 ve 1) anlayabildiğini düşünün."
+    },
+    "en": {
+      "q": "After converting all data types (text, sound, images, etc.) into numbers, which number system does a computer use internally?",
+      "o": [
+        "Decimal number system",
+        "Hexadecimal number system",
+        "Binary number system",
+        "Octal number system"
+      ],
+      "e": "Because of its internal architecture and operating principles, a computer converts every type of input into numbers and processes them using the binary system made of only two digits.",
+      "h": "Think about the base system built from just two states, 0 and 1."
+    },
+    "de": {
+      "q": "Welches Zahlensystem verwendet ein Computer intern, nachdem er alle Datenarten (Text, Ton, Bilder usw.) in Zahlen umgewandelt hat?",
+      "o": [
+        "Dezimalsystem",
+        "Hexadezimalsystem",
+        "Binärsystem",
+        "Oktalsystem"
+      ],
+      "e": "Aufgrund seines inneren Aufbaus wandelt ein Computer alle Eingaben in Zahlen um und verarbeitet sie intern ausschließlich im Binärsystem mit nur zwei Ziffern.",
+      "h": "Denken Sie an das Zahlensystem, das auf genau zwei Zuständen (0 und 1) basiert."
+    },
+    "fr": {
+      "q": "Après avoir converti tous les types de données (texte, son, images, etc.) en nombres, quel système de numération un ordinateur utilise-t-il en interne ?",
+      "o": [
+        "Système décimal",
+        "Système hexadécimal",
+        "Système binaire",
+        "Système octal"
+      ],
+      "e": "En raison de sa structure interne, l'ordinateur traduit chaque donnée en nombres et la traite en interne avec le système binaire, composé uniquement de deux chiffres.",
+      "h": "Pensez au système qui ne repose que sur deux états, 0 et 1."
+    },
+    "es": {
+      "q": "Tras convertir todos los tipos de datos (texto, sonido, imágenes, etc.) en números, ¿qué sistema numérico utiliza internamente una computadora?",
+      "o": [
+        "Sistema decimal",
+        "Sistema hexadecimal",
+        "Sistema binario",
+        "Sistema octal"
+      ],
+      "e": "Por su arquitectura y principio de funcionamiento, la computadora convierte cualquier entrada en números y opera internamente con el sistema binario de solo dos dígitos.",
+      "h": "Piensa en el sistema que se basa únicamente en dos estados: 0 y 1."
+    },
+    "it": {
+      "q": "Dopo aver convertito tutti i tipi di dati (testo, audio, immagini, ecc.) in numeri, quale sistema numerico utilizza internamente un computer?",
+      "o": [
+        "Sistema decimale",
+        "Sistema esadecimale",
+        "Sistema binario",
+        "Sistema ottale"
+      ],
+      "e": "Per la sua struttura interna, il computer converte ogni tipo di dato in numeri e lo elabora internamente tramite il sistema binario, basato su due sole cifre.",
+      "h": "Pensa al sistema numerico fondato esclusivamente su due stati, 0 e 1."
+    },
+    "ru": {
+      "q": "Какую систему счисления компьютер использует внутри себя после преобразования всех типов данных (текста, звука, изображений и т. д.) в числа?",
+      "o": [
+        "Десятичную систему счисления",
+        "Шестнадцатеричную систему счисления",
+        "Двоичную систему счисления",
+        "Восьмеричную систему счисления"
+      ],
+      "e": "В силу внутреннего устройства компьютер преобразует любые входные данные в числа и обрабатывает их с помощью двоичной системы, состоящей всего из двух цифр.",
+      "h": "Вспомните систему счисления, основанную всего на двух состояниях — 0 и 1."
+    },
+    "ar": {
+      "q": "بعد تحويل جميع أنواع البيانات (النصوص والأصوات والصور وغيرها) إلى أرقام، أي نظام عددي يستخدمه الحاسوب داخليًا؟",
+      "o": [
+        "النظام العشري",
+        "النظام الست عشري",
+        "النظام الثنائي",
+        "النظام الثماني"
+      ],
+      "e": "بسبب بنيته الداخلية ومبدأ عمله، يحوّل الحاسوب كل المدخلات إلى أرقام ويعالجها داخليًا باستخدام النظام الثنائي المكوّن من رقمين فقط.",
+      "h": "فكّر في النظام العددي الذي يعتمد على حالتين فقط هما 0 و1."
+    }
+  },
+  {
+    "id": "bil-02",
+    "topic": "bil",
+    "tier": 1,
+    "answer": 0,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "Aşağıdaki donanım bileşenlerinden hangisi bilgisayar kasasının içinde yer alan bir dahili donanım birimidir?",
+      "o": [
+        "Anakart",
+        "Tarayıcı",
+        "Yazıcı",
+        "Web kamerası"
+      ],
+      "e": "Kasa içerisinde yer alan parçalara dahili donanım denir ve anakart, diğer tüm iç bileşenlerin bağlandığı en büyük dahili donanımdır. Tarayıcı, yazıcı ve web kamerası kasa dışındaki harici donanımlardır.",
+      "h": "Kasanın kapağını açtığınızda tüm iç parçaların üzerine takıldığı temel bileşeni arayın."
+    },
+    "en": {
+      "q": "Which of the following hardware components is classified as an internal hardware unit located inside the computer case?",
+      "o": [
+        "Motherboard",
+        "Document scanner",
+        "Laser printer",
+        "Web camera"
+      ],
+      "e": "Components placed inside the computer case are called internal hardware, and the motherboard is the largest internal unit to which all other components connect. Scanners, printers, and webcams are external hardware.",
+      "h": "Look for the main component inside the case to which every other internal part attaches."
+    },
+    "de": {
+      "q": "Welche der folgenden Hardwarekomponenten gehört zur internen Hardware im Inneren des Computergehäuses?",
+      "o": [
+        "Mainboard",
+        "Dokumentenscanner",
+        "Laserdrucker",
+        "Webkamera"
+      ],
+      "e": "Bauteile innerhalb des Gehäuses bilden die interne Hardware, wobei das Mainboard das größte interne Bauteil ist, auf dem alle anderen Komponenten angeschlossen werden. Scanner, Drucker und Webcam sind externe Geräte.",
+      "h": "Suchen Sie das zentrale Bauteil im Gehäuse, auf dem alle internen Komponenten sitzen."
+    },
+    "fr": {
+      "q": "Parmi les composants matériels suivants, lequel est un composant interne situé à l'intérieur du boîtier de l'ordinateur ?",
+      "o": [
+        "Carte mère",
+        "Scanner",
+        "Imprimante",
+        "Webcam"
+      ],
+      "e": "Les éléments logés dans le boîtier forment le matériel interne, et la carte mère en est le plus grand composant sur lequel se connectent tous les autres. Le scanner, l'imprimante et la webcam sont des périphériques externes.",
+      "h": "Cherchez le composant principal à l'intérieur du boîtier sur lequel se branchent toutes les pièces internes."
+    },
+    "es": {
+      "q": "¿Cuál de los siguientes componentes de hardware se clasifica como hardware interno ubicado dentro de la carcasa de la computadora?",
+      "o": [
+        "Placa base",
+        "Escáner",
+        "Impresora",
+        "Cámara web"
+      ],
+      "e": "Los componentes alojados dentro de la carcasa son hardware interno, y la placa base es la unidad interna más grande donde se conectan todas las demás piezas. El escáner, la impresora y la cámara web son externos.",
+      "h": "Busca la pieza principal dentro de la carcasa donde se montan los demás componentes internos."
+    },
+    "it": {
+      "q": "Quale dei seguenti componenti hardware è classificato come hardware interno situato dentro il case del computer?",
+      "o": [
+        "Scheda madre",
+        "Scanner ottico",
+        "Stampante laser",
+        "Videocamera web"
+      ],
+      "e": "I componenti alloggiati dentro il case costituiscono l'hardware interno e la scheda madre è il componente interno più grande a cui si collegano tutti gli altri. Scanner, stampante e webcam sono dispositivi esterni.",
+      "h": "Cerca il componente principale all'interno del case su cui vengono montate tutte le parti interne."
+    },
+    "ru": {
+      "q": "Какой из перечисленных компонентов относится к внутреннему аппаратному обеспечению, расположенному внутри системного блока?",
+      "o": [
+        "Материнская плата",
+        "Планшетный сканер",
+        "Лазерный принтер",
+        "Цифровая веб-камера"
+      ],
+      "e": "Компоненты внутри корпуса относятся к внутреннему оборудованию, а материнская плата — самый крупный внутренний элемент, к которому подключаются остальные узлы. Сканер, принтер и веб-камера являются внешними устройствами.",
+      "h": "Выберите главный элемент внутри корпуса, на который устанавливаются все остальные внутренние детали."
+    },
+    "ar": {
+      "q": "أي من المكونات المادية التالية يُصنّف ضمن العتاد الداخلي الموجود داخل صندوق الحاسوب؟",
+      "o": [
+        "اللوحة الأم",
+        "الماسح الضوئي",
+        "الطابعة",
+        "كاميرا الويب"
+      ],
+      "e": "تُسمّى القطع الموجودة داخل صندوق الحاسوب عتادًا داخليًا، وتُعد اللوحة الأم أكبر مكون داخلي تتصل به سائر القطع. أما الماسح الضوئي والطابعة وكاميرا الويب فهي وحدات خارجية.",
+      "h": "ابحث عن اللوحة الرئيسية داخل الصندوق التي تتصل بها جميع القطع الداخلية."
+    }
+  },
+  {
+    "id": "bil-03",
+    "topic": "bil",
+    "tier": 2,
+    "answer": 1,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bilgisayar sistemlerinde RAM bellek ile ROM bellek arasındaki temel fark nedir?",
+      "o": [
+        "RAM elektrik kesildiğinde verileri kalıcı olarak saklar; ROM ise her yeniden başlatmada tamamen silinir.",
+        "RAM aktif verileri geçici tutar ve güç kesilince silinir; ROM ise kritik sistem verilerini kalıcı korur.",
+        "RAM yalnızca okunabilir yapıdadır ve değiştirilemez; ROM ise çalışan programlar için sürekli yeniden yazılır.",
+        "RAM yalnızca monitör görüntülerini depolar; ROM ise kullanıcı belgeleri için sabit diskin yerini alır."
+      ],
+      "e": "RAM, aktif programların verilerini geçici olarak tutan hızlı ve yazılabilir bellektir; cihaz kapandığında içeriği silinir. ROM ise salt okunur kalıcı bellektir ve elektrik kesilse bile BIOS/UEFI ile firmware verilerini saklar.",
+      "h": "ROM'un 'salt okunur' (Read Only) yapısının hangi bellek türüne kalıcılık kazandırdığını hatırlayın."
+    },
+    "en": {
+      "q": "What is the fundamental difference between RAM and ROM in a computer system?",
+      "o": [
+        "RAM retains active data permanently after power loss, whereas ROM is cleared on every system restart.",
+        "RAM holds active data temporarily until power is off, whereas ROM keeps core system data permanently.",
+        "RAM is strictly read-only and unchangeable, whereas ROM is continuously rewritten by active programs.",
+        "RAM stores only display frames for the monitor, whereas ROM replaces the hard drive for user files."
+      ],
+      "e": "RAM is fast, writable short-term memory whose contents disappear when the computer shuts down. ROM is permanent read-only memory that preserves essential startup software such as BIOS/UEFI and firmware without power.",
+      "h": "Remember which acronym stands for 'Read Only Memory' and keeps startup firmware intact without electricity."
+    },
+    "de": {
+      "q": "Was ist der grundlegende Unterschied zwischen RAM und ROM in einem Computersystem?",
+      "o": [
+        "RAM speichert aktive Daten bei Stromausfall dauerhaft, während ROM bei jedem Neustart gelöscht wird.",
+        "RAM hält aktive Daten bis zum Ausschalten flüchtig, während ROM wichtige Systemdaten dauerhaft behält.",
+        "RAM ist rein lesbar und unveränderlich, während ROM von laufenden Programmen ständig neu beschrieben wird.",
+        "RAM speichert nur Monitorbilder für die Anzeige, während ROM die Festplatte für Benutzerdateien ersetzt."
+      ],
+      "e": "RAM ist schneller, beschreibbarer Kurzzeitspeicher, dessen Inhalt beim Abschalten gelöscht wird. ROM ist dauerhafter Nur-Lese-Speicher, der auch ohne Strom kritische Software wie BIOS/UEFI und Firmware bewahrt.",
+      "h": "Denken Sie daran, welches Kürzel für 'Read Only Memory' steht und Startsoftware stromlos bewahrt."
+    },
+    "fr": {
+      "q": "Quelle est la différence fondamentale entre la mémoire RAM et la mémoire ROM dans un ordinateur ?",
+      "o": [
+        "La RAM conserve durablement les données actives sans courant, tandis que la ROM se vide au redémarrage.",
+        "La RAM stocke les données actives jusqu'à l'extinction, tandis que la ROM conserve les données système.",
+        "La RAM est uniquement lisible et non modifiable, tandis que la ROM est réécrite par les programmes ouverts.",
+        "La RAM ne stocke que les images de l'écran, tandis que la ROM remplace le disque dur pour les fichiers."
+      ],
+      "e": "La RAM est une mémoire rapide, modifiable et volatile dont le contenu disparaît à l'arrêt de l'ordinateur. La ROM est une mémoire permanente en lecture seule qui conserve le BIOS/UEFI et le firmware même sans électricité.",
+      "h": "Rappelez-vous quel sigle désigne une mémoire en lecture seule qui garde le firmware intact hors tension."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental entre la memoria RAM y la memoria ROM en una computadora?",
+      "o": [
+        "La RAM conserva los datos activos de forma permanente sin corriente, mientras que la ROM se borra al reiniciar.",
+        "La RAM guarda datos activos temporalmente hasta apagar el equipo, mientras que la ROM preserva datos del sistema.",
+        "La RAM es solo de lectura e inmodificable, mientras que la ROM se sobrescribe con los programas activos.",
+        "La RAM solo almacena imágenes del monitor, mientras que la ROM sustituye al disco duro para archivos del usuario."
+      ],
+      "e": "La RAM es memoria rápida y reescribible a corto plazo cuyo contenido se pierde al apagar el equipo. La ROM es memoria permanente de solo lectura que conserva el BIOS/UEFI y el firmware incluso sin corriente.",
+      "h": "Recuerda qué sigla corresponde a 'Read Only Memory' y mantiene intactos los datos de arranque sin electricidad."
+    },
+    "it": {
+      "q": "Qual è la differenza fondamentale tra la memoria RAM e la memoria ROM in un computer?",
+      "o": [
+        "La RAM conserva i dati attivi in modo permanente senza corrente, mentre la ROM si azzera a ogni riavvio.",
+        "La RAM mantiene i dati attivi fino allo spegnimento, mentre la ROM conserva stabilmente i dati di sistema.",
+        "La RAM è di sola lettura e non modificabile, mentre la ROM viene riscritta di continuo dai programmi attivi.",
+        "La RAM archivia solo le immagini del monitor, mentre la ROM sostituisce il disco fisso per i file utente."
+      ],
+      "e": "La RAM è una memoria veloce, scrivibile e temporanea che si svuota allo spegnimento del PC. La ROM è una memoria permanente di sola lettura che mantiene BIOS/UEFI e firmware anche in assenza di corrente.",
+      "h": "Ricorda quale sigla indica la memoria di sola lettura che preserva il software di avvio senza elettricità."
+    },
+    "ru": {
+      "q": "В чём состоит основное различие между оперативной памятью (RAM) и постоянной памятью (ROM) в компьютере?",
+      "o": [
+        "RAM постоянно сохраняет активные данные без питания, а ROM полностью очищается при каждом перезапуске.",
+        "RAM временно хранит активные данные до отключения питания, а ROM постоянно хранит системные данные.",
+        "RAM доступна только для чтения и не меняется, а ROM постоянно перезаписывается запущенными программами.",
+        "RAM хранит лишь кадры для монитора, а ROM заменяет жёсткий диск для сохранения файлов пользователя."
+      ],
+      "e": "RAM — это быстрая перезаписываемая кратковременная память, содержимое которой теряется при выключении ПК. ROM — энергонезависимая память только для чтения, хранящая BIOS/UEFI и встроенные прошивки.",
+      "h": "Вспомните, какая из этих памятей расшифровывается как Read Only Memory и не зависит от питания."
+    },
+    "ar": {
+      "q": "ما الفرق الأساسي بين ذاكرة الوصول العشوائي (RAM) وذاكرة القراءة فقط (ROM) في الحاسوب؟",
+      "o": [
+        "تحتفظ RAM بالبيانات النشطة دائمًا عند انقطاع الكهرباء، بينما تُمسح ROM تمامًا عند كل إعادة تشغيل.",
+        "تحتفظ RAM بالبيانات النشطة مؤقتًا حتى إيقاف التشغيل، بينما تحفظ ROM بيانات النظام الأساسية دائمًا.",
+        "ذاكرة RAM للقراءة فقط ولا يمكن تعديلها، بينما يُعاد الكتابة على ROM باستمرار أثناء تشغيل البرامج.",
+        "تُخزّن RAM إطارات الشاشة فقط، بينما تحل ROM محل القرص الصلب لحفظ ملفات وبرامج المستخدم."
+      ],
+      "e": "تُعد RAM ذاكرة سريعة وقابلة للكتابة تحفظ البيانات مؤقتًا وتُمحى عند إطفاء الجهاز. أما ROM فهي ذاكرة دائمة للقراءة فقط تحتفظ ببرامج الإقلاع مثل BIOS/UEFI والبرمجيات الثابتة حتى دون كهرباء.",
+      "h": "تذكّر أي الذاكرتين تعني «القراءة فقط» وتحافظ على برمجيات التشغيل عند انقطاع التيار."
+    }
+  },
+  {
+    "id": "bil-04",
+    "topic": "bil",
+    "tier": 2,
+    "answer": 3,
+    "source": "1 - Bilgisayar",
+    "tr": {
+      "q": "İşletim sisteminin (sistem yazılımı) bilgisayar sistemindeki temel görevi aşağıdakilerden hangisidir?",
+      "o": [
+        "Yalnızca kelime işleme belgeleri, elektronik tablolar ve sunum dosyaları oluşturup düzenlemek.",
+        "Anakart üzerindeki elektrik akımını düzenleyip donanım bileşenlerinin soğutulmasını sağlamak.",
+        "Sadece web tarayıcısı içinde çalışarak çevrimiçi sayfaları görüntülemek ve yer imlerini saklamak.",
+        "Donanımı doğrudan yönetmek, bellek ile girdi-çıktı erişimini düzenlemek ve uygulamaları çalıştırmak."
+      ],
+      "e": "İşletim sistemi, sistem yazılımlarının en önemlisidir; kullanıcı ile donanım arasında iş birliği kurar, bellek, girdi/çıktı aygıtları ve dosya sistemine erişimi yönetir ve uygulama yazılımlarını çalıştırır.",
+      "h": "Kullanıcı programları ile fiziksel donanım arasında aracılık eden ana yönetim yazılımını düşünün."
+    },
+    "en": {
+      "q": "Which of the following best describes the primary role of an operating system (system software) in a computer?",
+      "o": [
+        "Creating and formatting only word-processing files, spreadsheet tables, and slide presentations.",
+        "Regulating motherboard electrical current, voltage rails, and cooling fans for hardware parts.",
+        "Running strictly inside a web browser tab to render online pages and organize user bookmarks.",
+        "Controlling hardware directly, coordinating memory and I/O access, and running applications."
+      ],
+      "e": "The operating system is the core system software that coordinates hardware and users. It manages direct hardware control, memory, input/output devices, and the file system while enabling application software to run.",
+      "h": "Think of the central management layer that bridges physical hardware and user applications."
+    },
+    "de": {
+      "q": "Welche Beschreibung trifft die Hauptaufgabe eines Betriebssystems (Systemsoftware) im Computer am besten?",
+      "o": [
+        "Es erstellt und formatiert ausschließlich Textdokumente, Tabellenkalkulationen und Präsentationen.",
+        "Es regelt den elektrischen Strom sowie Spannungswerte auf dem Mainboard und kühlt die Bauteile.",
+        "Es läuft ausschließlich im Webbrowser zur Anzeige von Internetseiten und Verwaltung von Lesezeichen.",
+        "Es steuert Hardware direkt, regelt den Speicher- sowie Ein-/Ausgabezugriff und startet Anwendungen."
+      ],
+      "e": "Das Betriebssystem ist die wichtigste Systemsoftware: Es vermittelt zwischen Benutzer und Hardware, verwaltet Speicher, Ein-/Ausgabegeräte sowie das Dateisystem und ermöglicht den Betrieb von Anwendungen.",
+      "h": "Denken Sie an die zentrale Verwaltungsschicht zwischen physischer Hardware und Benutzerprogrammen."
+    },
+    "fr": {
+      "q": "Quel énoncé décrit le mieux le rôle principal d'un système d'exploitation (logiciel système) dans un ordinateur ?",
+      "o": [
+        "Créer et mettre en forme uniquement des textes, des feuilles de calcul et des présentations.",
+        "Réguler le courant électrique et la tension sur la carte mère tout en refroidissant les pièces.",
+        "Fonctionner uniquement dans un navigateur web pour afficher des pages et gérer les favoris.",
+        "Gérer directement le matériel, coordonner la mémoire et les entrées/sorties et lancer les logiciels."
+      ],
+      "e": "Le système d'exploitation est le logiciel système essentiel qui fait le lien entre l'utilisateur et le matériel. Il gère la mémoire, les périphériques d'entrée/sortie, le système de fichiers et l'exécution des logiciels applicatifs.",
+      "h": "Pensez à la couche de gestion centrale qui sert d'intermédiaire entre le matériel et les programmes utilisateur."
+    },
+    "es": {
+      "q": "¿Cuál de las siguientes opciones describe mejor la función principal de un sistema operativo (software de sistema) en una computadora?",
+      "o": [
+        "Crear y dar formato únicamente a documentos de texto, hojas de cálculo y presentaciones.",
+        "Regular la corriente eléctrica y el voltaje de la placa base mientras refrigera las piezas.",
+        "Funcionar solo dentro de un navegador web para mostrar páginas en línea y gestionar marcadores.",
+        "Gestionar el hardware directamente, administrar memoria y E/S y ejecutar las aplicaciones."
+      ],
+      "e": "El sistema operativo es el software de sistema más importante: coordina al usuario con el hardware, gestiona la memoria, los dispositivos de entrada/salida y el sistema de archivos, y permite ejecutar las aplicaciones.",
+      "h": "Piensa en la capa de gestión central que actúa como puente entre el hardware físico y las aplicaciones del usuario."
+    },
+    "it": {
+      "q": "Quale delle seguenti affermazioni descrive correttamente il ruolo principale di un sistema operativo (software di sistema)?",
+      "o": [
+        "Creare e formattare soltanto testi, fogli di calcolo elettronici e presentazioni multimediali.",
+        "Regolare la corrente elettrica e le tensioni sulla scheda madre raffreddando i componenti.",
+        "Funzionare solo dentro un browser web per visualizzare pagine online e gestire i segnalibri.",
+        "Gestire direttamente l'hardware, coordinare memoria e dispositivi di I/O ed eseguire applicazioni."
+      ],
+      "e": "Il sistema operativo è il software di sistema fondamentale che coordina utente e hardware. Gestisce memoria, periferiche di ingresso/uscita e file system, consentendo l'esecuzione delle applicazioni.",
+      "h": "Pensa allo strato di gestione centrale che fa da ponte tra l'hardware fisico e i programmi dell'utente."
+    },
+    "ru": {
+      "q": "Какое утверждение точнее всего описывает основную роль операционной системы (системного ПО) в компьютере?",
+      "o": [
+        "Создание и оформление исключительно текстовых документов, электронных таблиц и презентаций.",
+        "Регулирование электрического тока, напряжений на материнской плате и охлаждение компонентов.",
+        "Работа исключительно внутри веб-браузера для отображения страниц в сети и управления закладками.",
+        "Прямое управление оборудованием, доступом к памяти и вводу-выводу, а также запуск приложений."
+      ],
+      "e": "Операционная система — важнейшее системное ПО, обеспечивающее взаимодействие пользователя с оборудованием. Она управляет памятью, устройствами ввода-вывода, файловой системой и запуском приложений.",
+      "h": "Подумайте о базовом управляющем слое, связывающем физическое оборудование с пользовательскими программами."
+    },
+    "ar": {
+      "q": "أي عبارة مما يلي تصف الدور الأساسي لنظام التشغيل (برمجية النظام) في الحاسوب؟",
+      "o": [
+        "إنشاء وتنسيق المستندات النصية والجداول الحسابية والعروض التقديمية فقط دون مهام أخرى.",
+        "تنظيم التيار الكهربائي والجهد على اللوحة الأم وتشغيل مراوح التبريد للمكونات المادية.",
+        "العمل حصريًا داخل متصفح الويب لعرض صفحات الإنترنت وإدارة الإشارات المرجعية للمستخدم.",
+        "إدارة العتاد مباشرة، وتنظيم الوصول إلى الذاكرة والإدخال والإخراج، وتشغيل التطبيقات."
+      ],
+      "e": "يُعد نظام التشغيل أهم برمجيات النظام؛ فهو ينسّق العمل بين المستخدم والعتاد، ويدير الذاكرة وأجهزة الإدخال والإخراج ونظام الملفات، ويتيح تشغيل البرامج التطبيقية.",
+      "h": "فكّر في طبقة الإدارة الأساسية التي تربط بين المكونات المادية وبرامج المستخدم."
+    }
+  },
+  {
+    "id": "bil-05",
+    "topic": "bil",
+    "tier": 3,
+    "answer": 0,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bilgisayar kasasındaki güç kaynağının (Power Supply / PSU) temel elektriksel işlevi nedir?",
+      "o": [
+        "Alternatif akımı doğru akıma dönüştürerek bileşenlere 3.3V, 5V ve 12V gibi voltajlar sağlamak.",
+        "Doğru akımı yüksek gerilimli alternatif akıma çevirip harici monitöre iletmek.",
+        "Dijital ses sinyallerini analog dalgalara dönüştürerek harici hoparlörlere aktarmak.",
+        "Elektrik kesintilerinde bilgisayarı saatlerce çalıştıracak harici batarya enerjisi depolamak."
+      ],
+      "e": "Güç kaynağı, şebekeden gelen AC elektriğini DC elektriğine çevirip sistem bileşenlerine 3.3V, 5V ve 12V gibi uygun gerilimlerle dağıtır; ayrıca aşırı akım, aşırı voltaj ve kısa devreye karşı koruma sunar.",
+      "h": "Prizden gelen akım türü ile bilgisayar içindeki devrelerin ihtiyaç duyduğu akım ve düşük voltajları karşılaştırın."
+    },
+    "en": {
+      "q": "What is the primary electrical function of a computer's power supply unit (PSU)?",
+      "o": [
+        "Converting alternating current into direct current and delivering 3.3V, 5V, and 12V to components.",
+        "Converting direct current into high-voltage alternating current to power the external monitor.",
+        "Converting digital audio streams into analog signals to drive external computer speakers.",
+        "Storing battery power externally to run the computer for hours during grid outages."
+      ],
+      "e": "A power supply converts incoming AC electricity into DC electricity and outputs regulated voltages such as 3.3V, 5V, and 12V for internal parts. It also protects hardware against overcurrent, overvoltage, and short circuits.",
+      "h": "Compare the type of electricity coming from a wall outlet with the low-voltage current required by PC circuits."
+    },
+    "de": {
+      "q": "Welche zentrale elektrische Aufgabe erfüllt das Netzteil (Power Supply) in einem Computer?",
+      "o": [
+        "Es wandelt Wechselstrom in Gleichstrom um und stellt 3,3 V, 5 V und 12 V für Bauteile bereit.",
+        "Es wandelt Gleichstrom in Hochspannungs-Wechselstrom um, um den externen Monitor zu versorgen.",
+        "Es wandelt digitale Audiosignale in analoge Signale für die externen Lautsprecher um.",
+        "Es speichert wie ein Akku Energie, um den PC bei Stromausfällen stundenlang zu betreiben."
+      ],
+      "e": "Das Netzteil wandelt Wechselstrom (AC) in Gleichstrom (DC) um und versorgt die Komponenten mit Spannungen wie 3,3 V, 5 V und 12 V. Zudem schützt es vor Überstrom, Überspannung und Kurzschlüssen.",
+      "h": "Vergleichen Sie die Stromart aus der Steckdose mit den niedrigen Gleichspannungen im PC-Inneren."
+    },
+    "fr": {
+      "q": "Quelle est la fonction électrique principale du bloc d'alimentation (PSU) dans un ordinateur ?",
+      "o": [
+        "Convertir le courant alternatif en courant continu et fournir 3,3 V, 5 V et 12 V aux composants.",
+        "Convertir le courant continu en courant alternatif haute tension pour alimenter l'écran externe.",
+        "Transformer les données audio numériques en signaux analogiques pour les haut-parleurs externes.",
+        "Stocker de l'énergie comme une batterie afin d'alimenter le PC durant plusieurs heures en cas de panne."
+      ],
+      "e": "Le bloc d'alimentation transforme le courant alternatif (AC) en courant continu (DC) et distribue des tensions telles que 3,3 V, 5 V et 12 V. Il protège également le matériel contre les surintensités, surtensions et courts-circuits.",
+      "h": "Comparez le type de courant d'une prise murale avec les faibles tensions continues dont ont besoin les circuits d'un PC."
+    },
+    "es": {
+      "q": "¿Cuál es la función eléctrica principal de la fuente de alimentación (PSU) de una computadora?",
+      "o": [
+        "Convertir corriente alterna en corriente continua y entregar 3.3V, 5V y 12V a los componentes.",
+        "Convertir corriente continua en corriente alterna de alto voltaje para alimentar el monitor.",
+        "Transformar las señales de audio digitales en ondas analógicas para los altavoces externos.",
+        "Almacenar energía en una batería para mantener encendido el equipo durante horas sin red eléctrica."
+      ],
+      "e": "La fuente de alimentación convierte la corriente alterna (AC) en corriente continua (DC) y entrega voltajes regulados como 3.3V, 5V y 12V a las piezas internas, además de proteger frente a sobrecorriente, sobretensión y cortocircuitos.",
+      "h": "Compara el tipo de corriente del enchufe de pared con las bajas tensiones continuas que requieren los circuitos internos."
+    },
+    "it": {
+      "q": "Qual è la funzione elettrica principale dell'alimentatore (Power Supply / PSU) di un computer?",
+      "o": [
+        "Convertire la corrente alternata in corrente continua e fornire 3,3 V, 5 V e 12 V ai componenti.",
+        "Convertire la corrente continua in corrente alternata ad alta tensione per alimentare il monitor.",
+        "Trasformare i segnali audio digitali in onde analogiche per alimentare gli altoparlanti esterni.",
+        "Accumulare energia come una batteria per far funzionare il PC per ore in caso di blackout."
+      ],
+      "e": "L'alimentatore trasforma la corrente alternata (AC) in corrente continua (DC) distribuendo tensioni come 3,3 V, 5 V e 12 V ai componenti interni, con protezioni contro sovracorrente, sovratensione e cortocircuiti.",
+      "h": "Confronta il tipo di corrente della presa di rete con le basse tensioni continue necessarie ai circuiti del PC."
+    },
+    "ru": {
+      "q": "Какова основная электрическая функция блока питания (PSU) в компьютере?",
+      "o": [
+        "Преобразование переменного тока в постоянный с подачей напряжений 3,3 В, 5 В и 12 В на компоненты.",
+        "Преобразование постоянного тока в высоковольтный переменный ток для питания внешнего монитора.",
+        "Преобразование цифрового аудиосигнала в аналоговый сигнал для воспроизведения через колонки.",
+        "Накопление заряда подобно аккумулятору для многочасовой работы ПК при отключении света."
+      ],
+      "e": "Блок питания преобразует переменный ток (AC) в постоянный (DC) и распределяет напряжения 3,3 В, 5 В и 12 В между узлами компьютера, одновременно защищая систему от перегрузки по току, перенапряжения и короткого замыкания.",
+      "h": "Сравните вид тока в розетке с низковольтным питанием, необходимым внутренним схемам ПК."
+    },
+    "ar": {
+      "q": "ما الوظيفة الكهربائية الأساسية لوحدة مزوّد الطاقة (Power Supply) داخل الحاسوب؟",
+      "o": [
+        "تحويل التيار المتردد إلى تيار مستمر وتوفير جهود 3.3 و5 و12 فولت للمكونات.",
+        "تحويل التيار المستمر إلى تيار متردد عالي الجهد لتشغيل الشاشة الخارجية.",
+        "تحويل الإشارات الصوتية الرقمية إلى موجات تماثلية لمكبرات الصوت الخارجية.",
+        "تخزين الطاقة كبطارية لتشغيل الحاسوب لساعات متواصلة عند انقطاع الكهرباء."
+      ],
+      "e": "يقوم مزوّد الطاقة بتحويل التيار المتردد (AC) إلى تيار مستمر (DC) وتوزيع جهود مناسبة مثل 3.3 و5 و12 فولت على المكونات، كما يوفّر حماية ضد زيادة التيار والجهد والقصر الكهربائي.",
+      "h": "قارن بين نوع التيار القادم من المقبس الكهربائي والجهود المستمرة المنخفضة التي تحتاجها دوائر الحاسوب."
+    }
+  },
+  {
+    "id": "bil-06",
+    "topic": "bil",
+    "tier": 3,
+    "answer": 2,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "2+1, 5+1 veya 7+1 olarak adlandırılan ses sistemlerinde '+1' ifadesi hangi bileşeni temsil eder?",
+      "o": [
+        "Ses kaydı ve görüşme yapmak için sisteme eklenen harici mikrofonu",
+        "Bilgisayara USB üzerinden bağlanan bağımsız harici ses kartını",
+        "Düşük frekanslı bas seslerini çalan subwoofer hoparlör kutusunu",
+        "Kablosuz kulaklık eşleştirmek için kullanılan alıcı adaptörü"
+      ],
+      "e": "Çoklu hoparlör kurulumlarında ilk sayı uydu hoparlör adedini belirtirken, '+1' düşük frekanslı (bas) sesleri üretmek için tasarlanmış subwoofer kutusunu ifade eder.",
+      "h": "Müzik ve sinema sistemlerinde derin bas seslerini üreten tekil özel kutuyu düşünün."
+    },
+    "en": {
+      "q": "In computer speaker systems labeled 2+1, 5+1, or 7+1, what does the '+1' specifically represent?",
+      "o": [
+        "An external microphone included for clear voice recording",
+        "A dedicated external sound card connected via a USB port",
+        "A subwoofer unit dedicated to low-frequency bass sounds",
+        "A wireless receiver adapter used for pairing headphones"
+      ],
+      "e": "In multi-speaker audio setups, the first number counts the main speakers while '+1' designates the subwoofer box responsible for reproducing low-frequency bass sounds.",
+      "h": "Think of the dedicated single speaker box designed specifically for deep bass frequencies."
+    },
+    "de": {
+      "q": "Wofür steht das '+1' bei Lautsprechersystemen mit der Bezeichnung 2+1, 5+1 oder 7+1?",
+      "o": [
+        "Für ein externes Mikrofon zur klaren Sprachaufnahme",
+        "Für eine per USB angeschlossene externe Soundkarte",
+        "Für den Subwoofer zur Wiedergabe tiefer Basstöne",
+        "Für einen Funkempfänger zum Koppeln von Kopfhörern"
+      ],
+      "e": "Bei Mehrkanal-Lautsprechersystemen bezeichnet die erste Zahl die Satellitenlautsprecher, während '+1' für den Subwoofer steht, der tiefe Frequenzen wiedergibt.",
+      "h": "Denken Sie an die einzelne Lautsprecherbox, die speziell für tiefe Basstöne zuständig ist."
+    },
+    "fr": {
+      "q": "Dans un système d'enceintes informatiques 2+1, 5+1 ou 7+1, que représente précisément le '+1' ?",
+      "o": [
+        "Un microphone externe destiné à l'enregistrement vocal",
+        "Une carte son externe dédiée branchée sur un port USB",
+        "Un caisson de basses dédié aux sons basse fréquence",
+        "Un adaptateur sans fil permettant d'appairer un casque"
+      ],
+      "e": "Dans les ensembles audio multi-enceintes, le premier chiffre indique le nombre d'enceintes principales et le '+1' désigne le subwoofer chargé de restituer les basses fréquences.",
+      "h": "Pensez au caisson unique spécialement consacré aux fréquences graves."
+    },
+    "es": {
+      "q": "En los sistemas de altavoces denominados 2+1, 5+1 o 7+1, ¿qué representa específicamente el '+1'?",
+      "o": [
+        "Un micrófono externo incluido para grabar voz claramente",
+        "Una tarjeta de sonido externa conectada por puerto USB",
+        "Un subwoofer dedicado a los sonidos de baja frecuencia",
+        "Un receptor inalámbrico usado para emparejar auriculares"
+      ],
+      "e": "En los conjuntos de varios altavoces, el primer número indica los altavoces satélites y el '+1' se refiere a la caja subwoofer encargada de los sonidos de baja frecuencia.",
+      "h": "Piensa en la caja individual diseñada exclusivamente para los sonidos graves."
+    },
+    "it": {
+      "q": "Nei sistemi di altoparlanti indicati come 2+1, 5+1 o 7+1, che cosa rappresenta esattamente il '+1'?",
+      "o": [
+        "Un microfono esterno incluso per registrare la voce",
+        "Una scheda audio esterna dedicata collegata via USB",
+        "Un subwoofer dedicato ai suoni di bassa frequenza",
+        "Un ricevitore wireless usato per abbinare le cuffie"
+      ],
+      "e": "Nei sistemi audio multicanale il primo numero indica gli altoparlanti principali, mentre '+1' identifica il subwoofer che riproduce le basse frequenze.",
+      "h": "Pensa alla singola cassa dedicata in modo specifico ai suoni bassi e profondi."
+    },
+    "ru": {
+      "q": "Что именно обозначает «+1» в маркировке компьютерных акустических систем 2+1, 5+1 или 7+1?",
+      "o": [
+        "Внешний микрофон, подключаемый для записи голоса",
+        "Внешнюю звуковую карту, подключаемую через порт USB",
+        "Сабвуфер для воспроизведения низкочастотных звуков",
+        "Беспроводной адаптер для подключения наушников"
+      ],
+      "e": "В многоканальной акустике первая цифра указывает число основных колонок, а «+1» обозначает сабвуфер, воспроизводящий низкие частоты (басы).",
+      "h": "Вспомните отдельный звуковой блок, отвечающий исключительно за глубокие низкие частоты."
+    },
+    "ar": {
+      "q": "في أنظمة مكبرات الصوت المسماة 2+1 أو 5+1 أو 7+1، ماذا يمثّل الرمز «+1» تحديدًا؟",
+      "o": [
+        "ميكروفونًا خارجيًا مخصصًا لتسجيل الصوت بوضوح",
+        "بطاقة صوت خارجية مستقلة متصلة عبر منفذ USB",
+        "مضخم صوت جهير للأصوات منخفضة التردد",
+        "محوّل استقبال لاسلكي لاقتران سماعات الرأس"
+      ],
+      "e": "في أنظمة الصوت متعددة السماعات يشير الرقم الأول إلى عدد السماعات الفرعية، بينما يشير «+1» إلى صندوق الـ Subwoofer المسؤول عن إخراج الأصوات ذات التردد المنخفض.",
+      "h": "فكّر في الصندوق المنفرد المخصص لإصدار الأصوات العميقة منخفضة التردد."
+    }
+  },
+  {
+    "id": "bil-07",
+    "topic": "bil",
+    "tier": 4,
+    "answer": 1,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "İşlemci ekosisteminde ARM'yi Intel ve AMD gibi doğrudan işlemci üreten markalardan ayıran temel özellik nedir?",
+      "o": [
+        "Yalnızca yüksek güç tüketen masaüstü oyun bilgisayarları için kapalı mimaride çip üretmesi",
+        "Fiziksel işlemci üretmeyip işlemci mimarisini başka çip şirketlerine lisanslaması",
+        "Sadece harici ekran kartı, görüntü kontrolcüsü ve monitör paneli üreten bir şirket olması",
+        "İşlemcilerini yalnızca mekanik sabit disk sürücüleri için kontrolcü olarak üretmesi"
+      ],
+      "e": "ARM Holdings kendi başına bir işlemci üreticisi değildir; mobil cihazların çoğunun temelini oluşturan ARM mimarisini lisanslar ve Apple, Qualcomm, MediaTek gibi şirketler bu mimariyle işlemci üretir.",
+      "h": "Fiziksel çip üretmek yerine işlemci tasarım mimarisini başka markalara kullandırma modelini düşünün."
+    },
+    "en": {
+      "q": "What fundamentally distinguishes ARM from direct processor manufacturers like Intel and AMD?",
+      "o": [
+        "It manufactures chips solely for high-power desktop gaming PCs with a closed design.",
+        "It does not build chips directly, but licenses its architecture to partner chipmakers.",
+        "It produces only discrete graphics cards, display controllers, and monitor LCD panels.",
+        "It builds processors exclusively as firmware controllers for mechanical hard disk drives."
+      ],
+      "e": "ARM Holdings is not a direct chip manufacturer; it designs and licenses the ARM architecture that underpins most mobile devices, while companies like Apple, Qualcomm, and MediaTek build ARM-based processors.",
+      "h": "Consider a business model based on licensing a processor architecture rather than manufacturing physical chips directly."
+    },
+    "de": {
+      "q": "Was unterscheidet ARM grundlegend von direkten Prozessorherstellern wie Intel und AMD?",
+      "o": [
+        "ARM fertigt ausschließlich Chips für leistungsstarke Gaming-Desktop-PCs im geschlossenen Design.",
+        "ARM fertigt selbst keine Prozessoren, sondern lizenziert seine Architektur an Chiphersteller.",
+        "ARM produziert lediglich separate Grafikkarten, Display-Controller und Monitorpanels.",
+        "ARM baut Prozessoren ausschließlich als Firmware-Controller für mechanische Festplatten."
+      ],
+      "e": "ARM Holdings fertigt selbst keine eigenen Chips, sondern lizenziert die ARM-Architektur, die die Basis vieler Mobilgeräte bildet. Unternehmen wie Apple, Qualcomm und MediaTek entwickeln darauf aufbauend eigene Prozessoren.",
+      "h": "Denken Sie an ein Geschäftsmodell, bei dem eine Prozessorarchitektur an andere Hersteller lizenziert wird."
+    },
+    "fr": {
+      "q": "Qu'est-ce qui distingue fondamentalement ARM des fabricants directs de processeurs comme Intel et AMD ?",
+      "o": [
+        "ARM fabrique uniquement des puces pour ordinateurs de bureau de jeu à forte consommation.",
+        "ARM ne fabrique pas de puces directement, mais accorde des licences de son architecture.",
+        "ARM produit exclusivement des cartes graphiques dédiées, contrôleurs et dalles de moniteurs.",
+        "ARM fabrique ses processeurs uniquement comme contrôleurs de disques durs mécaniques."
+      ],
+      "e": "ARM Holdings ne produit pas elle-même de processeurs ; elle concède sous licence son architecture, qui constitue la base de la plupart des appareils mobiles, à des sociétés telles qu'Apple, Qualcomm et MediaTek.",
+      "h": "Pensez à un modèle fondé sur l'octroi de licences d'architecture plutôt que sur la fabrication directe de puces."
+    },
+    "es": {
+      "q": "¿Qué diferencia fundamentalmente a ARM de fabricantes directos de procesadores como Intel y AMD?",
+      "o": [
+        "Fabrica chips únicamente para computadoras de escritorio de juegos de alto consumo.",
+        "No fabrica procesadores propios, sino que licencia su arquitectura a otros fabricantes.",
+        "Produce únicamente tarjetas gráficas dedicadas, controladores y paneles de monitores.",
+        "Construye procesadores exclusivamente como controladores para discos duros mecánicos."
+      ],
+      "e": "ARM Holdings no fabrica procesadores propios, sino que diseña y licencia la arquitectura ARM utilizada en la mayoría de los dispositivos móviles, sobre la cual empresas como Apple, Qualcomm y MediaTek crean sus chips.",
+      "h": "Piensa en una compañía que cede licencias de diseño de arquitectura en lugar de fabricar chips directamente."
+    },
+    "it": {
+      "q": "Che cosa distingue fondamentalmente ARM dai produttori diretti di processori come Intel e AMD?",
+      "o": [
+        "Produce chip esclusivamente per PC desktop da gioco ad alto consumo energetico.",
+        "Non fabbrica processori propri, ma concede in licenza la sua architettura ad altri.",
+        "Realizza soltanto schede grafiche dedicate, controller video e pannelli per monitor.",
+        "Costruisce processori unicamente come controller per dischi fissi meccanici."
+      ],
+      "e": "ARM Holdings non è un produttore diretto di CPU, ma concede in licenza l'architettura ARM alla base della maggior parte dei dispositivi mobili, consentendo ad aziende come Apple, Qualcomm e MediaTek di realizzare i propri processori.",
+      "h": "Pensa a un modello basato sulla concessione in licenza dell'architettura invece che sulla produzione diretta dei chip."
+    },
+    "ru": {
+      "q": "Что принципиально отличает ARM от непосредственных производителей процессоров, таких как Intel и AMD?",
+      "o": [
+        "Компания выпускает чипы исключительно для мощных игровых настольных компьютеров.",
+        "Компания сама не производит чипы, а лицензирует свою архитектуру другим производителям.",
+        "Компания производит только дискретные видеокарты, контроллеры и матрицы мониторов.",
+        "Компания выпускает процессоры лишь как контроллеры для механических жёстких дисков."
+      ],
+      "e": "ARM Holdings не изготавливает процессоры самостоятельно: она разрабатывает и лицензирует архитектуру ARM, лежащую в основе большинства мобильных устройств, а чипы на её базе выпускают Apple, Qualcomm, MediaTek и другие компании.",
+      "h": "Подумайте о модели лицензирования архитектуры процессора вместо самостоятельного выпуска микросхем."
+    },
+    "ar": {
+      "q": "ما الذي يميّز شركة ARM جوهريًا عن الشركات المصنّعة المباشرة للمعالجات مثل Intel وAMD؟",
+      "o": [
+        "تُصنّع شرائح مخصصة فقط لحواسيب الألعاب المكتبية عالية الاستهلاك للطاقة.",
+        "لا تُصنّع معالجات بنفسها، بل ترخّص معماريتها لشركات شرائح أخرى.",
+        "تُنتج فقط بطاقات الرسوميات المنفصلة ووحدات العرض ولوحات الشاشات.",
+        "تُصنّع معالجاتها حصريًا كوحدات تحكم للأقراص الصلبة الميكانيكية."
+      ],
+      "e": "لا تُعد ARM Holdings مُصنّعًا مباشرًا للمعالجات، بل تصمّم معمارية ARM التي تعتمد عليها معظم الأجهزة المحمولة وترخّصها لشركات مثل Apple وQualcomm وMediaTek لإنتاج معالجاتها.",
+      "h": "فكّر في نموذج عمل يعتمد على ترخيص تصميم المعمارية بدلًا من تصنيع الرقائق بشكل مباشر."
+    }
+  },
+  {
+    "id": "bil-08",
+    "topic": "bil",
+    "tier": 4,
+    "answer": 3,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "OLED monitör panellerinin geleneksel LED arka aydınlatmalı LCD panellere göre mükemmel siyahlar ve yüksek kontrast sunmasının temel nedeni nedir?",
+      "o": [
+        "Ekranın arkasında daha parlak floresan arka aydınlatma lambaları kullanmaları",
+        "Dijital DisplayPort yerine yalnızca analog VGA kablo sinyaliyle çalışmaları",
+        "Karanlık sahnelerde ekran yenileme hızını otomatik olarak iki katına çıkarmaları",
+        "Her pikselin kendi ışığını yayıp birbirinden bağımsız açılıp kapanabilmesi"
+      ],
+      "e": "OLED panellerde her piksel kendi ışığını ürettiği için pikseller birbirinden bağımsız olarak açılıp kapanabilir. Bu özellik, ayrı arka aydınlatma kullanan ekranlara göre kusursuz siyahlar ve çok yüksek kontrast sağlar.",
+      "h": "Ayrı bir arka aydınlatma yerine her pikselin kendi ışığını kontrol edebildiği teknolojiyi arayın."
+    },
+    "en": {
+      "q": "Why do OLED display panels deliver true blacks and very high contrast ratios compared to traditional LED-backlit LCD panels?",
+      "o": [
+        "They place brighter fluorescent backlight tubes behind the display glass.",
+        "They operate strictly over analog VGA connections instead of digital ports.",
+        "They automatically double their refresh rate whenever dark scenes appear.",
+        "Each pixel emits its own light and can switch on or off independently."
+      ],
+      "e": "In OLED panels, every pixel is self-emissive and can be turned on or off individually without a shared backlight. Turning pixels completely off produces true blacks and exceptional contrast.",
+      "h": "Look for the display property where individual pixels control their own light without relying on a shared backlight."
+    },
+    "de": {
+      "q": "Warum erreichen OLED-Monitorpanels im Vergleich zu herkömmlichen LCD-Panels mit LED-Hintergrundbeleuchtung tiefes Schwarz und besonders hohe Kontraste?",
+      "o": [
+        "Sie nutzen hellere Leuchtstoffröhren direkt hinter der Glasscheibe des Panels.",
+        "Sie arbeiten ausschließlich mit analogen VGA-Signalen statt digitaler Anschlüsse.",
+        "Sie verdoppeln bei dunklen Szenen automatisch ihre Bildwiederholrate im Betrieb.",
+        "Jedes Pixel leuchtet selbst und lässt sich unabhängig ein- oder ausschalten."
+      ],
+      "e": "Bei OLED-Panels leuchtet jedes Pixel selbst und kann unabhängig ein- oder vollständig abgeschaltet werden. Dadurch entstehen tiefes Schwarz und sehr hohe Kontrastverhältnisse ohne gemeinsame Hintergrundbeleuchtung.",
+      "h": "Suchen Sie die Eigenschaft, bei der einzelne Pixel selbst leuchten statt eine Hintergrundbeleuchtung zu teilen."
+    },
+    "fr": {
+      "q": "Pourquoi les dalles OLED offrent-elles des noirs parfaits et un contraste très élevé par rapport aux écrans LCD à rétroéclairage LED ?",
+      "o": [
+        "Elles placent des tubes fluorescents plus lumineux derrière la vitre.",
+        "Elles fonctionnent uniquement avec un signal analogique VGA.",
+        "Elles doublent automatiquement leur fréquence de rafraîchissement dans les scènes sombres.",
+        "Chaque pixel émet sa propre lumière et peut s'allumer ou s'éteindre indépendamment."
+      ],
+      "e": "Sur une dalle OLED, chaque pixel produit sa propre lumière et peut s'éteindre individuellement sans rétroéclairage global, ce qui permet d'obtenir des noirs absolus et un taux de contraste très élevé.",
+      "h": "Cherchez le principe où chaque pixel gère sa propre émission lumineuse sans rétroéclairage commun."
+    },
+    "es": {
+      "q": "¿Por qué los paneles OLED logran negros perfectos y relaciones de contraste muy altas frente a los paneles LCD con retroiluminación LED?",
+      "o": [
+        "Porque emplean tubos fluorescentes más brillantes detrás del cristal de la pantalla.",
+        "Porque trabajan únicamente con señales analógicas VGA en lugar de puertos digitales.",
+        "Porque duplican automáticamente la tasa de refresco al mostrar escenas oscuras.",
+        "Porque cada píxel emite su propia luz y se enciende o apaga de forma independiente."
+      ],
+      "e": "En los paneles OLED cada píxel genera su propia luz y puede apagarse por separado sin depender de una retroiluminación común, lo que proporciona negros puros y un contraste muy superior.",
+      "h": "Busca la característica en la que cada píxel controla su propia luz de manera autónoma."
+    },
+    "it": {
+      "q": "Perché i pannelli OLED offrono neri perfetti e rapporti di contrasto molto elevati rispetto ai tradizionali LCD con retroilluminazione LED?",
+      "o": [
+        "Utilizzano tubi fluorescenti più luminosi dietro il vetro protettivo dello schermo.",
+        "Funzionano esclusivamente con segnali analogici VGA anziché porte digitali moderne.",
+        "Raddoppiano automaticamente la frequenza di aggiornamento nelle scene più scure.",
+        "Ogni pixel emette luce propria e può accendersi o spegnersi in modo indipendente."
+      ],
+      "e": "Nei pannelli OLED ciascun pixel è auto-emissivo e può spegnersi indipendentemente senza retroilluminazione condivisa, garantendo neri assoluti e contrasti altissimi.",
+      "h": "Cerca la tecnologia in cui ogni singolo pixel genera e controlla autonomamente la propria luce."
+    },
+    "ru": {
+      "q": "Почему OLED-панели обеспечивают глубокий чёрный цвет и высокую контрастность по сравнению с обычными ЖК-экранами со светодиодной подсветкой?",
+      "o": [
+        "Они используют более яркие люминесцентные лампы позади защитного стекла экрана.",
+        "Они работают исключительно через аналоговый разъём VGA вместо цифровых интерфейсов.",
+        "Они автоматически удваивают частоту обновления кадров при показе тёмных сцен.",
+        "Каждый пиксель сам излучает свет и может включаться или выключаться независимо."
+      ],
+      "e": "В OLED-панелях отсутствует общая подсветка: каждый пиксель светится сам и способен полностью отключаться, что даёт идеальный чёрный цвет и очень высокую контрастность.",
+      "h": "Найдите вариант, где отдельные пиксели сами управляют своим свечением без общей подсветки."
+    },
+    "ar": {
+      "q": "لماذا تقدّم شاشات OLED درجات أسود مثالية ونسب تباين عالية جدًا مقارنة بشاشات LCD ذات الإضاءة الخلفية LED؟",
+      "o": [
+        "لأنها تضع مصابيح فلورسنت أكثر سطوعًا خلف زجاج الشاشة.",
+        "لأنها تعمل حصرًا بإشارات VGA التماثلية بدلًا من المنافذ الرقمية.",
+        "لأنها تضاعف معدل التحديث تلقائيًا عند عرض المشاهد الداكنة.",
+        "لأن كل بكسل يُصدر ضوءه الذاتي ويمكن تشغيله أو إطفاؤه بشكل مستقل."
+      ],
+      "e": "تتميّز لوحات OLED بقدرة كل بكسل على إصدار ضوئه الخاص وإطفائه بشكل مستقل دون الحاجة لإضاءة خلفية مشتركة، مما يحقق أسود حقيقيًا وتباينًا فائقًا.",
+      "h": "ابحث عن الخاصية التي يتحكم فيها كل بكسل بإضاءته ذاتيًا دون إضاءة خلفية مشتركة."
+    }
+  },
+  {
+    "id": "bil-09",
+    "topic": "bil",
+    "tier": 5,
+    "answer": 0,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bir anakart üzerindeki yuva ve bileşen eşleştirmelerinden hangisi tamamen doğrudur?",
+      "o": [
+        "Ekran kartı için PCIe x16; NVMe SSD için M.2 bağlantısı; veri akışı yönetimi için yonga seti.",
+        "Güç kabloları için DIMM yuvaları; işlemci montajı için SATA portları; AC-DC dönüşümü için yonga seti.",
+        "Ekran kartı için M.2 bağlantısı; monitör video çıkışı için 24-pin ATX soketi; işlemci soğutması için BIOS/UEFI.",
+        "RAM modülleri için PCIe x16 yuvası; Ethernet bağlantısı için 8-pin CPU soketi; yonga seti için SATA portları."
+      ],
+      "e": "Anakart üzerinde grafik kartları genellikle PCIe x16 yuvasına, yüksek hızlı NVMe SSD'ler M.2 bağlantısına takılır; yonga seti (chipset) ise bileşenler arasındaki veri trafiğini ve uyumlu çalışmayı yönetir.",
+      "h": "RAM (DIMM), ana güç (24-pin ATX) ve yüksek hızlı SSD (M.2) bağlantılarının doğru işlevlerini eleyerek eşleşmeyi kontrol edin."
+    },
+    "en": {
+      "q": "On a modern motherboard, which pairing of slots and components with their functions is completely accurate?",
+      "o": [
+        "PCIe x16 slot for graphics cards; M.2 interface for NVMe SSDs; chipset for managing component data flow.",
+        "DIMM slots for power supply cables; SATA ports for mounting the CPU; chipset for converting AC into DC electricity.",
+        "M.2 interface for graphics cards; 24-pin ATX socket for monitor video output; BIOS/UEFI for cooling the processor.",
+        "PCIe x16 slot for RAM modules; 8-pin CPU socket for Ethernet cables; SATA ports for mounting the system chipset."
+      ],
+      "e": "Graphics cards connect via the PCIe x16 expansion slot, fast NVMe SSDs use the M.2 storage interface, and the chipset coordinates data flow and compatibility across all motherboard components.",
+      "h": "Eliminate choices that confuse RAM slots (DIMM), ATX power sockets, and modern M.2 storage interfaces."
+    },
+    "de": {
+      "q": "Welche Zuordnung von Steckplätzen und Komponenten auf einem modernen Mainboard zu ihren Aufgaben ist vollständig korrekt?",
+      "o": [
+        "PCIe-x16-Slot für Grafikkarten; M.2 für schnelle NVMe-SSDs; Chipsatz für den Datenfluss im System.",
+        "DIMM-Steckplätze für Netzkabel; SATA-Anschlüsse für die CPU-Montage; Chipsatz zur Umwandlung von AC in DC.",
+        "M.2-Schnittstelle für Grafikkarten; 24-Pin-ATX-Buchse für die Monitorausgabe; BIOS/UEFI zur Prozessorkühlung.",
+        "PCIe-x16-Steckplatz für RAM-Module; 8-Pin-CPU-Anschluss für Ethernet-Kabel; SATA-Anschlüsse für den System-Chipsatz."
+      ],
+      "e": "Grafikkarten werden in den PCIe-x16-Steckplatz eingesetzt, schnelle NVMe-SSDs nutzen M.2-Anschlüsse, und der Chipsatz steuert den Datenverkehr und das Zusammenspiel aller Komponenten auf dem Mainboard.",
+      "h": "Schließen Sie Antworten aus, die RAM-Slots (DIMM), ATX-Stromanschlüsse und M.2-Speicheranschlüsse verwechseln."
+    },
+    "fr": {
+      "q": "Sur une carte mère moderne, quelle association entre connecteurs, composants et fonctions est entièrement exacte ?",
+      "o": [
+        "PCIe x16 pour les cartes graphiques ; interface M.2 pour les SSD NVMe ; chipset pour gérer les flux de données.",
+        "Emplacements DIMM pour les câbles d'alimentation ; ports SATA pour installer le processeur ; chipset pour convertir AC en DC.",
+        "Interface M.2 pour les cartes graphiques ; prise ATX 24 broches pour la sortie vidéo du moniteur ; BIOS/UEFI pour refroidir le processeur.",
+        "Emplacement PCIe x16 pour les barrettes RAM ; prise CPU 8 broches pour le câble Ethernet ; ports SATA pour monter le chipset."
+      ],
+      "e": "Les cartes graphiques s'installent sur le port PCIe x16, les SSD NVMe rapides utilisent le connecteur M.2 et le chipset coordonne les échanges de données ainsi que la compatibilité entre tous les composants.",
+      "h": "Écartez les options qui confondent les emplacements RAM (DIMM), les connecteurs d'alimentation ATX et le stockage M.2."
+    },
+    "es": {
+      "q": "En una placa base moderna, ¿qué combinación de ranuras, componentes y funciones es completamente correcta?",
+      "o": [
+        "Ranura PCIe x16 para tarjetas gráficas; interfaz M.2 para SSD NVMe; chipset para gestionar el flujo de datos.",
+        "Ranuras DIMM para cables de alimentación; puertos SATA para instalar la CPU; chipset para convertir corriente AC en DC.",
+        "Interfaz M.2 para tarjetas gráficas; conector ATX de 24 pines para salida de vídeo al monitor; BIOS/UEFI para enfriar el procesador.",
+        "Ranura PCIe x16 para módulos RAM; conector CPU de 8 pines para cables Ethernet; puertos SATA para montar el chipset."
+      ],
+      "e": "Las tarjetas gráficas se conectan en la ranura PCIe x16, los SSD NVMe de alta velocidad emplean el puerto M.2 y el chipset coordina el tráfico de datos y el funcionamiento conjunto de todos los componentes.",
+      "h": "Descarta las opciones que confunden las ranuras de RAM (DIMM), los conectores de alimentación ATX y la interfaz M.2."
+    },
+    "it": {
+      "q": "Su una scheda madre moderna, quale abbinamento tra slot, componenti e rispettive funzioni è interamente corretto?",
+      "o": [
+        "Slot PCIe x16 per le schede grafiche; interfaccia M.2 per SSD NVMe veloci; chipset per gestire il flusso di dati tra i componenti.",
+        "Slot DIMM per i cavi di alimentazione; porte SATA per montare la CPU; chipset per convertire la corrente AC in DC.",
+        "Interfaccia M.2 per le schede grafiche; connettore ATX a 24 pin per il segnale video del monitor; BIOS/UEFI per raffreddare la CPU.",
+        "Slot PCIe x16 per i moduli RAM; connettore CPU a 8 pin per i cavi Ethernet; porte SATA per installare il chipset."
+      ],
+      "e": "Le schede grafiche utilizzano lo slot PCIe x16, gli SSD NVMe ad alta velocità si collegano all'interfaccia M.2 e il chipset gestisce il traffico dati e l'integrazione tra tutti i componenti del sistema.",
+      "h": "Escludi le opzioni che confondono gli slot RAM (DIMM), i connettori di alimentazione ATX e lo standard M.2."
+    },
+    "ru": {
+      "q": "Какое соответствие разъёмов и компонентов материнской платы их функциям является полностью верным?",
+      "o": [
+        "Слот PCIe x16 — для видеокарт; разъём M.2 — для NVMe SSD; чипсет — для управления потоком данных.",
+        "Слоты DIMM — для кабелей питания; порты SATA — для установки процессора; чипсет — для преобразования AC в DC.",
+        "Разъём M.2 — для видеокарт; 24-контактный разъём ATX — для вывода видео на монитор; BIOS/UEFI — для охлаждения процессора.",
+        "Слот PCIe x16 — для модулей RAM; 8-контактный разъём CPU — для кабеля Ethernet; порты SATA — для установки чипсета."
+      ],
+      "e": "Видеокарты устанавливаются в слот PCIe x16, высокоскоростные NVMe SSD подключаются через разъём M.2, а чипсет координирует обмен данными и совместную работу всех компонентов материнской платы.",
+      "h": "Исключите варианты, в которых перепутаны слоты памяти (DIMM), разъёмы питания ATX и интерфейс M.2."
+    },
+    "ar": {
+      "q": "على اللوحة الأم الحديثة، أي اقتران بين المنافذ والمكونات ووظائفها صحيح تمامًا؟",
+      "o": [
+        "منفذ PCIe x16 للرسوميات؛ ومنفذ M.2 لأقراص NVMe SSD؛ ومجموعة الشرائح لإدارة تدفق البيانات.",
+        "شقوق DIMM لكابلات الطاقة؛ ومنافذ SATA لتركيب المعالج؛ ومجموعة الشرائح لتحويل التيار المتردد إلى مستمر.",
+        "منفذ M.2 لبطاقات الرسوميات؛ ومقبس ATX ذو 24 سنًا لإخراج الفيديو للشاشة؛ ونظام BIOS/UEFI لتبريد المعالج.",
+        "منفذ PCIe x16 لوحدات RAM؛ ومقبس CPU ذو 8 أسنان لكابلات Ethernet؛ ومنافذ SATA لتركيب مجموعة الشرائح."
+      ],
+      "e": "تُركّب بطاقات الرسوميات في منفذ PCIe x16، وتُستخدم واجهة M.2 لأقراص NVMe SSD عالية السرعة، بينما تتولى مجموعة الشرائح (Chipset) تنظيم حركة البيانات وتوافق المكونات على اللوحة الأم.",
+      "h": "استبعد الخيارات التي تخلط بين شقوق الذاكرة (DIMM) ومقابس طاقة ATX وواجهة التخزين M.2."
+    }
+  },
+  {
+    "id": "bil-10",
+    "topic": "bil",
+    "tier": 5,
+    "answer": 2,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "Tümleşik (birleşik) donanım kavramı neyi ifade eder ve Windows Aygıt Yöneticisi tanınmayan bir donanımda nasıl kullanılır?",
+      "o": [
+        "Yalnızca kasa dışındaki harici USB çevre birimlerini kapsar; Aygıt Yöneticisi bunlar için AC elektriği DC voltaja dönüştürür.",
+        "Sadece kesintisiz güç kaynağına bağlı parçaları tanımlar; Aygıt Yöneticisi anakarttaki fiziksel yuva arızalarını onarır.",
+        "Ayrı kart gerekmeden doğrudan anakarta tümleşik bileşenlerdir; Aygıt Yöneticisi hataları gösterir ve sürücü kurup günceller.",
+        "Yalnızca dahili optik CD ve DVD sürücülerini kapsar; Aygıt Yöneticisi sadece ekran çözünürlüğü ile ses düzeyini ayarlar."
+      ],
+      "e": "Ses kartı, ağ kartı veya ekran kartı gibi ayrıca takılmadan doğrudan anakart üzerinde bulunan donanımlara tümleşik donanım denir. Aygıt Yöneticisi ise donanımların tanınmasını, hata takibini, yapılandırmasını ve sürücü kurulum/güncelleme işlemlerini yönetir.",
+      "h": "'Tümleşik' teriminin anakartla bütünleşik donanımları, Aygıt Yöneticisi'nin ise sürücü ve durum yönetimini ifade ettiğini hatırlayın."
+    },
+    "en": {
+      "q": "What defines integrated (onboard) hardware, and how does Windows Device Manager help when a component is not recognized?",
+      "o": [
+        "External USB peripherals plugged outside the case; Device Manager converts AC grid power into DC voltages for them.",
+        "Parts wired strictly to an uninterruptible power supply; Device Manager physically repairs damaged motherboard sockets.",
+        "Components built directly onto the motherboard; Device Manager shows status errors and installs or updates drivers.",
+        "Internal optical CD and DVD drives only; Device Manager controls screen resolution, color balance, and audio volume."
+      ],
+      "e": "Integrated hardware—such as onboard sound, network, or graphics controllers—comes built directly onto the motherboard without needing a separate card. Device Manager lists connected hardware, flags errors, and allows installing, updating, or configuring drivers.",
+      "h": "Remember that 'integrated' means built onto the motherboard and Device Manager handles software drivers and device status."
+    },
+    "de": {
+      "q": "Was bezeichnet integrierte (Onboard-)Hardware, und wie hilft der Windows-Geräte-Manager bei einer nicht erkannten Komponente?",
+      "o": [
+        "Sie umfasst nur externe USB-Peripheriegeräte; der Geräte-Manager wandelt dafür Wechselstrom in Gleichstrom um.",
+        "Sie bezeichnet nur an eine USV angeschlossene Teile; der Geräte-Manager repariert physisch defekte Mainboard-Sockel.",
+        "Sie bezeichnet direkt auf dem Mainboard integrierte Bauteile; der Geräte-Manager zeigt Fehler und aktualisiert Treiber.",
+        "Sie bezieht sich nur auf optische CD/DVD-Laufwerke; der Geräte-Manager regelt Bildschirmauflösung und Lautstärke."
+      ],
+      "e": "Integrierte Hardware wie Onboard-Sound-, Netzwerk- oder Grafikeinheiten sitzt direkt auf dem Mainboard, sodass keine Zusatzkarte nötig ist. Der Geräte-Manager erkennt angeschlossene Hardware, meldet Fehler und verwaltet Installation sowie Aktualisierung von Treibern.",
+      "h": "Denken Sie daran, dass 'integriert' fest auf dem Mainboard verbaut bedeutet und der Geräte-Manager Treiber sowie Gerätestatus verwaltet."
+    },
+    "fr": {
+      "q": "Que désigne le matériel intégré (onboard) et comment le Gestionnaire de périphériques de Windows aide-t-il lorsqu'un composant n'est pas reconnu ?",
+      "o": [
+        "Il désigne uniquement les périphériques USB externes ; le Gestionnaire de périphériques convertit le courant AC en DC.",
+        "Il concerne uniquement les pièces reliées à un onduleur ; le Gestionnaire de périphériques répare physiquement les connecteurs.",
+        "Il désigne les composants intégrés directement sur la carte mère ; le Gestionnaire affiche les erreurs et gère les pilotes.",
+        "Il désigne seulement les lecteurs optiques CD/DVD ; le Gestionnaire de périphériques ajuste la résolution et le volume."
+      ],
+      "e": "Le matériel intégré (carte son, carte réseau ou circuit graphique intégré) est directement présent sur la carte mère sans carte additionnelle. Le Gestionnaire de périphériques répertorie le matériel, signale les anomalies et permet d'installer ou de mettre à jour les pilotes.",
+      "h": "Rappelez-vous que le matériel intégré est incorporé à la carte mère et que le Gestionnaire de périphériques gère les pilotes et l'état des appareils."
+    },
+    "es": {
+      "q": "¿Qué define al hardware integrado y cómo ayuda el Administrador de dispositivos de Windows cuando un componente no es reconocido?",
+      "o": [
+        "Abarca solo periféricos USB externos fuera de la torre; el Administrador de dispositivos convierte corriente AC en DC.",
+        "Se refiere solo a piezas conectadas a un SAI; el Administrador de dispositivos repara físicamente los zócalos dañados.",
+        "Son componentes integrados directamente en la placa base; el Administrador de dispositivos muestra errores y gestiona controladores.",
+        "Se refiere solo a unidades ópticas CD y DVD; el Administrador de dispositivos ajusta la resolución de pantalla y el volumen."
+      ],
+      "e": "El hardware integrado —como tarjetas de sonido, red o gráficos integrados— viene incorporado en la placa base sin requerir tarjetas adicionales. El Administrador de dispositivos identifica el hardware, muestra fallos y permite instalar, actualizar o configurar controladores.",
+      "h": "Recuerda que 'integrado' alude a piezas incorporadas en la placa base y que el Administrador de dispositivos gestiona controladores y estado."
+    },
+    "it": {
+      "q": "Che cosa indica l'hardware integrato e come aiuta Gestione dispositivi di Windows quando un componente non viene riconosciuto?",
+      "o": [
+        "Riguarda solo le periferiche USB esterne al case; Gestione dispositivi converte per esse la corrente AC in DC.",
+        "Indica solo le parti collegate a un gruppo di continuità; Gestione dispositivi ripara fisicamente gli slot danneggiati.",
+        "Indica componenti integrati direttamente sulla scheda madre; Gestione dispositivi mostra gli errori e aggiorna i driver.",
+        "Indica soltanto i lettori ottici CD e DVD; Gestione dispositivi regola risoluzione dello schermo, colori e volume."
+      ],
+      "e": "L'hardware integrato (come scheda audio, di rete o grafica integrata) è già presente sulla scheda madre senza schede aggiuntive. Gestione dispositivi rileva l'hardware, segnala eventuali errori e consente di installare, aggiornare o configurare i driver.",
+      "h": "Ricorda che 'integrato' significa incorporato nella scheda madre e che Gestione dispositivi gestisce driver e stato dei dispositivi."
+    },
+    "ru": {
+      "q": "Что означает понятие встроенного (интегрированного) оборудования и как Диспетчер устройств Windows помогает, если компонент не распознаётся?",
+      "o": [
+        "Это исключительно внешние USB-устройства вне корпуса; Диспетчер устройств преобразует для них переменный ток в постоянный.",
+        "Это только узлы, подключённые к источнику ИБП; Диспетчер устройств физически ремонтирует повреждённые слоты платы.",
+        "Это компоненты, встроенные прямо на материнскую плату; Диспетчер устройств показывает ошибки и обновляет драйверы.",
+        "Это лишь внутренние оптические приводы CD и DVD; Диспетчер устройств настраивает разрешение экрана и громкость."
+      ],
+      "e": "Встроенное оборудование — например, интегрированный звук, сеть или графика — размещено непосредственно на материнской плате без отдельной платы расширения. Диспетчер устройств отображает статус оборудования, выявляет ошибки и позволяет устанавливать и обновлять драйверы.",
+      "h": "Вспомните, что интегрированные компоненты встроены прямо в материнскую плату, а Диспетчер устройств отвечает за драйверы и диагностику."
+    },
+    "ar": {
+      "q": "ماذا يعني مصطلح العتاد المدمج، وكيف يساعد «إدارة الأجهزة» (Device Manager) في ويندوز عند عدم التعرّف على مكون ما؟",
+      "o": [
+        "يشمل ملحقات USB الخارجية المتصلة خارج الصندوق فقط؛ وتقوم إدارة الأجهزة بتحويل التيار المتردد إلى مستمر لها.",
+        "يشير فقط إلى القطع المتصلة بمزود طاقة غير منقطع؛ وتصلح إدارة الأجهزة المقابس المكسورة على اللوحة فعليًا.",
+        "يشير إلى مكونات مدمجة مباشرة في اللوحة الأم؛ وتعرض إدارة الأجهزة الأخطاء وتتيح تثبيت برامج التشغيل وتحديثها.",
+        "يشير إلى محركات الأقراص الضوئية CD وDVD فقط؛ ولا تضبط إدارة الأجهزة سوى دقة الشاشة وتوازن الألوان والصوت."
+      ],
+      "e": "العتاد المدمج هو المكونات المثبتة أصلًا على اللوحة الأم مثل الصوت أو الشبكة أو الرسوميات دون الحاجة لبطاقة منفصلة. وتتيح إدارة الأجهزة عرض المكونات المتصلة واكتشاف الأخطاء وتثبيت برامج التشغيل (Drivers) أو تحديثها.",
+      "h": "تذكّر أن «المدمج» يعني أنه جزء من اللوحة الأم، وأن إدارة الأجهزة تتولى متابعة الحالة وتحديث التعريفات."
+    }
+  }
+]

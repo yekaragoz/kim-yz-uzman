@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "dla-01",
+    "topic": "dla",
+    "tier": 1,
+    "answer": 1,
+    "source": "Tam Bağlantılı Sinir Ağları Rehberi",
+    "tr": {
+      "q": "Bir yapay sinir ağının \"tam bağlantılı\" (fully connected / dense) olarak adlandırılmasının temel şartı nedir?",
+      "o": [
+        "Her nöronun yalnızca aynı katmandaki en yakın iki komşu nörona bağlanması",
+        "Bir katmandaki her nöronun sonraki katmandaki tüm nöronlara bağlanması",
+        "Ağın yalnızca girdi ve çıktı olmak üzere iki temel katmandan oluşması",
+        "Çıktı katmanından girdi katmanına doğrudan geri bildirim bağlantısı bulunması"
+      ],
+      "e": "Tam bağlantılı (dense) bir sinir ağında bir katmandaki her nöron, takip eden katmandaki tüm nöronlara eksiksiz olarak bağlanır. Böylece hiçbir nöron atlanmadan katmanlar arasındaki tüm olası ilişkiler hesaplanır.",
+      "h": "\"Tam\" nitelemesini art arda gelen iki katman arasındaki bağlantıların kapsayıcılığı açısından düşün; hiçbir düğümün dışarıda bırakılmadığı yapıyı ara."
+    },
+    "en": {
+      "q": "What is the defining condition for a neural network to be called \"fully connected\" (dense)?",
+      "o": [
+        "Each neuron connects only to its two nearest neighbors within the same layer",
+        "Every neuron in a layer connects to every neuron in the following layer",
+        "The network consists strictly of two layers: an input layer and an output layer",
+        "There is a direct feedback link from the output layer back to the input layer"
+      ],
+      "e": "In a fully connected (dense) network, every neuron in one layer connects individually to all neurons in the subsequent layer. No node is skipped, allowing all possible relationships between adjacent layers to be computed.",
+      "h": "Think about what \"fully\" means for connections between two consecutive layers—look for the architecture where no link between layers is omitted."
+    },
+    "de": {
+      "q": "Was ist die entscheidende Bedingung dafür, dass ein neuronales Netz als „vollständig verbunden“ (Fully Connected / Dense) bezeichnet wird?",
+      "o": [
+        "Jedes Neuron ist nur mit seinen beiden nächsten Nachbarn derselben Schicht verbunden",
+        "Jedes Neuron einer Schicht ist mit allen Neuronen der nächsten Schicht verbunden",
+        "Das Netz besteht ausschließlich aus einer Eingabe- und einer Ausgabeschicht",
+        "Die Ausgabeschicht besitzt eine direkte Rückkopplung zur Eingabeschicht"
+      ],
+      "e": "In einem vollständig verbundenen Netz ist jedes Neuron einer Schicht einzeln mit sämtlichen Neuronen der nachfolgenden Schicht verknüpft. Dadurch wird kein Knoten ausgelassen und alle möglichen Zusammenhänge werden berücksichtigt.",
+      "h": "Denke bei „vollständig“ an die Verbindungen zwischen zwei aufeinanderfolgenden Schichten — suche die Struktur, bei der kein Knoten übersprungen wird."
+    },
+    "fr": {
+      "q": "Quelle est la condition fondamentale pour qu'un réseau de neurones soit qualifié d'« entièrement connecté » (fully connected / dense) ?",
+      "o": [
+        "Chaque neurone n'est relié qu'à ses deux voisins les plus proches dans la même couche",
+        "Chaque neurone d'une couche est connecté à tous les neurones de la couche suivante",
+        "Le réseau se compose uniquement d'une couche d'entrée et d'une couche de sortie",
+        "La couche de sortie dispose d'une connexion de rétroaction directe vers la couche d'entrée"
+      ],
+      "e": "Dans un réseau entièrement connecté (dense), chaque neurone d'une couche est relié sans exception à l'ensemble des neurones de la couche suivante. Aucun nœud n'est omis, ce qui permet de calculer toutes les relations possibles.",
+      "h": "Réfléchis au sens du mot « entièrement » pour les liaisons entre deux couches consécutives : cherche la structure où aucun neurone n'est laissé de côté."
+    },
+    "es": {
+      "q": "¿Cuál es la condición fundamental para que una red neuronal se denomine \"totalmente conectada\" (fully connected / dense)?",
+      "o": [
+        "Cada neurona se conecta solo con sus dos vecinas más cercanas dentro de la misma capa",
+        "Cada neurona de una capa se conecta con todas las neuronas de la capa siguiente",
+        "La red consta únicamente de dos capas: una de entrada y otra de salida",
+        "Existe una conexión de retroalimentación directa desde la capa de salida hacia la de entrada"
+      ],
+      "e": "En una red totalmente conectada (densa), cada neurona de una capa se enlaza de forma individual con todas las neuronas de la capa posterior. Ningún nodo queda omitido, por lo que se evalúan todas las relaciones posibles.",
+      "h": "Piensa en lo que implica \"totalmente\" entre dos capas consecutivas: busca el diseño en el que ninguna neurona queda sin enlace."
+    },
+    "it": {
+      "q": "Qual è la condizione fondamentale affinché una rete neurale venga definita \"completamente connessa\" (fully connected / dense)?",
+      "o": [
+        "Ogni neurone è collegato solo ai due vicini più prossimi all'interno dello stesso strato",
+        "Ogni neurone di uno strato è connesso a tutti i neuroni dello strato successivo",
+        "La rete è composta esclusivamente da uno strato di ingresso e uno strato di uscita",
+        "Esiste un collegamento diretto di retroazione dallo strato di uscita a quello di ingresso"
+      ],
+      "e": "In una rete completamente connessa (densa), ogni neurone di uno strato si collega individualmente a tutti i neuroni dello strato seguente. Nessun nodo viene saltato, consentendo di calcolare tutte le possibili relazioni.",
+      "h": "Pensa a cosa significa \"completamente\" rispetto ai collegamenti tra due strati consecutivi: cerca la struttura in cui nessun nodo è escluso."
+    },
+    "ru": {
+      "q": "Какое основное условие определяет нейронную сеть как «полносвязную» (fully connected / dense)?",
+      "o": [
+        "Каждый нейрон связан только с двумя ближайшими соседями в том же слое",
+        "Каждый нейрон слоя связан со всеми нейронами следующего слоя сети",
+        "Сеть состоит строго из двух слоёв: входного слоя и выходного слоя",
+        "Выходной слой имеет прямую обратную связь непосредственно со входным слоем"
+      ],
+      "e": "В полносвязной (dense) сети каждый нейрон данного слоя отдельно соединён со всеми нейронами следующего слоя. Ни один узел не пропускается, благодаря чему учитываются все возможные связи между слоями.",
+      "h": "Подумай о смысле слова «полносвязная» применительно к двум соседним слоям — выбери вариант, где не пропущена ни одна связь между ними."
+    },
+    "ar": {
+      "q": "ما الشرط الأساسي لتسمية الشبكة العصبية الاصطناعية بأنها «متصلة بالكامل» (Fully Connected / Dense)؟",
+      "o": [
+        "أن يرتبط كل عصبون بأقرب عصبونين مجاورين له داخل الطبقة نفسها فقط",
+        "أن يرتبط كل عصبون في طبقة بجميع العصبونات في الطبقة التالية",
+        "أن تتكون الشبكة من طبقتين فقط هما طبقة الإدخال وطبقة الإخراج",
+        "أن يوجد رابط تغذية راجعة مباشر من طبقة الإخراج إلى طبقة الإدخال"
+      ],
+      "e": "في الشبكة المتصلة بالكامل (الكثيفة)، يتصل كل عصبون في طبقة معينة بكل عصبون في الطبقة التي تليها دون استثناء. يضمن ذلك عدم تخطي أي عقدة وحساب جميع العلاقات الممكنة بين الطبقتين.",
+      "h": "فكّر في معنى «بالكامل» بالنسبة للروابط بين طبقتين متتاليتين، وابحث عن البنية التي لا يُستثنى فيها أي عصبون."
+    }
+  },
+  {
+    "id": "dla-02",
+    "topic": "dla",
+    "tier": 1,
+    "answer": 2,
+    "source": "Epoch ve Mini-Batch Rehberi",
+    "tr": {
+      "q": "Derin öğrenme eğitiminde \"1 Epoch\" kavramı aşağıdakilerden hangisini ifade eder?",
+      "o": [
+        "Tek bir eğitim örneğinin ağdan geçirilerek ağırlıkların bir kez güncellenmesi",
+        "Modeldeki tüm ağırlık ve sapma değerlerinin rastgele yeniden başlatılması",
+        "Tüm eğitim veri setinin baştan sona bir kez ağdan geçirilmesi",
+        "Eğitim kaybının sıfıra ulaştığı en son optimizasyon iterasyonu"
+      ],
+      "e": "Elinizdeki tüm eğitim veri setinin yapay sinir ağından baştan sona bir kez geçirilmesi (ileri tahmin ve geri hata düzeltmesi dahil) 1 Epoch olarak adlandırılır. Modelin iyi öğrenmesi için genellikle veri seti birçok Epoch boyunca tekrar görülür.",
+      "h": "Kalın bir ders kitabını ilk sayfasından son sayfasına kadar eksiksiz bir tur okumanın eğitim sürecindeki karşılığını düşün."
+    },
+    "en": {
+      "q": "In deep learning training, what does \"1 Epoch\" represent?",
+      "o": [
+        "Passing a single training example through the network for one weight update",
+        "Randomly reinitializing all weight and bias values across the entire model",
+        "One complete pass of the entire training dataset through the network",
+        "The final optimization iteration where the training loss reaches zero"
+      ],
+      "e": "One Epoch is completed when the entire training dataset has passed through the neural network once from start to finish, including forward predictions and backward updates. Models usually require many epochs to learn effectively.",
+      "h": "Think of reading an entire textbook once from the very first page to the last—what does one full pass correspond to?"
+    },
+    "de": {
+      "q": "Wofür steht der Begriff „1 Epoche“ (Epoch) beim Training tiefer neuronaler Netze?",
+      "o": [
+        "Ein einzelnes Trainingsbeispiel durchläuft das Netz für eine Gewichtsaktualisierung",
+        "Alle Gewichte und Bias-Werte des Modells werden zufällig neu initialisiert",
+        "Ein vollständiger Durchlauf des gesamten Trainingsdatensatzes durch das Netz",
+        "Die letzte Optimierungsiteration, bei der der Trainingsverlust null erreicht"
+      ],
+      "e": "Eine Epoche bezeichnet einen vollständigen Durchlauf des gesamten Trainingsdatensatzes durch das neuronale Netz inklusive Vorwärtsdurchlauf und Rückwärtsanpassung. Meist sind viele Epochen nötig, damit das Modell gut lernt.",
+      "h": "Stell dir vor, du liest ein dickes Lehrbuch genau einmal von der ersten bis zur letzten Seite durch — welcher Beschreibung entspricht das?"
+    },
+    "fr": {
+      "q": "Dans l'entraînement en apprentissage profond, que représente « 1 époque » (1 Epoch) ?",
+      "o": [
+        "Le passage d'un seul exemple d'entraînement dans le réseau pour une mise à jour des poids",
+        "La réinitialisation aléatoire de tous les poids et biais du modèle complet",
+        "Un passage complet de tout le jeu de données d'entraînement dans le réseau",
+        "La dernière itération d'optimisation où la perte d'entraînement atteint zéro"
+      ],
+      "e": "Une époque correspond à un passage complet de tout le jeu de données d'entraînement dans le réseau, incluant les prédictions avant et la correction arrière des erreurs. Un modèle nécessite généralement plusieurs époques pour bien apprendre.",
+      "h": "Imagine lire un manuel entier exactement une fois, de la première à la dernière page : à quelle notion cela correspond-il ?"
+    },
+    "es": {
+      "q": "En el entrenamiento de aprendizaje profundo, ¿qué representa \"1 época\" (1 Epoch)?",
+      "o": [
+        "Pasar un único ejemplo de entrenamiento por la red para actualizar los pesos una vez",
+        "Reinicializar aleatoriamente todos los pesos y sesgos de la red completa",
+        "Un paso completo de todo el conjunto de entrenamiento a través de la red",
+        "La última iteración de optimización en la que la pérdida llega exactamente a cero"
+      ],
+      "e": "Una época se completa cuando todo el conjunto de datos de entrenamiento recorre la red neuronal una vez de principio a fin, incluyendo predicciones y correcciones de error. Por lo general se entrenan muchas épocas.",
+      "h": "Piensa en leer un libro de texto completo exactamente una vez desde la primera página hasta la última."
+    },
+    "it": {
+      "q": "Nell'addestramento del deep learning, che cosa rappresenta \"1 epoca\" (1 Epoch)?",
+      "o": [
+        "Il passaggio di un singolo esempio di addestramento nella rete per un aggiornamento dei pesi",
+        "La reinizializzazione casuale di tutti i pesi e i bias dell'intero modello",
+        "Un passaggio completo dell'intero dataset di addestramento nella rete",
+        "L'ultima iterazione di ottimizzazione in cui la perdita raggiunge zero"
+      ],
+      "e": "Un'epoca corrisponde a un passaggio integrale dell'intero dataset di addestramento nella rete neurale, comprendendo previsione in avanti e correzione all'indietro. In genere occorrono molte epoche per un buon apprendimento.",
+      "h": "Immagina di leggere un intero manuale dalla prima all'ultima pagina esattamente una volta: quale opzione descrive questo ciclo?"
+    },
+    "ru": {
+      "q": "Что означает понятие «1 эпоха» (1 Epoch) при обучении глубокой нейронной сети?",
+      "o": [
+        "Прохождение одного обучающего примера через сеть с однократным обновлением весов",
+        "Случайную повторную инициализацию всех весов и смещений модели перед стартом",
+        "Один полный проход всего обучающего набора данных через нейронную сеть",
+        "Последнюю итерацию оптимизации, на которой функция потерь становится равной нулю"
+      ],
+      "e": "Одна эпоха завершается, когда весь обучающий набор данных полностью проходит через сеть один раз — включая прямой прогноз и обратную корректировку весов. Обычно модель обучают на протяжении множества эпох.",
+      "h": "Представь, что ты один раз полностью прочитал толстый учебник от первой страницы до последней — какая формулировка отражает это?"
+    },
+    "ar": {
+      "q": "ماذا يعني مصطلح «حقبة واحدة» (1 Epoch) في تدريب شبكات التعلم العميق؟",
+      "o": [
+        "تمرير مثال تدريبي واحد فقط عبر الشبكة لتحديث الأوزان مرة واحدة",
+        "إعادة تهيئة جميع الأوزان والانحيازات في النموذج بقيم عشوائية",
+        "تمرير كامل مجموعة بيانات التدريب مرة واحدة عبر الشبكة العصبية",
+        "آخر خطوة تحسين تصل فيها قيمة دالة الخسارة إلى الصفر تمامًا"
+      ],
+      "e": "تكتمل الحقبة الواحدة عندما تمر مجموعة بيانات التدريب كاملة عبر الشبكة العصبية مرة واحدة شاملة التنبؤ الأمامي وتصحيح الأخطاء العكسي. ويحتاج النموذج عادةً إلى عدة حقب ليتعلم جيداً.",
+      "h": "تخيّل قراءة كتاب دراسي كامل مرة واحدة من الصفحة الأولى حتى الأخيرة؛ أي خيار يصف هذه الدورة الكاملة؟"
+    }
+  },
+  {
+    "id": "dla-03",
+    "topic": "dla",
+    "tier": 1,
+    "answer": 0,
+    "source": "YZO 201 - Ders 1: Derin Öğrenmeye Genel Bakış",
+    "tr": {
+      "q": "Derin öğrenme eğitim döngüsünde \"kayıp fonksiyonunun\" (loss function) temel görevi nedir?",
+      "o": [
+        "Modelin tahmini ile gerçek hedef arasındaki hatayı sayısallaştırmak",
+        "Girdi verilerini eğitimden önce eşit boyutlu paketlere ayırmak",
+        "Gizli katmanlardaki nöron sayısını her turda otomatik artırmak",
+        "Katmanlar arasındaki ağırlıkları rastgele değerlerle sıfırlamak"
+      ],
+      "e": "Kayıp fonksiyonu, modelin ürettiği tahminin gerçek hedeften ne kadar uzak olduğunu sayısal olarak ölçer. Optimizasyon algoritması bu sayısal hatayı küçültecek yönde ağırlıkları günceller.",
+      "h": "Bir modelin kendi ağırlıklarını düzeltebilmesi için önce yaptığı tahminin hedeften ne kadar saptığını ölçen sayısal bir gösterge gerekir."
+    },
+    "en": {
+      "q": "What is the primary role of the \"loss function\" in the deep learning training loop?",
+      "o": [
+        "To quantify how far the model's prediction is from the true target",
+        "To split input data into equal-sized batches before training begins",
+        "To automatically increase the number of hidden neurons after every pass",
+        "To reset the weights between layers to random values"
+      ],
+      "e": "The loss function numerically measures the discrepancy between the model's prediction and the true target. The optimizer then uses this signal to adjust weights in a direction that lowers the error.",
+      "h": "Before an optimizer can improve a model, it needs a numerical score telling it how wrong the current prediction is."
+    },
+    "de": {
+      "q": "Was ist die Hauptaufgabe der „Verlustfunktion“ (Loss Function) im Trainingszyklus des Deep Learning?",
+      "o": [
+        "Den Fehler zwischen der Vorhersage des Modells und dem wahren Zielwert zu quantifizieren",
+        "Die Eingabedaten vor Trainingsbeginn in gleich große Pakete aufzuteilen",
+        "Die Anzahl der versteckten Neuronen nach jedem Durchlauf automatisch zu erhöhen",
+        "Die Gewichte zwischen den Schichten auf zufällige Werte zurückzusetzen"
+      ],
+      "e": "Die Verlustfunktion misst numerisch, wie weit die Vorhersage des Modells vom tatsächlichen Ziel entfernt ist. Der Optimierer nutzt diesen Wert, um die Gewichte fehlermindernd zu aktualisieren.",
+      "h": "Bevor ein Optimierer die Gewichte verbessern kann, braucht er ein Zahlenmaß dafür, wie stark die Vorhersage vom Ziel abweicht."
+    },
+    "fr": {
+      "q": "Quel est le rôle principal de la « fonction de perte » (loss function) dans la boucle d'entraînement en apprentissage profond ?",
+      "o": [
+        "Quantifier l'écart entre la prédiction du modèle et la cible réelle",
+        "Découper les données d'entrée en paquets de taille égale avant l'entraînement",
+        "Augmenter automatiquement le nombre de neurones cachés à chaque tour",
+        "Réinitialiser les poids entre les couches avec des valeurs aléatoires"
+      ],
+      "e": "La fonction de perte mesure numériquement la distance entre la prédiction du modèle et la cible réelle. L'optimiseur s'appuie ensuite sur cette mesure pour mettre à jour les poids afin de réduire l'erreur.",
+      "h": "Pour qu'un modèle sache s'il s'améliore, il lui faut d'abord une mesure numérique indiquant à quel point sa prédiction s'éloigne de la vérité."
+    },
+    "es": {
+      "q": "¿Cuál es la función principal de la \"función de pérdida\" (loss function) en el ciclo de entrenamiento de aprendizaje profundo?",
+      "o": [
+        "Cuantificar el error entre la predicción del modelo y el objetivo real",
+        "Dividir los datos de entrada en lotes del mismo tamaño antes de entrenar",
+        "Aumentar automáticamente el número de neuronas ocultas en cada ronda",
+        "Reiniciar con valores aleatorios los pesos entre las capas"
+      ],
+      "e": "La función de pérdida expresa numéricamente cuán lejos está la predicción del modelo del objetivo real. El optimizador utiliza esa señal para actualizar los pesos y reducir el error.",
+      "h": "Antes de ajustar sus pesos, el modelo necesita una medida numérica que indique qué tan equivocada fue su predicción."
+    },
+    "it": {
+      "q": "Qual è il compito principale della \"funzione di perdita\" (loss function) nel ciclo di addestramento del deep learning?",
+      "o": [
+        "Quantificare l'errore tra la previsione del modello e il valore obiettivo reale",
+        "Suddividere i dati di ingresso in pacchetti di uguali dimensioni prima del training",
+        "Aumentare automaticamente il numero di neuroni nascosti a ogni passaggio",
+        "Azzerare con valori casuali i pesi tra gli strati"
+      ],
+      "e": "La funzione di perdita misura numericamente quanto la previsione del modello si discosta dal bersaglio reale. L'ottimizzatore usa poi questa misura per aggiornare i pesi riducendo l'errore.",
+      "h": "Affinché l'ottimizzatore sappia come migliorare la rete, serve prima uno strumento che trasformi lo scarto della previsione in un numero."
+    },
+    "ru": {
+      "q": "Какова основная задача «функции потерь» (loss function) в цикле обучения глубокой сети?",
+      "o": [
+        "Количественно измерить ошибку между прогнозом модели и истинной целью",
+        "Разделить входные данные на равные пакеты до начала обучения",
+        "Автоматически увеличивать число скрытых нейронов на каждом проходе",
+        "Сбрасывать веса между слоями в случайные значения"
+      ],
+      "e": "Функция потерь численно оценивает, насколько предсказание модели отличается от истинного целевого значения. На основе этой оценки оптимизатор корректирует веса для уменьшения ошибки.",
+      "h": "Чтобы оптимизатор мог улучшать сеть, ему сначала нужна числовая мера того, насколько сильно прогноз расходится с правильным ответом."
+    },
+    "ar": {
+      "q": "ما الوظيفة الأساسية لـ «دالة الخسارة» (Loss Function) في حلقة تدريب التعلم العميق؟",
+      "o": [
+        "قياس مدى بُعد تنبؤ النموذج عن الهدف الحقيقي بشكل رقمي",
+        "تقسيم بيانات الإدخال إلى حزم متساوية الحجم قبل بدء التدريب",
+        "زيادة عدد العصبونات في الطبقات المخفية تلقائياً في كل دورة",
+        "إعادة ضبط الأوزان بين الطبقات بقيم عشوائية"
+      ],
+      "e": "تقيس دالة الخسارة رقمياً مقدار الخطأ بين تنبؤ النموذج والهدف الفعلي. ويعتمد المُحسِّن على هذه القيمة لتحديث الأوزان في الاتجاه الذي يقلل الخطأ.",
+      "h": "لكي يعرف النموذج كيف يصحح أوزانه، يحتاج أولاً إلى مقياس رقمي يوضح حجم الخطأ في تنبؤه الحالي."
+    }
+  },
+  {
+    "id": "dla-04",
+    "topic": "dla",
+    "tier": 2,
+    "answer": 3,
+    "source": "Softmax ve Cross-Entropy Rehberi",
+    "tr": {
+      "q": "Çok sınıflı sınıflandırma ağlarının çıkışında kullanılan Softmax fonksiyonu, ham puanları (logits) neye dönüştürür?",
+      "o": [
+        "Her sınıf için -1 ile +1 arasında simetrik doğrusal puanlara",
+        "Her sınıf için birbirinden bağımsız 0 veya 1 ikili etiketine",
+        "Ağırlık güncellemesinde kullanılan kısmi türev matrislerine",
+        "Toplamı 1 olan sınıf olasılık dağılımına"
+      ],
+      "e": "Softmax, çıktı katmanının ürettiği ham ve ölçeği belirsiz puanları (logits) üstel olarak oranlayıp toplamı 1.0 olacak şekilde sınıf olasılıklarına dönüştürür. Böylece modelin her sınıfa duyduğu güven açıkça yorumlanabilir.",
+      "h": "Modelin her sınıf için bir güven yüzdesi bildirdiği ve tüm sınıfların payları toplandığında bütünü oluşturduğu dönüşümü düşün."
+    },
+    "en": {
+      "q": "In multi-class classification networks, what does the Softmax function convert raw output scores (logits) into?",
+      "o": [
+        "Symmetric linear scores between -1 and +1 for each class",
+        "Independent binary labels of 0 or 1 for every class",
+        "Partial derivative matrices used directly for weight updates",
+        "A class probability distribution whose values sum to 1"
+      ],
+      "e": "Softmax takes the raw, unscaled scores (logits) from the output layer, exponentiates and normalizes them into probabilities summing to 1.0. This clearly expresses how confident the model is about each class.",
+      "h": "Think of a transformation that expresses the model's confidence across competing classes as percentages totaling a whole."
+    },
+    "de": {
+      "q": "Worin wandelt die Softmax-Funktion am Ausgang eines Mehrklassen-Klassifikationsnetzes die rohen Punktwerte (Logits) um?",
+      "o": [
+        "In symmetrische lineare Werte zwischen -1 und +1 für jede Klasse",
+        "In voneinander unabhängige Binärlabels 0 oder 1 pro Klasse",
+        "In Matrizen partieller Ableitungen für die Gewichtsaktualisierung",
+        "In eine Wahrscheinlichkeitsverteilung über die Klassen mit Summe 1"
+      ],
+      "e": "Softmax wandelt die unskalierten Rohwerte (Logits) der Ausgabeschicht durch Exponentiieren und Normieren in Wahrscheinlichkeiten mit der Summe 1,0 um. Dadurch lässt sich die Sicherheit des Modells pro Klasse direkt ablesen.",
+      "h": "Denke an eine Darstellung, bei der alle Klassen zusammen genau 100 % der Zuversicht des Modells ergeben."
+    },
+    "fr": {
+      "q": "Dans un réseau de classification multiclasse, en quoi la fonction Softmax transforme-t-elle les scores bruts (logits) de la couche de sortie ?",
+      "o": [
+        "En scores linéaires symétriques compris entre -1 et +1 pour chaque classe",
+        "En étiquettes binaires indépendantes valant 0 ou 1 pour chaque classe",
+        "En matrices de dérivées partielles utilisées pour ajuster les poids",
+        "En une distribution de probabilités par classe dont la somme vaut 1"
+      ],
+      "e": "Softmax transforme les scores bruts (logits) en les passant à l'exponentielle puis en les normalisant pour obtenir des probabilités de somme 1,0. Cela permet d'interpréter directement la confiance du modèle pour chaque classe.",
+      "h": "Pense à une sortie où la confiance accordée à chaque classe est exprimée comme une part dont le total forme l'unité."
+    },
+    "es": {
+      "q": "En redes de clasificación multiclase, ¿en qué transforma la función Softmax las puntuaciones brutas (logits) de la capa de salida?",
+      "o": [
+        "En puntuaciones lineales simétricas entre -1 y +1 para cada clase",
+        "En etiquetas binarias independientes de 0 o 1 para cada clase",
+        "En matrices de derivadas parciales para actualizar los pesos",
+        "En una distribución de probabilidades por clase cuya suma es 1"
+      ],
+      "e": "Softmax toma las puntuaciones brutas (logits), las escala exponencialmente y las normaliza en probabilidades que suman 1.0. Así se conoce con claridad qué tan seguro está el modelo respecto a cada clase.",
+      "h": "Busca la transformación que convierte puntuaciones arbitrarias en porcentajes de confianza que suman el total completo."
+    },
+    "it": {
+      "q": "Nelle reti di classificazione multiclasse, in che cosa la funzione Softmax trasforma i punteggi grezzi (logits) dello strato di uscita?",
+      "o": [
+        "In punteggi lineari simmetrici tra -1 e +1 per ciascuna classe",
+        "In etichette binarie indipendenti pari a 0 o 1 per ogni classe",
+        "In matrici di derivate parziali per l'aggiornamento dei pesi",
+        "In una distribuzione di probabilità sulle classi la cui somma è 1"
+      ],
+      "e": "Softmax trasforma i punteggi grezzi (logits) mediante esponenziazione e normalizzazione in probabilità con somma pari a 1,0. Questo rende immediatamente leggibile il livello di fiducia del modello per ogni classe.",
+      "h": "Pensa a una trasformazione che traduce punteggi arbitrari in quote di fiducia che sommate formano il 100%."
+    },
+    "ru": {
+      "q": "Во что функция Softmax на выходе сети многоклассовой классификации преобразует сырые оценки (логиты)?",
+      "o": [
+        "В симметричные линейные оценки от -1 до +1 для каждого класса",
+        "В независимые бинарные метки 0 или 1 для каждого класса",
+        "В матрицы частных производных для обновления весов",
+        "В распределение вероятностей по классам с суммой, равной 1"
+      ],
+      "e": "Softmax экспоненциирует и нормирует сырые выходные оценки (логиты), превращая их в вероятности классов, сумма которых равна 1,0. Это позволяет ясно оценивать уверенность модели в каждом классе.",
+      "h": "Подумай о преобразовании, которое переводит произвольные баллы в доли уверенности, дающие в сумме ровно целое."
+    },
+    "ar": {
+      "q": "إلى ماذا تحوّل دالة سوفت ماكس (Softmax) الدرجات الخام (Logits) الصادرة من طبقة الإخراج في شبكات التصنيف متعدد الفئات؟",
+      "o": [
+        "إلى درجات خطية متماثلة بين -1 و +1 لكل فئة",
+        "إلى تسميات ثنائية مستقلة بقيمة 0 أو 1 لكل فئة",
+        "إلى مصفوفات مشتقات جزئية تُستخدم مباشرة لتحديث الأوزان",
+        "إلى توزيع احتمالي للفئات يساوي مجموعه 1"
+      ],
+      "e": "تقوم دالة Softmax بأخذ الدرجات الخام (Logits) وتطبيعها أسّياً لتحويلها إلى احتمالات لكل فئة مجموعها 1.0، مما يُظهر بوضوح مدى ثقة النموذج في كل خيار.",
+      "h": "فكّر في التحويل الذي يحوّل أرقاماً غير محدودة إلى نسب ثقة متكاملة يبلغ مجموعها 100%."
+    }
+  },
+  {
+    "id": "dla-05",
+    "topic": "dla",
+    "tier": 2,
+    "answer": 0,
+    "source": "Çok Katmanlı Ağlar ve Geri Yayılım Eğitim Dokümanı",
+    "tr": {
+      "q": "Gradyan inişinde öğrenme katsayısı (η) gereğinden çok büyük seçildiğinde eğitim sürecinde hangi sorun ortaya çıkar?",
+      "o": [
+        "Ağırlık adımları minimumu aşar ve hata büyüyerek ıraksayabilir",
+        "Ağ her eğitim adımında tek seferde küresel minimum noktasına oturur",
+        "Gizli katmanlardaki tüm aktivasyon fonksiyonları doğrusal hale gelir",
+        "Ağırlıklar mikroskobik değiştiği için eğitim süreci aşırı yavaşlar"
+      ],
+      "e": "Öğrenme katsayısı (η) çok yüksek seçildiğinde ağırlık güncellemeleri aşırı büyük adımlarla yapılır. Bu nedenle model minimum hata noktasının üzerinden atlayabilir (ıskalayabilir) ve kayıp giderek artarak ıraksamaya (divergence) yol açabilir.",
+      "h": "Bir vadinin dibine inmeye çalışırken aşırı dev adımlar attığını düşün: tabana yerleşmek yerine karşı yamaca savrulursun."
+    },
+    "en": {
+      "q": "In gradient descent, what problem occurs when the learning rate (η) is set far too large?",
+      "o": [
+        "Weight steps overshoot the minimum, causing the loss to diverge",
+        "The network lands cleanly on the global minimum in a single step",
+        "All activation functions in the hidden layers become strictly linear",
+        "Training becomes painfully slow because weights barely change at all"
+      ],
+      "e": "When the learning rate (η) is too large, weight steps become excessive, causing optimization to jump past the minimum error point. As a result, the loss may oscillate wildly or grow without bound (divergence).",
+      "h": "Imagine trying to step to the bottom of a narrow valley using giant strides—you leap right past the lowest point instead of settling there."
+    },
+    "de": {
+      "q": "Welches Problem tritt beim Gradientenabstieg auf, wenn die Lernrate (η) viel zu groß gewählt wird?",
+      "o": [
+        "Gewichtsschritte überspringen das Minimum und der Fehler divergiert",
+        "Das Netz erreicht in einem einzigen Schritt exakt das globale Minimum",
+        "Alle Aktivierungsfunktionen in den versteckten Schichten werden linear",
+        "Das Training wird extrem langsam, da sich die Gewichte kaum verändern"
+      ],
+      "e": "Bei einer zu großen Lernrate (η) sind die Gewichtsanpassungen übermäßig groß, sodass das Modell den Punkt minimalen Fehlers verfehlt. Dadurch kann der Verlust stark schwanken oder immer weiter ansteigen (Divergenz).",
+      "h": "Stell dir vor, du möchtest mit riesigen Sprüngen in ein Tal hinabsteigen: Statt unten stehenzubleiben, springst du über den Tiefpunkt hinaus."
+    },
+    "fr": {
+      "q": "Lors de la descente de gradient, quel problème survient lorsque le taux d'apprentissage (η) est choisi beaucoup trop grand ?",
+      "o": [
+        "Les mises à jour dépassent le minimum et l'erreur peut diverger",
+        "Le réseau atteint exactement le minimum global en une seule étape",
+        "Toutes les fonctions d'activation des couches cachées deviennent linéaires",
+        "L'entraînement devient extrêmement lent car les poids varient à peine"
+      ],
+      "e": "Si le taux d'apprentissage (η) est trop élevé, les pas de mise à jour sont démesurés et font sauter le modèle au-delà du minimum d'erreur. La perte risque alors d'augmenter au lieu de diminuer (divergence).",
+      "h": "Imagine descendre au fond d'une vallée avec des enjambées géantes : tu risques de bondir par-dessus le point le plus bas."
+    },
+    "es": {
+      "q": "En el descenso de gradiente, ¿qué problema ocurre cuando la tasa de aprendizaje (η) se elige demasiado grande?",
+      "o": [
+        "Los pasos sobrepasan el mínimo y la pérdida puede crecer y divergir",
+        "La red alcanza exactamente el mínimo global en un solo paso directo",
+        "Todas las funciones de activación de las capas ocultas se vuelven lineales",
+        "El entrenamiento se vuelve muy lento porque los pesos apenas cambian"
+      ],
+      "e": "Cuando la tasa de aprendizaje (η) es excesivamente alta, las actualizaciones de los pesos son demasiado grandes y saltan por encima del mínimo de error. Esto puede hacer que la pérdida crezca de forma inestable (divergencia).",
+      "h": "Imagina intentar bajar al fondo de un valle dando zancadas gigantes: pasarás de largo sobre el punto más bajo en lugar de detenerte en él."
+    },
+    "it": {
+      "q": "Nella discesa del gradiente, quale problema si verifica se il tasso di apprendimento (η) viene scelto troppo grande?",
+      "o": [
+        "I passi di aggiornamento superano il minimo e la perdita può divergere",
+        "La rete raggiunge con precisione il minimo globale in un solo passo",
+        "Tutte le funzioni di attivazione degli strati nascosti diventano lineari",
+        "L'addestramento diventa lentissimo perché i pesi cambiano in modo minimo"
+      ],
+      "e": "Con un tasso di apprendimento (η) troppo elevato, i passi di aggiornamento risultano eccessivi e saltano oltre il punto di minimo errore. Di conseguenza, la perdita può aumentare invece di scendere (divergenza).",
+      "h": "Immagina di scendere verso il fondo di una valle facendo balzi enormi: invece di fermarti nel punto più basso, lo supererai."
+    },
+    "ru": {
+      "q": "Какая проблема возникает при градиентном спуске, если выбрать слишком большую скорость обучения (η)?",
+      "o": [
+        "Шаги обновления перескакивают минимум, и ошибка может расходиться",
+        "Сеть точно попадает в глобальный минимум всего за один шаг обучения",
+        "Все функции активации в скрытых слоях сразу становятся линейными",
+        "Обучение становится крайне медленным из-за микроскопических изменений весов"
+      ],
+      "e": "При слишком высокой скорости обучения (η) шаги обновления весов чрезмерно велики, из-за чего оптимизация перелетает точку минимума ошибки. В результате потери могут нарастать и процесс расходится (divergence).",
+      "h": "Представь, что спускаешься на дно узкой долины гигантскими прыжками — ты перелетишь самую низкую точку вместо того, чтобы остановиться в ней."
+    },
+    "ar": {
+      "q": "في خوارزمية النزول التدرجي (Gradient Descent)، ما المشكلة التي تحدث عند اختيار معدل تعلم (η) كبير جداً؟",
+      "o": [
+        "تتجاوز خطوات التحديث نقطة الحد الأدنى وقد يتباعد الخطأ",
+        "تستقر الشبكة بدقة عند الحد الأدنى العالمي في خطوة واحدة فقط",
+        "تتحول جميع دوال التنشيط في الطبقات المخفية إلى دوال خطية",
+        "يصبح التدريب بطيئًا للغاية لأن الأوزان تتغير بمقدار ضئيل جدًا"
+      ],
+      "e": "عندما يكون معدل التعلم (η) كبيراً جداً، تصبح خطوات تعديل الأوزان مبالغاً فيها، فيقفز النموذج متجاوزاً نقطة أقل خطأ مما قد يؤدي إلى تزايد الخسارة وتباعد التدريب (Divergence).",
+      "h": "تخيّل محاولة النزول إلى قاع وادٍ بخطوات عملاقة؛ بدلاً من الاستقرار في القاع ستقفز إلى الجانب المقابل."
+    }
+  },
+  {
+    "id": "dla-06",
+    "topic": "dla",
+    "tier": 2,
+    "answer": 1,
+    "source": "Çok Katmanlı Ağlar ve Backpropagation Rehberi",
+    "tr": {
+      "q": "Geri yayılım (Backpropagation) algoritması, çıktı katmanında hesaplanan hatayı ağdaki her bir ağırlığın payına bölmek için hangi matematiksel kuralı temel alır?",
+      "o": [
+        "Bayes Olasılık Teoremi",
+        "Türev Zincir Kuralı",
+        "Öklid Uzaklık Metriği",
+        "Merkezi Limit Teoremi"
+      ],
+      "e": "Backpropagation, çıktıdaki kayıp değerinin en baştaki ağırlıklara kadar her bir parametreye göre türevini sondan başa doğru hesaplamak için kalkülüsten türev zincir kuralını (Chain Rule) uygular.",
+      "h": "İç içe geçmiş bileşke fonksiyonların türevini katman katman sondan başa doğru çarparak almamızı sağlayan kuralı hatırla."
+    },
+    "en": {
+      "q": "Which mathematical rule forms the basis of Backpropagation for attributing the output error back to each weight in the network?",
+      "o": [
+        "Bayes' Probability Theorem",
+        "The Chain Rule of Calculus",
+        "The Euclidean Distance Metric",
+        "The Central Limit Theorem"
+      ],
+      "e": "Backpropagation relies on the Chain Rule of calculus to compute the derivative of the final loss with respect to every weight from the output layer backward. This tells the network how each weight affects the overall error.",
+      "h": "Recall the calculus rule that lets you differentiate nested composite functions by multiplying derivatives step by step."
+    },
+    "de": {
+      "q": "Auf welcher mathematischen Regel basiert der Backpropagation-Algorithmus, um den Ausgabefehler rückwärts auf jedes Gewicht im Netz aufzuteilen?",
+      "o": [
+        "Dem Satz von Bayes",
+        "Der Kettenregel der Analysis",
+        "Der euklidischen Distanzmetrik",
+        "Dem zentralen Grenzwertsatz"
+      ],
+      "e": "Backpropagation nutzt die Kettenregel der Differentialrechnung, um die Ableitung des Gesamtverlusts nach jedem einzelnen Gewicht rückwärts von der Ausgabe- bis zur Eingabeschicht zu berechnen.",
+      "h": "Erinnere dich an die Ableitungsregel für verschachtelte Funktionen, bei der lokale Ableitungen schrittweise multipliziert werden."
+    },
+    "fr": {
+      "q": "Sur quelle règle mathématique repose l'algorithme de rétropropagation (Backpropagation) pour répartir l'erreur de sortie sur chaque poids du réseau ?",
+      "o": [
+        "Le théorème de Bayes",
+        "La règle de la chaîne",
+        "La métrique de distance euclidienne",
+        "Le théorème central limite"
+      ],
+      "e": "La rétropropagation s'appuie sur la règle de la chaîne du calcul différentiel pour calculer, de la sortie vers l'entrée, l'influence (dérivée) de chaque poids sur la perte finale.",
+      "h": "Rappelle-toi la règle de calcul différentiel permettant de dériver des fonctions imbriquées en multipliant les dérivées successives."
+    },
+    "es": {
+      "q": "¿En qué regla matemática se basa el algoritmo de retropropagación (Backpropagation) para distribuir el error de salida entre cada peso de la red?",
+      "o": [
+        "El teorema de probabilidad de Bayes",
+        "La regla de la cadena del cálculo",
+        "La métrica de distancia euclidiana",
+        "El teorema del límite central"
+      ],
+      "e": "Backpropagation aplica la regla de la cadena para calcular, desde la salida hacia atrás, la derivada de la pérdida respecto a cada peso y así determinar cuánto contribuyó cada parámetro al error.",
+      "h": "Recuerda la regla del cálculo que permite derivar funciones compuestas multiplicando las derivadas paso a paso."
+    },
+    "it": {
+      "q": "Su quale regola matematica si basa l'algoritmo di retropropagazione (Backpropagation) per attribuire l'errore di uscita a ciascun peso della rete?",
+      "o": [
+        "Il teorema di probabilità di Bayes",
+        "La regola della catena del calcolo",
+        "La metrica di distanza euclidea",
+        "Il teorema del limite centrale"
+      ],
+      "e": "La backpropagation sfrutta la regola della catena per calcolare, procedendo dall'uscita all'indietro, la derivata della perdita rispetto a ogni peso e stabilire come aggiornarlo.",
+      "h": "Richiama alla mente la regola del calcolo che permette di derivare funzioni composte moltiplicando le derivate dei singoli passaggi."
+    },
+    "ru": {
+      "q": "На каком математическом правиле основан алгоритм обратного распространения ошибки (Backpropagation) для определения вклада каждого веса в итоговую ошибку?",
+      "o": [
+        "На теореме вероятности Байеса",
+        "На цепном правиле производной",
+        "На евклидовой метрике расстояния",
+        "На центральной предельной теореме"
+      ],
+      "e": "Backpropagation использует цепное правило дифференцирования сложных функций, чтобы шаг за шагом от выхода к входу вычислить производную функции потерь по каждому весу сети.",
+      "h": "Вспомни правило математического анализа для нахождения производной сложной вложенной функции путём перемножения производных."
+    },
+    "ar": {
+      "q": "ما القاعدة الرياضية التي تعتمد عليها خوارزمية الانتشار العكسي (Backpropagation) لتوزيع خطأ طبقة الإخراج على كل وزن في الشبكة؟",
+      "o": [
+        "نظرية بايز في الاحتمالات",
+        "قاعدة السلسلة في التفاضل",
+        "مقياس المسافة الإقليدية",
+        "نظرية النهاية المركزية"
+      ],
+      "e": "تعتمد خوارزمية الانتشار العكسي على قاعدة السلسلة في التفاضل لحساب مشتقة الخسارة النهائية بالنسبة لكل وزن من الخلف إلى الأمام، مما يحدد كيفية تعديل كل وزن لتقليل الخطأ.",
+      "h": "تذكّر قاعدة التفاضل التي تتيح اشتقاق الدوال المركّبة المتداخلة عن طريق ضرب المشتقات خطوة بعد أخرى."
+    }
+  },
+  {
+    "id": "dla-07",
+    "topic": "dla",
+    "tier": 3,
+    "answer": 2,
+    "source": "Epoch ve Mini-Batch Rehberi",
+    "tr": {
+      "q": "2.000 örnekten oluşan bir eğitim veri setinde mini-batch boyutu 50 olarak belirlenirse, 1 Epoch boyunca modelin ağırlıkları toplam kaç kez güncellenir (kaç iterasyon yapılır)?",
+      "o": [
+        "1 kez",
+        "50 kez",
+        "40 kez",
+        "2.000 kez"
+      ],
+      "e": "Model her mini-batch paketini işledikten sonra bir ağırlık güncellemesi (iterasyon) gerçekleştirir. 2.000 örnek 50'şerlik gruplara bölündüğünde 1 Epoch boyunca 2.000 / 50 = 40 iterasyon yapılır.",
+      "h": "Ağırlıklar her küçük veri paketinin sonunda bir kez güncellenir; tüm veri setinin kaç pakete bölündüğünü bulman yeterli."
+    },
+    "en": {
+      "q": "If a training dataset contains 2,000 examples and the mini-batch size is set to 50, how many times are the model's weights updated (iterations) during 1 Epoch?",
+      "o": [
+        "1 time",
+        "50 times",
+        "40 times",
+        "2,000 times"
+      ],
+      "e": "The model updates its weights once after processing each mini-batch. Splitting 2,000 examples into batches of 50 produces 2,000 / 50 = 40 weight updates (iterations) per Epoch.",
+      "h": "Weights are adjusted once at the end of every mini-batch—just figure out how many batches make up one full pass through the dataset."
+    },
+    "de": {
+      "q": "Ein Trainingsdatensatz umfasst 2.000 Beispiele und die Mini-Batch-Größe beträgt 50. Wie oft werden die Gewichte des Modells während 1 Epoche aktualisiert (Anzahl der Iterationen)?",
+      "o": [
+        "1-mal",
+        "50-mal",
+        "40-mal",
+        "2.000-mal"
+      ],
+      "e": "Nach jedem verarbeiteten Mini-Batch führt das Modell genau eine Gewichtsaktualisierung (Iteration) durch. Bei 2.000 Beispielen in Paketen zu je 50 ergeben sich 2.000 / 50 = 40 Aktualisierungen pro Epoche.",
+      "h": "Die Gewichte werden am Ende jedes einzelnen Pakets aktualisiert — berechne einfach, in wie viele Pakete der Datensatz zerlegt wird."
+    },
+    "fr": {
+      "q": "Si un jeu d'entraînement compte 2 000 exemples et que la taille du mini-batch est fixée à 50, combien de fois les poids du modèle sont-ils mis à jour (itérations) au cours d'1 époque ?",
+      "o": [
+        "1 fois",
+        "50 fois",
+        "40 fois",
+        "2 000 fois"
+      ],
+      "e": "Le modèle met à jour ses poids une fois après chaque mini-batch traité. En divisant 2 000 exemples en paquets de 50, on obtient 2 000 / 50 = 40 itérations par époque.",
+      "h": "Les poids sont corrigés une fois à la fin de chaque petit lot : compte simplement combien de lots composent l'ensemble des données."
+    },
+    "es": {
+      "q": "Si un conjunto de entrenamiento tiene 2.000 ejemplos y el tamaño del mini-batch se fija en 50, ¿cuántas veces se actualizan los pesos del modelo (iteraciones) durante 1 época?",
+      "o": [
+        "1 vez",
+        "50 veces",
+        "40 veces",
+        "2.000 veces"
+      ],
+      "e": "El modelo realiza una actualización de pesos (iteración) tras procesar cada mini-batch. Al dividir 2.000 ejemplos en bloques de 50 se ejecutan 2.000 / 50 = 40 actualizaciones por época.",
+      "h": "El modelo actualiza sus parámetros una vez al terminar cada paquete de datos; basta con dividir el total de ejemplos por el tamaño del paquete."
+    },
+    "it": {
+      "q": "Se un dataset di addestramento contiene 2.000 esempi e la dimensione del mini-batch è 50, quante volte vengono aggiornati i pesi del modello (iterazioni) durante 1 epoca?",
+      "o": [
+        "1 volta",
+        "50 volte",
+        "40 volte",
+        "2.000 volte"
+      ],
+      "e": "Il modello aggiorna i pesi una volta al termine di ogni mini-batch. Dividendo 2.000 esempi in pacchetti da 50 si ottengono 2.000 / 50 = 40 aggiornamenti (iterazioni) in un'epoca.",
+      "h": "I pesi vengono corretti una volta per ogni pacchetto elaborato: calcola in quanti pacchetti viene suddiviso l'intero dataset."
+    },
+    "ru": {
+      "q": "Если обучающий набор состоит из 2 000 примеров, а размер мини-батча равен 50, сколько раз обновятся веса модели (сколько итераций выполнится) за 1 эпоху?",
+      "o": [
+        "1 раз",
+        "50 раз",
+        "40 раз",
+        "2 000 раз"
+      ],
+      "e": "Модель обновляет веса один раз после обработки каждого мини-батча. При разбиении 2 000 примеров на пакеты по 50 получается 2 000 / 50 = 40 итераций (обновлений) за эпоху.",
+      "h": "Обновление весов происходит один раз после каждого пакета — просто раздели общий объём выборки на размер одного мини-батча."
+    },
+    "ar": {
+      "q": "إذا كانت مجموعة التدريب تحتوي على 2000 مثال وكان حجم الدفعة الصغيرة (Mini-Batch) يساوي 50، فكم مرة يتم تحديث أوزان النموذج (عدد التكرارات) خلال حقبة واحدة (1 Epoch)؟",
+      "o": [
+        "مرة واحدة",
+        "50 مرة",
+        "40 مرة",
+        "2000 مرة"
+      ],
+      "e": "يقوم النموذج بتحديث أوزانه مرة واحدة بعد معالجة كل دفعة صغيرة. وبقسمة 2000 مثال على 50 مثالاً في كل دفعة، نحصل على 2000 ÷ 50 = 40 تحديثاً خلال الحقبة الواحدة.",
+      "h": "يحدث تحديث الأوزان مرة واحدة بنهاية كل حزمة بيانات؛ احسب عدد الحزم اللازمة لتغطية جميع الأمثلة."
+    }
+  },
+  {
+    "id": "dla-08",
+    "topic": "dla",
+    "tier": 3,
+    "answer": 3,
+    "source": "Çok Katmanlı Ağlar ve Geri Yayılım Çalışma Fasikülü",
+    "tr": {
+      "q": "Çok katmanlı bir sinir ağında katmanlar arasına doğrusal olmayan bir aktivasyon fonksiyonu eklenmezse, onlarca gizli katman kullanmak neden modelin ifade gücünü artırmaz?",
+      "o": [
+        "Ardışık matris çarpımlarında ağırlık boyutları her katmanda küçülüp sıfırlandığı için",
+        "Geri yayılım algoritması yalnızca tek gizli katmanlı ağlarda çalışabildiği için",
+        "Gizli katmanlardaki bias terimleri sadece doğrusal olmayan fonksiyonlarla tanımlandığı için",
+        "Peş peşe yapılan doğrusal matris çarpımları tek bir doğrusal dönüşüme indirgendiği için"
+      ],
+      "e": "Aktivasyon fonksiyonu olmadan art arda uygulanan doğrusal katmanlar matematiksel olarak W₂(W₁x) = (W₂W₁)x = W'x biçiminde tek bir matrise çöker. Bu nedenle ağ, ne kadar derin olursa olsun yalnızca doğrusal karar sınırları üretebilir.",
+      "h": "İki doğrusal matris dönüşümünü üst üste uyguladığında ortaya çıkan bileşke işlemin hâlâ aynı türden tek bir işleme dönüşmesini düşün."
+    },
+    "en": {
+      "q": "In a multilayer neural network without non-linear activation functions between layers, why does stacking dozens of hidden layers fail to increase representational power?",
+      "o": [
+        "Because matrix dimensions shrink to zero after repeated multiplications",
+        "Because backpropagation can mathematically run only on a single hidden layer",
+        "Because bias terms in hidden layers are only defined inside activation functions",
+        "Because stacked linear matrix products collapse into one linear transformation"
+      ],
+      "e": "Without a non-linear activation function, stacked linear layers simplify algebraically as W₂(W₁x) = (W₂W₁)x = W'x into one matrix. Regardless of depth, the network remains limited to linear decision boundaries.",
+      "h": "Think about linear algebra: what do you get when you multiply one linear matrix transformation directly by another?"
+    },
+    "de": {
+      "q": "Warum erhöht das Stapeln dutzender versteckter Schichten die Ausdruckskraft eines neuronalen Netzes nicht, wenn dazwischen keine nichtlinearen Aktivierungsfunktionen stehen?",
+      "o": [
+        "Weil die Matrixdimensionen bei wiederholter Multiplikation auf null schrumpfen",
+        "Weil Backpropagation mathematisch nur bei einer einzelnen versteckten Schicht funktioniert",
+        "Weil Bias-Terme nur innerhalb nichtlinearer Aktivierungsfunktionen existieren",
+        "Weil verkettete lineare Matrixprodukte zu einer einzigen linearen Abbildung kollabieren"
+      ],
+      "e": "Ohne Aktivierungsfunktion lassen sich hintereinandergeschaltete lineare Schichten als W₂(W₁x) = (W₂W₁)x = W'x zu einer einzigen Matrix zusammenfassen. Das Netz bleibt dadurch unabhängig von der Tiefe rein linear.",
+      "h": "Überlege dir aus der linearen Algebra, was entsteht, wenn man mehrere lineare Matrizen direkt miteinander multipliziert."
+    },
+    "fr": {
+      "q": "Dans un réseau multicouche dépourvu de fonctions d'activation non linéaires entre les couches, pourquoi empiler des dizaines de couches cachées n'augmente-t-il pas le pouvoir d'expression du modèle ?",
+      "o": [
+        "Parce que les dimensions des matrices se réduisent à zéro après plusieurs produits",
+        "Parce que la rétropropagation ne fonctionne mathématiquement qu'avec une seule couche cachée",
+        "Parce que les termes de biais ne sont définis qu'avec des fonctions non linéaires",
+        "Parce que des produits matriciels linéaires successifs se réduisent à une seule fonction linéaire"
+      ],
+      "e": "Sans activation non linéaire, la composition de couches linéaires s'écrit W₂(W₁x) = (W₂W₁)x = W'x et équivaut à une seule matrice. Quelle que soit sa profondeur, le réseau ne peut alors séparer que des données linéairement séparables.",
+      "h": "Pense à l'algèbre linéaire : que donne la composition directe de deux transformations linéaires représentées par des matrices ?"
+    },
+    "es": {
+      "q": "En una red neuronal multicapa sin funciones de activación no lineales entre capas, ¿por qué apilar decenas de capas ocultas no aumenta la capacidad de representación del modelo?",
+      "o": [
+        "Porque las dimensiones de las matrices se reducen a cero tras multiplicarlas varias veces",
+        "Porque la retropropagación solo puede aplicarse a redes con una única capa oculta",
+        "Porque los términos de sesgo únicamente se definen mediante funciones no lineales",
+        "Porque los productos matriciales lineales seguidos colapsan en una sola función lineal"
+      ],
+      "e": "Sin funciones de activación, aplicar capas lineales sucesivas equivale algebraicamente a W₂(W₁x) = (W₂W₁)x = W'x, es decir, a una única matriz. Por profunda que sea, la red solo puede trazar fronteras lineales.",
+      "h": "Recuerda del álgebra lineal en qué se convierte el producto sucesivo de varias matrices lineales sin nada no lineal entre ellas."
+    },
+    "it": {
+      "q": "In una rete neurale multistrato priva di funzioni di attivazione non lineari tra gli strati, perché aggiungere decine di strati nascosti non aumenta il potere espressivo del modello?",
+      "o": [
+        "Perché le dimensioni delle matrici si azzerano dopo prodotti ripetuti",
+        "Perché la backpropagation può operare matematicamente solo con un unico strato nascosto",
+        "Perché i termini di bias sono definiti soltanto con funzioni non lineari",
+        "Perché prodotti matriciali lineari consecutivi si riducono a una sola funzione lineare"
+      ],
+      "e": "Senza attivazioni non lineari, una sequenza di strati lineari si riduce algebricamente a W₂(W₁x) = (W₂W₁)x = W'x, cioè a una sola matrice. Anche con moltissimi strati, la rete rimane capace soltanto di separazioni lineari.",
+      "h": "Richiama l'algebra lineare: cosa si ottiene componendo direttamente più trasformazioni lineari tra loro?"
+    },
+    "ru": {
+      "q": "Почему в многослойной нейронной сети без нелинейных функций активации между слоями добавление десятков скрытых слоёв не увеличивает выразительную способность модели?",
+      "o": [
+        "Потому что размерности матриц уменьшаются до нуля при последовательном умножении",
+        "Потому что обратное распространение ошибки математически работает только для одного скрытого слоя",
+        "Потому что члены смещения определены лишь при наличии нелинейных функций",
+        "Потому что цепочка линейных матричных умножений сводится к одному линейному преобразованию"
+      ],
+      "e": "Без нелинейной активации цепочка линейных слоёв алгебраически сворачивается в одну матрицу: W₂(W₁x) = (W₂W₁)x = W'x. Поэтому сколь угодно глубокая сеть остаётся эквивалентной простой линейной модели.",
+      "h": "Вспомни линейную алгебру: к чему сводится произведение нескольких линейных матричных преобразований подряд?"
+    },
+    "ar": {
+      "q": "في الشبكة العصبية متعددة الطبقات التي تخلو من دوال تنشيط غير خطية بين الطبقات، لماذا لا يؤدي تكديس عشرات الطبقات المخفية إلى زيادة القدرة التمثيلية للنموذج؟",
+      "o": [
+        "لأن أبعاد المصفوفات تتقلص وتصل إلى الصفر عند تكرار الضرب",
+        "لأن خوارزمية الانتشار العكسي لا تعمل رياضيًا إلا مع طبقة مخفية واحدة",
+        "لأن حدود الانحياز لا يمكن تعريفها إلا داخل دوال غير خطية",
+        "لأن ضرب المصفوفات الخطية المتتالي يُختزل إلى تحويل خطي واحد"
+      ],
+      "e": "بدون دالة تنشيط غير خطية، يندمج ضرب الطبقات الخطية المتتالية في مصفوفة واحدة وفق W₂(W₁x) = (W₂W₁)x = W'x. وبذلك تظل الشبكة محصورة في حدود قرار خطية مهما زاد عمقها.",
+      "h": "فكّر في الجبر الخطي: ماذا ينتج عندما نركّب عدة تحويلات خطية متتالية دون كسر الخطية بينها؟"
+    }
+  },
+  {
+    "id": "dla-09",
+    "topic": "dla",
+    "tier": 3,
+    "answer": 0,
+    "source": "Optimizasyon Algoritmaları Rehberi",
+    "tr": {
+      "q": "RMSprop optimizasyon algoritması, her bir ağırlık için adım büyüklüğünü dinamik olarak nasıl uyarlar?",
+      "o": [
+        "Son gradyan karelerinin ortalamasıyla dik eğimde adımı küçültür, düzde büyütür",
+        "Tüm ağırlıklar için öğrenme oranını belirli epoch aralıklarında sabit bir çarpanla düşürür",
+        "Yalnızca geçmiş gradyanların yönünü toplayarak her parametrede aynı sabit adımı korur",
+        "Kayıp fonksiyonuna ağırlık karelerini ekleyerek büyük parametreleri doğrudan sıfırlar"
+      ],
+      "e": "RMSprop, her parametre için son gradyanların karelerinin hareketli ortalamasını tutar. Eğimin çok dik (gradyanın büyük) olduğu yönlerde adımları küçülterek salınımı frenler, yatay yönlerde ise adımları büyüterek ilerlemeyi hızlandırır.",
+      "h": "Algoritmanın adındaki \"kare\" (Square) vurgusunu ve dik yamaçta fren yapıp düz ovada hızlanan uyarlanabilir adım mantığını düşün."
+    },
+    "en": {
+      "q": "How does the RMSprop optimizer dynamically adapt the step size for each individual weight?",
+      "o": [
+        "It tracks squared gradients, shrinking steps on steep slopes and enlarging them on flat ones",
+        "It drops a single shared learning rate by a fixed factor at predetermined training epochs",
+        "It accumulates only past gradient directions while keeping one identical step size for all parameters",
+        "It adds squared weights to the loss function to drive large parameters directly down to zero"
+      ],
+      "e": "RMSprop maintains a moving average of recent squared gradients per parameter. When the slope in a parameter's direction is steep (large gradient), it scales steps down; when the slope is flat (small gradient), it allows larger steps.",
+      "h": "Pay attention to the \"Square\" in RMSprop and think of smart shoes that brake on steep cliffs and speed up across flat plains."
+    },
+    "de": {
+      "q": "Wie passt der RMSprop-Optimierer die Schrittweite für jedes einzelne Gewicht dynamisch an?",
+      "o": [
+        "Er nutzt quadrierte Gradienten, verkleinert Schritte im Steilen und vergrößert sie im Flachen",
+        "Er senkt eine gemeinsame Lernrate in festen Epochenabständen um denselben konstanten Faktor",
+        "Er summiert nur frühere Gradientenrichtungen und nutzt für alle Parameter dieselbe Schrittweite",
+        "Er addiert quadrierte Gewichte zur Verlustfunktion, um große Parameter direkt auf null zu setzen"
+      ],
+      "e": "RMSprop speichert pro Parameter einen gleitenden Durchschnitt der quadrierten Gradienten. Bei steilen Hängen (großen Gradienten) dämpft es die Schritte, während es auf flachen Ebenen größere Fortschritte ermöglicht.",
+      "h": "Achte auf das „Square“ im Namen und denke an ein System, das an steilen Abhängen bremst und im flachen Gelände beschleunigt."
+    },
+    "fr": {
+      "q": "Comment l'optimiseur RMSprop adapte-t-il dynamiquement la taille du pas pour chaque poids individuel ?",
+      "o": [
+        "Il suit les gradients au carré, réduisant le pas en pente raide et l'agrandissant sur zone plate",
+        "Il divise un taux d'apprentissage unique par un facteur fixe à des époques prédéfinies",
+        "Il accumule uniquement les directions passées tout en gardant un pas identique pour tous les poids",
+        "Il ajoute le carré des poids à la fonction de perte afin d'annuler directement les grands paramètres"
+      ],
+      "e": "RMSprop conserve pour chaque paramètre une moyenne mobile des carrés des gradients récents. Il freine les mises à jour lorsque la pente est très forte et les accélère lorsque le gradient reste faible.",
+      "h": "Prête attention au terme « Square » (carré) dans RMSprop : cet algorithme freine dans les pentes raides et accélère sur le plat."
+    },
+    "es": {
+      "q": "¿Cómo adapta dinámicamente el optimizador RMSprop el tamaño del paso para cada peso individual?",
+      "o": [
+        "Rastrea gradientes al cuadrado, reduciendo el paso en pendientes fuertes y ampliándolo en zonas planas",
+        "Reduce una única tasa de aprendizaje compartida por un factor fijo en épocas predeterminadas",
+        "Acumula solo las direcciones de gradientes pasados manteniendo el mismo paso fijo para todos los parámetros",
+        "Suma los pesos al cuadrado a la función de pérdida para llevar los parámetros grandes directo a cero"
+      ],
+      "e": "RMSprop mantiene un promedio móvil de los cuadrados de los gradientes recientes por parámetro. Así reduce el tamaño del paso cuando la pendiente es muy pronunciada y lo aumenta cuando el terreno es plano.",
+      "h": "Fíjate en la palabra \"Square\" (cuadrado) de su nombre y en la idea de frenar en pendientes abruptas y acelerar en terrenos llanos."
+    },
+    "it": {
+      "q": "In che modo l'ottimizzatore RMSprop adatta dinamicamente l'ampiezza del passo per ogni singolo peso?",
+      "o": [
+        "Traccia i gradienti al quadrato, riducendo il passo sui tratti ripidi e ampliandolo su quelli piatti",
+        "Riduce un unico tasso di apprendimento condiviso di un fattore fisso a epoche prestabilite",
+        "Accumula solo la direzione dei gradienti passati mantenendo lo stesso passo fisso per tutti i parametri",
+        "Aggiunge i pesi al quadrato alla funzione di perdita per azzerare direttamente i parametri grandi"
+      ],
+      "e": "RMSprop mantiene una media mobile dei quadrati dei gradienti recenti per ciascun parametro. Riduce i passi lungo pendii ripidi (gradienti grandi) e li amplia sulle zone pianeggianti (gradienti piccoli).",
+      "h": "Concentrati sullo \"Square\" nel nome RMSprop e sull'idea di frenare sui pendii ripidi e accelerare sulle pianure."
+    },
+    "ru": {
+      "q": "Каким образом оптимизатор RMSprop динамически адаптирует величину шага для каждого отдельного веса?",
+      "o": [
+        "Отслеживает квадраты градиентов, уменьшая шаг на крутых склонах и увеличивая его на пологих",
+        "Снижает единую для всех весов скорость обучения в фиксированное число раз через заданные эпохи",
+        "Накапливает только направления прошлых градиентов, сохраняя один постоянный шаг для всех параметров",
+        "Добавляет квадраты весов в функцию потерь, чтобы напрямую обнулять крупные параметры модели"
+      ],
+      "e": "RMSprop ведёт скользящее среднее квадратов недавних градиентов для каждого параметра отдельно. При большом градиенте (крутом склоне) шаг уменьшается, а при малом (пологом участке) — увеличивается.",
+      "h": "Обрати внимание на слово Square (квадрат) в названии и принцип торможения на крутых склонах при ускорении на ровных участках."
+    },
+    "ar": {
+      "q": "كيف تكيّف خوارزمية التحسين RMSprop حجم الخطوة ديناميكياً لكل وزن على حدة؟",
+      "o": [
+        "يتابع متوسط مربعات التدرجات فيصغّر الخطوة على المنحدرات ويكبّرها في المناطق المسطحة",
+        "يخفض معدل تعلم واحدًا مشتركًا لجميع الأوزان بمعامل ثابت عند حقب محددة مسبقًا",
+        "يراكم اتجاهات التدرجات السابقة فقط مع الإبقاء على حجم خطوة ثابت وموحد لكل المعاملات",
+        "يضيف مربعات الأوزان إلى دالة الخسارة لتصفير المعاملات الكبيرة في الشبكة مباشرة"
+      ],
+      "e": "تحتفظ RMSprop بمتوسط متحرك لمربعات التدرجات الأخيرة لكل معامل، مما يقلص الخطوات عندما يكون الميل حاداً جداً ويوسعها في المناطق المنبسطة لتحقيق تعلم متوازن.",
+      "h": "انتبه إلى كلمة «المربع» (Square) في اسم الخوارزمية وفكرة الكبح عند المنحدرات الحادة والتسريع في المناطق المستوية."
+    }
+  },
+  {
+    "id": "dla-10",
+    "topic": "dla",
+    "tier": 4,
+    "answer": 1,
+    "source": "Sinir Ağları ve Geri Yayılım Fasikülü",
+    "tr": {
+      "q": "Bir hesaplama grafiğinde q = x · y ve f = q + z işlemlerinde ileri geçiş değerleri x = 3, y = -2, z = 5 ve yukarıdan gelen gradyan ∂L/∂f = 4 ise ∂L/∂x değeri kaçtır?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "Toplama düğümü (f = q + z) yukarı akış gradyanını (4) q koluna aynen iletir (∂L/∂q = 4). Çarpma düğümü (q = x · y) ise \"çapraz çarpan\" olarak bu gradyanı karşı koldaki y = -2 değeriyle çarpar: ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Toplama düğümünün gradyanı eşit dağıttığını, çarpma düğümünün ise gelen gradyanı hedef değişkenin kendi değeriyle değil karşı koldaki değerle çarptığını hatırla."
+    },
+    "en": {
+      "q": "In a computation graph where q = x · y and f = q + z, the forward values are x = 3, y = -2, z = 5, and the upstream gradient is ∂L/∂f = 4. What is ∂L/∂x?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "The addition gate (f = q + z) acts as a distributor, passing ∂L/∂q = 4 unchanged. The multiplication gate (q = x · y) acts as a swap multiplier, multiplying the upstream gradient by the other branch's value y = -2, yielding ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Remember how each gate routes gradients: addition copies the upstream gradient through unchanged, while multiplication swaps in the forward value from the opposite branch."
+    },
+    "de": {
+      "q": "In einem Berechnungsgraphen mit q = x · y und f = q + z gelten im Vorwärtsdurchlauf x = 3, y = -2, z = 5 sowie der eingehende Gradient ∂L/∂f = 4. Welchen Wert hat ∂L/∂x?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "Der Additionsknoten (f = q + z) leitet den Gradienten unverändert an q weiter (∂L/∂q = 4). Der Multiplikationsknoten (q = x · y) multipliziert diesen als „Swap Multiplier“ mit dem gegenüberliegenden Wert y = -2: ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Ein Additionsknoten verteilt den ankommenden Gradienten unverändert, während ein Multiplikationsknoten ihn mit dem Vorwärtswert des anderen Zweigs multipliziert."
+    },
+    "fr": {
+      "q": "Dans un graphe de calcul défini par q = x · y et f = q + z, on a lors de la passe avant x = 3, y = -2, z = 5, et le gradient amont ∂L/∂f = 4. Quelle est la valeur de ∂L/∂x ?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "La porte d'addition (f = q + z) redistribue le gradient tel quel vers q (∂L/∂q = 4). La porte de multiplication (q = x · y) agit comme multiplicateur croisé avec la valeur de l'autre branche y = -2, d'où ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Rappelle-toi que l'addition copie le gradient amont à l'identique, tandis que la multiplication le multiplie par la valeur avant de l'autre branche."
+    },
+    "es": {
+      "q": "En un grafo de cálculo con q = x · y y f = q + z, los valores del paso adelante son x = 3, y = -2, z = 5, y el gradiente superior es ∂L/∂f = 4. ¿Cuál es el valor de ∂L/∂x?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "La compuerta de suma (f = q + z) distribuye el gradiente sin cambios a q (∂L/∂q = 4). La compuerta de multiplicación (q = x · y) lo multiplica por el valor de la rama opuesta y = -2, resultando ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Recuerda que el nodo de suma transmite el gradiente tal cual y el nodo de multiplicación lo multiplica por el valor directo de la variable compañera."
+    },
+    "it": {
+      "q": "In un grafo di calcolo con q = x · y e f = q + z, i valori del passaggio in avanti sono x = 3, y = -2, z = 5 e il gradiente a monte è ∂L/∂f = 4. Quanto vale ∂L/∂x?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "Il nodo di addizione (f = q + z) propaga invariato il gradiente a q (∂L/∂q = 4). Il nodo di moltiplicazione (q = x · y) moltiplica tale gradiente per il valore del ramo opposto y = -2, ottenendo ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Ricorda che il nodo somma distribuisce il gradiente invariato, mentre il nodo prodotto lo moltiplica per il valore in avanti dell'altro ingresso."
+    },
+    "ru": {
+      "q": "В графе вычислений q = x · y и f = q + z на прямом проходе x = 3, y = -2, z = 5, а восходящий градиент ∂L/∂f = 4. Чему равно значение ∂L/∂x?",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "Узел сложения (f = q + z) передаёт градиент ветви q без изменений (∂L/∂q = 4). Узел умножения (q = x · y) умножает его на значение из соседней ветви y = -2, что даёт ∂L/∂x = 4 · (-2) = -8.",
+      "h": "Вспомни правило узлов: сложение просто копирует пришедший градиент, а умножение домножает его на прямое значение противоположного входа."
+    },
+    "ar": {
+      "q": "في رسم بياني حسابي حيث q = x · y و f = q + z، كانت القيم الأمامية x = 3 و y = -2 و z = 5، والتدرج القادم من الأعلى ∂L/∂f = 4. ما قيمة ∂L/∂x؟",
+      "o": [
+        "12",
+        "-8",
+        "4",
+        "20"
+      ],
+      "e": "بوابة الجمع (f = q + z) تمرر التدرج كما هو إلى الفرع q فيصبح ∂L/∂q = 4. ثم تضرب بوابة الضرب (q = x · y) هذا التدرج في قيمة الفرع المقابل y = -2 لنحصل على ∂L/∂x = 4 · (-2) = -8.",
+      "h": "تذكّر أن عقدة الجمع تنسخ التدرج الوارد دون تغيير، بينما تضربه عقدة الضرب في القيمة الأمامية للمتغير الموجود في الفرع الآخر."
+    }
+  },
+  {
+    "id": "dla-11",
+    "topic": "dla",
+    "tier": 4,
+    "answer": 2,
+    "source": "YZO 201 - Yapay Sinir Ağları ve Derin Öğrenme Çalışma Kılavuzu",
+    "tr": {
+      "q": "Aşırı uyumu (overfitting) önlemek için kayıp fonksiyonuna eklenen L1 ve L2 düzenlileştirme terimlerinin model ağırlıkları üzerindeki temel farkı nedir?",
+      "o": [
+        "L1 yalnızca gizli katman sayısını kısıtlar; L2 ise öğrenme oranını her adımda küçültür",
+        "L2 ağırlıkları tam sıfıra indirerek seyrek çözüm üretir; L1 ise ağırlıkları eşit büyütür",
+        "L1 gereksiz ağırlıkları sıfırlayıp seyreltir; L2 ise ağırlıkları dengeli biçimde küçültür",
+        "L1 yalnızca sınıflandırma kayıplarında, L2 ise yalnızca doğrusal olmayan aktivasyonlarda uygulanır"
+      ],
+      "e": "L1 düzenlileştirmesi (∑|W|) gereksiz ağırlıkları tam sıfıra doğru iterek seyrek (sparse) çözümler üretir. L2 düzenlileştirmesi (∑W²) ise büyük ağırlıkları karesel olarak cezalandırıp küçülterek etkiyi özelliklere daha pürüzsüz yayar.",
+      "h": "Mutlak değer cezasının bazı katsayıları tamamen sıfırlama eğilimi ile karesel cezanın ağırlıkları dengeli biçimde küçültme eğilimini karşılaştır."
+    },
+    "en": {
+      "q": "What is the key difference in how L1 and L2 regularization penalties affect neural network weights to prevent overfitting?",
+      "o": [
+        "L1 restricts only the number of hidden layers, whereas L2 shrinks the learning rate at every step",
+        "L2 drives weights to exact zero for sparse solutions, whereas L1 scales all weights upward equally",
+        "L1 drives unused weights to zero for sparsity, while L2 shrinks weights and smooths influence",
+        "L1 is applied only to classification losses, whereas L2 applies only to non-linear activations"
+      ],
+      "e": "L1 regularization (∑|W|) pushes unimportant weights to exact zero, creating sparse models. L2 regularization (∑W²) penalizes squared magnitudes, keeping weights small and distributing influence more smoothly across features.",
+      "h": "Contrast an absolute-value penalty that tends to eliminate unnecessary weights entirely with a squared penalty that prefers small, evenly distributed weights."
+    },
+    "de": {
+      "q": "Worin liegt der wesentliche Unterschied zwischen L1- und L2-Regularisierung in ihrer Wirkung auf die Modellgewichte gegen Overfitting?",
+      "o": [
+        "L1 begrenzt nur die Anzahl versteckter Schichten, während L2 in jedem Schritt die Lernrate verkleinert",
+        "L2 setzt Gewichte exakt auf null für dünnbesetzte Lösungen, während L1 alle Gewichte gleichmäßig vergrößert",
+        "L1 setzt unwichtige Gewichte auf null für Sparsity, während L2 Gewichte klein und glatt verteilt hält",
+        "L1 wird nur bei Klassifikationsverlusten und L2 nur bei nichtlinearen Aktivierungen eingesetzt"
+      ],
+      "e": "Die L1-Regularisierung (∑|W|) treibt unnötige Gewichte exakt gegen null und erzeugt dünnbesetzte Lösungen. Die L2-Regularisierung (∑W²) bestraft große Gewichte quadratisch und verteilt den Einfluss gleichmäßiger und glatter.",
+      "h": "Vergleiche eine Betragsstrafe, die einzelne Gewichte komplett ausschalten kann, mit einer quadratischen Strafe, die Gewichte gleichmäßig klein hält."
+    },
+    "fr": {
+      "q": "Quelle est la différence fondamentale entre les termes de régularisation L1 et L2 quant à leur effet sur les poids du modèle pour limiter le surapprentissage ?",
+      "o": [
+        "L1 limite seulement le nombre de couches cachées, tandis que L2 réduit le taux d'apprentissage à chaque étape",
+        "L2 annule exactement les poids pour produire des solutions creuses, tandis que L1 augmente tous les poids également",
+        "L1 pousse les poids inutiles vers zéro pour la parcimonie, tandis que L2 réduit les poids en douceur",
+        "L1 s'applique uniquement aux pertes de classification et L2 uniquement aux activations non linéaires"
+      ],
+      "e": "La régularisation L1 (∑|W|) pousse les poids superflus vers zéro exact afin d'obtenir des solutions creuses (sparse). La régularisation L2 (∑W²) pénalise le carré des poids pour les garder petits et répartir l'influence de manière plus lisse.",
+      "h": "Compare la pénalité en valeur absolue, qui favorise l'élimination complète de certains poids, à la pénalité quadratique qui les réduit de façon équilibrée."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental en cómo afectan las regularizaciones L1 y L2 a los pesos del modelo para evitar el sobreajuste (overfitting)?",
+      "o": [
+        "L1 limita únicamente el número de capas ocultas, mientras que L2 reduce la tasa de aprendizaje en cada paso",
+        "L2 lleva los pesos a cero exacto generando soluciones dispersas, mientras que L1 aumenta todos los pesos por igual",
+        "L1 lleva pesos sobrantes a cero creando dispersión, mientras L2 reduce los pesos y reparte su efecto",
+        "L1 se aplica solo en pérdidas de clasificación y L2 solo en funciones de activación no lineales"
+      ],
+      "e": "La regularización L1 (∑|W|) empuja los pesos irrelevantes a cero exacto, logrando soluciones dispersas (sparse). En cambio, L2 (∑W²) penaliza los pesos al cuadrado para mantenerlos pequeños y repartir la influencia de forma más suave.",
+      "h": "Compara una penalización de valor absoluto que tiende a anular coeficientes con una cuadrática que busca pesos pequeños y repartidos."
+    },
+    "it": {
+      "q": "Qual è la differenza principale tra la regolarizzazione L1 e la L2 nel loro effetto sui pesi del modello per prevenire l'overfitting?",
+      "o": [
+        "L1 limita soltanto il numero di strati nascosti, mentre L2 riduce il tasso di apprendimento a ogni passo",
+        "L2 porta i pesi esattamente a zero generando soluzioni sparse, mentre L1 aumenta tutti i pesi in modo uniforme",
+        "L1 spinge i pesi superflui a zero per soluzioni sparse, mentre L2 riduce i pesi in modo uniforme",
+        "L1 si usa solo con perdite di classificazione e L2 solo con funzioni di attivazione non lineari"
+      ],
+      "e": "La regolarizzazione L1 (∑|W|) spinge a zero esatto i pesi inutili creando soluzioni sparse. La regolarizzazione L2 (∑W²) penalizza i pesi al quadrato, mantenendoli piccoli e distribuendo l'influenza in modo più regolare.",
+      "h": "Confronta una penalità sul valore assoluto, che tende ad azzerare alcuni pesi, con una quadratica che li mantiene piccoli e bilanciati."
+    },
+    "ru": {
+      "q": "В чём основное различие влияния L1- и L2-регуляризации на веса модели при борьбе с переобучением?",
+      "o": [
+        "L1 ограничивает только число скрытых слоёв, тогда как L2 уменьшает скорость обучения на каждом шаге",
+        "L2 обнуляет веса для получения разреженных решений, тогда как L1 равномерно увеличивает все веса",
+        "L1 обнуляет лишние веса ради разреженности, а L2 сглаженно уменьшает веса, распределяя их вклад",
+        "L1 применяется только в задачах классификации, а L2 — только для нелинейных функций активации"
+      ],
+      "e": "L1-регуляризация (∑|W|) стремится обнулить лишние веса, обеспечивая разреженные (sparse) решения. L2-регуляризация (∑W²) штрафует квадраты весов, удерживая их малыми и равномернее распределяя влияние признаков.",
+      "h": "Сравни штраф по модулю, который склонен полностью занулять лишние коэффициенты, с квадратичным штрафом, который мягко уменьшает веса."
+    },
+    "ar": {
+      "q": "ما الفرق الجوهري بين تأثير التنظيم L1 والتنظيم L2 على أوزان النموذج للحد من فرط التخصيص (Overfitting)؟",
+      "o": [
+        "يقيّد L1 عدد الطبقات المخفية فقط، بينما يخفض L2 معدل التعلم في كل خطوة تدريبية",
+        "يدفع L2 الأوزان إلى الصفر تمامًا لإنتاج حلول متناثرة، بينما يزيد L1 جميع الأوزان بالتساوي",
+        "يدفع L1 الأوزان الزائدة للصفر لإنتاج حلول متناثرة، بينما يصغّر L2 الأوزان ويوزّع أثرها",
+        "يُستخدم L1 مع دوال خسارة التصنيف فقط، بينما يُستخدم L2 مع دوال التنشيط غير الخطية فقط"
+      ],
+      "e": "يدفع التنظيم L1 (∑|W|) الأوزان غير المهمة نحو الصفر التام منتجاً حلولاً متناثرة. أما التنظيم L2 (∑W²) فيعاقب مربعات الأوزان لتقليصها وتوزيع التأثير بين الخصائص بشكل أكثر سلاسة.",
+      "h": "قارن بين عقوبة القيمة المطلقة التي تميل إلى تصفير بعض الأوزان تماماً، والعقوبة التربيعية التي تصغّر الأوزان وتوزّعها بتوازن."
+    }
+  },
+  {
+    "id": "dla-12",
+    "topic": "dla",
+    "tier": 4,
+    "answer": 0,
+    "source": "YZO 201 - Yapay Sinir Ağları ve Derin Öğrenme Çalışma Kılavuzu",
+    "tr": {
+      "q": "Derin yapay sinir ağlarında gizli katmanlarda Sigmoid yerine çoğunlukla ReLU tercih edilmesinin geri yayılım (gradyan akışı) açısından temel nedeni nedir?",
+      "o": [
+        "Sigmoid uçlarda doyuma ulaşıp gradyanı sönümlerken, ReLU pozitif bölgede sabit 1 türev sunar",
+        "ReLU negatif girdilerde türevi sürekli 1 tutarak tüm nöronların her adımda güncellenmesini garanti eder",
+        "Sigmoid yalnızca pozitif girdi değerlerini işleyebilirken, ReLU tüm reel sayıları olasılığa dönüştürür",
+        "ReLU çıktı değerlerini 0 ile 1 arasına sıkıştırdığı için kayıp fonksiyonunun her zaman sıfıra inmesini sağlar"
+      ],
+      "e": "Sigmoid çok büyük pozitif veya negatif girdilerde doyuma (saturation) ulaşarak sıfıra yakın türev üretir ve zincir kuralındaki çarpımlarla gradyan sönümlenmesine (vanishing gradient) yol açar. ReLU ise pozitif bölgede türevi 1 tutarak sağlıklı gradyan akışı ve düşük hesaplama maliyeti sunar.",
+      "h": "Uç bölgelerde düzleşip eğimi sıfıra yaklaşan bir fonksiyonun, çok katmanlı zincir kuralı çarpımlarında gradyanı nasıl küçülteceğini düşün."
+    },
+    "en": {
+      "q": "From the perspective of backpropagation (gradient flow), why is ReLU generally preferred over Sigmoid in the hidden layers of deep networks?",
+      "o": [
+        "Sigmoid saturates and vanishes gradients, while ReLU keeps derivative 1 for positive inputs",
+        "ReLU maintains a derivative of 1 for negative inputs, ensuring every neuron updates at every step",
+        "Sigmoid only accepts positive input values, whereas ReLU converts all real numbers into probabilities",
+        "ReLU squashes outputs between 0 and 1, guaranteeing that the loss function always drops to zero"
+      ],
+      "e": "Sigmoid saturates for large positive or negative inputs where its derivative approaches zero, causing repeated chain-rule multiplications to vanish gradients in early layers. ReLU avoids saturation in the positive region with a derivative of 1 and requires no costly exponentials.",
+      "h": "Think about what happens during deep chain-rule multiplication when an activation curve flattens out and its slope nears zero at the extremes."
+    },
+    "de": {
+      "q": "Warum wird in den versteckten Schichten tiefer Netze im Hinblick auf den Gradientenfluss bei der Backpropagation meist ReLU statt Sigmoid bevorzugt?",
+      "o": [
+        "Sigmoid sättigt und lässt Gradienten verschwinden, während ReLU für positive Werte Ableitung 1 behält",
+        "ReLU hält die Ableitung für negative Eingaben konstant bei 1, sodass jedes Neuron immer aktualisiert wird",
+        "Sigmoid verarbeitet nur positive Eingaben, während ReLU alle reellen Zahlen in Wahrscheinlichkeiten umwandelt",
+        "ReLU staucht Ausgaben auf 0 bis 1, sodass die Verlustfunktion garantiert immer null erreicht"
+      ],
+      "e": "Sigmoid gerät bei stark positiven oder negativen Werten in die Sättigung mit nahezu verschwindender Ableitung, was durch die Kettenregel zum Vanishing-Gradient-Problem führt. ReLU besitzt im positiven Bereich die konstante Ableitung 1 und schützt so den Gradientenfluss.",
+      "h": "Überlege, was bei wiederholter Multiplikation in der Kettenregel passiert, wenn eine Kurve an beiden Enden fast waagerecht verläuft."
+    },
+    "fr": {
+      "q": "Du point de vue de la rétropropagation (flux des gradients), pourquoi préfère-t-on généralement ReLU à Sigmoid dans les couches cachées des réseaux profonds ?",
+      "o": [
+        "Sigmoid sature et fait disparaître le gradient, alors que ReLU garde une dérivée de 1 en zone positive",
+        "ReLU maintient une dérivée égale à 1 pour les entrées négatives, garantissant la mise à jour de tous les neurones",
+        "Sigmoid n'accepte que des entrées positives, tandis que ReLU convertit tout nombre réel en probabilité",
+        "ReLU compresse les sorties entre 0 et 1, assurant que la fonction de perte atteigne toujours zéro"
+      ],
+      "e": "Sigmoid sature pour les grandes valeurs positives ou négatives où sa dérivée tend vers zéro, ce qui annule progressivement le gradient par la règle de la chaîne (vanishing gradient). ReLU maintient une dérivée égale à 1 sur la zone positive et préserve un flux de gradient sain.",
+      "h": "Demande-toi ce que produit la multiplication répétée de pentes presque nulles lorsque la courbe d'activation s'aplatit aux extrêmes."
+    },
+    "es": {
+      "q": "Desde el punto de vista de la retropropagación (flujo de gradientes), ¿por qué suele preferirse ReLU sobre Sigmoid en las capas ocultas de redes profundas?",
+      "o": [
+        "Sigmoid se satura y desvanece el gradiente, mientras ReLU conserva derivada 1 en la zona positiva",
+        "ReLU mantiene derivada igual a 1 para entradas negativas, asegurando que toda neurona se actualice siempre",
+        "Sigmoid solo admite entradas positivas, mientras ReLU convierte cualquier número real en probabilidad",
+        "ReLU comprime las salidas entre 0 y 1, garantizando que la pérdida siempre llegue exactamente a cero"
+      ],
+      "e": "Sigmoid se satura ante entradas muy grandes o muy negativas, produciendo derivadas cercanas a cero que desvanecen el gradiente al multiplicarse por la regla de la cadena. ReLU mantiene pendiente 1 en la zona positiva y permite un flujo de gradientes estable y barato.",
+      "h": "Piensa en el efecto de multiplicar repetidamente derivadas casi nulas cuando una función se aplana en sus extremos."
+    },
+    "it": {
+      "q": "Dal punto di vista della backpropagation (flusso dei gradienti), perché negli strati nascosti delle reti profonde si preferisce di solito ReLU rispetto a Sigmoid?",
+      "o": [
+        "Sigmoid satura e fa svanire il gradiente, mentre ReLU mantiene derivata 1 nella zona positiva",
+        "ReLU conserva derivata pari a 1 per ingressi negativi, garantendo l'aggiornamento di ogni neurone",
+        "Sigmoid accetta solo ingressi positivi, mentre ReLU trasforma ogni numero reale in probabilità",
+        "ReLU comprime le uscite tra 0 e 1, garantendo che la funzione di perdita scenda sempre a zero"
+      ],
+      "e": "Sigmoid satura per ingressi molto grandi o molto negativi con derivate prossime a zero, causando la scomparsa del gradiente (vanishing gradient) attraverso la regola della catena. ReLU ha derivata 1 nella zona positiva, preservando un flusso di gradiente efficace.",
+      "h": "Pensa a cosa accade quando si moltiplicano lungo molti strati derivate prossime a zero dovute all'appiattimento della curva agli estremi."
+    },
+    "ru": {
+      "q": "Почему с точки зрения обратного распространения (потока градиентов) в скрытых слоях глубоких сетей обычно предпочитают ReLU вместо Sigmoid?",
+      "o": [
+        "Sigmoid насыщается и затухает градиент, а ReLU держит производную 1 в положительной области",
+        "ReLU удерживает производную равной 1 для отрицательных входов, гарантируя обновление всех нейронов",
+        "Sigmoid принимает лишь положительные входы, тогда как ReLU переводит любые числа в вероятности",
+        "ReLU сжимает выходы в диапазон от 0 до 1, обеспечивая гарантированное обнуление функции потерь"
+      ],
+      "e": "При больших положительных или отрицательных входах Sigmoid входит в насыщение, его производная стремится к нулю, и при перемножении по цепному правилу градиенты затухают (vanishing gradient). ReLU в положительной области имеет производную 1, сохраняя устойчивый поток градиентов.",
+      "h": "Подумай, что произойдёт при многократном перемножении по цепному правилу, если наклон кривой активации на краях почти равен нулю."
+    },
+    "ar": {
+      "q": "من منظور الانتشار العكسي (تدفق التدرجات)، لماذا يُفضَّل استخدام دالة ReLU غالباً بدلاً من Sigmoid في الطبقات المخفية للشبكات العميقة؟",
+      "o": [
+        "تتشبع Sigmoid فيتلاشى التدرج، بينما تحفظ ReLU مشتقة تساوي 1 في المجال الموجب",
+        "تُبقي ReLU المشتقة مساوية لـ 1 عند المدخلات السالبة مما يضمن تحديث جميع العصبونات دائمًا",
+        "لا تقبل Sigmoid سوى المدخلات الموجبة، بينما تحوّل ReLU كل الأعداد الحقيقية إلى احتمالات",
+        "تحصر ReLU المخرجات بين 0 و 1 مما يضمن وصول دالة الخسارة إلى الصفر دائمًا"
+      ],
+      "e": "تتشبع دالة Sigmoid عند القيم الكبيرة موجباً أو سالباً فتقترب مشتقتها من الصفر، مما يسبب تلاشي التدرج (Vanishing Gradient) عند الضرب المتكرر بقاعدة السلسلة. أما ReLU فتُبقي المشتقة 1 في المنطقة الموجبة لتدفق تدرج سليم وتكلفة حسابية أقل.",
+      "h": "فكّر في أثر تسطّح المنحنى عند الطرفين واقتراب ميله من الصفر عند ضرب المشتقات المتتالية عبر طبقات كثيرة."
+    }
+  },
+  {
+    "id": "dla-13",
+    "topic": "dla",
+    "tier": 5,
+    "answer": 3,
+    "source": "Sinir Ağları ve Geri Yayılım Fasikülü",
+    "tr": {
+      "q": "Y = XW matris çarpımında X (32 × 128), W (128 × 64) ve yukarı akış gradyanı dY = ∂L/∂Y (32 × 64) boyutundadır. Boyut eşleşmesi kuralına göre dW = ∂L/∂W ifadesi ve boyutu hangisidir?",
+      "o": [
+        "dW = dY · Wᵀ, boyut 32 × 128",
+        "dW = dYᵀ · X, boyut 64 × 128",
+        "dW = Xᵀ · Y, boyut 128 × 64",
+        "dW = Xᵀ · dY, boyut 128 × 64"
+      ],
+      "e": "Altın boyut kuralı gereği dW gradyanı orijinal W matrisiyle birebir aynı boyutta (128 × 64) olmalıdır ve yukarıdan gelen dY gradyanını kullanmalıdır. Xᵀ (128 × 32) ile dY (32 × 64) çarpıldığında dW = Xᵀ · dY tam olarak (128 × 64) boyutunu verir.",
+      "h": "Hem gradyan matrisinin orijinal ağırlık matrisi W ile aynı boyutta olması gerektiğini hem de formülde mutlaka yukarı akış gradyanı dY'nin yer alması gerektiğini kontrol et."
+    },
+    "en": {
+      "q": "For the matrix product Y = XW with X of shape (32 × 128), W of shape (128 × 64), and upstream gradient dY = ∂L/∂Y of shape (32 × 64), which formula and shape correctly give dW = ∂L/∂W?",
+      "o": [
+        "dW = dY · Wᵀ, shape 32 × 128",
+        "dW = dYᵀ · X, shape 64 × 128",
+        "dW = Xᵀ · Y, shape 128 × 64",
+        "dW = Xᵀ · dY, shape 128 × 64"
+      ],
+      "e": "By the golden shape rule, dW must match W's exact shape (128 × 64) and incorporate the upstream gradient dY. Multiplying Xᵀ (128 × 32) by dY (32 × 64) yields dW = Xᵀ · dY with shape (128 × 64) without materializing an explicit Jacobian.",
+      "h": "Check two constraints at once: dW must have the exact same dimensions as W, and it must depend on the upstream gradient dY rather than the forward output Y."
+    },
+    "de": {
+      "q": "Gegeben sei das Matrixprodukt Y = XW mit X der Form (32 × 128), W der Form (128 × 64) und dem eingehenden Gradienten dY = ∂L/∂Y der Form (32 × 64). Welche Formel samt Form ergibt korrekt dW = ∂L/∂W?",
+      "o": [
+        "dW = dY · Wᵀ, Form 32 × 128",
+        "dW = dYᵀ · X, Form 64 × 128",
+        "dW = Xᵀ · Y, Form 128 × 64",
+        "dW = Xᵀ · dY, Form 128 × 64"
+      ],
+      "e": "Nach der goldenen Dimensionsregel muss dW exakt dieselbe Form wie W (128 × 64) besitzen und den Upstream-Gradienten dY enthalten. Das Produkt Xᵀ (128 × 32) · dY (32 × 64) liefert dW = Xᵀ · dY mit der passenden Form (128 × 64).",
+      "h": "Prüfe zwei Bedingungen gleichzeitig: dW muss dieselben Abmessungen wie W haben und unbedingt den eingehenden Gradienten dY verwenden."
+    },
+    "fr": {
+      "q": "Pour le produit matriciel Y = XW où X est de dimension (32 × 128), W de dimension (128 × 64) et le gradient amont dY = ∂L/∂Y de dimension (32 × 64), quelle expression donne correctement dW = ∂L/∂W et sa dimension ?",
+      "o": [
+        "dW = dY · Wᵀ, dimension 32 × 128",
+        "dW = dYᵀ · X, dimension 64 × 128",
+        "dW = Xᵀ · Y, dimension 128 × 64",
+        "dW = Xᵀ · dY, dimension 128 × 64"
+      ],
+      "e": "Selon la règle d'or des dimensions, dW doit avoir exactement la même forme que W (128 × 64) et utiliser le gradient amont dY. Le produit Xᵀ (128 × 32) par dY (32 × 64) donne bien dW = Xᵀ · dY de taille (128 × 64).",
+      "h": "Vérifie deux critères : la taille finale doit correspondre exactement à celle de W, et la formule doit propager le gradient amont dY."
+    },
+    "es": {
+      "q": "En el producto matricial Y = XW con X de forma (32 × 128), W de forma (128 × 64) y el gradiente superior dY = ∂L/∂Y de forma (32 × 64), ¿qué expresión y forma calculan correctamente dW = ∂L/∂W?",
+      "o": [
+        "dW = dY · Wᵀ, forma 32 × 128",
+        "dW = dYᵀ · X, forma 64 × 128",
+        "dW = Xᵀ · Y, forma 128 × 64",
+        "dW = Xᵀ · dY, forma 128 × 64"
+      ],
+      "e": "Por la regla de oro de dimensiones, dW debe tener exactamente la misma forma que W (128 × 64) y usar el gradiente superior dY. Al multiplicar Xᵀ (128 × 32) por dY (32 × 64) se obtiene dW = Xᵀ · dY de forma (128 × 64).",
+      "h": "Comprueba dos requisitos a la vez: la dimensión resultante debe coincidir exactamente con W y la fórmula debe depender de dY, no de Y."
+    },
+    "it": {
+      "q": "Nel prodotto matriciale Y = XW con X di forma (32 × 128), W di forma (128 × 64) e gradiente a monte dY = ∂L/∂Y di forma (32 × 64), quale espressione e forma calcolano correttamente dW = ∂L/∂W?",
+      "o": [
+        "dW = dY · Wᵀ, forma 32 × 128",
+        "dW = dYᵀ · X, forma 64 × 128",
+        "dW = Xᵀ · Y, forma 128 × 64",
+        "dW = Xᵀ · dY, forma 128 × 64"
+      ],
+      "e": "Per la regola d'oro delle dimensioni, dW deve avere la stessa forma esatta di W (128 × 64) e includere il gradiente a monte dY. Moltiplicando Xᵀ (128 × 32) per dY (32 × 64) si ottiene dW = Xᵀ · dY di forma (128 × 64).",
+      "h": "Verifica due condizioni insieme: dW deve avere esattamente la dimensione di W e deve propagare il gradiente a monte dY."
+    },
+    "ru": {
+      "q": "В матричном произведении Y = XW матрица X имеет размер (32 × 128), W — (128 × 64), а восходящий градиент dY = ∂L/∂Y — (32 × 64). Какая формула и размерность верны для dW = ∂L/∂W?",
+      "o": [
+        "dW = dY · Wᵀ, размер 32 × 128",
+        "dW = dYᵀ · X, размер 64 × 128",
+        "dW = Xᵀ · Y, размер 128 × 64",
+        "dW = Xᵀ · dY, размер 128 × 64"
+      ],
+      "e": "По золотому правилу размерностей градиент dW обязан точно совпадать по форме с матрицей W (128 × 64) и включать восходящий градиент dY. Произведение Xᵀ (128 × 32) на dY (32 × 64) даёт dW = Xᵀ · dY размером (128 × 64).",
+      "h": "Проверь два условия сразу: итоговый размер обязан совпадать с размером W, а в формуле должен участвовать именно градиент dY."
+    },
+    "ar": {
+      "q": "في حاصل ضرب المصفوفتين Y = XW حيث أبعاد X هي (32 × 128)، وأبعاد W هي (128 × 64)، والتدرج القادم dY = ∂L/∂Y بأبعاد (32 × 64)، ما الصيغة الصحيحة وأبعاد dW = ∂L/∂W؟",
+      "o": [
+        "dW = dY · Wᵀ، الأبعاد 32 × 128",
+        "dW = dYᵀ · X، الأبعاد 64 × 128",
+        "dW = Xᵀ · Y، الأبعاد 128 × 64",
+        "dW = Xᵀ · dY، الأبعاد 128 × 64"
+      ],
+      "e": "وفق القاعدة الذهبية للأبعاد، يجب أن تتطابق أبعاد dW تماماً مع أبعاد W أي (128 × 64) وأن تستخدم التدرج القادم dY. وبضرب Xᵀ (128 × 32) في dY (32 × 64) نحصل على dW = Xᵀ · dY بأبعاد (128 × 64).",
+      "h": "تحقق من شرطين معاً: يجب أن يطابق حجم الناتج أبعاد W تماماً، ويجب أن تحتوي الصيغة على التدرج القادم dY لا المخرج الأمامي Y."
+    }
+  },
+  {
+    "id": "dla-14",
+    "topic": "dla",
+    "tier": 5,
+    "answer": 1,
+    "source": "YZO 201 - Yapay Sinir Ağları ve Derin Öğrenme Çalışma Kılavuzu",
+    "tr": {
+      "q": "Bir sınıflandırma örneğinde doğru sınıf skoru 10, diğer tüm yanlış sınıfların skorları 1 ve güvenlik marjı Δ = 1 olduğunda, Çok Sınıflı SVM (Hinge) ve Softmax (Çapraz Entropi) kayıpları nasıl davranır?",
+      "o": [
+        "Her iki kayıp fonksiyonu da doğru sınıf önde olduğu için tam olarak 0 değerini üretir",
+        "SVM kaybı tam 0 olur; Softmax ise sonlu skorlarda sıfıra yaklaşsa da tam 0 olmaz",
+        "Softmax kaybı tam 0 olur; SVM kaybı ise marj parametresi Δ = 1 nedeniyle pozitif kalır",
+        "Her iki kayıp fonksiyonu da skor farkı büyüdükçe logaritmik olarak artış gösterir"
+      ],
+      "e": "SVM kaybında her yanlış sınıf için max(0, 1 - 10 + 1) = 0 olduğundan marj aşıldığı anda kayıp tam sıfır olur. Softmax'ta ise yanlış sınıfların üstel terimleri her zaman pozitif pay aldığı için doğru sınıf olasılığı p < 1 kalır ve -log(p) sonlu skorlarda asla tam 0 olmaz.",
+      "h": "Yalnızca belirlenen marjı aşmakla yetinen kayıp fonksiyonu ile olasılık paydasında tüm sınıfların üstel terimlerini sürekli hesaba katan fonksiyonu karşılaştır."
+    },
+    "en": {
+      "q": "For a classification example where the true class scores 10, all incorrect classes score 1, and the safety margin is Δ = 1, how do Multiclass SVM (Hinge) loss and Softmax (Cross-Entropy) loss behave?",
+      "o": [
+        "Both loss functions evaluate to exact 0 because the true class has the highest score",
+        "SVM loss hits exact 0, while Softmax approaches zero without reaching 0 for finite scores",
+        "Softmax loss becomes exact 0, whereas SVM loss stays positive because of the margin Δ = 1",
+        "Both loss functions increase logarithmically as the gap between class scores grows"
+      ],
+      "e": "In Multiclass SVM, max(0, 1 - 10 + 1) = 0, so once the margin is exceeded the loss is exactly zero. In Softmax, every wrong class keeps a positive exponential term, meaning p < 1 and -log(p) remains strictly greater than zero for finite scores.",
+      "h": "Compare a loss that is completely satisfied once a margin threshold is cleared against one whose exponential denominator always leaves tiny probability mass on other classes."
+    },
+    "de": {
+      "q": "Bei einem Klassifikationsbeispiel erhält die richtige Klasse den Score 10, alle falschen Klassen erhalten 1 und der Sicherheitsabstand beträgt Δ = 1. Wie verhalten sich Multiklassen-SVM- (Hinge) und Softmax-Verlust (Cross-Entropy)?",
+      "o": [
+        "Beide Verlustfunktionen ergeben exakt 0, da die richtige Klasse den höchsten Score besitzt",
+        "Der SVM-Verlust wird exakt 0, während Softmax bei endlichen Scores nie ganz 0 erreicht",
+        "Der Softmax-Verlust wird exakt 0, während der SVM-Verlust wegen des Abstands Δ = 1 positiv bleibt",
+        "Beide Verlustfunktionen steigen logarithmisch an, je größer die Differenz der Scores wird"
+      ],
+      "e": "Beim SVM-Verlust gilt max(0, 1 - 10 + 1) = 0, sodass der Verlust bei überschrittenem Abstand exakt null wird. Bei Softmax behalten alle falschen Klassen positive Exponentialterme, weshalb p < 1 bleibt und -log(p) bei endlichen Scores stets größer als null ist.",
+      "h": "Vergleiche eine Verlustfunktion, die sich nach Überschreiten einer Marge zufrieden gibt, mit einer Funktion, bei der Exponentialterme der anderen Klassen nie ganz verschwinden."
+    },
+    "fr": {
+      "q": "Pour un exemple de classification où la vraie classe obtient un score de 10, toutes les fausses classes un score de 1 et la marge de sécurité vaut Δ = 1, comment se comportent les pertes SVM multiclasse (Hinge) et Softmax (Cross-Entropy) ?",
+      "o": [
+        "Les deux fonctions de perte valent exactement 0 puisque la vraie classe arrive en tête",
+        "La perte SVM vaut exactement 0, tandis que Softmax n'atteint jamais 0 pour des scores finis",
+        "La perte Softmax vaut exactement 0, tandis que la perte SVM reste positive à cause de la marge Δ = 1",
+        "Les deux fonctions de perte augmentent de manière logarithmique lorsque l'écart de scores grandit"
+      ],
+      "e": "Avec SVM, max(0, 1 - 10 + 1) = 0 : dès que la marge est dépassée, la perte est strictement nulle. Avec Softmax, les termes exponentiels des mauvaises classes restent toujours positifs, donc p < 1 et -log(p) reste strictement positif pour tout score fini.",
+      "h": "Opposes-tu bien une perte qui s'annule dès qu'un seuil de marge est franchi à une perte dont le dénominateur exponentiel laisse toujours une part non nulle aux autres classes ?"
+    },
+    "es": {
+      "q": "En un ejemplo de clasificación donde la clase correcta obtiene puntuación 10, todas las incorrectas obtienen 1 y el margen de seguridad es Δ = 1, ¿cómo se comportan las pérdidas SVM multiclase (Hinge) y Softmax (Cross-Entropy)?",
+      "o": [
+        "Ambas funciones de pérdida valen exactamente 0 porque la clase correcta va adelante",
+        "La pérdida SVM es exactamente 0, mientras Softmax nunca llega a 0 con puntuaciones finitas",
+        "La pérdida Softmax es exactamente 0, mientras que la SVM sigue siendo positiva por el margen Δ = 1",
+        "Ambas funciones de pérdida crecen logarítmicamente conforme aumenta la diferencia de puntuaciones"
+      ],
+      "e": "En SVM multiclase, max(0, 1 - 10 + 1) = 0, por lo que al superar el margen la pérdida es exactamente cero. En Softmax, las exponenciales de las clases incorrectas siempre aportan algo positivo, manteniendo p < 1 y -log(p) > 0 para puntuaciones finitas.",
+      "h": "Compara una pérdida que queda satisfecha al superar un margen fijo con otra donde los términos exponenciales de las demás clases nunca se anulan."
+    },
+    "it": {
+      "q": "In un esempio di classificazione in cui la classe corretta ha punteggio 10, tutte le errate hanno 1 e il margine di sicurezza è Δ = 1, come si comportano le perdite SVM multiclasse (Hinge) e Softmax (Cross-Entropy)?",
+      "o": [
+        "Entrambe le funzioni di perdita valgono esattamente 0 perché la classe corretta è in testa",
+        "La perdita SVM diventa esattamente 0, mentre la Softmax non raggiunge mai 0 con punteggi finiti",
+        "La perdita Softmax diventa esattamente 0, mentre la SVM resta positiva a causa del margine Δ = 1",
+        "Entrambe le funzioni di perdita crescono logaritmicamente all'aumentare del divario tra i punteggi"
+      ],
+      "e": "Nella perdita SVM, max(0, 1 - 10 + 1) = 0, quindi superato il margine la perdita si annulla esattamente. Nella Softmax i termini esponenziali delle classi errate restano sempre positivi, per cui p < 1 e -log(p) resta strettamente positivo per punteggi finiti.",
+      "h": "Confronta una perdita soddisfatta non appena viene superato un margine con una in cui il denominatore esponenziale lascia sempre una minima quota alle altre classi."
+    },
+    "ru": {
+      "q": "В примере классификации верный класс получил оценку 10, все неверные классы — по 1, а отступ равен Δ = 1. Как поведут себя функции потерь многоклассового SVM (Hinge) и Softmax (Cross-Entropy)?",
+      "o": [
+        "Обе функции потерь станут строго равны 0, так как верный класс уверенно лидирует",
+        "Потери SVM станут строго 0, а Softmax при конечных оценках никогда не достигает 0",
+        "Потери Softmax станут строго равны 0, а потери SVM останутся положительными из-за отступа Δ = 1",
+        "Обе функции потерь будут логарифмически расти по мере увеличения разницы оценок"
+      ],
+      "e": "В SVM выражение max(0, 1 - 10 + 1) = 0, поэтому после превышения отступа потери строго обнуляются. В Softmax экспоненты неверных классов всегда положительны, поэтому вероятность верного класса p < 1, а -log(p) при конечных оценках всегда больше нуля.",
+      "h": "Сравни функцию потерь, которой достаточно преодолеть порог отступа, с функцией, где экспоненциальный знаменатель всегда оставляет ненулевую долю другим классам."
+    },
+    "ar": {
+      "q": "في مثال تصنيف حصلت فيه الفئة الصحيحة على درجة 10، وجميع الفئات الخاطئة على 1، مع هامش أمان Δ = 1، كيف تتصرف دالتا خسارة SVM متعدد الفئات (Hinge) و Softmax (Cross-Entropy)؟",
+      "o": [
+        "تعطي كلتا دالتي الخسارة قيمة 0 تمامًا لأن الفئة الصحيحة هي الأعلى درجة",
+        "تصبح خسارة SVM صفرًا تمامًا، بينما لا تصل Softmax إلى 0 مع درجات منتهية",
+        "تصبح خسارة Softmax صفرًا تمامًا، بينما تبقى خسارة SVM موجبة بسبب هامش الأمان Δ = 1",
+        "تزداد كلتا دالتي الخسارة لوغاريتميًا كلما اتسع الفارق بين درجات الفئات"
+      ],
+      "e": "في SVM يكون max(0, 1 - 10 + 1) = 0، فتصبح الخسارة صفراً بمجرد تجاوز الهامش. أما في Softmax فتبقى الحدود الأسّية للفئات الخاطئة موجبة دائماً، ما يُبقي p < 1 ويجعل -log(p) أكبر من الصفر لأي درجات منتهية.",
+      "h": "قارن بين خسارة تكتفي بتجاوز هامش محدد وأخرى يظل فيها المقام الأسّي يمنح الفئات الأخرى حصة موجبة ولو ضئيلة جداً."
+    }
+  },
+  {
+    "id": "dla-15",
+    "topic": "dla",
+    "tier": 5,
+    "answer": 2,
+    "source": "Optimizasyon Algoritmaları Rehberi",
+    "tr": {
+      "q": "Adam (Adaptive Moment Estimation) optimizasyon algoritmasında 1. ve 2. moment tahminlerinin yanında uygulanan \"sapma düzeltmesi\" (bias correction) hangi sorunu gidermek için eklenmiştir?",
+      "o": [
+        "Gizli katmanlardaki bias parametrelerinin eğitim sonunda aşırı büyümesini önlemek",
+        "Kayıp fonksiyonundaki L1 düzenlileştirme teriminin türevini pürüzsüz hale getirmek",
+        "Sıfırdan başlayan moment tahminlerinin ilk adımlardaki sıfıra yanlılığını gidermek",
+        "Küçük mini-batch kullanıldığında Softmax olasılık toplamını yeniden 1'e eşitlemek"
+      ],
+      "e": "Adam, geçmiş gradyan yönlerini tutan 1. moment (Momentum) ile gradyan karelerini tutan 2. momenti (RMSprop) birleştirir. Bu hareketli ortalamalar sıfırla başlatıldığı için ilk eğitim adımlarında sıfıra doğru sapma gösterir; bias correction bu başlangıç yanlılığını giderir.",
+      "h": "Buradaki \"bias\" nöronun sapma terimi değil; başlangıçta sıfıra ayarlanan üstel hareketli ortalamaların erken iterasyonlardaki istatistiksel yanlılığıyla ilgilidir."
+    },
+    "en": {
+      "q": "In the Adam (Adaptive Moment Estimation) optimizer, what issue is \"bias correction\" designed to fix alongside the first and second moment estimates?",
+      "o": [
+        "Preventing hidden-layer neuron bias parameters from growing too large at the end of training",
+        "Smoothing out the derivative of the L1 regularization penalty inside the loss function",
+        "Correcting early bias toward zero in moment estimates initialized at zero",
+        "Re-normalizing Softmax probabilities to sum to 1 when using small mini-batches"
+      ],
+      "e": "Adam combines a first moment (Momentum) and a second moment (RMSprop), both initialized to zero. Without bias correction, these moving averages remain skewed toward zero in the early optimization steps.",
+      "h": "Here, \"bias\" does not refer to a neuron's additive bias term—think instead about the statistical skew of exponential moving averages starting from zero."
+    },
+    "de": {
+      "q": "Welches Problem behebt die „Bias-Korrektur“ (Bias Correction) im Adam-Optimierer (Adaptive Moment Estimation) neben dem ersten und zweiten Moment?",
+      "o": [
+        "Sie verhindert, dass die Bias-Parameter versteckter Neuronen am Trainingsende zu groß werden",
+        "Sie glättet die Ableitung des L1-Regularisierungsterms innerhalb der Verlustfunktion",
+        "Sie korrigiert die frühe Verzerrung gegen null bei mit null gestarteten Momenten",
+        "Sie normiert die Softmax-Wahrscheinlichkeiten bei kleinen Mini-Batches wieder auf die Summe 1"
+      ],
+      "e": "Adam kombiniert das erste Moment (Momentum) und das zweite Moment (RMSprop), die beide mit null initialisiert werden. Die Bias-Korrektur gleicht aus, dass diese gleitenden Durchschnitte in den ersten Schritten stark in Richtung null verzerrt sind.",
+      "h": "„Bias“ meint hier nicht den Schwellenwert eines Neurons, sondern die statistische Verzerrung gleitender Mittelwerte, die bei null starten."
+    },
+    "fr": {
+      "q": "Dans l'optimiseur Adam (Adaptive Moment Estimation), quel problème la « correction de biais » (bias correction) vise-t-elle à corriger en complément des premier et second moments ?",
+      "o": [
+        "Empêcher les paramètres de biais des couches cachées de croître excessivement en fin d'entraînement",
+        "Lisser la dérivée du terme de régularisation L1 présent dans la fonction de perte",
+        "Corriger le biais initial vers zéro des moments initialisés à zéro au début",
+        "Renormaliser à 1 la somme des probabilités Softmax lors de l'usage de petits mini-batchs"
+      ],
+      "e": "Adam associe un premier moment (Momentum) et un second moment (RMSprop), tous deux initialisés à zéro. La correction de biais compense le fait que ces moyennes mobiles restent tirées vers zéro au cours des premières itérations.",
+      "h": "Ici, « biais » ne désigne pas le paramètre additif d'un neurone, mais le décalage statistique initial de moyennes mobiles démarrant à zéro."
+    },
+    "es": {
+      "q": "En el optimizador Adam (Adaptive Moment Estimation), ¿qué problema corrige la \"corrección de sesgo\" (bias correction) aplicada junto a las estimaciones del primer y segundo momento?",
+      "o": [
+        "Evitar que los parámetros de sesgo de las capas ocultas crezcan demasiado al final del entrenamiento",
+        "Suavizar la derivada del término de regularización L1 dentro de la función de pérdida",
+        "Corregir el sesgo inicial hacia cero de los momentos inicializados en cero al inicio",
+        "Volver a normalizar a 1 la suma de probabilidades Softmax cuando el mini-batch es pequeño"
+      ],
+      "e": "Adam combina el primer momento (Momentum) y el segundo momento (RMSprop), ambos inicializados en cero. La corrección de sesgo contrarresta la desviación hacia cero que presentan estos promedios móviles durante las primeras iteraciones.",
+      "h": "Aquí \"sesgo\" (bias) no se refiere al término aditivo de una neurona, sino a la desviación estadística inicial de promedios móviles que parten de cero."
+    },
+    "it": {
+      "q": "Nell'ottimizzatore Adam (Adaptive Moment Estimation), quale problema risolve la \"correzione del bias\" (bias correction) applicata alle stime del primo e secondo momento?",
+      "o": [
+        "Impedire che i parametri di bias degli strati nascosti crescano troppo a fine addestramento",
+        "Rendere più liscia la derivata del termine di regolarizzazione L1 nella funzione di perdita",
+        "Compensare la distorsione iniziale verso zero dei momenti inizializzati a zero all'avvio",
+        "Rinormalizzare a 1 la somma delle probabilità Softmax quando si usano mini-batch piccoli"
+      ],
+      "e": "Adam combina il primo momento (Momentum) e il secondo momento (RMSprop), entrambi inizializzati a zero. La correzione del bias elimina la distorsione verso lo zero che tali medie mobili manifestano nelle prime iterazioni.",
+      "h": "In questo contesto \"bias\" non è il parametro additivo del neurone, ma la distorsione statistica iniziale di medie mobili che partono da zero."
+    },
+    "ru": {
+      "q": "Какую проблему решает «коррекция смещения» (bias correction) в оптимизаторе Adam (Adaptive Moment Estimation) наряду с оценками первого и второго моментов?",
+      "o": [
+        "Предотвращает чрезмерный рост параметров смещения в скрытых слоях к концу обучения",
+        "Сглаживает производную члена L1-регуляризации в общей функции потерь модели",
+        "Устраняет начальное смещение к нулю у моментов, инициализированных нулями",
+        "Повторно нормирует сумму вероятностей Softmax к 1 при использовании малых мини-батчей"
+      ],
+      "e": "Adam объединяет первый момент (Momentum) и второй момент (RMSprop), которые инициализируются нулями. Коррекция смещения компенсирует статистический сдвиг этих скользящих средних к нулю на ранних шагах обучения.",
+      "h": "Здесь «смещение» (bias) — не свободный член нейрона, а статистическая предвзятость скользящих средних, стартующих с нуля."
+    },
+    "ar": {
+      "q": "في خوارزمية التحسين Adam (تقدير العزوم التكيفي)، ما المشكلة التي يعالجها «تصحيح الانحياز» (Bias Correction) المطبّق إلى جانب تقدير العزمين الأول والثاني؟",
+      "o": [
+        "منع معاملات الانحياز في الطبقات المخفية من التضخم الزائد في نهاية التدريب",
+        "تنعيم مشتقة حد التنظيم L1 المضاف داخل دالة الخسارة أثناء التدريب",
+        "تصحيح انحياز تقديرات العزوم نحو الصفر في الخطوات الأولى لبدئها منه",
+        "إعادة تطبيع مجموع احتمالات Softmax ليساوي 1 عند استخدام دفعات صغيرة جدًا"
+      ],
+      "e": "تجمع خوارزمية Adam بين العزم الأول (Momentum) والعزم الثاني (RMSprop) ويبدأ كلاهما من الصفر. يعالج تصحيح الانحياز ميل هذه المتوسطات المتحركة نحو الصفر خلال خطوات التدريب الأولى.",
+      "h": "كلمة «الانحياز» هنا لا تعني حد الإزاحة في العصبون، بل الانحراف الإحصائي للمتوسطات المتحركة التي تبدأ قيمتها من الصفر."
+    }
+  }
+]

@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "dm-01",
+    "topic": "dm",
+    "tier": 1,
+    "answer": 0,
+    "source": "BVA 201 - Hafta 1 Veri Madenciliğine Giriş",
+    "tr": {
+      "q": "Aşağıdaki işlemlerden hangisi basit bir sorgulama yerine veri madenciliğine örnektir?",
+      "o": [
+        "Arama motoru sonuçlarını anlamsal bağlamlarına göre farklı konu gruplarına ayırmak",
+        "Telefon rehberinden belirli bir kişinin kayıtlı telefon numarasını arayıp bulmak",
+        "Bir bankanın veri tabanından müşteri numarasıyla güncel hesap bakiyesini getirmek",
+        "Öğrenci bilgi sisteminde not ortalaması 3,0'ın üzerinde kayıtlı öğrencileri listelemek"
+      ],
+      "e": "Veri madenciliği, büyük verilerden sıradan olmayan, örtük ve yararlı örüntüler çıkarır; belgeleri bağlama göre gruplandırmak bu kapsamdadır. Kayıtlı bir numarayı, bakiyeyi veya notu doğrudan sorgulamak yalnızca veri erişimidir.",
+      "h": "Hangi seçenekte zaten açıkça yazılı olan bir kayıt okunmuyor, bunun yerine gizli bir örüntü veya yapı keşfediliyor?"
+    },
+    "en": {
+      "q": "Which task is an example of data mining rather than a routine lookup or database query?",
+      "o": [
+        "Grouping web search results into distinct topic clusters based on their context",
+        "Looking up a specific person's stored phone number in a telephone directory",
+        "Querying a bank database by account ID to display a customer's current balance",
+        "Listing all students whose stored grade point average exceeds 3.0 in a table"
+      ],
+      "e": "Data mining extracts non-trivial, implicit, and potentially useful patterns from large datasets, such as clustering documents by context. Directly retrieving a recorded phone number, balance, or GPA is simple querying.",
+      "h": "Ask yourself which option discovers an implicit structure rather than retrieving a value already stored verbatim."
+    },
+    "de": {
+      "q": "Welche Aufgabe ist ein Beispiel für Data Mining und nicht für eine einfache Datenbankabfrage?",
+      "o": [
+        "Web-Suchergebnisse anhand ihres inhaltlichen Kontexts in Themengruppen einteilen",
+        "Die gespeicherte Telefonnummer einer bestimmten Person im Telefonbuch nachschlagen",
+        "Den aktuellen Kontostand eines Kunden anhand seiner Kontonummer in der Datenbank abrufen",
+        "Alle Studierenden auflisten, deren gespeicherter Notendurchschnitt über 3,0 liegt"
+      ],
+      "e": "Data Mining deckt nicht-triviale, implizite und nützliche Muster in großen Datenmengen auf, etwa die kontextbasierte Gruppierung von Dokumenten. Das direkte Abrufen gespeicherter Werte ist lediglich eine Abfrage.",
+      "h": "Überlege, bei welcher Option eine verborgene Struktur entdeckt wird statt einen bereits gespeicherten Eintrag auszulesen."
+    },
+    "fr": {
+      "q": "Quelle tâche illustre la fouille de données plutôt qu'une simple requête dans une base de données ?",
+      "o": [
+        "Regrouper automatiquement des résultats de recherche en thèmes selon leur contexte",
+        "Rechercher le numéro de téléphone enregistré d'une personne précise dans un annuaire",
+        "Interroger une base bancaire via l'identifiant client pour afficher son solde actuel",
+        "Lister tous les étudiants dont la moyenne déjà enregistrée dépasse 3,0 dans une table"
+      ],
+      "e": "La fouille de données extrait des motifs non triviaux, implicites et utiles à partir de grands volumes de données, comme le regroupement contextuel de documents. Lire une valeur déjà stockée relève d'une simple requête.",
+      "h": "Cherchez l'option qui révèle une organisation cachée au lieu d'extraire une donnée déjà écrite telle quelle."
+    },
+    "es": {
+      "q": "¿Qué tarea representa un ejemplo de minería de datos en lugar de una consulta rutinaria?",
+      "o": [
+        "Agrupar resultados de búsqueda web en distintos temas según su contexto semántico",
+        "Buscar el número de teléfono registrado de una persona concreta en un directorio",
+        "Consultar la base de datos bancaria con el ID del cliente para ver su saldo actual",
+        "Listar a todos los estudiantes cuyo promedio almacenado supera 3,0 en una tabla"
+      ],
+      "e": "La minería de datos extrae patrones no triviales, implícitos y útiles de grandes conjuntos de datos, como agrupar documentos por contexto. Recuperar un dato ya registrado es solo una consulta directa.",
+      "h": "Piensa en cuál opción descubre un patrón implícito en vez de leer un valor guardado explícitamente."
+    },
+    "it": {
+      "q": "Quale attività rappresenta un esempio di data mining anziché una semplice interrogazione di database?",
+      "o": [
+        "Raggruppare i risultati di ricerca web in gruppi tematici in base al loro contesto",
+        "Cercare il numero di telefono registrato di una persona specifica in una rubrica",
+        "Interrogare il database bancario tramite l'ID cliente per visualizzare il saldo attuale",
+        "Elencare tutti gli studenti la cui media registrata in tabella supera 3,0"
+      ],
+      "e": "Il data mining estrae schemi non banali, impliciti e utili da grandi quantità di dati, come raggruppare documenti per contesto. Recuperare un valore già memorizzato è una normale query.",
+      "h": "Valuta quale opzione scopre una struttura nascosta invece di leggere un dato già registrato in modo esplicito."
+    },
+    "ru": {
+      "q": "Какая задача относится к интеллектуальному анализу данных (Data Mining), а не к обычному запросу?",
+      "o": [
+        "Автоматическая группировка результатов веб-поиска по тематическому контексту",
+        "Поиск записанного номера телефона конкретного человека в телефонном справочнике",
+        "Получение текущего баланса счёта клиента из банковской базы по его идентификатору",
+        "Вывод списка всех студентов, чей сохранённый в таблице средний балл выше 3,0"
+      ],
+      "e": "Интеллектуальный анализ данных выявляет нетривиальные, неявные и полезные закономерности в больших данных, например контекстную группировку документов. Прямое извлечение уже записанных значений — это просто запрос.",
+      "h": "Подумайте, в каком варианте обнаруживается скрытая структура, а не считывается уже готовое записанное значение."
+    },
+    "ar": {
+      "q": "أيٌّ من المهام التالية يُعد مثالًا على تنقيب البيانات وليس مجرد استعلام تقليدي في قاعدة بيانات؟",
+      "o": [
+        "تجميع نتائج البحث على الويب في مجموعات موضوعية بحسب سياقها الدلالي",
+        "البحث عن رقم هاتف شخص محدد مسجَّل مسبقًا في دليل الهاتف",
+        "الاستعلام في قاعدة بيانات البنك برقم الحساب لعرض الرصيد الحالي للعميل",
+        "عرض قائمة جميع الطلاب الذين يتجاوز معدلهم المخزَّن في الجدول 3.0"
+      ],
+      "e": "يستخلص تنقيب البيانات أنماطًا غير بديهية وضمنية ومفيدة من البيانات الضخمة، مثل تجميع المستندات وفق سياقها. أما استرجاع رقم أو رصيد مخزَّن مسبقًا فهو مجرد استعلام مباشر.",
+      "h": "فكّر في الخيار الذي يكشف بنية خفية بدلًا من استرجاع قيمة مكتوبة بوضوح مسبقًا."
+    }
+  },
+  {
+    "id": "dm-02",
+    "topic": "dm",
+    "tier": 1,
+    "answer": 2,
+    "source": "BVA 201 - Hafta 2 Büyük Veri ve Bulut Bilişim",
+    "tr": {
+      "q": "Bir hastane sistemi ilişkisel tahlil tablolarını, doktor notlarını, XML kayıtlarını, tıbbi görüntüleri ve akış sensör verilerini birleştiriyor. Bu durum Büyük Verinin hangi 'V' özelliğini en doğrudan yansıtır?",
+      "o": [
+        "Hacim — depolanan toplam veri miktarının petabayt ve eksabayt ölçeğinde üstel artışı",
+        "Hız — verilerin çok hızlı üretilip gerçek zamanlı işlenmesi gerekliliği",
+        "Çeşitlilik — yapılandırılmış, yarı yapılandırılmış ve yapılandırılmamış verilerin birleşmesi",
+        "Doğruluk — gürültülü, eksik ve çelişkili veri kayıtlarının güvenilirliğinin değerlendirilmesi"
+      ],
+      "e": "Çeşitlilik (Variety), ilişkisel tablolar, metin, XML, graf ve akış verileri gibi birbirinden farklı veri türlerinin birlikte yönetilip ilişkilendirilmesini ifade eder.",
+      "h": "Senaryoda verinin boyutundan veya akış hızından ziyade farklı biçim ve kaynakların bir araya gelmesine dikkat et."
+    },
+    "en": {
+      "q": "A hospital system integrates relational lab tables, doctors' notes, XML records, medical images, and live sensor streams. Which Big Data 'V' characteristic does this most directly illustrate?",
+      "o": [
+        "Volume — exponential growth in total stored data at petabyte and exabyte scales",
+        "Velocity — rapid generation of data requiring immediate real-time processing",
+        "Variety — combining structured, semi-structured, and unstructured data types",
+        "Veracity — assessing noise, missing entries, and trustworthiness across records"
+      ],
+      "e": "Variety captures the complexity of combining diverse formats—such as relational tables, free text, semi-structured XML, graphs, and streaming sensor data—to extract integrated insights.",
+      "h": "Notice that the scenario emphasizes mixing many distinct data formats rather than raw storage size or processing speed."
+    },
+    "de": {
+      "q": "Ein Krankenhaussystem verknüpft relationale Labortabellen, Arztberichte, XML-Dateien, medizinische Bilder und Sensordatenströme. Welches 'V' von Big Data zeigt dies am direktesten?",
+      "o": [
+        "Volume — exponentielles Wachstum der gespeicherten Datenmenge im Petabyte- und Exabyte-Maßstab",
+        "Velocity — schnelle Datenerzeugung mit Bedarf an Echtzeitverarbeitung",
+        "Variety — Verbindung strukturierter, semistrukturierter und unstrukturierter Daten",
+        "Veracity — Bewertung von Rauschen, fehlenden Einträgen und Zuverlässigkeit der Datensätze"
+      ],
+      "e": "Variety (Vielfalt) beschreibt die Komplexität, verschiedenartige Datenformate wie Tabellen, Texte, XML, Graphen und Datenströme miteinander in Beziehung zu setzen.",
+      "h": "Achte darauf, dass im Beispiel vor allem die unterschiedlichen Datenformate im Vordergrund stehen, nicht die bloße Datenmenge."
+    },
+    "fr": {
+      "q": "Un système hospitalier intègre des tables relationnelles, des notes médicales, des fichiers XML, des images et des flux de capteurs. Quel 'V' du Big Data cela illustre-t-il le plus directement ?",
+      "o": [
+        "Volume — croissance exponentielle de la quantité totale de données stockées",
+        "Vélocité — production rapide de données exigeant un traitement en temps réel",
+        "Variété — combinaison de données structurées, semi-structurées et non structurées",
+        "Véracité — évaluation du bruit, des incohérences et de la fiabilité des enregistrements"
+      ],
+      "e": "La Variété (Variety) désigne la diversité des formats de données (tables relationnelles, texte, XML, graphes, flux) qu'il faut relier pour en tirer des connaissances.",
+      "h": "Observez que la situation met l'accent sur la diversité des types et formats de données plutôt que sur leur taille ou leur vitesse."
+    },
+    "es": {
+      "q": "Un sistema hospitalario integra tablas relacionales, notas médicas, registros XML, imágenes y flujos de sensores. ¿Qué característica 'V' del Big Data ilustra esto más directamente?",
+      "o": [
+        "Volumen — crecimiento exponencial de los datos almacenados a escala de petabytes y exabytes",
+        "Velocidad — generación acelerada de datos que exige procesamiento en tiempo real",
+        "Variedad — integración de datos estructurados, semiestructurados y no estructurados",
+        "Veracidad — evaluación del ruido, los vacíos y la confiabilidad de los registros"
+      ],
+      "e": "La Variedad (Variety) refleja la complejidad de combinar formatos heterogéneos como tablas relacionales, texto libre, XML, grafos y flujos continuos de sensores.",
+      "h": "Fíjate en que el escenario destaca la mezcla de formatos muy distintos, no el tamaño total ni la rapidez de llegada."
+    },
+    "it": {
+      "q": "Un sistema ospedaliero integra tabelle relazionali, note mediche, file XML, immagini diagnostiche e flussi di sensori. Quale 'V' dei Big Data illustra più direttamente questa situazione?",
+      "o": [
+        "Volume — crescita esponenziale della quantità complessiva di dati archiviati",
+        "Velocità — generazione rapida di dati che richiede elaborazione in tempo reale",
+        "Varietà — combinazione di dati strutturati, semistrutturati e non strutturati",
+        "Veridicità — valutazione di rumore, lacune e affidabilità delle registrazioni"
+      ],
+      "e": "La Varietà (Variety) indica la complessità di integrare formati eterogenei come tabelle relazionali, testi, XML, grafi e flussi continui per ottenere informazioni utili.",
+      "h": "Nota che l'esempio mette in evidenza la diversità dei formati di dati più che la dimensione o la velocità di flusso."
+    },
+    "ru": {
+      "q": "Больничная система объединяет реляционные таблицы, заметки врачей, файлы XML, снимки и потоки данных с датчиков. Какую характеристику «V» больших данных это отражает наиболее точно?",
+      "o": [
+        "Volume — экспоненциальный рост общего объёма хранимых данных в масштабах петабайтов и эксабайтов",
+        "Velocity — быстрая генерация данных, требующая обработки в реальном времени",
+        "Variety — сочетание структурированных, полуструктурированных и неструктурированных данных",
+        "Veracity — оценка уровня шума, пропущенных значений и достоверности собранных записей"
+      ],
+      "e": "Разнообразие (Variety) отражает сложность объединения разнородных типов данных — таблиц, текстов, XML, графов и потоковых данных — для извлечения знаний.",
+      "h": "Обратите внимание, что в примере подчёркивается смешение разных форматов данных, а не их объём или скорость поступления."
+    },
+    "ar": {
+      "q": "يدمج نظام مستشفى جداول مخبرية علائقية وملاحظات أطباء وملفات XML وصورًا طبية وتدفقات حساسات. أي خاصية من خصائص البيانات الضخمة (V) يوضحها ذلك بأقرب صورة؟",
+      "o": [
+        "الحجم — النمو الأسي لإجمالي كمية البيانات المخزَّنة",
+        "السرعة — التوليد السريع للبيانات وحاجتها إلى معالجة فورية",
+        "التنوع — دمج بيانات مهيكلة وشبه مهيكلة وغير مهيكلة",
+        "المصداقية — تقييم الضوضاء والبيانات الناقصة وموثوقية السجلات"
+      ],
+      "e": "يعبّر التنوع (Variety) عن تعدد أشكال البيانات مثل الجداول العلائقية والنصوص وملفات XML والرسوم البيانية والبيانات المتدفقة وضرورة ربطها معًا.",
+      "h": "لاحظ أن السيناريو يركز على تعدد صيغ البيانات ومصادرها المختلفة لا على حجمها أو سرعة تدفقها."
+    }
+  },
+  {
+    "id": "dm-03",
+    "topic": "dm",
+    "tier": 1,
+    "answer": 3,
+    "source": "BVA 201 - Hafta 4 Veri Madenciliği Süreci",
+    "tr": {
+      "q": "Aşağıdaki senaryolardan hangisi, model eğitiminde hedef etiketlerin (Y) kullanılmadığı denetimsiz öğrenmeye (unsupervised learning) örnektir?",
+      "o": [
+        "Önceden etiketlenmiş e-postaları kullanarak gelen iletileri 'Spam' veya 'Spam Değil' diye sınıflandırmak",
+        "Geçmiş satış verilerinden yararlanarak kilometre ve yaşa göre ikinci el araç fiyatını tahmin etmek",
+        "Geçmiş hasta sonuçlarına bakarak bir hastanın yeniden hastaneye yatış olasılığını öngörmek",
+        "Etiketsiz müşterileri satın alma sıklığı ve sepet tutarına göre K-Ortalamalar ile gruplamak"
+      ],
+      "e": "Denetimsiz öğrenmede hedef etiket (Y) yoktur; K-Ortalamalar (K-Means) ile müşteri segmentasyonu, benzer girdi özelliklerine sahip noktaları etiket kullanmadan gruplayan klasik bir kümeleme görevidir.",
+      "h": "Sınıflandırma ve fiyat tahmini geçmiş doğru cevaplara (etiketlere) ihtiyaç duyar; etiketsiz gruplama yapan seçeneği ara."
+    },
+    "en": {
+      "q": "Which scenario is an example of unsupervised learning, where target labels (Y) are not used during model training?",
+      "o": [
+        "Classifying incoming emails as 'Spam' or 'Not Spam' from previously labeled messages",
+        "Predicting the sale price of a used car from its mileage and age using past sales",
+        "Estimating a patient's hospital readmission probability based on historical outcomes",
+        "Segmenting unlabeled customers with K-Means by purchase frequency and basket size"
+      ],
+      "e": "Unsupervised learning works without target labels (Y). Customer segmentation via K-Means clustering groups similar records purely from input features, unlike spam classification or price regression.",
+      "h": "Classification and regression learn from known outcomes (Y); look for the task that discovers groups without predefined labels."
+    },
+    "de": {
+      "q": "Welches Szenario ist ein Beispiel für unüberwachtes Lernen (Unsupervised Learning), bei dem während des Trainings keine Ziel-Labels (Y) verwendet werden?",
+      "o": [
+        "Eingehende E-Mails anhand zuvor gelabelter Nachrichten als 'Spam' oder 'Kein Spam' klassifizieren",
+        "Den Verkaufspreis eines Gebrauchtwagens aus Kilometerstand und Alter anhand früherer Verkäufe vorhersagen",
+        "Das Wiederaufnahmerisiko eines Patienten auf Basis historischer Krankenhausdaten schätzen",
+        "Ungelabelte Kunden mittels K-Means nach Kaufhäufigkeit und Warenkorbgröße gruppieren"
+      ],
+      "e": "Beim unüberwachten Lernen existieren keine Ziel-Labels (Y). Die Kundensegmentierung mittels K-Means-Clustering gruppiert ähnliche Datensätze ausschließlich anhand ihrer Eingabemerkmale.",
+      "h": "Klassifikation und Regression benötigen bekannte Zielwerte (Y); suche die Aufgabe, die Gruppen ohne vorgegebene Etiketten bildet."
+    },
+    "fr": {
+      "q": "Quel scénario illustre l'apprentissage non supervisé, où aucune étiquette cible (Y) n'est utilisée pendant l'entraînement ?",
+      "o": [
+        "Classer des e-mails entrants en 'Spam' ou 'Non Spam' à partir de messages déjà étiquetés",
+        "Prédire le prix d'une voiture d'occasion selon son kilométrage et son âge grâce aux ventes passées",
+        "Estimer la probabilité de réadmission hospitalière d'un patient à partir d'historiques médicaux",
+        "Segmenter des clients non étiquetés avec K-Means selon fréquence d'achat et panier"
+      ],
+      "e": "En apprentissage non supervisé, aucune étiquette cible (Y) n'est fournie. La segmentation client par clustering K-Means regroupe les profils similaires uniquement à partir des variables d'entrée.",
+      "h": "La classification et la régression s'appuient sur des réponses connues (Y) ; repérez la tâche qui regroupe des données sans étiquettes."
+    },
+    "es": {
+      "q": "¿Qué escenario ejemplifica el aprendizaje no supervisado, donde no se utilizan etiquetas objetivo (Y) durante el entrenamiento?",
+      "o": [
+        "Clasificar correos entrantes como 'Spam' o 'No Spam' usando mensajes previamente etiquetados",
+        "Predecir el precio de un coche usado a partir de su kilometraje y edad con ventas pasadas",
+        "Estimar el riesgo de reingreso hospitalario de un paciente usando resultados históricos",
+        "Segmentar clientes sin etiquetas con K-Means según frecuencia y tamaño de compra"
+      ],
+      "e": "En el aprendizaje no supervisado no hay etiquetas objetivo (Y). La segmentación de clientes con agrupamiento K-Means organiza observaciones similares solo con sus variables de entrada.",
+      "h": "La clasificación y la regresión aprenden de salidas conocidas (Y); busca la tarea que agrupa registros sin etiquetas previas."
+    },
+    "it": {
+      "q": "Quale scenario è un esempio di apprendimento non supervisionato, in cui le etichette target (Y) non vengono usate in addestramento?",
+      "o": [
+        "Classificare email in arrivo come 'Spam' o 'Non Spam' usando messaggi già etichettati",
+        "Prevedere il prezzo di un'auto usata da chilometraggio ed età tramite vendite passate",
+        "Stimare il rischio di riammissione ospedaliera di un paziente da esiti storici",
+        "Segmentare clienti non etichettati con K-Means per frequenza e scontrino medio"
+      ],
+      "e": "Nell'apprendimento non supervisionato non sono presenti etichette target (Y). La segmentazione dei clienti tramite clustering K-Means raggruppa i profili simili solo dalle caratteristiche di ingresso.",
+      "h": "Classificazione e regressione richiedono risposte note (Y); cerca l'attività che crea gruppi senza etichette predefinite."
+    },
+    "ru": {
+      "q": "Какой сценарий относится к обучению без учителя (unsupervised learning), где при обучении модели не используются целевые метки (Y)?",
+      "o": [
+        "Классификация входящих писем как «Спам» или «Не спам» на основе размеченных сообщений",
+        "Прогнозирование цены подержанного автомобиля по пробегу и возрасту на основе прошлых продаж",
+        "Оценка риска повторной госпитализации пациента по историческим исходам лечения",
+        "Сегментация неразмеченных клиентов методом K-средних по частоте покупок и чеку"
+      ],
+      "e": "В обучении без учителя целевые метки (Y) отсутствуют. Сегментация клиентов с помощью кластеризации K-средних группирует похожие объекты только по входным признакам.",
+      "h": "Классификация и регрессия опираются на известные ответы (Y); ищите задачу, которая группирует данные без заранее заданных меток."
+    },
+    "ar": {
+      "q": "أيٌّ من السيناريوهات التالية يُعد مثالًا على التعلم غير الخاضع للإشراف حيث لا تُستخدم تسميات الهدف (Y) أثناء التدريب؟",
+      "o": [
+        "تصنيف الرسائل الواردة إلى «بريد مزعج» أو «غير مزعج» اعتمادًا على رسائل موسومة مسبقًا",
+        "التنبؤ بسعر سيارة مستعملة انطلاقًا من المسافة المقطوعة والعمر باستخدام مبيعات سابقة",
+        "تقدير احتمال إعادة إدخال مريض إلى المستشفى بناءً على نتائج تاريخية معروفة",
+        "تجميع عملاء غير موسومين بخوارزمية K-Means حسب تكرار الشراء وحجم السلة"
+      ],
+      "e": "لا توجد تسميات هدف (Y) في التعلم غير الخاضع للإشراف؛ إذ يُجمّع تقسيم العملاء بخوارزمية K-Means السجلات المتشابهة اعتمادًا على خصائص الإدخال فقط.",
+      "h": "يعتمد التصنيف والانحدار على نتائج معروفة مسبقًا (Y)؛ ابحث عن المهمة التي تكتشف المجموعات دون تسميات."
+    }
+  },
+  {
+    "id": "dm-04",
+    "topic": "dm",
+    "tier": 2,
+    "answer": 1,
+    "source": "BVA 201 - Hafta 2 Büyük Veri ve Bulut Bilişim",
+    "tr": {
+      "q": "Bir kurum olağan iş yükünü kendi yerel altyapısında çalıştırıyor; yalnızca yoğun dönemlerde ek kapasite için genel buluta yöneliyor. Bu bulut yaklaşımı nasıl adlandırılır?",
+      "o": [
+        "Topluluk bulutu — ortak gereksinimli kurumların paylaştığı altyapı",
+        "Buluta taşma — yoğun talep anlarında genel buluttan ek kapasite alma",
+        "Özel bulut — yalnızca tek bir kuruma ayrılmış paylaşımsız altyapı",
+        "Genel bulut — tüm iş yükünün kalıcı biçimde sağlayıcı tesislerinde barındırılması"
+      ],
+      "e": "Buluta taşma (Cloud Bursting), normal yükün kurumun kendi altyapısında karşılanıp yoğun dönemlerde ek hesaplama kapasitesi için genel bulutun devreye alınması modelidir.",
+      "h": "Yalnızca talep zirve yaptığında yerel altyapıdan dışarıya 'taşan' kapasite fikrine odaklan."
+    },
+    "en": {
+      "q": "An organization runs its regular workload on its own local infrastructure and draws extra capacity from a public cloud only during peak-demand periods. What is this approach called?",
+      "o": [
+        "Community Cloud — infrastructure shared by multiple institutions with common requirements",
+        "Cloud Bursting — overflowing peak-demand workloads into a public cloud for extra capacity",
+        "Private Cloud — dedicated computing infrastructure reserved exclusively for one organization",
+        "Public Cloud — hosting all applications permanently in a third-party provider's facilities"
+      ],
+      "e": "Cloud Bursting handles baseline workloads on an organization's own infrastructure and dynamically taps into a public cloud for additional capacity during traffic spikes.",
+      "h": "Focus on the model named after demand temporarily spilling over into a public cloud during busy periods."
+    },
+    "de": {
+      "q": "Ein Unternehmen betreibt seine normale Last auf eigener lokaler Infrastruktur und nutzt die Public Cloud nur bei Lastspitzen für zusätzliche Kapazität. Wie heißt dieses Modell?",
+      "o": [
+        "Community Cloud — gemeinsam genutzte Infrastruktur mehrerer Organisationen mit gleichen Anforderungen",
+        "Cloud Bursting — Auslagerung von Lastspitzen in eine Public Cloud für zusätzliche Kapazität",
+        "Private Cloud — dedizierte Infrastruktur, die ausschließlich einer einzigen Organisation gehört",
+        "Public Cloud — dauerhaftes Hosting aller Anwendungen in den Rechenzentren eines Anbieters"
+      ],
+      "e": "Bei Cloud Bursting wird die Grundlast lokal verarbeitet und bei Spitzenbedarf automatisch zusätzliche Rechenkapazität aus der Public Cloud bezogen.",
+      "h": "Achte auf den Begriff, der das vorübergehende 'Überlaufen' von Spitzenlasten in die öffentliche Cloud beschreibt."
+    },
+    "fr": {
+      "q": "Une organisation exécute sa charge normale sur sa propre infrastructure locale et recourt au cloud public uniquement lors des pics de demande. Comment appelle-t-on ce modèle ?",
+      "o": [
+        "Cloud communautaire — infrastructure partagée par plusieurs organismes ayant des besoins communs",
+        "Débordement vers le cloud — recours au cloud public pour absorber les pics de charge",
+        "Cloud privé — infrastructure dédiée exclusivement à une seule organisation sans partage",
+        "Cloud public — hébergement permanent de toutes les charges chez un fournisseur externe"
+      ],
+      "e": "Le Cloud Bursting traite la charge habituelle en interne et mobilise dynamiquement le cloud public pour fournir une capacité supplémentaire durant les périodes de pointe.",
+      "h": "Pensez au terme qui évoque le débordement temporaire d'une surcharge vers le cloud public."
+    },
+    "es": {
+      "q": "Una organización ejecuta su carga habitual en su infraestructura local y recurre a la nube pública solo en picos de demanda para obtener capacidad extra. ¿Cómo se llama este enfoque?",
+      "o": [
+        "Nube comunitaria — infraestructura compartida por varias entidades con requisitos comunes",
+        "Desbordamiento a la nube — uso de la nube pública para absorber picos de carga",
+        "Nube privada — infraestructura dedicada exclusivamente a una sola organización",
+        "Nube pública — alojamiento permanente de todas las cargas en instalaciones de un proveedor"
+      ],
+      "e": "El Cloud Bursting procesa la carga normal en la infraestructura propia y aprovecha la nube pública para obtener capacidad adicional únicamente durante periodos de alta demanda.",
+      "h": "Piensa en el concepto que describe el desbordamiento puntual de la carga máxima hacia una nube pública."
+    },
+    "it": {
+      "q": "Un'organizzazione gestisce il carico ordinario sulla propria infrastruttura locale e ricorre al cloud pubblico solo nei picchi di domanda per capacità extra. Come si chiama questo modello?",
+      "o": [
+        "Community Cloud — infrastruttura condivisa tra più enti con esigenze comuni",
+        "Cloud Bursting — espansione temporanea verso il cloud pubblico durante i picchi di carico",
+        "Private Cloud — infrastruttura dedicata esclusivamente a una singola organizzazione",
+        "Public Cloud — esecuzione permanente di tutti i carichi presso i data center di un fornitore"
+      ],
+      "e": "Nel Cloud Bursting il carico normale resta sull'infrastruttura interna, mentre nei periodi di picco viene attivata capacità aggiuntiva sul cloud pubblico.",
+      "h": "Concentrati sul termine che richiama lo sforamento temporaneo dei picchi di domanda verso il cloud pubblico."
+    },
+    "ru": {
+      "q": "Организация выполняет обычную нагрузку на собственной локальной инфраструктуре, а в пиковые периоды задействует публичное облако для дополнительной мощности. Как называется этот подход?",
+      "o": [
+        "Облако сообщества — общая инфраструктура для организаций со схожими задачами",
+        "Облачный выплеск — перенос пиковых нагрузок в публичное облако при росте спроса",
+        "Частное облако — выделенная инфраструктура исключительно для одной организации",
+        "Публичное облако — постоянное размещение всех нагрузок у внешнего провайдера"
+      ],
+      "e": "Cloud Bursting позволяет обрабатывать базовую нагрузку локально, а при резком росте спроса автоматически подключать дополнительные мощности публичного облака.",
+      "h": "Обратите внимание на термин, описывающий временный «выплеск» пиковой нагрузки в публичное облако."
+    },
+    "ar": {
+      "q": "تُشغّل مؤسسة أعباءها الاعتيادية على بنيتها التحتية المحلية، ولا تستعين بالسحابة العامة إلا للحصول على سعة إضافية خلال فترات الذروة. ماذا يُسمّى هذا النموذج؟",
+      "o": [
+        "السحابة المجتمعية — بنية مشتركة بين مؤسسات ذات متطلبات موحدة",
+        "الاندفاع السحابي — استخدام السحابة العامة لتغطية أعباء الذروة الإضافية",
+        "السحابة الخاصة — بنية مخصصة بالكامل لمؤسسة واحدة دون مشاركة",
+        "السحابة العامة — استضافة جميع الأعباء بصورة دائمة لدى مزوّد خدمة خارجي"
+      ],
+      "e": "في نموذج الاندفاع السحابي (Cloud Bursting) يُدار الحمل العادي محليًا، وتُستخدم السحابة العامة تلقائيًا لتوفير سعة حوسبية إضافية عند ارتفاع الطلب.",
+      "h": "ركّز على المصطلح الذي يصف امتداد الحمل الزائد مؤقتًا نحو السحابة العامة وقت الذروة فقط."
+    }
+  },
+  {
+    "id": "dm-05",
+    "topic": "dm",
+    "tier": 2,
+    "answer": 0,
+    "source": "Veri Madenciliği Ders Kitabı",
+    "tr": {
+      "q": "Santigrat derece (°C) cinsinden ölçülen sıcaklık neden oran (ratio) değil de aralık (interval) niteliği olarak sınıflandırılır?",
+      "o": [
+        "Farklar anlamlıdır, ancak 0 °C gerçek bir yokluk sıfırı değil keyfi bir referanstır",
+        "Değerler yalnızca kategorileri adlandırmaya yarar ve küçükten büyüğe sıralanamaz",
+        "Ölçümler yalnızca kesirsiz tam sayılar alabilen ayrık bir değer kümesinden oluşur",
+        "İki Santigrat sıcaklık değeri arasında toplama ve çıkarma işlemleri matematiksel olarak anlamsızdır"
+      ],
+      "e": "Aralık ölçeğinde farklar anlamlıdır (18 °C − 15 °C = 3 °C), ancak 0 °C 'hiç ısı yok' anlamına gelmediğinden oranlar (ör. '20 °C, 10 °C'nin iki katıdır') geçerli değildir; mutlak sıfırlı Kelvin ise oran niteliğidir.",
+      "h": "20 °C'nin gerçekten 10 °C'nin iki katı sıcak olup olmadığını ve 0 °C noktasının fiziksel anlamını düşün."
+    },
+    "en": {
+      "q": "Why is temperature measured in degrees Celsius (°C) classified as an interval attribute rather than a ratio attribute?",
+      "o": [
+        "Differences are meaningful, but 0 °C is an arbitrary reference, not a true zero",
+        "Values only distinguish categories by name and cannot be placed in a meaningful order",
+        "Measurements form a discrete attribute restricted strictly to integer values without fractions",
+        "Addition and subtraction between two Celsius temperature readings are mathematically invalid"
+      ],
+      "e": "Interval attributes support meaningful differences (+, −), but because 0 °C does not indicate a complete absence of thermal energy, ratios like '20 °C is twice as hot as 10 °C' are invalid (unlike Kelvin).",
+      "h": "Consider whether 0 °C represents a true physical absence of heat and whether doubling a Celsius reading doubles the heat."
+    },
+    "de": {
+      "q": "Warum wird die in Grad Celsius (°C) gemessene Temperatur als Intervallmerkmal und nicht als Verhältnismerkmal (Ratio) eingestuft?",
+      "o": [
+        "Differenzen sind sinnvoll, doch 0 °C ist ein willkürlicher Bezugspunkt ohne echten Nullpunkt",
+        "Die Werte unterscheiden lediglich Kategorien dem Namen nach und lassen sich nicht sinnvoll ordnen",
+        "Die Messwerte bilden ein diskretes Merkmal, das ausschließlich ganze Zahlen ohne Nachkommastellen zulässt",
+        "Addition und Subtraktion zwischen zwei Temperaturangaben in Celsius sind mathematisch unzulässig"
+      ],
+      "e": "Bei Intervallskalen sind Abstände aussagekräftig, doch da 0 °C keinen absoluten Nullpunkt der Wärme darstellt, sind Verhältnisse wie '20 °C ist doppelt so warm wie 10 °C' unzulässig (anders als bei Kelvin).",
+      "h": "Überlege, ob 0 °C das völlige Fehlen von Wärme bedeutet und ob man Celsius-Werte sinnvoll dividieren darf."
+    },
+    "fr": {
+      "q": "Pourquoi la température en degrés Celsius (°C) est-elle classée comme un attribut d'intervalle plutôt que de rapport (ratio) ?",
+      "o": [
+        "Les écarts ont un sens, mais 0 °C est un repère arbitraire et non un zéro absolu",
+        "Les valeurs servent uniquement à nommer des catégories sans pouvoir être ordonnées",
+        "Les mesures forment un attribut discret limité exclusivement aux nombres entiers",
+        "L'addition et la soustraction entre deux températures en Celsius n'ont aucun sens mathématique"
+      ],
+      "e": "Une échelle d'intervalle autorise des écarts significatifs, mais 0 °C ne signifiant pas l'absence totale de chaleur, les rapports (comme « 20 °C est deux fois plus chaud que 10 °C ») sont invalides, contrairement au Kelvin.",
+      "h": "Demandez-vous si 0 °C correspond réellement à une absence totale d'énergie thermique permettant de calculer des rapports."
+    },
+    "es": {
+      "q": "¿Por qué la temperatura medida en grados Celsius (°C) se clasifica como un atributo de intervalo y no de razón (ratio)?",
+      "o": [
+        "Las diferencias tienen sentido, pero 0 °C es una referencia arbitraria, no un cero real",
+        "Los valores solo diferencian categorías por nombre y no pueden ordenarse de menor a mayor",
+        "Las mediciones constituyen un atributo discreto limitado estrictamente a números enteros",
+        "La suma y la resta entre dos temperaturas en Celsius carecen de validez matemática"
+      ],
+      "e": "En la escala de intervalo las diferencias son significativas, pero 0 °C no representa ausencia total de calor, por lo que los cocientes no son válidos (a diferencia de la escala Kelvin).",
+      "h": "Piensa si 0 °C significa ausencia real de calor y si tiene sentido decir que 20 °C es el doble de caliente que 10 °C."
+    },
+    "it": {
+      "q": "Perché la temperatura espressa in gradi Celsius (°C) è classificata come attributo a intervalli anziché a rapporti (ratio)?",
+      "o": [
+        "Le differenze hanno significato, ma 0 °C è un riferimento arbitrario, non uno zero vero",
+        "I valori distinguono solo categorie nominali e non possono essere ordinati in modo significativo",
+        "Le misure formano un attributo discreto limitato esclusivamente a numeri interi",
+        "L'addizione e la sottrazione tra due temperature in Celsius sono matematicamente prive di senso"
+      ],
+      "e": "Nella scala a intervalli le differenze sono valide, ma poiché 0 °C non indica l'assenza totale di energia termica, i rapporti come '20 °C è il doppio di 10 °C' non valgono (a differenza dei Kelvin).",
+      "h": "Rifletti sul fatto che 0 °C non rappresenta l'assenza assoluta di calore e verifica quali operazioni siano lecite."
+    },
+    "ru": {
+      "q": "Почему температура в градусах Цельсия (°C) относится к интервальной шкале, а не к шкале отношений (ratio)?",
+      "o": [
+        "Разности осмыслены, но 0 °C — условный ориентир, а не абсолютный ноль",
+        "Значения лишь различают категории по названиям и не поддаются упорядочиванию",
+        "Измерения представляют собой дискретный признак, принимающий только целые числа",
+        "Сложение и вычитание двух значений температуры по Цельсию математически бессмысленны"
+      ],
+      "e": "В интервальной шкале осмыслены разности, но 0 °C не означает полного отсутствия тепла, поэтому отношения вроде «20 °C вдвое теплее 10 °C» некорректны (в отличие от шкалы Кельвина).",
+      "h": "Подумайте, означает ли 0 °C полное отсутствие тепловой энергии и допустимо ли делить значения по Цельсию друг на друга."
+    },
+    "ar": {
+      "q": "لماذا تُصنَّف درجة الحرارة المقاسة بالدرجة المئوية (°C) بوصفها سمة فترات (Interval) لا سمة نسب (Ratio)؟",
+      "o": [
+        "الفروق ذات معنى، لكن 0 °C مرجع اصطلاحي وليس صفرًا حقيقيًا مطلقًا",
+        "القيم تُميّز الفئات بالاسم فقط ولا يمكن ترتيبها تصاعديًا أو تنازليًا",
+        "القياسات تمثّل سمة منفصلة تقتصر حصريًا على الأعداد الصحيحة دون كسور",
+        "عمليتا الجمع والطرح بين درجتَي حرارة مئويتين غير صالحتين رياضيًا"
+      ],
+      "e": "في مقياس الفترات تكون الفروق ذات معنى، لكن لأن 0 °C لا يعني انعدام الطاقة الحرارية فإن النسب مثل «20 °C ضعف حرارة 10 °C» غير صحيحة، بخلاف مقياس كلفن الذي يمتلك صفرًا حقيقيًا.",
+      "h": "تأمل ما إذا كانت الدرجة 0 °C تعني انعدام الحرارة فعليًا، وما إذا كان يُجدي حساب النسبة بين درجتين مئويتين."
+    }
+  },
+  {
+    "id": "dm-06",
+    "topic": "dm",
+    "tier": 2,
+    "answer": 2,
+    "source": "BVA 201 - Hafta 4 Veri Madenciliği Süreci",
+    "tr": {
+      "q": "Keşifsel veri analizi (EDA) sırasında sayısal bir gelir sütununda hem eksik değerler hem de birkaç çok yüksek aykırı değer tespit edilmiştir. Aykırı değerlerin çarpıtmasına karşı en dayanıklı eksik değer doldurma yöntemi hangisidir?",
+      "o": [
+        "Eksik kayıtları sütundaki gözlenen gelirlerin aritmetik ortalaması ile doldurmak",
+        "Eksik kayıtları sütunda gözlenen en büyük gelir değeri ile doldurmak",
+        "Eksik kayıtları sütundaki gözlenen gelirlerin medyanı ile doldurmak",
+        "Eksik kayıtları sütundaki gözlenen gelirlerin örneklem varyansı ile doldurmak"
+      ],
+      "e": "Aritmetik ortalama tüm değerleri hesaba kattığı için uç değerlerden kolayca etkilenir; medyan ise sıralamanın ortasına baktığından aykırı değerler varken sayısal eksik veriler için daha dayanıklıdır.",
+      "h": "Uç değer eklendiğinde hızla yukarı çekilen konum ölçüsü ile yalnızca sıralamaya bakan ölçüyü karşılaştır."
+    },
+    "en": {
+      "q": "During exploratory data analysis (EDA), a numeric income column contains missing values alongside several extreme high-value outliers. Which imputation strategy best resists distortion from those outliers?",
+      "o": [
+        "Replacing missing entries with the arithmetic mean of the observed incomes",
+        "Replacing missing entries with the maximum observed income in the column",
+        "Replacing missing entries with the median of the observed incomes",
+        "Replacing missing entries with the sample variance of the observed incomes"
+      ],
+      "e": "The arithmetic mean is sensitive to extreme values that pull it upward, whereas the median depends only on the ordered rank of observations and remains robust when imputing skewed numeric data with outliers.",
+      "h": "Compare how a single extreme value affects the average versus the middle value of a sorted list."
+    },
+    "de": {
+      "q": "Bei der explorativen Datenanalyse (EDA) weist eine numerische Einkommensspalte fehlende Werte sowie mehrere extrem hohe Ausreißer auf. Welche Imputationsmethode ist am robustesten gegen Verzerrungen durch diese Ausreißer?",
+      "o": [
+        "Fehlende Einträge durch das arithmetische Mittel der beobachteten Einkommen ersetzen",
+        "Fehlende Einträge durch das höchste beobachtete Einkommen in der Spalte ersetzen",
+        "Fehlende Einträge durch den Median der beobachteten Einkommen ersetzen",
+        "Fehlende Einträge durch die Stichprobenvarianz der beobachteten Einkommen ersetzen"
+      ],
+      "e": "Das arithmetische Mittel wird von extremen Werten stark verschoben, während der Median nur von der geordneten Position abhängt und bei numerischen Daten mit Ausreißern deutlich robuster ist.",
+      "h": "Vergleiche, wie stark ein einzelner Extremwert den Durchschnitt gegenüber dem mittleren Wert einer sortierten Reihe beeinflusst."
+    },
+    "fr": {
+      "q": "Lors de l'analyse exploratoire (EDA), une colonne numérique de revenus comporte des valeurs manquantes et plusieurs valeurs aberrantes très élevées. Quelle méthode d'imputation résiste le mieux à leur distorsion ?",
+      "o": [
+        "Remplacer les valeurs manquantes par la moyenne arithmétique des revenus observés",
+        "Remplacer les valeurs manquantes par le revenu maximal observé dans la colonne",
+        "Remplacer les valeurs manquantes par la médiane des revenus observés",
+        "Remplacer les valeurs manquantes par la variance d'échantillon des revenus observés"
+      ],
+      "e": "La moyenne est fortement tirée vers le haut par les valeurs extrêmes, alors que la médiane ne dépend que du rang ordonné et reste robuste face aux valeurs aberrantes.",
+      "h": "Comparez l'effet d'une valeur extrême sur la moyenne par rapport à la valeur située au milieu d'une série triée."
+    },
+    "es": {
+      "q": "Durante el análisis exploratorio (EDA), una columna numérica de ingresos tiene valores faltantes y varios valores atípicos muy altos. ¿Qué método de imputación resiste mejor la distorsión de esos atípicos?",
+      "o": [
+        "Reemplazar los valores faltantes por la media aritmética de los ingresos observados",
+        "Reemplazar los valores faltantes por el ingreso máximo observado en la columna",
+        "Reemplazar los valores faltantes por la mediana de los ingresos observados",
+        "Reemplazar los valores faltantes por la varianza muestral de los ingresos observados"
+      ],
+      "e": "La media aritmética se desplaza fácilmente ante valores extremos, mientras que la mediana solo depende de la posición ordenada y resulta mucho más robusta para imputar datos numéricos con atípicos.",
+      "h": "Compara cómo altera un valor extremo al promedio frente al valor central de una lista ordenada."
+    },
+    "it": {
+      "q": "Durante l'analisi esplorativa (EDA), una colonna numerica dei redditi presenta valori mancanti e diversi outlier molto elevati. Quale metodo di imputazione resiste meglio alla distorsione degli outlier?",
+      "o": [
+        "Sostituire i valori mancanti con la media aritmetica dei redditi osservati",
+        "Sostituire i valori mancanti con il reddito massimo osservato nella colonna",
+        "Sostituire i valori mancanti con la mediana dei redditi osservati",
+        "Sostituire i valori mancanti con la varianza campionaria dei redditi osservati"
+      ],
+      "e": "La media aritmetica viene facilmente trascinata dai valori estremi, mentre la mediana dipende solo dall'ordine dei dati ed è più robusta per imputare variabili numeriche con outlier.",
+      "h": "Confronta quanto un singolo valore estremo sposti la media rispetto al valore centrale di una serie ordinata."
+    },
+    "ru": {
+      "q": "При разведочном анализе данных (EDA) в числовом столбце доходов есть пропуски и несколько экстремально высоких выбросов. Какой способ заполнения пропусков наиболее устойчив к искажению от выбросов?",
+      "o": [
+        "Заменить пропущенные записи средним арифметическим наблюдаемых доходов",
+        "Заменить пропущенные записи максимальным наблюдаемым доходом в столбце",
+        "Заменить пропущенные записи медианой наблюдаемых доходов",
+        "Заменить пропущенные записи выборочной дисперсией наблюдаемых доходов"
+      ],
+      "e": "Среднее арифметическое легко смещается экстремальными значениями, тогда как медиана зависит лишь от порядка значений и поэтому надёжнее при наличии выбросов.",
+      "h": "Сравните, как один экстремальный выброс влияет на среднее и на центральный элемент отсортированного ряда."
+    },
+    "ar": {
+      "q": "أثناء التحليل الاستكشافي للبيانات (EDA)، يحتوي عمود الدخل الرقمي على قيم مفقودة إلى جانب عدة قيم متطرفة مرتفعة جدًا. أي أسلوب لتعويض القيم المفقودة هو الأكثر مقاومة لتشويه القيم المتطرفة؟",
+      "o": [
+        "استبدال القيم المفقودة بالمتوسط الحسابي للدخول المرصودة",
+        "استبدال القيم المفقودة بأعلى قيمة دخل مرصودة في العمود",
+        "استبدال القيم المفقودة بالوسيط للدخول المرصودة",
+        "استبدال القيم المفقودة بتباين العينة للدخول المرصودة"
+      ],
+      "e": "يتأثر المتوسط الحسابي بشدة بالقيم المتطرفة التي تسحبه للأعلى، بينما يعتمد الوسيط على الترتيب فقط فيظل أكثر ثباتًا وملاءمة عند وجود قيم متطرفة.",
+      "h": "قارن بين تأثر المتوسط بقيمة متطرفة واحدة مقابل تأثر القيمة الوسطى في قائمة مرتبة."
+    }
+  },
+  {
+    "id": "dm-07",
+    "topic": "dm",
+    "tier": 3,
+    "answer": 1,
+    "source": "BVA 201 - Hafta 6 Optimizasyon, Hata Metrikleri ve Ölçekleme",
+    "tr": {
+      "q": "Sayısal özellikleri ölçeklerken Z-skoru standartlaştırması ile Min-Maks normalizasyonu arasındaki temel fark nedir?",
+      "o": [
+        "Z-skoru tüm değerleri kesin olarak [0, 1] aralığına sıkıştırırken, Min-Maks sınırsız sonuç üretir",
+        "Z-skoru ortalama 0, standart sapma 1 verir ve aykırı değerlere Min-Maks'tan daha az duyarlıdır",
+        "Z-skoru yalnızca sütunun en küçük ve en büyük değerlerini kullanıp ortalama ile yayılımı dikkate almaz",
+        "Z-skoru kategorik metin etiketlerini ikili sütunlara çevirirken, Min-Maks sürekli sayıları ölçekler"
+      ],
+      "e": "Z-skoru standartlaştırması (X − μ)/σ formülüyle veriyi 0 ortalama ve 1 standart sapmaya getirir, dağılım şeklini korur ve tek bir uç değerin tüm veriyi dar bir aralığa sıkıştırdığı Min-Maks ölçeklemeye kıyasla aykırı değerlere daha dayanıklıdır.",
+      "h": "Hangi yöntemin sabit [0, 1] sınırları yerine ortalama ve standart sapma kullandığını ve uç değerlerden nasıl etkilendiğini hatırla."
+    },
+    "en": {
+      "q": "How does Z-score standardization fundamentally differ from Min-Max normalization when scaling numeric features?",
+      "o": [
+        "Z-score strictly bounds every value inside [0, 1], whereas Min-Max produces unbounded values",
+        "Z-score gives mean 0 and std. dev. 1, making it less outlier-sensitive than Min-Max",
+        "Z-score uses only a feature's minimum and maximum values while ignoring its mean and variance",
+        "Z-score encodes categorical text labels into binary columns, whereas Min-Max scales continuous numbers"
+      ],
+      "e": "Z-score standardization applies (X − μ)/σ to center data at mean 0 with unit standard deviation; unlike Min-Max, it is not compressed into [0, 1] by a single extreme outlier and suits SVM, KNN, PCA, and regression.",
+      "h": "Recall which scaling formula relies on mean and standard deviation rather than minimum and maximum endpoints."
+    },
+    "de": {
+      "q": "Wie unterscheidet sich die Z-Score-Standardisierung beim Skalieren numerischer Merkmale grundlegend von der Min-Max-Normalisierung?",
+      "o": [
+        "Der Z-Score begrenzt jeden Wert strikt auf [0, 1], während Min-Max unbegrenzte Werte liefert",
+        "Der Z-Score setzt Mittelwert 0 sowie Standardabweichung 1 und ist robuster gegen Ausreißer",
+        "Der Z-Score nutzt nur Minimum und Maximum eines Merkmals und ignoriert Mittelwert und Streuung",
+        "Der Z-Score kodiert kategoriale Texte in Binärspalten, während Min-Max stetige Zahlen skaliert"
+      ],
+      "e": "Die Z-Score-Standardisierung nutzt (X − μ)/σ für Mittelwert 0 und Standardabweichung 1; sie ist weniger empfindlich gegenüber Extremwerten als Min-Max und eignet sich für SVM, KNN, PCA und Regression.",
+      "h": "Erinnere dich, welche Formel Mittelwert und Standardabweichung statt fester Minimum- und Maximumgrenzen verwendet."
+    },
+    "fr": {
+      "q": "Comment la standardisation (score Z) diffère-t-elle fondamentalement de la normalisation Min-Max lors de la mise à l'échelle ?",
+      "o": [
+        "Le score Z borne strictement chaque valeur dans [0, 1], tandis que Min-Max produit des valeurs non bornées",
+        "Le score Z donne moyenne 0 et écart-type 1, tout en résistant mieux aux valeurs aberrantes",
+        "Le score Z n'utilise que le minimum et le maximum de la variable sans tenir compte de la moyenne",
+        "Le score Z convertit les étiquettes textuelles en colonnes binaires alors que Min-Max met à l'échelle les nombres continus"
+      ],
+      "e": "La standardisation applique (X − μ)/σ pour obtenir une moyenne nulle et un écart-type de 1 ; contrairement au Min-Max, un seul point extrême ne comprime pas toutes les autres valeurs près de 0.",
+      "h": "Rappelez-vous quelle transformation emploie la moyenne et l'écart-type plutôt que les bornes minimale et maximale."
+    },
+    "es": {
+      "q": "¿En qué se diferencia fundamentalmente la estandarización (puntuación Z) de la normalización Min-Max al escalar variables numéricas?",
+      "o": [
+        "La puntuación Z acota estrictamente cada valor en [0, 1], mientras que Min-Max genera valores no acotados",
+        "La puntuación Z produce media 0 y desviación 1, siendo menos sensible a atípicos que Min-Max",
+        "La puntuación Z usa únicamente el mínimo y el máximo de la columna e ignora la media y la dispersión",
+        "La puntuación Z convierte texto categórico en columnas binarias, mientras que Min-Max escala variables continuas"
+      ],
+      "e": "La estandarización aplica (X − μ)/σ para lograr media 0 y desviación típica 1; a diferencia de Min-Max, es menos sensible a valores extremos y resulta ideal para SVM, KNN, PCA y regresión.",
+      "h": "Recuerda qué método utiliza la media y la desviación estándar en lugar de los extremos mínimo y máximo."
+    },
+    "it": {
+      "q": "In che modo la standardizzazione (Z-score) differisce fondamentalmente dalla normalizzazione Min-Max nello scaling delle feature numeriche?",
+      "o": [
+        "Lo Z-score vincola rigorosamente ogni valore in [0, 1], mentre il Min-Max genera valori illimitati",
+        "Lo Z-score porta media 0 e deviazione standard 1 ed è meno sensibile agli outlier",
+        "Lo Z-score impiega solo minimo e massimo della variabile ignorando media e varianza",
+        "Lo Z-score codifica etichette testuali in colonne binarie, mentre il Min-Max scala variabili continue"
+      ],
+      "e": "La standardizzazione usa (X − μ)/σ per centrare i dati a media 0 e deviazione standard 1; rispetto al Min-Max subisce meno la compressione dovuta a singoli outlier ed è adatta a SVM, KNN, PCA e regressione.",
+      "h": "Ricorda quale formula sfrutta media e deviazione standard invece degli estremi minimo e massimo della colonna."
+    },
+    "ru": {
+      "q": "Чем стандартизация (Z-оценка) принципиально отличается от Min-Max-нормализации при масштабировании числовых признаков?",
+      "o": [
+        "Z-оценка строго ограничивает все значения отрезком [0, 1], тогда как Min-Max даёт неограниченный диапазон",
+        "Z-оценка задаёт среднее 0 и отклонение 1 и менее чувствительна к выбросам",
+        "Z-оценка использует только минимум и максимум признака, игнорируя среднее и разброс",
+        "Z-оценка переводит текстовые категории в бинарные столбцы, а Min-Max масштабирует непрерывные числа"
+      ],
+      "e": "Стандартизация (X − μ)/σ центрирует данные вокруг 0 с единичным стандартным отклонением; в отличие от Min-Max, один выброс не сжимает остальные значения в узкую часть интервала [0, 1].",
+      "h": "Вспомните, какой метод опирается на среднее и стандартное отклонение, а не на минимальное и максимальное значения."
+    },
+    "ar": {
+      "q": "كيف يختلف التوحيد القياسي (درجة Z) جوهريًا عن التطبيع (Min-Max) عند تغيير مقياس الخصائص الرقمية؟",
+      "o": [
+        "تحصر درجة Z جميع القيم بدقة داخل المجال [0, 1]، بينما يُنتج Min-Max قيمًا غير محدودة",
+        "تمنح درجة Z متوسطًا 0 وانحرافًا معياريًا 1 وتكون أقل حساسية للقيم المتطرفة",
+        "تعتمد درجة Z فقط على القيمتين الصغرى والعظمى مع تجاهل المتوسط والتباين",
+        "تُحوّل درجة Z الفئات النصية إلى أعمدة ثنائية، بينما يُغيّر Min-Max مقياس الأعداد المستمرة"
+      ],
+      "e": "يستخدم التوحيد القياسي (X − μ)/σ لجعل المتوسط 0 والانحراف المعياري 1، وهو أقل تأثرًا بالقيم المتطرفة مقارنة بـ Min-Max الذي يضغط القيم الأخرى عند وجود قيمة متطرفة، ويناسب SVM وKNN وPCA والانحدار.",
+      "h": "تذكّر أي الأسلوبين يعتمد على المتوسط والانحراف المعياري بدلًا من الحدّين الأدنى والأعلى."
+    }
+  },
+  {
+    "id": "dm-08",
+    "topic": "dm",
+    "tier": 3,
+    "answer": 3,
+    "source": "BVA 201 - Hafta 7 Benzerlik ve Uzaklık Ölçüleri",
+    "tr": {
+      "q": "İki sürekli değişken arasındaki Pearson korelasyon katsayısı r = 0 olarak hesaplanmıştır. Bu sonuçtan çıkarılabilecek istatistiksel olarak geçerli yorum hangisidir?",
+      "o": [
+        "İki değişken birbirinden tamamen bağımsızdır ve aralarında hiçbir matematiksel ilişki yoktur",
+        "İki değişken arasında güçlü ancak negatif yönlü bir doğrusal eğilim bulunmaktadır",
+        "Değişkenler arasında şiddetli çoklu doğrusal bağlantı vardır ve biri hemen silinmelidir",
+        "Doğrusal ilişki yoktur, ancak güçlü bir doğrusal olmayan ilişki hâlâ bulunabilir"
+      ],
+      "e": "Pearson korelasyonu yalnızca doğrusal ilişkinin yönünü ve gücünü ölçer. r = 0 olması doğrusal ilişki bulunmadığını gösterir; örneğin simetrik x değerleri için y = x² gibi güçlü doğrusal olmayan bir ilişki hâlâ var olabilir.",
+      "h": "Pearson r katsayısının her türlü bağımlılığı mı yoksa yalnızca belirli bir geometrik ilişki türünü mü ölçtüğünü düşün."
+    },
+    "en": {
+      "q": "Two continuous variables have a Pearson correlation coefficient of r = 0. Which conclusion is statistically valid?",
+      "o": [
+        "The two variables are completely independent and share no mathematical relationship of any kind",
+        "The two variables follow a strong negative linear trend with equal-magnitude slopes",
+        "Severe multicollinearity is present between the two variables, requiring immediate removal",
+        "No linear relationship exists, though a strong non-linear one may still exist"
+      ],
+      "e": "Pearson's r measures only the direction and strength of a linear relationship. Getting r = 0 indicates no linear association, yet a deterministic non-linear pattern such as y = x² over symmetric x values can still hold.",
+      "h": "Think about whether Pearson's r detects every kind of functional relationship or only straight-line association."
+    },
+    "de": {
+      "q": "Zwei stetige Variablen weisen einen Pearson-Korrelationskoeffizienten von r = 0 auf. Welche Schlussfolgerung ist statistisch zulässig?",
+      "o": [
+        "Die beiden Variablen sind völlig unabhängig und stehen in keinerlei mathematischem Zusammenhang",
+        "Zwischen beiden Variablen besteht ein starker negativer linearer Trend",
+        "Es liegt eine starke Multikollinearität vor, sodass eine Variable sofort entfernt werden muss",
+        "Es gibt keinen linearen Zusammenhang, aber ein starker nichtlinearer bleibt möglich"
+      ],
+      "e": "Der Pearson-Koeffizient misst ausschließlich Richtung und Stärke linearer Beziehungen. Ein Wert von r = 0 schließt einen starken nichtlinearen Zusammenhang (z. B. y = x² bei symmetrischen x-Werten) nicht aus.",
+      "h": "Überlege, ob die Pearson-Korrelation beliebige Abhängigkeiten oder nur geradlinige Zusammenhänge erfasst."
+    },
+    "fr": {
+      "q": "Deux variables continues présentent un coefficient de corrélation de Pearson r = 0. Quelle conclusion est statistiquement valide ?",
+      "o": [
+        "Les deux variables sont totalement indépendantes et n'ont aucune relation mathématique",
+        "Les deux variables suivent une forte tendance linéaire négative de même pente",
+        "Une forte multicolinéarité existe entre elles et impose de supprimer l'une des variables",
+        "Il n'y a pas de relation linéaire, mais une forte relation non linéaire reste possible"
+      ],
+      "e": "Le coefficient de Pearson r ne mesure que l'intensité et le sens d'une liaison linéaire. Un r = 0 n'exclut pas une relation non linéaire forte, comme y = x² sur des valeurs symétriques de x.",
+      "h": "Demandez-vous si le coefficient r mesure toute forme de dépendance ou uniquement une association en ligne droite."
+    },
+    "es": {
+      "q": "Dos variables continuas tienen un coeficiente de correlación de Pearson de r = 0. ¿Qué conclusión es estadísticamente válida?",
+      "o": [
+        "Las dos variables son totalmente independientes y no guardan relación matemática alguna",
+        "Existe una fuerte tendencia lineal negativa entre ambas variables",
+        "Hay una multicolinealidad severa entre ellas que obliga a eliminar una de inmediato",
+        "No existe relación lineal, pero aún puede existir una fuerte relación no lineal"
+      ],
+      "e": "El coeficiente de Pearson r evalúa únicamente la fuerza y dirección de una relación lineal. Que r = 0 no descarta dependencias no lineales claras, como y = x² sobre valores simétricos de x.",
+      "h": "Piensa si el coeficiente r detecta cualquier tipo de relación funcional o únicamente relaciones lineales."
+    },
+    "it": {
+      "q": "Due variabili continue presentano un coefficiente di correlazione di Pearson pari a r = 0. Quale conclusione è statisticamente valida?",
+      "o": [
+        "Le due variabili sono del tutto indipendenti e prive di qualsiasi relazione matematica",
+        "Tra le due variabili esiste una forte tendenza lineare negativa",
+        "È presente una grave multicollinearità che impone l'eliminazione immediata di una variabile",
+        "Non vi è legame lineare, ma può comunque esistere una forte relazione non lineare"
+      ],
+      "e": "La correlazione di Pearson misura solo forza e direzione di un legame lineare. Un valore r = 0 indica assenza di linearità, ma non esclude relazioni non lineari forti come y = x² su valori simmetrici di x.",
+      "h": "Chiediti se l'indice r rilevi qualunque dipendenza funzionale oppure soltanto legami di tipo lineare."
+    },
+    "ru": {
+      "q": "Коэффициент корреляции Пирсона между двумя непрерывными переменными равен r = 0. Какой вывод статистически корректен?",
+      "o": [
+        "Переменные полностью независимы и не имеют никакой математической связи",
+        "Между переменными наблюдается сильная отрицательная линейная тенденция",
+        "Между переменными сильная мультиколлинеарность, требующая удаления одной из них",
+        "Линейной связи нет, однако может существовать сильная нелинейная связь"
+      ],
+      "e": "Коэффициент Пирсона r измеряет только направление и силу линейной зависимости. Равенство r = 0 не исключает выраженной нелинейной связи, например y = x² при симметричных значениях x.",
+      "h": "Подумайте, улавливает ли коэффициент Пирсона любую зависимость или только прямолинейную."
+    },
+    "ar": {
+      "q": "إذا كان معامل ارتباط بيرسون بين متغيرين مستمرين يساوي r = 0، فما الاستنتاج الصحيح إحصائيًا؟",
+      "o": [
+        "المتغيران مستقلان تمامًا ولا توجد بينهما أي علاقة رياضية من أي نوع",
+        "يوجد اتجاه خطي سالب قوي بين المتغيرين بميل متساوٍ",
+        "يوجد تعدد خطي شديد بين المتغيرين يوجب حذف أحدهما فورًا",
+        "لا توجد علاقة خطية، لكن قد تظل هناك علاقة غير خطية قوية"
+      ],
+      "e": "يقيس معامل بيرسون r اتجاه العلاقة الخطية وقوتها فقط؛ ولذلك يعني r = 0 غياب الارتباط الخطي دون نفي احتمال وجود علاقة غير خطية واضحة مثل y = x² لقيم x المتناظرة.",
+      "h": "فكّر فيما إذا كان معامل بيرسون يرصد كل أشكال العلاقات الرياضية أم العلاقة الخطية المستقيمة فحسب."
+    }
+  },
+  {
+    "id": "dm-09",
+    "topic": "dm",
+    "tier": 3,
+    "answer": 0,
+    "source": "BVA 201 - Hafta 4 Veri Madenciliği Süreci",
+    "tr": {
+      "q": "Bir regresyon modeli eğitim kümesinde R² = 0,98 performans elde ederken daha önce görmediği test kümesinde yalnızca R² = 0,58 sonucunu vermektedir. Bu fark hangi sorunu gösterir ve doğrudan hangi çözüm uygulanmalıdır?",
+      "o": [
+        "Aşırı öğrenme; modeli sadeleştirmek, özellikleri azaltmak veya düzenlileştirme uygulamak",
+        "Eksik öğrenme; model karmaşıklığını artırmak ve daha yüksek dereceli polinom özellikleri eklemek",
+        "İyi genelleme; eğitim uyumu mükemmele yakın olduğu için modeli değiştirmeden doğrudan üretim ortamına almak",
+        "Ölçekleme hatası; test kümesini tamamen kaldırıp modeli yalnızca eğitim verisindeki R² değerine göre değerlendirmek"
+      ],
+      "e": "Eğitim R² değerinin çok yüksek olup test R² değerinin belirgin biçimde düşmesi, modelin eğitim verisini ezberlediğini (aşırı öğrenme) gösterir. Daha sade bir model, daha az özellik veya düzenlileştirme genelleme yeteneğini iyileştirir.",
+      "h": "Eğitimde çok yüksek, yeni veride düşük performans gösteren bir modelin veriyi genelleyip genelleyemediğini düşün."
+    },
+    "en": {
+      "q": "A regression model achieves R² = 0.98 on the training set but only R² = 0.58 on the unseen test set. What does this gap diagnose, and which corrective action directly addresses it?",
+      "o": [
+        "Overfitting; simplify the model, prune features, or apply regularization",
+        "Underfitting; increase model complexity and add higher-degree polynomial features",
+        "Strong generalization; deploy the model directly because the training fit is nearly perfect",
+        "Evaluation error; discard the test split and judge the model solely by its training R²"
+      ],
+      "e": "A very high training R² paired with a much lower test R² indicates overfitting, meaning the model memorized training noise instead of generalizing. Simplifying the model, pruning features, or adding regularization mitigates it.",
+      "h": "Consider what it means when a model excels on training data it has seen but struggles sharply on unseen test data."
+    },
+    "de": {
+      "q": "Ein Regressionsmodell erreicht R² = 0,98 im Trainingsdatensatz, aber nur R² = 0,58 im ungesehenen Testdatensatz. Welches Problem zeigt diese Lücke an und welche Gegenmaßnahme passt direkt?",
+      "o": [
+        "Overfitting; das Modell vereinfachen, Merkmale reduzieren oder Regularisierung anwenden",
+        "Underfitting; die Modellkomplexität erhöhen und Polynommerkmale höheren Grades hinzufügen",
+        "Gute Generalisierung; das Modell direkt produktiv setzen, da die Trainingsanpassung nahezu perfekt ist",
+        "Bewertungsfehler; den Testdatensatz verwerfen und das Modell allein anhand des Trainings-R² beurteilen"
+      ],
+      "e": "Ein sehr hoher Trainings-R²-Wert bei deutlich niedrigerem Test-R² weist auf Overfitting hin: Das Modell hat die Trainingsdaten auswendig gelernt. Ein schlichteres Modell, weniger Merkmale oder Regularisierung verbessern die Generalisierung.",
+      "h": "Überlege, wie man das Phänomen nennt, wenn ein Modell bekannte Trainingsdaten perfekt abbildet, aber bei neuen Daten versagt."
+    },
+    "fr": {
+      "q": "Un modèle de régression obtient R² = 0,98 sur l'ensemble d'entraînement mais seulement R² = 0,58 sur l'ensemble de test. Que révèle cet écart et quelle action y remédie directement ?",
+      "o": [
+        "Surapprentissage ; simplifier le modèle, réduire les variables ou régulariser",
+        "Sous-apprentissage ; augmenter la complexité du modèle et ajouter des termes polynomiaux élevés",
+        "Bonne généralisation ; déployer directement le modèle puisque l'ajustement d'entraînement est quasi parfait",
+        "Erreur d'évaluation ; supprimer le jeu de test et juger le modèle uniquement sur son R² d'entraînement"
+      ],
+      "e": "Un R² très élevé à l'entraînement associé à un R² faible en test caractérise le surapprentissage : le modèle a mémorisé l'échantillon d'entraînement. Réduire la complexité ou les variables et régulariser corrige ce problème.",
+      "h": "Pensez au diagnostic lorsque la performance chute fortement entre les données d'entraînement et des données inédites."
+    },
+    "es": {
+      "q": "Un modelo de regresión logra R² = 0,98 en el conjunto de entrenamiento, pero solo R² = 0,58 en el conjunto de prueba. ¿Qué diagnostica esta brecha y qué medida correctiva corresponde?",
+      "o": [
+        "Sobreajuste; simplificar el modelo, reducir variables o aplicar regularización",
+        "Subajuste; aumentar la complejidad del modelo y añadir términos polinómicos altos",
+        "Buena generalización; desplegar el modelo sin cambios porque el ajuste de entrenamiento es casi perfecto",
+        "Error de evaluación; eliminar el conjunto de prueba y evaluar únicamente con el R² de entrenamiento"
+      ],
+      "e": "Un R² muy alto en entrenamiento junto con uno bajo en prueba señala sobreajuste: el modelo memorizó los datos de entrenamiento. Simplificar el modelo, reducir características o regularizar mejora la generalización.",
+      "h": "Piensa qué ocurre cuando un modelo rinde casi perfecto en datos conocidos pero pierde precisión en datos nuevos."
+    },
+    "it": {
+      "q": "Un modello di regressione raggiunge R² = 0,98 sul set di addestramento ma solo R² = 0,58 sul set di test. Cosa indica questo divario e quale intervento lo corregge direttamente?",
+      "o": [
+        "Overfitting; semplificare il modello, ridurre le feature o applicare regolarizzazione",
+        "Underfitting; aumentare la complessità del modello e aggiungere feature polinomiali di grado elevato",
+        "Buona generalizzazione; mettere subito in produzione il modello dato l'ottimo adattamento in addestramento",
+        "Errore di valutazione; eliminare il set di test e giudicare il modello solo tramite l'R² di addestramento"
+      ],
+      "e": "Un R² molto alto in addestramento combinato con un R² basso in test rivela overfitting: il modello ha memorizzato i dati di training. Ridurre complessità o feature e usare regolarizzazione migliora la generalizzazione.",
+      "h": "Rifletti su come si definisce un modello che eccelle sui dati già visti ma fallisce nel generalizzare sui dati nuovi."
+    },
+    "ru": {
+      "q": "Модель регрессии показывает R² = 0,98 на обучающей выборке, но лишь R² = 0,58 на тестовой. На какую проблему указывает этот разрыв и какая мера напрямую её устраняет?",
+      "o": [
+        "Переобучение; упростить модель, сократить признаки или применить регуляризацию",
+        "Недообучение; усложнить модель и добавить полиномиальные признаки более высокой степени",
+        "Хорошее обобщение; внедрить модель без изменений, так как на обучении достигнута почти идеальная точность",
+        "Ошибка оценки; отказаться от тестовой выборки и оценивать модель только по обучающему R²"
+      ],
+      "e": "Очень высокий R² на обучении при низком R² на тесте означает переобучение — модель запомнила обучающие данные. Упрощение модели, отбор признаков и регуляризация улучшают обобщающую способность.",
+      "h": "Подумайте, как называется ситуация, когда модель отлично воспроизводит обучающую выборку, но плохо работает на новых данных."
+    },
+    "ar": {
+      "q": "يحقق نموذج انحدار قيمة R² = 0.98 على مجموعة التدريب، لكنه لا يتجاوز R² = 0.58 على مجموعة الاختبار غير المرئية. ما المشكلة التي تشخّصها هذه الفجوة وما الإجراء الصحيح لمعالجتها؟",
+      "o": [
+        "فرط التخصيص؛ تبسيط النموذج أو تقليل الخصائص أو تطبيق التنظيم",
+        "نقص التعلّم؛ زيادة تعقيد النموذج وإضافة خصائص متعددة الحدود من درجات أعلى",
+        "تعميم ممتاز؛ نشر النموذج مباشرةً في الإنتاج لأن الملاءمة على التدريب شبه مثالية",
+        "خطأ في التقييم؛ حذف مجموعة الاختبار والاكتفاء بقيمة R² على بيانات التدريب وحدها"
+      ],
+      "e": "تشير قيمة R² المرتفعة جدًا في التدريب مقابل انخفاضها الكبير في الاختبار إلى فرط التخصيص، أي أن النموذج حفظ بيانات التدريب بدل تعميم النمط. وتُعالَج بتقليل التعقيد أو الخصائص أو استخدام التنظيم.",
+      "h": "فكّر في دلالة تفوق النموذج على البيانات التي رآها مقابل تراجعه الحاد على بيانات جديدة."
+    }
+  },
+  {
+    "id": "dm-10",
+    "topic": "dm",
+    "tier": 3,
+    "answer": 2,
+    "source": "BVA 201 - Hafta 7 Benzerlik ve Uzaklık Ölçüleri",
+    "tr": {
+      "q": "Değerlerin çoğunun 0 olduğu seyrek ikili sepet verilerinde iki müşterinin benzerliğini ölçerken neden Basit Eşleşme Katsayısı (SMC) yerine Jaccard katsayısı tercih edilir?",
+      "o": [
+        "Jaccard katsayısı tüm değişkenlerin normal dağıldığını varsayarken SMC bu varsayımı kullanmaz",
+        "Jaccard katsayısı ürünler arasındaki korelasyonu gidermek için kovaryans matrisinin tersini kullanır",
+        "Jaccard 0–0 eşleşmelerini yok sayarak ortak yoklukların benzerliği şişirmesini önler",
+        "Jaccard katsayısı ikili eşleşmeleri saymak yerine sürekli uzaydaki kuş uçuşu Öklid uzaklığını hesaplar"
+      ],
+      "e": "Seyrek ikili verilerde çoğu ürün her iki müşteri tarafından da alınmamıştır (0–0). SMC bu ortak sıfırları benzerlik sayıp skoru yapay olarak şişirirken, Jaccard yalnızca en az bir kayıtta 1 olan konumları dikkate alır.",
+      "h": "Binlerce üründen ikisinin de almadığı 995 ürünün iki müşteriyi gerçekten 'çok benzer' yapıp yapmayacağını düşün."
+    },
+    "en": {
+      "q": "For sparse binary market-basket vectors (where most entries are 0), why is the Jaccard coefficient preferred over the Simple Matching Coefficient (SMC)?",
+      "o": [
+        "Jaccard assumes every attribute follows a normal distribution, whereas SMC ignores normality",
+        "Jaccard uses the inverse covariance matrix to adjust for correlations among purchased items",
+        "Jaccard ignores 0–0 matches so shared absences do not inflate similarity",
+        "Jaccard measures straight-line Euclidean distance in continuous space instead of counting matches"
+      ],
+      "e": "In sparse binary data, most items are absent in both records (0–0). SMC counts shared absences as matches and inflates similarity, whereas Jaccard considers only positions where at least one vector is non-zero.",
+      "h": "Ask whether two shoppers who both skipped the same 995 store items should automatically look highly similar."
+    },
+    "de": {
+      "q": "Warum wird bei dünn besetzten binären Warenkorbvektoren (mit überwiegend Nullen) der Jaccard-Koeffizient dem Simple Matching Coefficient (SMC) vorgezogen?",
+      "o": [
+        "Jaccard setzt eine Normalverteilung aller Merkmale voraus, während SMC diese ignoriert",
+        "Jaccard verwendet die inverse Kovarianzmatrix, um Produktkorrelationen herauszurechnen",
+        "Jaccard ignoriert 0–0-Treffer, sodass gemeinsame Abwesenheiten die Ähnlichkeit nicht aufblähen",
+        "Jaccard berechnet die euklidische Luftlinien-Distanz im stetigen Raum statt Übereinstimmungen zu zählen"
+      ],
+      "e": "Bei dünn besetzten Binärdaten sind die meisten Einträge 0–0. SMC wertet gemeinsame Abwesenheiten als Ähnlichkeit und verzerrt den Wert, während Jaccard nur Positionen berücksichtigt, an denen mindestens ein Vektor ungleich 0 ist.",
+      "h": "Überlege, ob zwei Kunden allein deshalb sehr ähnlich sein sollten, weil beide dieselben tausend Artikel nicht gekauft haben."
+    },
+    "fr": {
+      "q": "Pour des vecteurs binaires creux de paniers d'achat (majoritairement composés de 0), pourquoi préfère-t-on le coefficient de Jaccard au coefficient d'appariement simple (SMC) ?",
+      "o": [
+        "Jaccard suppose une distribution normale des attributs, contrairement au SMC",
+        "Jaccard intègre l'inverse de la matrice de covariance pour corriger les corrélations",
+        "Jaccard exclut les paires 0–0 afin que les absences communes ne gonflent pas la similarité",
+        "Jaccard calcule la distance euclidienne en ligne droite au lieu de compter les correspondances binaires"
+      ],
+      "e": "Dans des données binaires creuses, la majorité des positions sont des paires 0–0. Le SMC les compte comme des ressemblances et biaise le score, alors que Jaccard se limite aux attributs non nuls dans au moins un vecteur.",
+      "h": "Demandez-vous si ne pas acheter les mêmes milliers d'articles rend vraiment deux clients très similaires."
+    },
+    "es": {
+      "q": "En vectores binarios dispersos de cestas de compra (donde casi todos los valores son 0), ¿por qué se prefiere el coeficiente de Jaccard frente al coeficiente de coincidencia simple (SMC)?",
+      "o": [
+        "Jaccard asume distribución normal en todos los atributos, mientras que SMC no la requiere",
+        "Jaccard incorpora la matriz de covarianza inversa para corregir correlaciones entre productos",
+        "Jaccard omite las parejas 0–0 para que las ausencias comunes no inflen la similitud",
+        "Jaccard calcula la distancia euclidiana en línea recta en lugar de contar coincidencias binarias"
+      ],
+      "e": "En datos binarios dispersos predominan los pares 0–0. El SMC cuenta esas ausencias compartidas como similitud y distorsiona el resultado, mientras que Jaccard solo evalúa posiciones donde al menos un registro es distinto de cero.",
+      "h": "Piensa si dos clientes deberían considerarse muy parecidos solo por no haber comprado los mismos cientos de productos."
+    },
+    "it": {
+      "q": "Per vettori binari sparsi di carrelli della spesa (composti per lo più da 0), perché si preferisce il coefficiente di Jaccard rispetto al Simple Matching Coefficient (SMC)?",
+      "o": [
+        "Jaccard assume una distribuzione normale per ogni attributo, mentre l'SMC non lo richiede",
+        "Jaccard utilizza l'inversa della matrice di covarianza per compensare le correlazioni tra prodotti",
+        "Jaccard ignora le coppie 0–0 evitando che le assenze comuni gonfino la similarità",
+        "Jaccard calcola la distanza euclidea in linea retta anziché contare le corrispondenze binarie"
+      ],
+      "e": "Nei dati binari sparsi la maggior parte degli elementi è 0–0. L'SMC conta le assenze comuni come somiglianza e falsa il risultato, mentre Jaccard considera solo le posizioni in cui almeno un vettore è diverso da zero.",
+      "h": "Valuta se due clienti debbano sembrare molto simili solo perché entrambi non hanno acquistato gli stessi mille articoli."
+    },
+    "ru": {
+      "q": "Почему для разреженных бинарных векторов покупательских корзин (где большинство значений — 0) коэффициент Жаккара предпочтительнее простого коэффициента совпадения (SMC)?",
+      "o": [
+        "Жаккар предполагает нормальное распределение признаков, тогда как SMC его не требует",
+        "Жаккар использует обратную ковариационную матрицу для учёта корреляции товаров",
+        "Жаккар игнорирует пары 0–0, чтобы общие нули не завышали оценку сходства",
+        "Жаккар вычисляет прямолинейное евклидово расстояние вместо подсчёта бинарных совпадений"
+      ],
+      "e": "В разреженных бинарных данных преобладают пары 0–0. SMC засчитывает общие нули как сходство и завышает оценку, тогда как Жаккар учитывает только позиции, где хотя бы один вектор отличен от нуля.",
+      "h": "Подумайте, делает ли двух покупателей действительно похожими тот факт, что оба не купили одни и те же сотни товаров."
+    },
+    "ar": {
+      "q": "في متجهات سلال المشتريات الثنائية المتناثرة (حيث معظم القيم أصفار)، لماذا يُفضَّل معامل جاكارد (Jaccard) على معامل التطابق البسيط (SMC)؟",
+      "o": [
+        "يفترض جاكارد أن جميع السمات تتبع توزيعًا طبيعيًا بينما يتجاهل SMC ذلك",
+        "يستخدم جاكارد معكوس مصفوفة التغاير لإزالة الارتباطات بين المنتجات",
+        "يستبعد جاكارد أزواج 0–0 حتى لا تُضخّم الغيابات المشتركة قيمة التشابه",
+        "يحسب جاكارد المسافة الإقليدية المستقيمة في الفضاء المستمر بدلًا من عدّ التطابقات الثنائية"
+      ],
+      "e": "في البيانات الثنائية المتناثرة تكون معظم المواضع (0–0). يحسب SMC هذه الغيابات المشتركة كتشابه فيُضخّم النتيجة، بينما يقتصر جاكارد على المواضع التي تكون غير صفرية في أحد المتجهين على الأقل.",
+      "h": "تساءل عمّا إذا كان امتناع عميلين عن شراء نفس آلاف المنتجات يجعلهما متشابهين فعلًا."
+    }
+  },
+  {
+    "id": "dm-11",
+    "topic": "dm",
+    "tier": 4,
+    "answer": 1,
+    "source": "BVA 201 - Hafta 6 Optimizasyon, Hata Metrikleri ve Ölçekleme",
+    "tr": {
+      "q": "Regresyon kayıp fonksiyonları olarak Ortalama Kare Hata (MSE) ile Ortalama Mutlak Hata (MAE) karşılaştırıldığında aşağıdaki ifadelerden hangisi doğrudur?",
+      "o": [
+        "MAE sıfır noktası dâhil her yerde türevlenebilirken, MSE sıfırda türevlenemediği için alt gradyan gerektirir",
+        "MSE büyük hataları karesel cezalandırıp her yerde türevlenir; MAE aykırılara dayanıklıdır ancak 0'da türevlenemez",
+        "MSE hatayı hedef değişkenle aynı birimde verirken, MAE hatayı hedef biriminin karesi cinsinden raporlar",
+        "Artık büyüklüklerinin eşit olmadığı her veri kümesinde MAE değeri her zaman RMSE değerinden kesin olarak büyüktür"
+      ],
+      "e": "MSE hataların karesini aldığı için büyük sapmaları ağır cezalandırır, birimi hedefin karesidir ve her yerde türevlenebilir (gradyan inişine uygundur). MAE hedefle aynı birimdedir ve aykırı değerlere daha dayanıklıdır, ancak 0'da köşeli olduğundan türevlenemez.",
+      "h": "Parabolik e² eğrisi ile V şeklindeki |e| eğrisinin 0 noktasındaki pürüzsüzlüğünü ve büyük hatalara verdikleri cezayı karşılaştır."
+    },
+    "en": {
+      "q": "When comparing Mean Squared Error (MSE) and Mean Absolute Error (MAE) as regression loss functions, which statement is accurate?",
+      "o": [
+        "MAE is differentiable everywhere including zero, whereas MSE is non-differentiable at zero and requires subgradients",
+        "MSE squares errors and is everywhere smooth; MAE resists outliers better but is non-differentiable at zero",
+        "MSE reports error in the original target unit, whereas MAE reports error in squared target units",
+        "On any dataset with unequal residual magnitudes, MAE always yields a strictly larger value than RMSE"
+      ],
+      "e": "Squaring errors makes MSE sensitive to outliers, puts it in squared units, and keeps it smooth and differentiable everywhere for gradient descent. MAE stays in the original unit and resists outliers better, but has a sharp corner at zero requiring subgradients.",
+      "h": "Picture the smooth U-shaped curve of e² versus the V-shaped corner of |e| at zero, and how each treats a huge residual."
+    },
+    "de": {
+      "q": "Welche Aussage trifft beim Vergleich von Mean Squared Error (MSE) und Mean Absolute Error (MAE) als Regressionsverlustfunktionen zu?",
+      "o": [
+        "MAE ist überall einschließlich null differenzierbar, während MSE bei null nicht glatt ist und Subgradienten erfordert",
+        "MSE quadriert Fehler und ist überall glatt; MAE ist robuster gegen Ausreißer, aber bei null nicht differenzierbar",
+        "MSE gibt den Fehler in der ursprünglichen Zieleinheit an, während MAE quadratische Einheiten liefert",
+        "Bei Datensätzen mit ungleichen Residuen ist der MAE stets streng größer als der RMSE"
+      ],
+      "e": "Durch das Quadrieren bestraft MSE große Fehler stark, liegt in quadrierten Einheiten vor und ist überall glatt differenzierbar. MAE bleibt in der Originaleinheit und ist robuster gegen Ausreißer, besitzt aber bei null eine Knickstelle (Subgradient nötig).",
+      "h": "Vergleiche die glatte Parabel e² mit dem V-förmigen Knick von |e| bei null sowie deren Reaktion auf große Ausreißer."
+    },
+    "fr": {
+      "q": "En comparant l'erreur quadratique moyenne (MSE) et l'erreur absolue moyenne (MAE) comme fonctions de perte en régression, quelle affirmation est exacte ?",
+      "o": [
+        "La MAE est dérivable en tout point y compris en zéro, alors que la MSE n'y est pas dérivable et exige des sous-gradients",
+        "La MSE élève les erreurs au carré et reste lisse ; la MAE résiste aux valeurs aberrantes sans être dérivable en zéro",
+        "La MSE exprime l'erreur dans l'unité d'origine de la cible, tandis que la MAE utilise des unités au carré",
+        "Pour tout jeu de données aux résidus inégaux, la MAE est toujours strictement supérieure au RMSE"
+      ],
+      "e": "La MSE élève les erreurs au carré : elle sanctionne fortement les grands écarts, s'exprime en unités carrées et reste dérivable partout pour la descente de gradient. La MAE conserve l'unité d'origine et résiste mieux aux valeurs aberrantes, mais présente un angle non dérivable en zéro.",
+      "h": "Comparez la courbe lisse e² et le V pointu |e| en zéro, ainsi que le poids donné à un très grand résidu."
+    },
+    "es": {
+      "q": "Al comparar el error cuadrático medio (MSE) y el error absoluto medio (MAE) como funciones de pérdida en regresión, ¿qué afirmación es correcta?",
+      "o": [
+        "El MAE es derivable en todo punto incluido el cero, mientras que el MSE no lo es y requiere subgradientes en cero",
+        "El MSE eleva errores al cuadrado y es suave; el MAE resiste mejor los atípicos pero no es derivable en cero",
+        "El MSE expresa el error en la unidad original del objetivo, mientras que el MAE usa unidades al cuadrado",
+        "En cualquier conjunto con residuos desiguales, el MAE siempre supera estrictamente al RMSE"
+      ],
+      "e": "Al elevar al cuadrado, el MSE castiga mucho los errores grandes, usa unidades cuadradas y es diferenciable en todo punto para el descenso de gradiente. El MAE conserva la unidad original y resiste mejor los atípicos, pero tiene un vértice no derivable en cero.",
+      "h": "Compara la parábola suave e² con la forma en V de |e| en cero y cómo penaliza cada una un error extremo."
+    },
+    "it": {
+      "q": "Confrontando l'errore quadratico medio (MSE) e l'errore assoluto medio (MAE) come funzioni di perdita nella regressione, quale affermazione è corretta?",
+      "o": [
+        "Il MAE è derivabile ovunque incluso lo zero, mentre l'MSE non è derivabile in zero e richiede sottogradienti",
+        "L'MSE eleva al quadrato gli errori ed è liscio; il MAE resiste agli outlier ma non è derivabile in zero",
+        "L'MSE esprime l'errore nell'unità originale del target, mentre il MAE lo esprime in unità quadrate",
+        "Su qualsiasi dataset con residui disuguali, il MAE è sempre strettamente maggiore dell'RMSE"
+      ],
+      "e": "Elevando al quadrato gli errori, l'MSE penalizza duramente i grandi scarti, ha unità quadrate ed è derivabile ovunque per la discesa del gradiente. Il MAE mantiene l'unità originale ed è più robusto agli outlier, ma presenta un punto angoloso non derivabile in zero.",
+      "h": "Confronta la curva liscia e² con la V appuntita |e| in zero e l'effetto di un singolo errore molto grande."
+    },
+    "ru": {
+      "q": "Какое утверждение верно при сравнении среднеквадратичной ошибки (MSE) и средней абсолютной ошибки (MAE) как функций потерь в регрессии?",
+      "o": [
+        "MAE дифференцируема всюду, включая ноль, тогда как MSE недифференцируема в нуле и требует субградиентов",
+        "MSE возводит ошибки в квадрат и гладка всюду; MAE устойчивее к выбросам, но не дифференцируема в нуле",
+        "MSE выражается в исходных единицах целевой переменной, а MAE — в квадратных единицах",
+        "При неравных по величине остатках значение MAE всегда строго больше значения RMSE"
+      ],
+      "e": "Возведение в квадрат делает MSE чувствительной к выбросам, переводит её в квадратные единицы и обеспечивает гладкую дифференцируемость всюду. MAE сохраняет исходные единицы и устойчивее к выбросам, но имеет излом в нуле (нужен субградиент).",
+      "h": "Сравните гладкую параболу e² и V-образный график |e| в нуле, а также их реакцию на крупный выброс."
+    },
+    "ar": {
+      "q": "عند مقارنة متوسط مربع الخطأ (MSE) بمتوسط الخطأ المطلق (MAE) كدالتَي خسارة في الانحدار، أي العبارات التالية دقيقة؟",
+      "o": [
+        "دالة MAE قابلة للاشتقاق في كل نقطة بما فيها الصفر، بينما MSE غير قابلة للاشتقاق عند الصفر وتتطلب تدرجات فرعية",
+        "تُربّع MSE الأخطاء وهي ملساء دائمًا، بينما MAE أمتن أمام المتطرفات لكنها لا تُشتق عند الصفر",
+        "تُعبّر MSE عن الخطأ بنفس وحدة المتغير الهدف، بينما تُعبّر MAE عنه بوحدات مربّعة",
+        "في أي مجموعة بيانات ذات بواقٍ غير متساوية، تكون قيمة MAE دائمًا أكبر قطعيًا من RMSE"
+      ],
+      "e": "تربيع الأخطاء يجعل MSE شديدة الحساسية للقيم المتطرفة وبوحدات مربّعة لكنها ملساء وقابلة للاشتقاق في كل مكان للانحدار التدرجي؛ أما MAE فبنفس الوحدة وأكثر متانة أمام المتطرفات لكن لها زاوية حادة عند الصفر.",
+      "h": "قارن بين المنحنى التربيعي الأملس e² وشكل الحرف V للدالة |e| عند الصفر، وكيف يعاقب كل منهما الخطأ الكبير."
+    }
+  },
+  {
+    "id": "dm-12",
+    "topic": "dm",
+    "tier": 4,
+    "answer": 3,
+    "source": "BVA 201 - Hafta 5 Regresyon ve En Küçük Kareler",
+    "tr": {
+      "q": "Üçüncü dereceden polinom modeli (y = β₀ + β₁x + β₂x² + β₃x³ + ε) ve etkileşim modeli (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) eğri yüzeyler oluşturmalarına rağmen neden hâlâ doğrusal regresyon modeli kabul edilir?",
+      "o": [
+        "Tahmin yüzeyleri orijinal özellik uzayında her zaman düz bir doğru veya düzlem biçiminde kaldığı için",
+        "Kare, küp ve etkileşim terimleri eklendiğinde rastgele hata terimi ε her zaman kesin olarak sıfırlandığı için",
+        "En küçük kareler yöntemi herhangi bir eğri denklemi otomatik olarak tek değişkenli doğrusal korelasyona dönüştürdüğü için",
+        "Doğrusallık özelliklerin dönüşümüne değil, bilinmeyen β parametrelerine göre tanımlandığı için"
+      ],
+      "e": "x₁ = x, x₂ = x², x₃ = x³ veya x₃ = x₁x₂ tanımlandığında modeller standart çoklu doğrusal regresyon formuna girer. Regresyonda doğrusallık, tahmin yüzeyinin şekline değil, modelin β katsayılarına göre doğrusal olmasına dayanır.",
+      "h": "Modelde üs alınan veya çarpılan şeyin girdi değişkenleri (x) mi yoksa tahmin edilen katsayılar (β) mı olduğuna dikkat et."
+    },
+    "en": {
+      "q": "Why are a cubic polynomial model (y = β₀ + β₁x + β₂x² + β₃x³ + ε) and an interaction model (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) still classified as linear regression models despite forming curved surfaces?",
+      "o": [
+        "Because their fitted prediction surface always remains a straight line or flat plane in the original feature space",
+        "Because including squared, cubic, and interaction terms forces the random error term ε to equal zero",
+        "Because ordinary least squares automatically converts any curved formula into a simple linear correlation",
+        "Because linearity is defined in the unknown β parameters, regardless of non-linear feature terms"
+      ],
+      "e": "By defining new predictors such as x₂ = x², x₃ = x³, or x₃ = x₁x₂, both equations take the standard multiple linear regression form. A regression model is linear whenever it is linear in its β parameters, regardless of the curve's shape.",
+      "h": "Check whether the non-linear operations (powers and products) act on the input features x or on the unknown β parameters."
+    },
+    "de": {
+      "q": "Warum gelten ein kubisches Polynommodell (y = β₀ + β₁x + β₂x² + β₃x³ + ε) und ein Interaktionsmodell (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) trotz gekrümmter Oberfläche weiterhin als lineare Regressionsmodelle?",
+      "o": [
+        "Weil ihre geschätzte Vorhersagefläche im ursprünglichen Merkmalsraum stets eine gerade Linie oder Ebene bleibt",
+        "Weil das Hinzufügen von Potenz- und Interaktionstermen den zufälligen Fehlerterm ε immer auf null zwingt",
+        "Weil die Methode der kleinsten Quadrate jede gekrümmte Gleichung automatisch in eine lineare Korrelation umwandelt",
+        "Weil Linearität in den unbekannten β-Parametern definiert ist, unabhängig von nichtlinearen Merkmalstermen"
+      ],
+      "e": "Setzt man x₂ = x², x₃ = x³ oder x₃ = x₁x₂ als neue Variablen ein, entsteht die übliche multiple lineare Regression. Entscheidend für die Linearität ist allein, dass das Modell linear in den β-Koeffizienten bleibt.",
+      "h": "Prüfe, ob die Potenzen und Produkte auf die Eingangsmerkmale x oder auf die gesuchten Parameter β angewendet werden."
+    },
+    "fr": {
+      "q": "Pourquoi un modèle polynomial cubique (y = β₀ + β₁x + β₂x² + β₃x³ + ε) et un modèle d'interaction (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) restent-ils des modèles de régression linéaire malgré leur surface courbe ?",
+      "o": [
+        "Parce que leur surface de prédiction reste toujours une droite ou un plan plat dans l'espace d'origine",
+        "Parce que l'ajout de puissances et d'interactions annule systématiquement le terme d'erreur aléatoire ε",
+        "Parce que les moindres carrés transforment automatiquement toute courbe en une corrélation linéaire simple",
+        "Parce que la linéarité porte sur les paramètres inconnus β, quels que soient les termes non linéaires des variables"
+      ],
+      "e": "En posant x₂ = x², x₃ = x³ ou x₃ = x₁x₂, on retrouve exactement la forme d'une régression linéaire multiple. Un modèle est dit linéaire dès qu'il est linéaire par rapport à ses paramètres β, quelle que soit la courbure de la surface.",
+      "h": "Observez si les puissances et les produits s'appliquent aux variables d'entrée x ou aux paramètres β à estimer."
+    },
+    "es": {
+      "q": "¿Por qué un modelo polinómico cúbico (y = β₀ + β₁x + β₂x² + β₃x³ + ε) y un modelo de interacción (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) siguen clasificándose como modelos de regresión lineal pese a formar curvas?",
+      "o": [
+        "Porque su superficie de predicción siempre sigue siendo una recta o un plano en el espacio original",
+        "Porque añadir potencias e interacciones obliga a que el término de error aleatorio ε sea exactamente cero",
+        "Porque los mínimos cuadrados convierten automáticamente cualquier curva en una correlación lineal simple",
+        "Porque la linealidad se define en los parámetros desconocidos β, pese a los términos no lineales de las variables"
+      ],
+      "e": "Al definir nuevas variables como x₂ = x², x₃ = x³ o x₃ = x₁x₂, ambas ecuaciones adoptan la forma estándar de la regresión lineal múltiple. La linealidad depende de los parámetros β, no de la forma geométrica de la superficie.",
+      "h": "Fíjate si las potencias y productos afectan a las variables de entrada x o a los coeficientes β que se estiman."
+    },
+    "it": {
+      "q": "Perché un modello polinomiale cubico (y = β₀ + β₁x + β₂x² + β₃x³ + ε) e un modello con interazione (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) sono comunque classificati come modelli di regressione lineare?",
+      "o": [
+        "Perché la loro superficie stimata rimane sempre una retta o un piano nello spazio originale delle feature",
+        "Perché l'aggiunta di potenze e interazioni azzera sempre il termine di errore casuale ε",
+        "Perché i minimi quadrati trasformano automaticamente qualunque curva in una correlazione lineare semplice",
+        "Perché la linearità è definita nei parametri sconosciuti β, indipendentemente dai termini non lineari delle feature"
+      ],
+      "e": "Definendo x₂ = x², x₃ = x³ o x₃ = x₁x₂, entrambi i modelli assumono la forma della regressione lineare multipla. Un modello è lineare ogniqualvolta è lineare nei coefficienti β, a prescindere dalla curvatura della superficie.",
+      "h": "Verifica se potenze e prodotti agiscono sulle variabili di ingresso x oppure sui parametri β da stimare."
+    },
+    "ru": {
+      "q": "Почему кубическая полиномиальная модель (y = β₀ + β₁x + β₂x² + β₃x³ + ε) и модель с взаимодействием (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) по-прежнему считаются моделями линейной регрессии, хотя описывают кривые?",
+      "o": [
+        "Потому что их поверхность прогнозов в исходном пространстве признаков всегда остаётся прямой или плоскостью",
+        "Потому что добавление степеней и произведений автоматически обнуляет случайную ошибку ε",
+        "Потому что метод наименьших квадратов превращает любую кривую в простую линейную корреляцию",
+        "Потому что линейность задаётся по неизвестным параметрам β, независимо от нелинейных членов признаков"
+      ],
+      "e": "Введя новые признаки x₂ = x², x₃ = x³ или x₃ = x₁x₂, мы получаем обычную множественную линейную регрессию. Линейность модели определяется именно линейностью по коэффициентам β, а не формой поверхности.",
+      "h": "Проверьте, к чему применяются нелинейные операции (степени и произведения) — к признакам x или к искомым параметрам β."
+    },
+    "ar": {
+      "q": "لماذا يُصنَّف نموذج متعدد الحدود التكعيبي (y = β₀ + β₁x + β₂x² + β₃x³ + ε) ونموذج التفاعل (y = β₀ + β₁x₁ + β₂x₂ + β₁₂x₁x₂ + ε) ضمن نماذج الانحدار الخطي رغم أنهما يكوّنان سطوحًا منحنية؟",
+      "o": [
+        "لأن سطح التنبؤ الناتج عنهما يبقى دائمًا خطًا مستقيمًا أو مستوى مسطحًا في فضاء الخصائص الأصلي",
+        "لأن إضافة قوى المتغيرات وحدود التفاعل تجعل حد الخطأ العشوائي ε مساويًا للصفر دائمًا",
+        "لأن طريقة المربعات الصغرى تحوّل أي معادلة منحنية تلقائيًا إلى ارتباط خطي بسيط",
+        "لأن الخطية تُعرَّف بالنسبة إلى المعاملات المجهولة β بغضّ النظر عن حدود الخصائص غير الخطية"
+      ],
+      "e": "بتعريف متغيرات جديدة مثل x₂ = x² و x₃ = x³ أو x₃ = x₁x₂ تتحول المعادلة إلى انحدار خطي متعدد قياسي؛ فالخطية تُقاس بالنسبة للمعاملات β لا لشكل السطح الهندسي.",
+      "h": "لاحظ ما إذا كانت الأسس والضرب تُطبَّق على خصائص الإدخال x أم على المعاملات المجهولة β."
+    }
+  },
+  {
+    "id": "dm-13",
+    "topic": "dm",
+    "tier": 4,
+    "answer": 0,
+    "source": "BVA 201 - Hafta 6 Optimizasyon, Hata Metrikleri ve Ölçekleme",
+    "tr": {
+      "q": "Konveks optimizasyon ve gradyan inişi (gradient descent) hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+      "o": [
+        "Konveks bir problemde her yerel minimum küreseldir; minimum mevcutsa tekilliği kesin konvekslik garantiler",
+        "Öğrenme oranı α sınırsızca büyütüldüğünde minimum noktayı aşma riski olmadan yakınsama her zaman hızlanır",
+        "Konveks maliyet yüzeyinde gradyan inişi, seçilen başlangıç noktasına bağlı olarak birbirinden farklı yerel minimumlara takılır",
+        "Her konveks amaç fonksiyonu farklı maliyet değerlerine sahip birden çok ayrık yerel minimum barındırmak zorundadır"
+      ],
+      "e": "Konveks bir maliyet fonksiyonunda her yerel minimum küresel minimumdur; uygun öğrenme oranı α ile gradyan inişi başlangıç noktasından bağımsız olarak küresel minimuma yakınsar. Kesin konvekslik, minimum mevcutsa tek olmasını güvenceye alır.",
+      "h": "Konveks bir kâsenin birden fazla farklı derinlikte çukuru olup olamayacağını ve düz tabanlı bir kâsede tekillik şartını düşün."
+    },
+    "en": {
+      "q": "Which statement accurately describes convex optimization and gradient descent?",
+      "o": [
+        "In a convex problem every local minimum is global, and strict convexity guarantees uniqueness if one exists",
+        "Increasing the learning rate α indefinitely always accelerates convergence without risking overshooting the minimum",
+        "On a convex cost surface, gradient descent gets trapped in different suboptimal local minima depending on the starting point",
+        "Every convex objective function must contain multiple distinct local minima with different cost values"
+      ],
+      "e": "For a convex problem, any local minimum is automatically a global minimum, so gradient descent with an appropriate learning rate converges globally regardless of initialization. Strict convexity ensures that an existing minimum is unique.",
+      "h": "Think about whether a bowl-shaped convex surface can have separate valleys of different depths, and what ensures a single unique bottom."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt konvexe Optimierung und den Gradientenabstieg zutreffend?",
+      "o": [
+        "In einem konvexen Problem ist jedes lokale Minimum global; strikte Konvexität sichert Eindeutigkeit, falls es existiert",
+        "Eine unbegrenzte Erhöhung der Lernrate α beschleunigt die Konvergenz stets, ohne das Minimum zu überschießen",
+        "Auf einer konvexen Kostenfläche bleibt der Gradientenabstieg je nach Startpunkt in unterschiedlichen suboptimalen lokalen Minima stecken",
+        "Jede konvexe Zielfunktion muss mehrere getrennte lokale Minima mit unterschiedlichen Funktionswerten besitzen"
+      ],
+      "e": "Bei konvexen Problemen ist jedes lokale Minimum automatisch global, sodass der Gradientenabstieg bei passender Lernrate unabhängig vom Startpunkt global konvergiert. Strikte Konvexität sichert zudem die Eindeutigkeit des Minimums.",
+      "h": "Überlege, ob eine schüsselförmige konvexe Fläche mehrere getrennte Täler verschiedener Tiefe haben kann und wann der Tiefpunkt eindeutig ist."
+    },
+    "fr": {
+      "q": "Quelle affirmation décrit avec exactitude l'optimisation convexe et la descente de gradient ?",
+      "o": [
+        "Dans un problème convexe, tout minimum local est global, et la convexité stricte garantit son unicité s'il existe",
+        "Augmenter indéfiniment le taux d'apprentissage α accélère toujours la convergence sans risque de dépasser le minimum",
+        "Sur une surface de coût convexe, la descente de gradient reste piégée dans différents minima locaux sous-optimaux selon le point initial",
+        "Toute fonction objectif convexe doit posséder plusieurs minima locaux distincts aux valeurs de coût différentes"
+      ],
+      "e": "Dans un problème d'optimisation convexe, chaque minimum local est global : avec un pas α adapté, la descente de gradient converge globalement quel que soit le point de départ. La convexité stricte assure en outre l'unicité du minimum.",
+      "h": "Demandez-vous si une fonction en forme de bol convexe peut posséder plusieurs vallées distinctes et ce qui garantit un point bas unique."
+    },
+    "es": {
+      "q": "¿Qué afirmación describe con precisión la optimización convexa y el descenso de gradiente?",
+      "o": [
+        "En un problema convexo, todo mínimo local es también global, y la convexidad estricta garantiza que el mínimo sea único si existe",
+        "Aumentar indefinidamente la tasa de aprendizaje α siempre acelera la convergencia sin riesgo de sobrepasar el mínimo",
+        "En una superficie de coste convexa, el descenso de gradiente queda atrapado en distintos mínimos locales subóptimos según el punto inicial",
+        "Toda función objetivo convexa debe contener múltiples mínimos locales distintos con valores de coste diferentes"
+      ],
+      "e": "Cuando el problema es convexo, cualquier mínimo local es automáticamente global y el descenso de gradiente con una tasa α adecuada converge globalmente desde cualquier inicio. La convexidad estricta garantiza además la unicidad del mínimo.",
+      "h": "Piensa si una superficie convexa en forma de cuenco puede tener varios valles separados y qué condición garantiza un único punto mínimo."
+    },
+    "it": {
+      "q": "Quale affermazione descrive correttamente l'ottimizzazione convessa e la discesa del gradiente?",
+      "o": [
+        "In un problema convesso ogni minimo locale è anche minimo globale, mentre la convessità stretta garantisce l'unicità se il minimo esiste",
+        "Aumentare indefinitamente il tasso di apprendimento α accelera sempre la convergenza senza rischiare di superare il minimo",
+        "Su una superficie di costo convessa, la discesa del gradiente si blocca in minimi locali subottimali diversi a seconda del punto iniziale",
+        "Ogni funzione obiettivo convessa deve possedere più minimi locali distinti con valori di costo differenti"
+      ],
+      "e": "In un problema di ottimizzazione convessa ogni minimo locale coincide con il minimo globale, e con un α adeguato la discesa del gradiente converge globalmente da qualsiasi punto iniziale. La convessità stretta assicura che il minimo sia unico.",
+      "h": "Valuta se una superficie convessa a forma di ciotola possa avere più valli separate e cosa garantisce un unico punto di minimo."
+    },
+    "ru": {
+      "q": "Какое утверждение точно описывает выпуклую оптимизацию и градиентный спуск?",
+      "o": [
+        "В выпуклой задаче любой локальный минимум глобален, а строгая выпуклость гарантирует единственность при его наличии",
+        "Неограниченное увеличение скорости обучения α всегда ускоряет сходимость без риска проскочить минимум",
+        "На выпуклой поверхности потерь градиентный спуск застревает в разных неоптимальных локальных минимумах в зависимости от начальной точки",
+        "Любая выпуклая целевая функция обязана иметь несколько отдельных локальных минимумов с разными значениями"
+      ],
+      "e": "Для выпуклой задачи каждый локальный минимум совпадает с глобальным, поэтому при корректной скорости обучения α градиентный спуск сходится к глобальному минимуму из любой точки. Строгая выпуклость гарантирует единственность минимума.",
+      "h": "Подумайте, может ли выпуклая поверхность в форме чаши иметь несколько впадин разной глубины и что обеспечивает единственность дна."
+    },
+    "ar": {
+      "q": "أي العبارات التالية تصف التحسين المحدّب (Convex Optimization) والانحدار التدرجي بدقة؟",
+      "o": [
+        "في المسألة المحدّبة كل حد أدنى محلي يكون عالميًا، ويضمن التحدب الصارم تفرّده إن وُجد",
+        "زيادة معدل التعلّم α بلا حدود تُسرّع التقارب دائمًا دون خطر تجاوز نقطة الحد الأدنى",
+        "على سطح تكلفة محدّب يعلق الانحدار التدرجي في حدود دنيا محلية مختلفة بحسب نقطة البداية",
+        "يجب أن تمتلك كل دالة هدف محدّبة عدة حدود دنيا محلية منفصلة بقيم تكلفة مختلفة"
+      ],
+      "e": "في المسألة المحدّبة يتطابق كل حد أدنى محلي مع الحد الأدنى العالمي، وبمعدل تعلّم α مناسب يتقارب الانحدار التدرجي عالميًا بصرف النظر عن البداية؛ كما يضمن التحدب الصارم أن يكون الحد الأدنى فريدًا.",
+      "h": "تأمل هل يمكن لسطح محدّب على شكل وعاء أن يحوي عدة وديان مختلفة العمق، وما الشرط الذي يضمن وجود قاع وحيد."
+    }
+  },
+  {
+    "id": "dm-14",
+    "topic": "dm",
+    "tier": 5,
+    "answer": 1,
+    "source": "BVA 201 - Hafta 5 Regresyon ve En Küçük Kareler",
+    "tr": {
+      "q": "Çoklu doğrusal regresyonun matris gösteriminde (y = Xβ + ε) hata kareleri toplamının β vektörüne göre türevi sıfıra eşitlendiğinde X'Xβ̂ = X'y normal denklemleri elde edilir. Kapalı formdaki en küçük kareler tahmin edicisi ve bunun varlığı için temel koşul hangisidir?",
+      "o": [
+        "β̂, X'y çarpımının tersi ile X'X çarpımıdır; hedef vektör y tamamen sıfırdan farklı olmalıdır",
+        "β̂, X'X matrisinin tersi ile X'y çarpımıdır; X'X matrisinin tersi alınabilir olmalıdır",
+        "β̂, X ile X'X matrisinin tersi ve y çarpımıdır; değişken sayısı k gözlem sayısı n'den büyük olmalıdır",
+        "β̂, XX' matrisinin tersi ile Xy çarpımıdır; X tasarım matrisinin ilk sütunu sıfırlardan oluşmalıdır"
+      ],
+      "e": "X'Xβ̂ = X'y denkleminin her iki tarafı soldan (X'X)⁻¹ ile çarpıldığında β̂ = (X'X)⁻¹X'y bulunur. Matris çarpımı değişmeli olmadığı için soldan çarpım şarttır ve çözümün varlığı için X'X matrisinin terslenebilir (X sütunlarının doğrusal bağımsız) olması gerekir.",
+      "h": "X'Xβ̂ = X'y denkleminde β̂ vektörünü yalnız bırakmak için hangi matrisin tersiyle ve hangi taraftan çarpım yapıldığını hatırla."
+    },
+    "en": {
+      "q": "In the matrix form of multiple linear regression (y = Xβ + ε), setting the derivative of the sum of squared errors to zero yields the normal equations X'Xβ̂ = X'y. What is the closed-form OLS estimator and its key requirement?",
+      "o": [
+        "β̂ equals the inverse of X'y times X'X; every entry in target vector y must be non-zero",
+        "β̂ equals the inverse of X'X times X'y; the square matrix X'X must be invertible",
+        "β̂ equals X times the inverse of X'X times y; predictor count k must exceed sample size n",
+        "β̂ equals the inverse of XX' times Xy; the first column of design matrix X must be all zeros"
+      ],
+      "e": "Left-multiplying X'Xβ̂ = X'y by (X'X)⁻¹ isolates β̂ = (X'X)⁻¹X'y. Because matrix multiplication is non-commutative, left-multiplication is required, and a unique closed-form solution exists only when X'X is invertible (linearly independent columns in X).",
+      "h": "Look at X'Xβ̂ = X'y and determine which matrix inverse must multiply both sides from the left to isolate β̂."
+    },
+    "de": {
+      "q": "In der Matrixdarstellung der multiplen linearen Regression (y = Xβ + ε) führt das Nullsetzen der Ableitung der Fehlerquadratsumme auf die Normalengleichungen X'Xβ̂ = X'y. Wie lautet der geschlossene KQ-Schätzer samt seiner zentralen Voraussetzung?",
+      "o": [
+        "β̂ ist das Produkt aus der Inversen von X'y und X'X; alle Einträge im Zielvektor y müssen ungleich null sein",
+        "β̂ ist das Produkt aus der Inversen von X'X und X'y; die quadratische Matrix X'X muss invertierbar sein",
+        "β̂ ist das Produkt aus X, der Inversen von X'X und y; die Prädiktorzahl k muss den Stichprobenumfang n übersteigen",
+        "β̂ ist das Produkt aus der Inversen von XX' und Xy; die erste Spalte der Designmatrix X muss nur Nullen enthalten"
+      ],
+      "e": "Multipliziert man X'Xβ̂ = X'y von links mit (X'X)⁻¹, erhält man β̂ = (X'X)⁻¹X'y. Da Matrizenmultiplikation nicht kommutativ ist, muss von links multipliziert werden, und X'X muss regulär (invertierbar) sein.",
+      "h": "Überlege bei X'Xβ̂ = X'y, mit welcher Inversen und von welcher Seite multipliziert werden muss, um β̂ freizustellen."
+    },
+    "fr": {
+      "q": "Sous forme matricielle de la régression linéaire multiple (y = Xβ + ε), l'annulation du gradient de la somme des carrés des erreurs donne les équations normales X'Xβ̂ = X'y. Quelle est la solution explicite MCO et sa condition clé ?",
+      "o": [
+        "β̂ vaut l'inverse de X'y multiplié par X'X ; chaque valeur du vecteur cible y doit être non nulle",
+        "β̂ vaut l'inverse de X'X multiplié par X'y ; la matrice carrée X'X doit être inversible",
+        "β̂ vaut X multiplié par l'inverse de X'X puis par y ; le nombre de prédicteurs k doit dépasser n",
+        "β̂ vaut l'inverse de XX' multiplié par Xy ; la première colonne de X doit être composée de zéros"
+      ],
+      "e": "En multipliant X'Xβ̂ = X'y à gauche par (X'X)⁻¹, on obtient β̂ = (X'X)⁻¹X'y. Le produit matriciel n'étant pas commutatif, la multiplication s'effectue à gauche et impose l'inversibilité de X'X.",
+      "h": "À partir de X'Xβ̂ = X'y, identifiez l'inverse matriciel à appliquer à gauche des deux membres pour isoler β̂."
+    },
+    "es": {
+      "q": "En la forma matricial de la regresión lineal múltiple (y = Xβ + ε), igualar a cero la derivada de la suma de errores al cuadrado produce las ecuaciones normales X'Xβ̂ = X'y. ¿Cuál es el estimador MCO cerrado y su condición esencial?",
+      "o": [
+        "β̂ equivale a la inversa de X'y por X'X; cada valor del vector objetivo y debe ser distinto de cero",
+        "β̂ equivale a la inversa de X'X por X'y; la matriz cuadrada X'X debe ser invertible",
+        "β̂ equivale a X por la inversa de X'X por y; el número de predictores k debe superar al tamaño n",
+        "β̂ equivale a la inversa de XX' por Xy; la primera columna de la matriz X debe contener solo ceros"
+      ],
+      "e": "Multiplicar por la izquierda ambos lados de X'Xβ̂ = X'y por (X'X)⁻¹ despeja β̂ = (X'X)⁻¹X'y. Como el producto matricial no es conmutativo, el orden importa y la solución única requiere que X'X tenga inversa.",
+      "h": "Observa X'Xβ̂ = X'y y determina por qué inversa matricial —y por qué lado— hay que multiplicar para aislar β̂."
+    },
+    "it": {
+      "q": "Nella forma matriciale della regressione lineare multipla (y = Xβ + ε), annullare la derivata della somma dei quadrati degli errori porta alle equazioni normali X'Xβ̂ = X'y. Qual è lo stimatore OLS in forma chiusa e la sua condizione chiave?",
+      "o": [
+        "β̂ è l'inversa di X'y moltiplicata per X'X; ogni valore del vettore target y deve essere diverso da zero",
+        "β̂ è l'inversa di X'X moltiplicata per X'y; la matrice quadrata X'X deve essere invertibile",
+        "β̂ è X moltiplicata per l'inversa di X'X e per y; il numero di predittori k deve superare il campione n",
+        "β̂ è l'inversa di XX' moltiplicata per Xy; la prima colonna della matrice X deve contenere solo zeri"
+      ],
+      "e": "Moltiplicando a sinistra X'Xβ̂ = X'y per (X'X)⁻¹ si ottiene β̂ = (X'X)⁻¹X'y. Poiché il prodotto tra matrici non è commutativo, occorre moltiplicare da sinistra e la matrice X'X deve essere invertibile.",
+      "h": "Osserva X'Xβ̂ = X'y e individua quale matrice inversa devi moltiplicare a sinistra per isolare il vettore β̂."
+    },
+    "ru": {
+      "q": "В матричной форме множественной линейной регрессии (y = Xβ + ε) приравнивание к нулю производной суммы квадратов ошибок даёт нормальные уравнения X'Xβ̂ = X'y. Какова явная формула МНК-оценки и главное условие её существования?",
+      "o": [
+        "β̂ равно произведению обратной к X'y на X'X; все значения целевого вектора y должны быть ненулевыми",
+        "β̂ равно произведению обратной к X'X на X'y; квадратная матрица X'X должна быть обратимой",
+        "β̂ равно произведению X, обратной к X'X и y; число предикторов k должно превышать число наблюдений n",
+        "β̂ равно произведению обратной к XX' на Xy; первый столбец матрицы плана X должен состоять из нулей"
+      ],
+      "e": "Умножение обеих частей X'Xβ̂ = X'y слева на (X'X)⁻¹ даёт β̂ = (X'X)⁻¹X'y. Из-за некоммутативности умножения матриц важно умножать именно слева, а единственность решения требует обратимости X'X.",
+      "h": "Посмотрите на равенство X'Xβ̂ = X'y и определите, на какую обратную матрицу и с какой стороны нужно умножить, чтобы выразить β̂."
+    },
+    "ar": {
+      "q": "في الصيغة المصفوفية للانحدار الخطي المتعدد (y = Xβ + ε)، يؤدي مساواة مشتقة مجموع مربعات الأخطاء بالصفر إلى المعادلات النظامية X'Xβ̂ = X'y. ما المقدِّر المغلق للمربعات الصغرى وما شرطه الأساسي؟",
+      "o": [
+        "β̂ يساوي معكوس X'y مضروبًا في X'X؛ بشرط أن تكون جميع قيم متجه الهدف y غير صفرية",
+        "β̂ يساوي معكوس X'X مضروبًا في X'y؛ بشرط أن تكون المصفوفة المربعة X'X قابلة للعكس",
+        "β̂ يساوي X مضروبًا في معكوس X'X ثم في y؛ بشرط أن يتجاوز عدد المتغيرات k عدد المشاهدات n",
+        "β̂ يساوي معكوس XX' مضروبًا في Xy؛ بشرط أن يتكوّن العمود الأول للمصفوفة X من أصفار فقط"
+      ],
+      "e": "بضرب طرفي المعادلة X'Xβ̂ = X'y من اليسار في (X'X)⁻¹ نحصل على β̂ = (X'X)⁻¹X'y؛ ولأن ضرب المصفوفات غير تبديلي يلزم الضرب من اليسار، كما يُشترط أن تكون X'X قابلة للعكس.",
+      "h": "تأمل المعادلة X'Xβ̂ = X'y وحدّد معكوس المصفوفة الذي يجب ضرب الطرفين به من اليسار لعزل β̂."
+    }
+  },
+  {
+    "id": "dm-15",
+    "topic": "dm",
+    "tier": 5,
+    "answer": 2,
+    "source": "BVA 201 - Hafta 7 Benzerlik ve Uzaklık Ölçüleri",
+    "tr": {
+      "q": "Öznitelikler arası korelasyonları kovaryans matrisiyle hesaba katan Mahalanobis uzaklığı, hangi istatistiksel koşullar altında önce standartlaştırılmış Öklid uzaklığına, ardından sıradan Öklid uzaklığına indirgenir?",
+      "o": [
+        "Öznitelik ortalamaları eşit olduğunda standartlaştırılmış Öklid'e; tüm ortalamalar sıfır olduğunda sıradan Öklid'e",
+        "Öznitelikler tam korelasyonlu olduğunda standartlaştırılmış Öklid'e; tüm öznitelikler ikili olduğunda sıradan Öklid'e",
+        "Öznitelikler korelasyonsuzsa standartlaştırılmış Öklid'e; ek olarak her varyans 1 ise sıradan Öklid'e",
+        "Minkowski uzaklık parametresi r = 1 olduğunda standartlaştırılmış Öklid'e; r = ∞ olduğunda sıradan Öklid'e"
+      ],
+      "e": "Öznitelikler korelasyonsuzsa kovaryans matrisi M köşegen dışı sıfır olan varyans matrisine (V) dönüşür ve Mahalanobis uzaklığı standartlaştırılmış Öklid'e eşitlenir. Buna ek olarak tüm varyanslar 1 ise M = I birim matrisi olur ve formül sıradan Öklid uzaklığına indirgenir.",
+      "h": "Mahalanobis formülündeki M⁻¹ kovaryans matrisi tersinin ne zaman köşegen varyans matrisine, ne zaman da birim matris I'ya dönüştüğünü düşün."
+    },
+    "en": {
+      "q": "Under which statistical conditions on the attributes does the Mahalanobis distance reduce first to standardized Euclidean distance, and further to ordinary Euclidean distance?",
+      "o": [
+        "Standardized Euclidean when all attribute means are equal; ordinary Euclidean when all means equal zero",
+        "Standardized Euclidean when attributes are perfectly correlated; ordinary Euclidean when all attributes are binary",
+        "Standardized Euclidean when attributes are uncorrelated; ordinary Euclidean when each also has variance 1",
+        "Standardized Euclidean when the Minkowski parameter is r = 1; ordinary Euclidean when the parameter is r = ∞"
+      ],
+      "e": "When attributes are uncorrelated, off-diagonal covariances vanish so the covariance matrix M becomes the diagonal variance matrix V, yielding standardized Euclidean distance. If every variance also equals 1, M = I and Mahalanobis reduces to ordinary Euclidean distance.",
+      "h": "Inspect what happens to the covariance matrix M in d_M(x, y) = √((x − y)M⁻¹(x − y)ᵀ) when off-diagonal covariances are 0 and diagonal variances equal 1."
+    },
+    "de": {
+      "q": "Unter welchen statistischen Bedingungen an die Merkmale reduziert sich die Mahalanobis-Distanz zunächst auf die standardisierte euklidische Distanz und weiter auf die gewöhnliche euklidische Distanz?",
+      "o": [
+        "Standardisiert euklidisch bei gleichen Merkmalsmittelwerten; gewöhnlich euklidisch, wenn alle Mittelwerte null sind",
+        "Standardisiert euklidisch bei perfekt korrelierten Merkmalen; gewöhnlich euklidisch bei rein binären Merkmalen",
+        "Standardisiert euklidisch bei unkorrelierten Merkmalen; gewöhnlich euklidisch, wenn zudem jede Varianz 1 ist",
+        "Standardisiert euklidisch beim Minkowski-Parameter r = 1; gewöhnlich euklidisch beim Parameterwert r = ∞"
+      ],
+      "e": "Bei unkorrelierten Merkmalen verschwinden die Nebendiagonaleinträge der Kovarianzmatrix M, sodass M zur Diagonalmatrix V der Varianzen wird (standardisierte euklidische Distanz). Sind zudem alle Varianzen gleich 1, gilt M = I und es ergibt sich die gewöhnliche euklidische Distanz.",
+      "h": "Betrachte die Kovarianzmatrix M in der Mahalanobis-Formel: Wann wird sie eine Diagonalmatrix und wann die Einheitsmatrix I?"
+    },
+    "fr": {
+      "q": "Sous quelles conditions statistiques sur les attributs la distance de Mahalanobis se réduit-elle d'abord à la distance euclidienne standardisée, puis à la distance euclidienne ordinaire ?",
+      "o": [
+        "Euclidienne standardisée si toutes les moyennes sont égales ; euclidienne ordinaire si toutes les moyennes sont nulles",
+        "Euclidienne standardisée si les attributs sont parfaitement corrélés ; euclidienne ordinaire s'ils sont binaires",
+        "Euclidienne standardisée si les attributs sont non corrélés ; ordinaire si chaque variance vaut aussi 1",
+        "Euclidienne standardisée pour le paramètre de Minkowski r = 1 ; euclidienne ordinaire lorsque r = ∞"
+      ],
+      "e": "Lorsque les attributs ne sont pas corrélés, la matrice de covariance M devient diagonale (matrice des variances V), ce qui donne la distance euclidienne standardisée. Si chaque variance vaut de plus 1, M = I et l'on retrouve la distance euclidienne ordinaire.",
+      "h": "Examinez à quelles conditions la matrice de covariance M devient d'abord diagonale, puis égale à la matrice identité I."
+    },
+    "es": {
+      "q": "¿Bajo qué condiciones estadísticas sobre los atributos se reduce la distancia de Mahalanobis primero a la distancia euclidiana estandarizada y luego a la distancia euclidiana ordinaria?",
+      "o": [
+        "Euclidiana estandarizada cuando todas las medias son iguales; euclidiana ordinaria cuando todas las medias valen cero",
+        "Euclidiana estandarizada cuando los atributos tienen correlación perfecta; euclidiana ordinaria cuando todos son binarios",
+        "Euclidiana estandarizada con atributos no correlacionados; ordinaria si además cada uno tiene varianza 1",
+        "Euclidiana estandarizada cuando el parámetro de Minkowski es r = 1; euclidiana ordinaria cuando r = ∞"
+      ],
+      "e": "Sin correlación entre atributos, las covarianzas fuera de la diagonal se anulan y M se reduce a la matriz diagonal de varianzas V (euclidiana estandarizada). Si además cada varianza es 1, M = I y coincide con la distancia euclidiana ordinaria.",
+      "h": "Analiza cuándo la matriz de covarianza M en la fórmula de Mahalanobis se vuelve diagonal y cuándo coincide con la matriz identidad I."
+    },
+    "it": {
+      "q": "Sotto quali condizioni statistiche sugli attributi la distanza di Mahalanobis si riduce prima alla distanza euclidea standardizzata e poi alla distanza euclidea ordinaria?",
+      "o": [
+        "Euclidea standardizzata quando tutte le medie sono uguali; euclidea ordinaria quando tutte le medie sono pari a zero",
+        "Euclidea standardizzata quando gli attributi sono perfettamente correlati; euclidea ordinaria quando sono tutti binari",
+        "Euclidea standardizzata con attributi incorrelati; ordinaria se inoltre ciascuno ha varianza pari a 1",
+        "Euclidea standardizzata quando il parametro di Minkowski è r = 1; euclidiana ordinaria quando r = ∞"
+      ],
+      "e": "Se gli attributi sono incorrelati, la matrice di covarianza M diventa la matrice diagonale delle varianze V, ottenendo la distanza euclidea standardizzata. Se inoltre ogni varianza è 1, M = I e si ottiene la normale distanza euclidea.",
+      "h": "Osserva quando la matrice di covarianza M nella formula di Mahalanobis diventa diagonale e quando coincide con la matrice identità I."
+    },
+    "ru": {
+      "q": "При каких статистических условиях на признаки расстояние Махаланобиса сводится сначала к стандартизированному евклидову расстоянию, а затем к обычному евклидову расстоянию?",
+      "o": [
+        "К стандартизированному евклидову при равных средних всех признаков; к обычному евклидову при нулевых средних",
+        "К стандартизированному евклидову при полной корреляции признаков; к обычному евклидову для бинарных признаков",
+        "К стандартизированному евклидову при отсутствии корреляции; к обычному, если также все дисперсии равны 1",
+        "К стандартизированному евклидову при параметре Минковского r = 1; к обычному при параметре r = ∞"
+      ],
+      "e": "При отсутствии корреляции внедиагональные элементы ковариационной матрицы M обнуляются и M становится диагональной матрицей дисперсий V (стандартизированное евклидово расстояние). Если к тому же все дисперсии равны 1, то M = I и формула переходит в обычное евклидово расстояние.",
+      "h": "Посмотрите на ковариационную матрицу M в формуле Махаланобиса: когда она становится диагональной, а когда — единичной матрицей I?"
+    },
+    "ar": {
+      "q": "تحت أي شروط إحصائية على السمات تؤول مسافة ماهالانوبيس أولًا إلى المسافة الإقليدية الموحَّدة، ثم إلى المسافة الإقليدية العادية؟",
+      "o": [
+        "إلى الإقليدية الموحَّدة عند تساوي متوسطات السمات، وإلى الإقليدية العادية عندما تكون جميع المتوسطات صفرًا",
+        "إلى الإقليدية الموحَّدة عند الارتباط التام بين السمات، وإلى الإقليدية العادية عندما تكون جميع السمات ثنائية",
+        "إلى الإقليدية الموحَّدة عند انعدام ارتباط السمات، وإلى الإقليدية العادية إذا كان تباين كل سمة أيضًا 1",
+        "إلى الإقليدية الموحَّدة عندما يكون معامل مينكوفسكي r = 1، وإلى الإقليدية العادية عندما يكون r = ∞"
+      ],
+      "e": "عند انعدام الارتباط بين السمات تنعدم العناصر خارج القطر فتصبح مصفوفة التغاير M مصفوفة تباين قطرية V (المسافة الإقليدية الموحَّدة)؛ وإذا كان كل تباين يساوي 1 تصبح M = I فتؤول إلى المسافة الإقليدية العادية.",
+      "h": "تأمل متى تتحول مصفوفة التغاير M في صيغة ماهالانوبيس إلى مصفوفة قطرية ومتى تصبح مصفوفة الوحدة I."
+    }
+  },
+  {
+    "id": "dm-16",
+    "topic": "dm",
+    "tier": 5,
+    "answer": 3,
+    "source": "Veri Madenciliği Ders Kitabı",
+    "tr": {
+      "q": "Boyutluluk laneti (curse of dimensionality) uzaklık tabanlı kümeleme ve aykırı değer tespitini neden bozar ve Temel Bileşenler Analizi (PCA) indirgenmiş yeni koordinat eksenlerini nasıl oluşturur?",
+      "o": [
+        "Yüksek boyutta uzayın hiper hacmi sıfıra daralır; PCA yeni koordinat eksenlerini yalnızca denetimli sınıf etiketlerine göre belirler",
+        "Yüksek boyutta tüm öznitelikler ikili değerlere dönüşür; PCA yeni eksenleri her sütunun min–maks orta noktalarından oluşturur",
+        "Yüksek boyutta tüm öznitelik korelasyonları 1'e eşitlenir; PCA yalnızca en küçük varyansa sahip yönleri koruyarak izdüşüm yapar",
+        "Yüksek boyutta veri seyrekleşip uzaklıklar eşitlenir; PCA veriyi kovaryans matrisinin en yüksek varyanslı özvektörlerine yansıtır"
+      ],
+      "e": "Boyut sayısı arttıkça hiper hacim üstel büyür, veri seyrekleşir ve en yakın ile en uzak noktalar arasındaki bağıl fark kaybolarak uzaklık ölçütleri anlamını yitirir. PCA, kovaryans matrisinin özvektörlerini yeni eksenler olarak seçip özdeğerlerin ölçtüğü en yüksek değişimi (varyansı) korur.",
+      "h": "Çok yüksek boyutlu uzayda hacmin üstel artışını ve PCA'nın en büyük yayılım yönlerini hangi matrisin vektörlerinden çıkardığını hatırla."
+    },
+    "en": {
+      "q": "Why does the curse of dimensionality degrade distance-based clustering and outlier detection, and how does Principal Component Analysis (PCA) construct its reduced coordinate axes?",
+      "o": [
+        "High dimensions shrink space hypervolume toward zero; PCA builds new coordinate axes strictly from supervised class labels",
+        "High dimensions convert every attribute into binary values; PCA constructs new axes from each column's min–max midpoints",
+        "High dimensions force all pairwise attribute correlations to 1; PCA projects data onto directions with the smallest variance",
+        "High dimensions make data sparse so distances converge; PCA projects data onto covariance eigenvectors of maximum variance"
+      ],
+      "e": "As dimensionality grows, hypervolume expands exponentially, making data sparse so relative differences between nearest and farthest distances vanish. PCA finds the eigenvectors of the covariance matrix as new orthogonal axes, with eigenvalues measuring the variance each axis retains.",
+      "h": "Recall how exponential hypervolume expansion affects pairwise distances, and which matrix's eigenvectors define PCA's maximum-variance axes."
+    },
+    "de": {
+      "q": "Warum beeinträchtigt der Fluch der Dimensionalität distanzbasiertes Clustering und Ausreißererkennung, und wie konstruiert die Hauptkomponentenanalyse (PCA) ihre reduzierten Koordinatenachsen?",
+      "o": [
+        "In hohen Dimensionen schrumpft das Hypervolumen gegen null; PCA bestimmt neue Koordinatenachsen ausschließlich über Klassenlabels",
+        "In hohen Dimensionen werden alle Merkmale rein binär; PCA bildet neue Koordinatenachsen aus den Min-Max-Mittelpunkten jeder Spalte",
+        "In hohen Dimensionen erreichen alle Korrelationen den Wert 1; PCA projiziert die Daten auf die Richtungen mit geringster Varianz",
+        "Hohe Dimensionen machen Daten dünn und Abstände gleichförmig; PCA projiziert auf Kovarianz-Eigenvektoren mit maximaler Varianz"
+      ],
+      "e": "Mit steigender Dimension wächst das Hypervolumen exponentiell, die Daten werden spärlich und Abstände verlieren ihre Trennschärfe. Die PCA nutzt die Eigenvektoren der Kovarianzmatrix als neue Achsen, deren Eigenwerte den jeweils erfassten Varianzanteil angeben.",
+      "h": "Erinnere dich daran, wie das exponentielle Volumenwachstum Abstände beeinflusst und aus welcher Matrix die PCA ihre neuen Achsen gewinnt."
+    },
+    "fr": {
+      "q": "Pourquoi le fléau de la dimensionnalité dégrade-t-il le clustering et la détection d'anomalies fondés sur la distance, et comment l'ACP (PCA) construit-elle ses nouveaux axes réduits ?",
+      "o": [
+        "En haute dimension l'hypervolume tend vers zéro ; l'ACP définit ses nouveaux axes uniquement à partir des étiquettes de classe",
+        "En haute dimension toutes les variables deviennent binaires ; l'ACP bâtit ses nouveaux axes avec les milieux min–max des colonnes",
+        "En haute dimension toutes les corrélations valent 1 ; l'ACP projette les données sur les directions de variance minimale",
+        "Les données deviennent clairsemées et les distances s'égalisent ; l'ACP projette sur les vecteurs propres de covariance à variance maximale"
+      ],
+      "e": "Lorsque le nombre de dimensions croît, l'hypervolume explose, les données s'éclaircissent et les distances entre points deviennent presque indiscernables. L'ACP extrait les vecteurs propres de la matrice de covariance pour former de nouveaux axes maximisant la variance (mesurée par les valeurs propres).",
+      "h": "Rappelez-vous l'effet de la croissance exponentielle du volume sur les distances et quelle matrice fournit les axes principaux de l'ACP."
+    },
+    "es": {
+      "q": "¿Por qué la maldición de la dimensionalidad perjudica el agrupamiento y la detección de atípicos basados en distancia, y cómo construye el Análisis de Componentes Principales (PCA) sus nuevos ejes reducidos?",
+      "o": [
+        "En altas dimensiones el hipervolumen se reduce a cero; PCA define los nuevos ejes usando únicamente las etiquetas de clase",
+        "En altas dimensiones todas las variables se vuelven binarias; PCA crea nuevos ejes con los puntos medios min–max de cada columna",
+        "En altas dimensiones todas las correlaciones valen 1; PCA proyecta los datos hacia las direcciones ortogonales de menor varianza",
+        "Los datos se vuelven dispersos y las distancias convergen; PCA proyecta sobre vectores propios de covarianza de máxima varianza"
+      ],
+      "e": "Al crecer las dimensiones, el hipervolumen aumenta exponencialmente, los datos se vuelven dispersos y las distancias entre puntos pierden poder discriminativo. PCA calcula los vectores propios de la matriz de covarianza como nuevos ejes cuya varianza retenida indican los valores propios.",
+      "h": "Recuerda qué sucede con la dispersión y las distancias al crecer el hipervolumen, y de qué matriz obtiene PCA sus ejes principales."
+    },
+    "it": {
+      "q": "Perché la maledizione della dimensionalità penalizza il clustering e il rilevamento di outlier basati sulla distanza, e come costruisce la PCA i nuovi assi coordinati ridotti?",
+      "o": [
+        "In alte dimensioni l'ipervolume si azzera; la PCA definisce i nuovi assi coordinati basandosi unicamente sulle etichette di classe",
+        "In alte dimensioni tutte le feature diventano binarie; la PCA ricava i nuovi assi dai punti medi min–max di ciascuna colonna",
+        "In alte dimensioni tutte le correlazioni valgono 1; la PCA proietta i dati esclusivamente sulle direzioni con varianza minima",
+        "In alte dimensioni i dati si diradano e le distanze convergono; la PCA proietta sugli autovettori di covarianza a varianza massima"
+      ],
+      "e": "All'aumentare delle dimensioni l'ipervolume cresce esponenzialmente, i dati si rarefanno e le distanze tra punti perdono capacità discriminante. La PCA utilizza gli autovettori della matrice di covarianza come nuovi assi, mentre gli autovalori misurano la varianza preservata.",
+      "h": "Ricorda l'effetto della crescita esponenziale del volume sulle distanze tra punti e da quale matrice la PCA ricava gli assi di massima varianza."
+    },
+    "ru": {
+      "q": "Почему проклятие размерности ухудшает кластеризацию и поиск выбросов на основе расстояний, и как метод главных компонент (PCA) строит новые координатные оси?",
+      "o": [
+        "В высоких размерностях гиперобъём сжимается до нуля; PCA задаёт новые координатные оси исключительно по меткам классов",
+        "В высоких размерностях все признаки становятся бинарными; PCA строит новые оси по серединам интервалов min–max столбцов",
+        "В высоких размерностях все корреляции признаков равны 1; PCA проецирует данные на направления с минимальной дисперсией",
+        "Данные разреживаются и расстояния выравниваются; PCA проецирует на собственные векторы ковариации максимальной дисперсии"
+      ],
+      "e": "С ростом числа измерений гиперобъём растёт экспоненциально, данные становятся разреженными, а различие между ближайшими и дальними точками стирается. PCA находит собственные векторы ковариационной матрицы как новые оси, а собственные значения показывают долю сохраняемой дисперсии.",
+      "h": "Вспомните, что происходит с расстояниями при экспоненциальном росте объёма и собственные векторы какой матрицы задают оси PCA."
+    },
+    "ar": {
+      "q": "لماذا تضرّ لعنة الأبعاد بالتجميع وكشف القيم الشاذة المعتمدَين على المسافة، وكيف يبني تحليل المكوّنات الرئيسية (PCA) محاور الإحداثيات المختزلة الجديدة؟",
+      "o": [
+        "في الأبعاد العالية ينكمش الحجم الفائق نحو الصفر؛ ويبني PCA المحاور الجديدة اعتمادًا على تسميات الفئات المشرفة فقط",
+        "في الأبعاد العالية تصبح جميع الخصائص ثنائية القيم؛ ويبني PCA المحاور الجديدة من منتصفات المدى min–max لكل عمود",
+        "في الأبعاد العالية تتساوى جميع الارتباطات مع 1؛ ويُسقِط PCA البيانات على الاتجاهات ذات التباين الأصغر فقط",
+        "في الأبعاد العالية تتباعد البيانات وتتقارب المسافات؛ ويُسقِط PCA على متجهات مصفوفة التغاير الذاتية لأكبر تباين"
+      ],
+      "e": "مع ازدياد الأبعاد يتضخم الحجم الفائق أسيًا فتتناثر البيانات وتتلاشى الفروق النسبية بين المسافات؛ ويعالج PCA ذلك بإيجاد المتجهات الذاتية لمصفوفة التغاير كمحاور جديدة تحفظ أكبر تباين تقيسه القيم الذاتية.",
+      "h": "تذكّر أثر التوسع الأسي للحجم الفائق في تقارب المسافات، وأي مصفوفة يستخرج منها PCA متجهاته الذاتية لتعظيم التباين."
+    }
+  }
+]

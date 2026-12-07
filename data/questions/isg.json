@@ -1,0 +1,952 @@
+[
+  {
+    "id": "isg-01",
+    "topic": "isg",
+    "tier": 1,
+    "answer": 1,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Yangının oluşabilmesi için bir arada bulunması gereken ve 'Yangın Üçgeni'ni oluşturan üç temel unsur hangisidir?",
+      "o": [
+        "Duman, karbonmonoksit ve su",
+        "Yanıcı madde, oksijen ve ısı",
+        "Elektrik akımı, metal gövde ve nem",
+        "Azot gazı, yüksek basınç ve karanlık ortam"
+      ],
+      "e": "Yangının başlaması için yanıcı madde, yakıcı madde (oksijen) ve ateşleme kaynağı (ısı) bir arada bulunmalıdır. Tüm söndürme yöntemleri bu üçgenden en az bir köşeyi devre dışı bırakmaya dayanır.",
+      "h": "Bir ateşin yanabilmesi için yakıtın yanında havadaki gaz ile başlatıcı enerjiye ihtiyaç duyulduğunu düşünün."
+    },
+    "en": {
+      "q": "Which three fundamental elements make up the 'Fire Triangle' required for a fire to occur?",
+      "o": [
+        "Smoke, carbon monoxide, and water",
+        "Combustible material, oxygen, and heat",
+        "Electric current, metal surface, and humidity",
+        "Nitrogen gas, high pressure, and darkness"
+      ],
+      "e": "A fire requires three elements together: combustible fuel, oxygen as the oxidizer, and heat as the ignition source. Every extinguishing method works by removing or disrupting at least one side of this triangle.",
+      "h": "Think of the fuel, the gas in the air that supports burning, and the energy needed to ignite it."
+    },
+    "de": {
+      "q": "Welche drei Grundelemente bilden das 'Verbrennungsdreieck' (Feuerdreieck), das für die Entstehung eines Brandes erforderlich ist?",
+      "o": [
+        "Rauch, Kohlenmonoxid und Wasser",
+        "Brennbarer Stoff, Sauerstoff und Wärme",
+        "Elektrischer Strom, Metallfläche und Feuchtigkeit",
+        "Stickstoffgas, hoher Druck und Dunkelheit"
+      ],
+      "e": "Für einen Brand müssen ein brennbarer Stoff, Sauerstoff und Wärme (Zündquelle) zusammenkommen. Alle Löschmethoden beruhen darauf, mindestens eine dieser drei Voraussetzungen zu entfernen.",
+      "h": "Denken Sie an den Brennstoff, das für die Verbrennung nötige Gas in der Luft und die Zündenergie."
+    },
+    "fr": {
+      "q": "Quels sont les trois éléments fondamentaux qui forment le « triangle du feu » nécessaire au déclenchement d'un incendie ?",
+      "o": [
+        "Fumée, monoxyde de carbone et eau",
+        "Matière combustible, oxygène et chaleur",
+        "Courant électrique, surface métallique et humidité",
+        "Gaz d'azote, haute pression et obscurité"
+      ],
+      "e": "Pour qu'un incendie démarre, il faut réunir un combustible, de l'oxygène (comburant) et de la chaleur (source d'allumage). Toutes les techniques d'extinction consistent à supprimer au moins un côté de ce triangle.",
+      "h": "Pensez au combustible, au gaz de l'air qui entretient la flamme et à l'énergie qui déclenche la combustion."
+    },
+    "es": {
+      "q": "¿Cuáles son los tres elementos fundamentales que forman el «triángulo del fuego» necesarios para que se produzca un incendio?",
+      "o": [
+        "Humo, monóxido de carbono y agua",
+        "Material combustible, oxígeno y calor",
+        "Corriente eléctrica, superficie metálica y humedad",
+        "Gas nitrógeno, alta presión y oscuridad"
+      ],
+      "e": "Para que se inicie un incendio deben coincidir un combustible, oxígeno como comburente y calor como fuente de ignición. Todo método de extinción consiste en eliminar al menos uno de estos tres elementos.",
+      "h": "Piensa en el combustible, el gas del aire que sostiene la llama y la energía necesaria para iniciar la combustión."
+    },
+    "it": {
+      "q": "Quali sono i tre elementi fondamentali che compongono il «triangolo del fuoco» necessario affinché si sviluppi un incendio?",
+      "o": [
+        "Fumo, monossido di carbonio e acqua",
+        "Materiale combustibile, ossigeno e calore",
+        "Corrente elettrica, superficie metallica e umidità",
+        "Azoto gassoso, alta pressione e oscurità"
+      ],
+      "e": "Perché si verifichi un incendio occorrono insieme combustibile, ossigeno (comburente) e calore (fonte di innesco). Tutti i metodi di estinzione mirano a eliminare almeno un lato di questo triangolo.",
+      "h": "Pensa al combustibile, al gas presente nell'aria che alimenta la fiamma e all'energia che avvia la combustione."
+    },
+    "ru": {
+      "q": "Какие три основных элемента образуют «треугольник огня», необходимый для возникновения пожара?",
+      "o": [
+        "Дым, угарный газ и вода",
+        "Горючее вещество, кислород и тепло",
+        "Электрический ток, металлическая поверхность и влажность",
+        "Газообразный азот, высокое давление и темнота"
+      ],
+      "e": "Для возникновения пожара необходимы три фактора: горючее вещество, кислород и источник тепла (воспламенения). Все способы тушения направлены на устранение хотя бы одного элемента этого треугольника.",
+      "h": "Вспомните три условия горения: топливо, газ из воздуха и источник нагревания."
+    },
+    "ar": {
+      "q": "ما العناصر الأساسية الثلاثة التي تكوّن «مثلث الحريق» اللازم لنشوب النار؟",
+      "o": [
+        "الدخان وأول أكسيد الكربون والماء",
+        "المادة القابلة للاشتعال والأكسجين والحرارة",
+        "التيار الكهربائي والسطح المعدني والرطوبة",
+        "غاز النيتروجين والضغط المرتفع والظلام"
+      ],
+      "e": "يتطلب نشوب الحريق اجتماع ثلاثة عناصر هي المادة القابلة للاشتعال والأكسجين والحرارة. وتقوم جميع طرق إطفاء الحريق على إزالة أو تعطيل أحد أضلاع هذا المثلث.",
+      "h": "فكّر في الوقود، والغاز الموجود في الهواء الذي يساعد على الاحتراق، والطاقة المسببة للاشتعال."
+    }
+  },
+  {
+    "id": "isg-02",
+    "topic": "isg",
+    "tier": 1,
+    "answer": 3,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "İş sağlığı ve güvenliğinde ergonominin temel yaklaşımı aşağıdakilerden hangisidir?",
+      "o": [
+        "Çalışanı, konfordan bağımsız olarak sabit makine ve tezgâhlara uyum sağlamaya zorlamak.",
+        "Planlı mola sürelerini tamamen kaldırarak günlük çalışma temposunu en üst düzeye çıkarmak.",
+        "Ofis ortamındaki tüm fiziksel görevleri hiçbir insan müdahalesi olmadan makinelerle yürütmek.",
+        "İşi ve fiziksel çalışma çevresini insanın özelliklerine uygun biçimde tasarlayıp uyarlamak."
+      ],
+      "e": "Yunanca 'ergon' (iş) ve 'nomos' (yasa) sözcüklerinden gelen ergonomi, 'işe göre insan değil, insana göre iş' anlayışıyla fiziksel çalışma çevresini insana uyumlu kılar; kaza, yorgunluk ve rahatsızlıkları azaltmayı amaçlar.",
+      "h": "Ergonominin makineye mi yoksa insanın anatomik ve fiziksel ihtiyaçlarına mı öncelik verdiğini düşünün."
+    },
+    "en": {
+      "q": "What is the foundational principle of ergonomics in occupational health and safety?",
+      "o": [
+        "Forcing workers to adapt their bodies to rigid machinery regardless of physical comfort.",
+        "Eliminating scheduled rest breaks to push daily production speed to its absolute maximum.",
+        "Replacing every physical office duty with fully automated and unmanned industrial machines.",
+        "Designing work tasks and the physical environment to fit the human rather than the reverse."
+      ],
+      "e": "Derived from the Greek words 'ergon' (work) and 'nomos' (law), ergonomics focuses on adapting work and the physical environment to the person—reducing injuries, fatigue, and strain while improving safety and productivity.",
+      "h": "Remember whether ergonomics adapts the worker to the workplace or adapts the workplace to the worker."
+    },
+    "de": {
+      "q": "Welches Grundprinzip verfolgt die Ergonomie im Arbeitsschutz?",
+      "o": [
+        "Beschäftigte unabhängig vom Komfort an starre Maschinen und feste Arbeitsplätze anzupassen.",
+        "Alle regulären Pausen abzuschaffen, um das tägliche Arbeitstempo auf das Maximum zu steigern.",
+        "Sämtliche körperlichen Büroaufgaben vollständig ohne jedes menschliche Zutun auszuführen.",
+        "Arbeit und physische Arbeitsumgebung an den Menschen anzupassen statt umgekehrt."
+      ],
+      "e": "Abgeleitet von den griechischen Begriffen 'ergon' (Arbeit) und 'nomos' (Gesetz), passt die Ergonomie Arbeit und Arbeitsumgebung an den Menschen an, um Unfälle, Ermüdung und Beschwerden zu minimieren.",
+      "h": "Überlegen Sie, ob der Mensch an den Arbeitsplatz oder der Arbeitsplatz an den Menschen angepasst wird."
+    },
+    "fr": {
+      "q": "Quel est le principe fondamental de l'ergonomie en santé et sécurité au travail ?",
+      "o": [
+        "Obliger les travailleurs à adapter leur corps à des machines rigides sans souci de confort.",
+        "Supprimer tous les temps de pause afin d'accélérer au maximum la cadence quotidienne.",
+        "Exécuter l'ensemble des tâches physiques de bureau sans aucune intervention humaine.",
+        "Adapter le travail et l'environnement physique à la personne plutôt que l'inverse."
+      ],
+      "e": "Issu du grec « ergon » (travail) et « nomos » (loi), le principe ergonomique consiste à concevoir le travail et l'environnement en fonction de la personne afin de prévenir les accidents, la fatigue et les troubles musculo-squelettiques.",
+      "h": "Demandez-vous si l'ergonomie adapte la personne au poste ou le poste à la personne."
+    },
+    "es": {
+      "q": "¿Cuál es el principio fundamental de la ergonomía en la seguridad y salud en el trabajo?",
+      "o": [
+        "Obligar al trabajador a adaptar su cuerpo a máquinas rígidas sin importar la comodidad.",
+        "Eliminar todos los descansos programados para aumentar al máximo el ritmo diario.",
+        "Ejecutar todas las tareas físicas de oficina sin ningún tipo de intervención humana.",
+        "Adaptar el trabajo y el entorno físico a la persona en lugar de hacerlo al revés."
+      ],
+      "e": "Proveniente del griego «ergon» (trabajo) y «nomos» (ley), la ergonomía busca diseñar las tareas y el entorno laboral a la medida del ser humano para reducir lesiones, fatiga y malestar, aumentando la seguridad y la productividad.",
+      "h": "Piensa si la ergonomía ajusta al trabajador al puesto o diseña el puesto según el trabajador."
+    },
+    "it": {
+      "q": "Qual è il principio fondamentale dell'ergonomia nella salute e sicurezza sul lavoro?",
+      "o": [
+        "Costringere il lavoratore ad adattare il proprio corpo a macchinari rigidi senza alcun comfort.",
+        "Eliminare tutte le pause programmate per portare al massimo il ritmo lavorativo quotidiano.",
+        "Svolgere tutte le attività fisiche d'ufficio interamente senza alcun intervento umano.",
+        "Adattare il lavoro e l'ambiente fisico alla persona anziché fare il contrario."
+      ],
+      "e": "Dal greco «ergon» (lavoro) e «nomos» (legge), l'ergonomia mira ad adeguare l'attività e l'ambiente lavorativo alle caratteristiche umane, riducendo infortuni, affaticamento e disturbi fisici.",
+      "h": "Rifletti se l'ergonomia adatti l'uomo alla postazione oppure la postazione all'uomo."
+    },
+    "ru": {
+      "q": "В чём заключается основной принцип эргономики в области охраны труда?",
+      "o": [
+        "Заставлять работника подстраиваться под неизменное оборудование независимо от удобства.",
+        "Отменять все плановые перерывы ради максимального ускорения ежедневного рабочего темпа.",
+        "Выполнять абсолютно все физические офисные задачи полностью без участия человека.",
+        "Приспосабливать труд и физическую рабочую среду к человеку, а не наоборот."
+      ],
+      "e": "Эргономика (от греч. ergon — работа и nomos — закон) направлена на адаптацию труда и рабочей среды под человека, чтобы снижать травматизм, утомляемость и профессиональные заболевания.",
+      "h": "Подумайте, что к чему подстраивает эргономика: человека к рабочему месту или рабочее место к человеку."
+    },
+    "ar": {
+      "q": "ما المبدأ الأساسي لعلم بيئة العمل (الإرغونوميكس) في الصحة والسلامة المهنية؟",
+      "o": [
+        "إجبار العامل على تكييف جسده مع الآلات الثابتة بغض النظر عن الراحة والسلامة.",
+        "إلغاء جميع فترات الاستراحة المقررة لرفع وتيرة العمل اليومية إلى الحد الأقصى.",
+        "تنفيذ جميع المهام المكتبية المادية آليًا بالكامل دون أي تدخل بشري على الإطلاق.",
+        "تصميم العمل وبيئة العمل المادية بما يلائم الإنسان بدلًا من العكس."
+      ],
+      "e": "يشتق مصطلح الإرغونوميكس من الكلمتين اليونانيتين «عمل» و«قانون»، ويقوم على مبدأ تصميم العمل والبيئة المحيطة بما يلائم الإنسان للحد من الإصابات والإجهاد ورفع السلامة والإنتاجية.",
+      "h": "تذكّر إن كان الهدف هو تكييف العامل مع المكان أم تكييف مكان العمل ليتناسب مع الإنسان."
+    }
+  },
+  {
+    "id": "isg-03",
+    "topic": "isg",
+    "tier": 2,
+    "answer": 0,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "İşyerinde elektrik çarpmasına maruz kalan bir kişiye müdahale ederken yapılması gereken ilk işlem nedir?",
+      "o": [
+        "Sigorta, şalter veya acil durdurma ile elektrik akımını hemen kesmek.",
+        "Zemin ıslak olsa bile kazazedeyi çıplak elle hemen çekip uzaklaştırmak.",
+        "Elektrik akımını zayıflatmak için arızalı cihazın üzerine hızla su dökmek.",
+        "Kazazedeyi iletken bir metal çubukla iterek elektrik kaynağından ayırmak."
+      ],
+      "e": "Elektrik çarpmasında ilk ve en hayati adım, sigorta, şalter veya acil durdurma yoluyla akımı kaynağından kesmektir. Islak ortamda veya yalıtım olmadan kazazedeye dokunmak kurtarıcının da çarpılmasına yol açar.",
+      "h": "Kazazedeye fiziksel olarak yaklaşmadan önce tehlikenin kaynağını ortadan kaldıran ilk adımı düşünün."
+    },
+    "en": {
+      "q": "What should be the very first action when responding to someone experiencing an electric shock at work?",
+      "o": [
+        "Cut off power immediately via the breaker, fuse, or emergency stop.",
+        "Pull the victim away immediately with bare hands, even on a wet floor.",
+        "Pour water directly onto the faulty appliance to weaken the current.",
+        "Push the victim away from the live electrical source using a metal rod."
+      ],
+      "e": "The first and most critical step during an electric shock is shutting off power immediately via the main breaker, fuse, emergency stop, or plug. Touching the victim directly—especially in damp conditions—puts the rescuer in grave danger.",
+      "h": "Before touching anyone, think of the step that eliminates the electrical hazard at its source."
+    },
+    "de": {
+      "q": "Was ist die allererste Maßnahme, wenn eine Person am Arbeitsplatz einen Stromschlag erleidet?",
+      "o": [
+        "Sofort den Strom über Sicherung, Hauptschalter oder Not-Aus abschalten.",
+        "Die betroffene Person selbst auf nassem Boden sofort mit bloßen Händen wegziehen.",
+        "Wasser über das defekte Gerät gießen, um den elektrischen Stromfluss abzuschwächen.",
+        "Die Person mithilfe einer langen Metallstange von der Stromquelle wegdrücken."
+      ],
+      "e": "Der erste und wichtigste Schritt bei einem Stromunfall ist das sofortige Abschalten der Stromzufuhr über Sicherung, Schalter oder Not-Aus. Ein direktes Berühren ohne Isolierung — besonders bei Nässe — gefährdet auch die helfende Person.",
+      "h": "Denken Sie an den Schritt, der die Gefahrenquelle beseitigt, bevor Sie sich der Person nähern."
+    },
+    "fr": {
+      "q": "Quelle doit être la toute première action face à une personne victime d'une électrisation sur le lieu de travail ?",
+      "o": [
+        "Couper aussitôt le courant au disjoncteur, au fusible ou à la prise.",
+        "Tirer immédiatement la victime à mains nues, même sur un sol humide.",
+        "Verser de l'eau sur l'appareil défectueux afin d'affaiblir le courant.",
+        "Éloigner la victime de la source électrique à l'aide d'une barre métallique."
+      ],
+      "e": "La première mesure vitale consiste à couper immédiatement l'alimentation électrique (disjoncteur, fusible, arrêt d'urgence ou prise). Toucher la victime directement, surtout en milieu humide, expose le secouriste au même danger.",
+      "h": "Avant tout contact avec la victime, pensez au geste qui supprime le danger à la source."
+    },
+    "es": {
+      "q": "¿Cuál debe ser la primera acción al auxiliar a una persona que sufre una descarga eléctrica en el trabajo?",
+      "o": [
+        "Cortar de inmediato la corriente desde el fusible, interruptor o enchufe.",
+        "Apartar a la víctima de inmediato con las manos desnudas sobre suelo mojado.",
+        "Echar agua sobre el equipo averiado para debilitar la corriente eléctrica.",
+        "Empujar a la víctima lejos de la fuente eléctrica con una barra metálica."
+      ],
+      "e": "El primer paso esencial ante una descarga eléctrica es interrumpir la energía de inmediato mediante el disyuntor, fusible, parada de emergencia o enchufe. Tocar a la persona directamente, en especial con humedad, pone en peligro mortal al rescatador.",
+      "h": "Antes de tocar a la persona afectada, piensa en la medida que elimina el peligro desde el origen."
+    },
+    "it": {
+      "q": "Quale deve essere la prima azione da compiere quando una persona subisce una scossa elettrica sul lavoro?",
+      "o": [
+        "Togliere subito tensione dal quadro, dal fusibile o dall'arresto d'emergenza.",
+        "Allontanare subito la vittima a mani nude, persino su un pavimento bagnato.",
+        "Versare subito acqua sull'apparecchio guasto per indebolire la corrente elettrica.",
+        "Spingere la vittima lontano dalla fonte elettrica con una lunga barra di metallo."
+      ],
+      "e": "Il primo passo fondamentale in caso di folgorazione è togliere subito tensione tramite quadro, fusibile, arresto d'emergenza o spina. Toccare direttamente la persona, soprattutto in ambienti umidi, mette in serio pericolo anche il soccorritore.",
+      "h": "Prima di entrare in contatto con la vittima, pensa all'intervento che elimina il pericolo alla radice."
+    },
+    "ru": {
+      "q": "Каким должно быть самое первое действие при оказании помощи человеку, попавшему под удар электрического тока на рабочем месте?",
+      "o": [
+        "Немедленно отключить ток через автомат, предохранитель или аварийную кнопку.",
+        "Сразу оттащить пострадавшего голыми руками, даже если пол вокруг влажный.",
+        "Вылить воду на неисправный электроприбор, чтобы ослабить электрический ток.",
+        "Оттолкнуть пострадавшего от источника тока с помощью металлического прута."
+      ],
+      "e": "Первым и важнейшим шагом при поражении током является немедленное отключение электроэнергии через рубильник, автомат или аварийную кнопку. Прямое прикосновение без изоляции, особенно во влажной среде, смертельно опасно для спасающего.",
+      "h": "Прежде чем прикасаться к пострадавшему, подумайте о действии, устраняющем сам источник опасности."
+    },
+    "ar": {
+      "q": "ما الإجراء الأول الذي يجب اتخاذه فورًا عند تعرّض شخص لصدمة كهربائية في مكان العمل؟",
+      "o": [
+        "فصل التيار الكهربائي فورًا من القاطع أو المنصهر أو زر الطوارئ.",
+        "سحب المصاب فورًا باليدين العاريتين حتى لو كانت الأرضية مبللة بالماء.",
+        "سكب الماء مباشرة على الجهاز المعطّل لإضعاف شدة التيار الكهربائي.",
+        "دفع المصاب بعيدًا عن مصدر الكهرباء باستخدام قضيب معدني موصل."
+      ],
+      "e": "الخطوة الأولى والأكثر أهمية عند الصدمة الكهربائية هي قطع التيار فورًا من القاطع الرئيسي أو زر الطوارئ أو القابس. فملامسة المصاب مباشرة — خصوصًا في بيئة رطبة — تعرّض المنقذ لخطر قاتل.",
+      "h": "قبل لمس المصاب، فكّر في الخطوة التي تزيل مصدر الخطر الكهربائي أولًا."
+    }
+  },
+  {
+    "id": "isg-04",
+    "topic": "isg",
+    "tier": 2,
+    "answer": 2,
+    "source": "İSG - Kişisel Koruyucu Donanım",
+    "tr": {
+      "q": "Mekanik filtre tipi (partikül tutucu) bir maskede filtre renginin koyulaşması ne anlama gelir?",
+      "o": [
+        "Filtrenin en yüksek verime ulaştığı ve suyla yıkanarak tekrar kullanılabileceği",
+        "Maskenin toz tutucudan zararlı kimyasal gaz filtresine dönüşmeye başladığı",
+        "Filtrenin tozla dolup koruyuculuğunu yitirdiği ve değiştirilmesi gerektiği",
+        "Ortam havasındaki zararlı metal ve silis tozlarının tamamen temizlendiği"
+      ],
+      "e": "Metal ve silis tozlarına karşı kullanılan mekanik filtreli maskeler havada asılı parçacıkları tutarak kısa sürede dolar. Filtre renginin koyulaşması koruyuculuğun sona erdiğini gösterir ve sık değiştirilmelidir.",
+      "h": "Toz biriktiren bir filtrenin dolup işlevini yitirdiğinde nasıl bir görsel işaret vereceğini düşünün."
+    },
+    "en": {
+      "q": "In a mechanical filter-type (particulate) respirator mask, what does a darkening filter color indicate?",
+      "o": [
+        "The filter has reached peak efficiency and can be washed in water for reuse.",
+        "The mask has shifted from trapping dust to absorbing hazardous chemical gases.",
+        "The filter is clogged with dust, no longer protects, and must be replaced.",
+        "Airborne metal and silica dust have been completely cleared from the room."
+      ],
+      "e": "Mechanical particulate filters trap airborne metal and silica dust during breathing and fill up quickly. A darker filter color signals that it has lost its protective capability and needs prompt replacement.",
+      "h": "Think about what visual sign shows that a dust-trapping filter is clogged and no longer protective."
+    },
+    "de": {
+      "q": "Was zeigt es bei einer mechanischen Partikelfiltermaske an, wenn sich die Farbe des Filters dunkel verfärbt?",
+      "o": [
+        "Dass der Filter seine höchste Leistung erreicht hat und ausgewaschen werden kann.",
+        "Dass die Maske nun statt Staubpartikeln giftige chemische Gase aus der Luft bindet.",
+        "Dass der Filter mit Staub zugesetzt ist, nicht mehr schützt und gewechselt werden muss.",
+        "Dass schädlicher Metall- und Quarzstaub vollständig aus der Raumluft entfernt wurde."
+      ],
+      "e": "Mechanische Partikelfilter gegen Metall- und Quarzstäube füllen sich beim Atmen rasch mit Staubpartikeln. Eine dunkle Verfärbung zeigt den Verlust der Schutzwirkung an, sodass der Filter ausgetauscht werden muss.",
+      "h": "Überlegen Sie, welches sichtbare Zeichen auf einen zugesetzten, nicht mehr schützenden Staubfilter hinweist."
+    },
+    "fr": {
+      "q": "Sur un masque respiratoire à filtre mécanique (anti-particules), qu'indique le noircissement de la couleur du filtre ?",
+      "o": [
+        "Que le filtre a atteint son efficacité maximale et peut être lavé puis réutilisé.",
+        "Que le masque est passé de la filtration des poussières à l'absorption des gaz chimiques.",
+        "Que le filtre est saturé de poussières, ne protège plus et doit être remplacé.",
+        "Que les poussières de métal et de silice ont totalement disparu de l'air ambiant."
+      ],
+      "e": "Les masques à filtre mécanique retenus contre les poussières métalliques et de silice se chargent rapidement en particules. Lorsque le filtre s'assombrit, il a perdu son pouvoir protecteur et doit être changé fréquemment.",
+      "h": "Pensez au signe visuel indiquant qu'un filtre à poussières est saturé et ne protège plus."
+    },
+    "es": {
+      "q": "En una mascarilla con filtro mecánico (retención de partículas), ¿qué indica que el color del filtro se oscurezca?",
+      "o": [
+        "Que el filtro ha alcanzado su máxima eficacia y puede lavarse para reutilizarlo.",
+        "Que la mascarilla ha pasado de filtrar polvo a absorber gases químicos peligrosos.",
+        "Que el filtro está saturado de polvo, ya no protege y debe sustituirse de inmediato.",
+        "Que el polvo de metal y sílice ha desaparecido por completo del aire del local."
+      ],
+      "e": "Los filtros mecánicos usados frente a polvo de metal y sílice retienen partículas suspendidas y se saturan con rapidez. El oscurecimiento del filtro indica que ha perdido su función protectora y requiere reemplazo.",
+      "h": "Piensa en la señal visual que avisa cuando un filtro de polvo está saturado y deja de proteger."
+    },
+    "it": {
+      "q": "In una maschera respiratoria con filtro meccanico (antiparticolato), che cosa indica l'inscurimento del colore del filtro?",
+      "o": [
+        "Che il filtro ha raggiunto la massima efficienza e può essere lavato e riutilizzato.",
+        "Che la maschera è passata dal trattenere polveri all'assorbire gas chimici nocivi.",
+        "Che il filtro è saturo di polvere, non protegge più e deve essere sostituito.",
+        "Che le polveri di metallo e silice sono state completamente eliminate dall'aria."
+      ],
+      "e": "I filtri meccanici usati contro polveri metalliche e di silice trattengono le particelle sospese e si saturano in fretta. Lo scurirsi del filtro segnala la perdita di efficacia protettiva e la necessità di sostituirlo.",
+      "h": "Pensa al segnale visivo che indica quando un filtro antipolvere è saturo e non protegge più."
+    },
+    "ru": {
+      "q": "О чём свидетельствует потемнение фильтра в респираторе с механическим (противопылевым) фильтром?",
+      "o": [
+        "Фильтр вышел на максимальную эффективность и готов к промывке для повторного использования.",
+        "Маска автоматически переключилась с задержки пыли на поглощение химических газов.",
+        "Фильтр забился пылью, утратил защитные свойства и подлежит немедленной замене.",
+        "Металлическая и кремниевая пыль полностью удалены из воздуха рабочего помещения."
+      ],
+      "e": "Механические фильтры, защищающие от металлической и кремниевой пыли, быстро заполняются взвешенными частицами. Потемнение цвета фильтра указывает на потерю защитных свойств и необходимость его замены.",
+      "h": "Подумайте, какой внешний признак говорит о том, что пылевой фильтр выработал свой ресурс."
+    },
+    "ar": {
+      "q": "في القناع ذي المرشح الميكانيكي (المحتجز للجسيمات)، على ماذا يدلّ تغيّر لون المرشح إلى لون داكن؟",
+      "o": [
+        "أن المرشح بلغ أقصى كفاءة ترشيح ويمكن غسله بالماء وإعادة استخدامه.",
+        "أن القناع تحوّل من حجز الغبار إلى امتصاص الغازات الكيميائية الضارة.",
+        "أن المرشح امتلأ بالغبار وفقد قدرته الوقائية ويجب استبداله فورًا.",
+        "أن غبار المعادن والسيليكا قد اختفى تمامًا من هواء مكان العمل."
+      ],
+      "e": "تُستخدم الأقنعة ذات المرشح الميكانيكي ضد غبار المعادن والسيليكا وتمتلئ بسرعة بالجسيمات العالقة. ويدلّ اسوداد أو دكانة لون المرشح على فقدانه قدرته الوقائية وضرورة تغييره باستمرار.",
+      "h": "فكّر في العلامة البصرية التي تنبّه إلى تشبّع مرشح الغبار وانتهاء صلاحيته الوقائية."
+    }
+  },
+  {
+    "id": "isg-05",
+    "topic": "isg",
+    "tier": 3,
+    "answer": 3,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Elektrik ve elektronik ekipman yangınlarında karbondioksit (CO₂) söndürücünün ilk tercih olmasının ve su kullanılmamasının nedeni nedir?",
+      "o": [
+        "CO₂ ortamdaki oksijen oranını %16'nın üzerine çıkarır; su ise yalnızca basınçlı gaz yangınlarında etkili olur.",
+        "CO₂ elektrik kablolarını iletken köpükle kaplayarak soğutur; su ise kapalı elektrik panolarına hiç ulaşamaz.",
+        "CO₂ katı yanıcıları nemlendirip soğutur; su ise hassas yüzeylerde yoğun kuru kimyevi toz kalıntısı bırakır.",
+        "CO₂ havadan ağır olup oksijeni boğar ve kalıntı bırakmaz; su ise iletken olduğundan elektrik yangınında kullanılmaz."
+      ],
+      "e": "Karbondioksit (CO₂) havadan ağır bir gazdır; oksijeni boğarak alevi söndürür ve geride kalıntı bırakmadığı için elektrik-elektronik yangınlarında ilk tercihtir. Su yalnızca A sınıfı katı yangınlarda kullanılır, elektrik ve yağ yangınlarında kullanılmaz.",
+      "h": "Hassas elektronik ekipmanlara kalıntı bırakmadan oksijeni keserek etki eden gazı düşünün."
+    },
+    "en": {
+      "q": "Why is carbon dioxide (CO₂) the first-choice extinguishing agent for electrical and electronic fires, and why must water never be used?",
+      "o": [
+        "CO₂ raises room oxygen levels above 16%, whereas water is effective only against pressurized flammable gas fires.",
+        "CO₂ coats live electrical wiring in conductive foam to cool it, whereas water cannot penetrate metal control panels.",
+        "CO₂ cools solid fuels by dampening their surface, whereas water leaves heavy corrosive dry-powder residue behind.",
+        "CO₂ is heavier than air, smothers oxygen without residue, while water is unsafe and forbidden on electrical fires."
+      ],
+      "e": "Carbon dioxide is heavier than air, extinguishes fire by smothering oxygen, and leaves zero residue—making it ideal for electrical and electronic fires. Water is restricted to Class A solid fires and must never be used on electrical or oil fires.",
+      "h": "Look for the gas agent that cuts off oxygen without leaving damaging residue on live or delicate electronics."
+    },
+    "de": {
+      "q": "Warum ist Kohlendioxid (CO₂) bei Bränden elektrischer und elektronischer Anlagen die erste Wahl und warum darf kein Wasser eingesetzt werden?",
+      "o": [
+        "CO₂ erhöht den Sauerstoffgehalt im Raum auf über 16 %, während Wasser nur bei unter Druck stehenden Gasbränden wirkt.",
+        "CO₂ überzieht elektrische Leitungen mit leitfähigem Schaum zur Kühlung, während Wasser Schaltschränke nicht erreicht.",
+        "CO₂ kühlt feste Brennstoffe durch Befeuchtung ab, während Wasser starken und korrosiven Pulverrückstand hinterlässt.",
+        "CO₂ ist schwerer als Luft, verdrängt Sauerstoff rückstandsfrei, während Wasser bei Elektrobränden strikt verboten ist."
+      ],
+      "e": "Kohlendioxid ist schwerer als Luft, löscht durch Ersticken (Sauerstoffverdrängung) und hinterlässt keinerlei Rückstände, weshalb es für Elektro- und Elektronikbrände ideal ist. Wasser eignet sich nur für Brände der Klasse A und darf bei Elektro- und Fettbränden nicht verwendet werden.",
+      "h": "Denken Sie an ein Gaslöschmittel, das Sauerstoff verdrängt und empfindliche Elektronik rückstandsfrei schützt."
+    },
+    "fr": {
+      "q": "Pourquoi le dioxyde de carbone (CO₂) est-il privilégié pour les incendies d'équipements électriques et électroniques, alors que l'eau est proscrite ?",
+      "o": [
+        "Le CO₂ fait monter le taux d'oxygène au-dessus de 16 %, tandis que l'eau n'agit efficacement que sur les feux de gaz.",
+        "Le CO₂ recouvre les câbles électriques d'une mousse conductrice, tandis que l'eau n'atteint pas les tableaux fermés.",
+        "Le CO₂ refroidit les combustibles solides en les mouillant, tandis que l'eau laisse d'épais résidus de poudre sèche.",
+        "Le CO₂, plus lourd que l'air, étouffe le feu sans résidu, tandis que l'eau est proscrite sur les feux électriques."
+      ],
+      "e": "Plus lourd que l'air, le CO₂ éteint le feu par étouffement sans laisser de résidus, ce qui en fait le premier choix pour le matériel électrique et électronique. L'eau ne sert qu'aux feux de classe A (solides) et ne doit jamais être utilisée sur l'électricité ou l'huile.",
+      "h": "Cherchez l'agent gazeux qui coupe l'oxygène sans laisser de dépôt dommageable sur l'électronique."
+    },
+    "es": {
+      "q": "¿Por qué el dióxido de carbono (CO₂) es la primera opción en incendios eléctricos y electrónicos, y por qué nunca debe usarse agua?",
+      "o": [
+        "El CO₂ eleva el oxígeno ambiental por encima del 16 %, mientras que el agua solo actúa sobre incendios de gases.",
+        "El CO₂ recubre los cables eléctricos con espuma conductora, mientras que el agua no alcanza los cuadros cerrados.",
+        "El CO₂ enfría los combustibles sólidos humedeciéndolos, mientras que el agua deja abundantes residuos de polvo.",
+        "El CO₂ pesa más que el aire, sofoca el fuego sin residuos, y el agua jamás debe usarse en incendios eléctricos."
+      ],
+      "e": "El dióxido de carbono (CO₂) pesa más que el aire, extingue por sofocación y no deja residuos, por lo que es ideal para equipos eléctricos y electrónicos. El agua solo se emplea en incendios de clase A (sólidos) y resulta peligrosa en incendios eléctricos o de aceite.",
+      "h": "Busca el agente gaseoso que priva de oxígeno a la llama sin dejar residuos sobre equipos electrónicos."
+    },
+    "it": {
+      "q": "Perché l'anidride carbonica (CO₂) è la prima scelta negli incendi di apparecchiature elettriche ed elettroniche e perché non va mai usata l'acqua?",
+      "o": [
+        "La CO₂ porta l'ossigeno ambientale oltre il 16%, mentre l'acqua risulta efficace soltanto sugli incendi di gas.",
+        "La CO₂ ricopre i cavi elettrici con schiuma conduttiva, mentre l'acqua non penetra nei quadri elettrici chiusi.",
+        "La CO₂ raffredda i combustibili solidi bagnandoli, mentre l'acqua lascia pesanti residui di polvere chimica.",
+        "La CO₂ pesa più dell'aria, soffoca il fuoco senza residui, mentre l'acqua è vietata sugli incendi elettrici."
+      ],
+      "e": "L'anidride carbonica è più pesante dell'aria, spegne l'incendio per soffocamento e non lascia residui, risultando ideale per impianti elettrici ed elettronici. L'acqua si usa solo su incendi di classe A (solidi) ed è pericolosa su elettricità e oli.",
+      "h": "Pensa all'agente gassoso che elimina l'ossigeno senza lasciare residui dannosi sull'elettronica."
+    },
+    "ru": {
+      "q": "Почему углекислый газ (CO₂) является первым выбором при тушении электроустановок и электроники, а воду применять запрещено?",
+      "o": [
+        "CO₂ повышает долю кислорода в воздухе выше 16%, тогда как вода эффективна исключительно при горении газов.",
+        "CO₂ покрывает электрические провода токопроводящей пеной, а вода не проникает внутрь закрытых электрощитов.",
+        "CO₂ охлаждает твёрдые горючие материалы смачиванием, а вода оставляет плотный слой порошкового налёта.",
+        "CO₂ тяжелее воздуха, вытесняет кислород без следов, а воду запрещено применять при электропожарах."
+      ],
+      "e": "Углекислый газ тяжелее воздуха, прекращает горение методом удушения (вытеснения кислорода) и не оставляет осадка, поэтому оптимален для электроники. Вода применяется только для пожаров класса A и опасна при горении электроприборов и масел.",
+      "h": "Выберите газообразное средство, которое перекрывает доступ кислорода и не портит электронику остатками."
+    },
+    "ar": {
+      "q": "لماذا يُعد ثاني أكسيد الكربون (CO₂) الخيار الأول في حرائق الأجهزة الكهربائية والإلكترونية، ولماذا يُمنع استخدام الماء فيها؟",
+      "o": [
+        "لأن CO₂ يرفع نسبة الأكسجين في المكان فوق 16%، بينما لا يصلح الماء إلا لإخماد حرائق الغازات فقط.",
+        "لأن CO₂ يغطي الأسلاك الكهربائية برغوة موصلة للتبريد، بينما يعجز الماء عن الوصول إلى لوحات الكهرباء.",
+        "لأن CO₂ يبرّد المواد الصلبة بالترطيب المباشر، بينما يترك الماء بقايا كثيفة من البودرة الكيميائية الجافة.",
+        "لأن CO₂ أثقل من الهواء ويخنق اللهب بلا بقايا، بينما يُحظر استخدام الماء تمامًا في الحرائق الكهربائية."
+      ],
+      "e": "يُعد غاز ثاني أكسيد الكربون أثقل من الهواء فيعمل على خنق اللهب بعزل الأكسجين ولا يترك بقايا، ما يجعله الأنسب للحرائق الكهربائية والإلكترونية. أما الماء فيُستخدم لحرائق الفئة A (الصلبة) فقط ويُحظر في حرائق الكهرباء والزيوت.",
+      "h": "فكّر في الغاز الذي يقطع الأكسجين عن اللهب دون ترك أي رواسب تتلف الأجهزة الإلكترونية."
+    }
+  },
+  {
+    "id": "isg-06",
+    "topic": "isg",
+    "tier": 3,
+    "answer": 1,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Bilgisayar başında çalışan bir kişi için aşağıdaki monitör ve oturma düzenlemelerinden hangisi ergonomik ilkelere uygundur?",
+      "o": [
+        "Monitör göze 25–35 cm mesafede, tepe noktası göz hizasının üstünde; dizler dar açıda; klavye fareden yüksekte.",
+        "Monitör 60–70 cm mesafede, tepesi göz hizasının altında; diz ve dirsekler 90 derece; klavye ile fare aynı hizada.",
+        "Monitör doğrudan parlak bir pencerenin karşısında; ayaklar yerden serbest sarkıyor; bilekler yukarı doğru bükülü.",
+        "Sandalye sabit ve dönmeyen yapıda; ekran tavan lambasına dönük eğimli; gözlere hiç mola verilmeden çalışma."
+      ],
+      "e": "Ergonomik bilgisayar çalışmasında göz-ekran mesafesi en az kol mesafesi kadar (60–70 cm), monitörün tepe noktası göz seviyesinden aşağıda olmalıdır. Ayaklar yere düz basmalı, dizler ve dirsekler 90 derece açıda ve klavye ile fare aynı yükseklikte bulunmalıdır.",
+      "h": "Kol mesafesi (60–70 cm), 90 derecelik eklem açıları ve aynı hizada duran klavye-fare kuralını hatırlayın."
+    },
+    "en": {
+      "q": "Which monitor and seating arrangement aligns with ergonomic recommendations for computer work?",
+      "o": [
+        "Monitor 25–35 cm away with its top edge above eye level, knees bent sharply, and keyboard higher than the mouse.",
+        "Monitor 60–70 cm away, top below eye level, knees and elbows at 90°, and keyboard and mouse at the same height.",
+        "Monitor directly facing a bright window, feet dangling off the floor, and wrists bent upward continuously.",
+        "Chair locked against rotating, screen tilted toward ceiling lights, and continuous viewing without eye breaks."
+      ],
+      "e": "Ergonomic workstation setup places the monitor about an arm's length away (60–70 cm) with its top edge below eye level. Feet rest flat on the floor (or a footrest), knees and elbows form 90° angles, and the keyboard and mouse sit side by side at the same height.",
+      "h": "Recall the arm's-length viewing distance, 90° joint angles, and level placement of keyboard and mouse."
+    },
+    "de": {
+      "q": "Welche Monitor- und Sitzeinstellung entspricht den ergonomischen Empfehlungen für die Bildschirmarbeit?",
+      "o": [
+        "Monitor 25–35 cm entfernt mit Oberkante über Augenhöhe, spitzem Kniewinkel und Tastatur höher als die Maus.",
+        "Monitor 60–70 cm entfernt, Oberkante unter Augenhöhe, Knie und Ellbogen 90°, Tastatur und Maus gleich hoch.",
+        "Monitor direkt gegenüber einem hellen Fenster, Füße frei in der Luft und Handgelenke dauerhaft nach oben geknickt.",
+        "Stuhl fest ohne Drehfunktion, Bildschirm zur Deckenlampe geneigt und durchgehendes Arbeiten ohne Augenpausen."
+      ],
+      "e": "Bei ergonomischer Bildschirmarbeit beträgt der Sehabstand etwa eine Armlänge (60–70 cm), die Monitoroberkante liegt unter Augenhöhe, Knie und Ellbogen bilden 90°-Winkel und Tastatur sowie Maus befinden sich nebeneinander auf derselben Höhe.",
+      "h": "Erinnern Sie sich an die Armlänge als Sehabstand, die 90°-Gelenkwinkel und die gleiche Höhe von Tastatur und Maus."
+    },
+    "fr": {
+      "q": "Quel réglage d'écran et d'assise respecte les recommandations ergonomiques pour le travail sur ordinateur ?",
+      "o": [
+        "Écran à 25–35 cm avec bord supérieur au-dessus des yeux, genoux très pliés et clavier plus haut que la souris.",
+        "Écran à 60–70 cm, sommet sous les yeux, genoux et coudes à 90°, clavier et souris à la même hauteur.",
+        "Écran placé droit face à une fenêtre lumineuse, pieds suspendus sans appui et poignets fléchis vers le haut.",
+        "Siège fixe sans rotation, écran incliné vers le plafonnier et travail continu devant l'écran sans pause visuelle."
+      ],
+      "e": "Une installation ergonomique place l'écran à environ une longueur de bras (60–70 cm) avec son sommet sous la ligne des yeux, les pieds à plat, les genoux et coudes à 90°, et le clavier et la souris côte à côte à la même hauteur.",
+      "h": "Rappelez-vous la distance d'une longueur de bras, les angles articulaires de 90° et le même niveau pour le clavier et la souris."
+    },
+    "es": {
+      "q": "¿Qué disposición del monitor y del asiento cumple con las recomendaciones ergonómicas para trabajar frente a la computadora?",
+      "o": [
+        "Monitor a 25–35 cm con el borde superior por encima de los ojos, rodillas cerradas y teclado más alto que el ratón.",
+        "Monitor a 60–70 cm, borde superior bajo los ojos, rodillas y codos a 90°, teclado y ratón a la misma altura.",
+        "Monitor directamente frente a una ventana luminosa, pies colgando sin apoyo y muñecas dobladas hacia arriba.",
+        "Silla fija sin giro, pantalla inclinada hacia la lámpara del techo y trabajo continuo frente al monitor sin pausas."
+      ],
+      "e": "La ergonomía recomienda situar el monitor a la distancia de un brazo (60–70 cm) con su parte superior por debajo de los ojos, apoyar los pies planos, mantener rodillas y codos en ángulos de 90° y colocar teclado y ratón juntos a la misma altura.",
+      "h": "Recuerda la distancia de un brazo, los ángulos de 90° en rodillas y codos y la nivelación del teclado con el ratón."
+    },
+    "it": {
+      "q": "Quale disposizione di monitor e seduta rispetta le raccomandazioni ergonomiche per il lavoro al computer?",
+      "o": [
+        "Monitor a 25–35 cm con bordo superiore sopra gli occhi, ginocchia molto chiuse e tastiera ben più alta del mouse.",
+        "Monitor a 60–70 cm, bordo superiore sotto gli occhi, ginocchia e gomiti a 90°, tastiera e mouse alla stessa altezza.",
+        "Monitor direttamente di fronte a una finestra molto luminosa, piedi sospesi da terra e polsi piegati verso l'alto.",
+        "Sedia fissa non girevole, schermo inclinato verso le luci del soffitto e lavoro continuo davanti allo schermo senza pause."
+      ],
+      "e": "Una postazione ergonomica prevede una distanza occhi-schermo di circa 60–70 cm con bordo superiore sotto il livello degli occhi, piedi ben appoggiati, ginocchia e gomiti a 90° e tastiera e mouse affiancati alla stessa altezza.",
+      "h": "Ricorda la distanza pari a un braccio, gli angoli articolari di 90° e lo stesso livello per tastiera e mouse."
+    },
+    "ru": {
+      "q": "Какая настройка монитора и посадки соответствует эргономическим рекомендациям при работе за компьютером?",
+      "o": [
+        "Монитор в 25–35 см с верхним краем выше глаз, острый угол в коленях, а клавиатура расположена выше мыши.",
+        "Монитор в 60–70 см, верхний край ниже глаз, колени и локти под углом 90°, клавиатура и мышь на одной высоте.",
+        "Монитор прямо напротив яркого окна, ноги не касаются пола и висят в воздухе, запястья выгнуты вверх.",
+        "Неподвижный невращающийся стул, экран направлен на потолочную лампу, непрерывная работа без пауз для глаз."
+      ],
+      "e": "Эргономичная посадка предполагает расстояние до экрана 60–70 см (вытянутая рука) с верхним краем монитора ниже уровня глаз, плоскую опору стоп, углы 90° в коленях и локтях и размещение клавиатуры и мыши рядом на одном уровне.",
+      "h": "Вспомните правило вытянутой руки (60–70 см), прямые углы в суставах и единый уровень клавиатуры и мыши."
+    },
+    "ar": {
+      "q": "أي ترتيب للشاشة والجلوس يتوافق مع الإرشادات الإرغونومية عند العمل أمام الحاسوب؟",
+      "o": [
+        "الشاشة على بُعد 25–35 سم وحافتها العليا فوق مستوى العينين، والركبتان بزاوية حادة جدًا، ولوحة المفاتيح أعلى من الفأرة.",
+        "الشاشة على بُعد 60–70 سم، وقمتها أسفل مستوى العينين، والركبتان والمرفقان بزاوية 90 درجة، ولوحة المفاتيح والفأرة بارتفاع واحد.",
+        "الشاشة مقابل نافذة ساطعة مباشرة مع تدلّي القدمين بحرية في الهواء دون ملامسة الأرض وثني المعصمين باستمرار لأعلى.",
+        "استخدام كرسي ثابت لا يدور وإمالة الشاشة نحو مصابيح السقف مع مواصلة العمل والنظر للشاشة دون أي فترات راحة للعينين."
+      ],
+      "e": "توصي مبادئ الإرغونوميكس بأن تكون المسافة بين العين والشاشة 60–70 سم (مسافة ذراع) مع بقاء أعلى الشاشة دون مستوى العينين، وملامسة القدمين للأرض، وزاوية 90 درجة للركبتين والمرفقين، ووضع لوحة المفاتيح والفأرة متجاورتين بالارتفاع نفسه.",
+      "h": "تذكّر مسافة الذراع (60–70 سم)، وزوايا الـ 90 درجة للمفاصل، وتساوي ارتفاع لوحة المفاتيح والفأرة."
+    }
+  },
+  {
+    "id": "isg-07",
+    "topic": "isg",
+    "tier": 4,
+    "answer": 0,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "Elektrik tesisatlarında kullanılan Kaçak Akım Rölesi (KAR) hangi çalışma prensibine göre devreyi keser?",
+      "o": [
+        "Hatta giren ve çıkan akımı karşılaştırır; insan üzerinden kaçak oluşup fark doğduğunda devreyi keser.",
+        "Ortamın bağıl nem oranını sürekli ölçer ve nem %50'yi aştığında tüm binanın elektrik beslemesini kapatır.",
+        "Yalnızca 100 Volt üzerindeki yüksek gerilime 4 dakika kesintisiz maruz kalındığında sigortayı attırır.",
+        "Elektrik panolarının önüne lastik paspas ve yalıtkan tahta ızgara sererek zeminin iletkenliğini engeller."
+      ],
+      "e": "Kaçak Akım Rölesi, elektrik hattına giren akımla çıkan akımın birbirine eşit olmasını izler. İnsan vücudundan bir kaçak akım geçerse giren ve çıkan akım arasında fark oluşur ve röle tehlikeli gerilim seviyesine ulaşmadan devreyi keser.",
+      "h": "Bir elektrik hattına giren akım ile dönen akım arasındaki dengesizliği izleyen koruma mekanizmasını düşünün."
+    },
+    "en": {
+      "q": "Based on what operating principle does a Residual Current Device (RCD / Kaçak Akım Rölesi) disconnect an electrical circuit?",
+      "o": [
+        "It compares incoming and returning current, cutting power immediately if body leakage creates a difference.",
+        "It continuously monitors ambient room humidity and shuts off all building electricity whenever moisture exceeds 50%.",
+        "It trips the circuit only after a person endures more than 100 Volts continuously for at least four full minutes.",
+        "It passively insulates the floor beneath electrical panels by placing thick rubber mats and wooden gratings."
+      ],
+      "e": "An RCD operates on the principle that current entering a circuit must equal current returning from it. If leakage occurs through a human body, a difference arises between incoming and outgoing currents and the device cuts power before reaching a dangerous level.",
+      "h": "Think of a protection device that detects a mismatch between current flowing into a line and current flowing back out."
+    },
+    "de": {
+      "q": "Nach welchem Funktionsprinzip unterbricht ein Fehlerstrom-Schutzschalter (FI-Schalter / RCD) einen Stromkreis?",
+      "o": [
+        "Er vergleicht hin- und zurückfließenden Strom und schaltet sofort ab, sobald Körperstrom eine Differenz erzeugt.",
+        "Er misst laufend die Raumluftfeuchtigkeit und trennt ab 50 % Feuchtigkeit sofort die gesamte Stromversorgung.",
+        "Er löst erst aus, wenn mehr als 100 Volt vier volle Minuten lang ohne Unterbrechung auf einen Menschen einwirken.",
+        "Er isoliert den Bodenbereich vor elektrischen Schaltschränken passiv mithilfe von Gummimatten und Holzrosten."
+      ],
+      "e": "Ein Fehlerstrom-Schutzschalter vergleicht den in eine Leitung hinein- und wieder herausfließenden Strom. Entsteht durch einen Stromfluss über den Körper eine Differenz, schaltet er den Stromkreis ab, bevor eine gefährliche Spannung erreicht wird.",
+      "h": "Denken Sie an eine Schutzeinrichtung, die ein Ungleichgewicht zwischen zufließendem und abfließendem Strom erkennt."
+    },
+    "fr": {
+      "q": "Selon quel principe de fonctionnement un dispositif différentiel à courant résiduel (DDR) coupe-t-il un circuit électrique ?",
+      "o": [
+        "Il compare courant entrant et sortant et coupe aussitôt le circuit si une fuite corporelle crée un écart.",
+        "Il mesure en continu l'humidité ambiante et coupe toute l'alimentation du bâtiment dès qu'elle dépasse 50 %.",
+        "Il ne déclenche la coupure qu'après une exposition continue de quatre minutes à une tension dépassant 100 volts.",
+        "Il isole passivement le sol devant les armoires électriques grâce à des tapis en caoutchouc et caillebotis en bois."
+      ],
+      "e": "Le dispositif différentiel vérifie que le courant entrant dans la ligne est égal au courant sortant. En cas de fuite à travers le corps humain, l'écart détecté provoque l'ouverture du circuit avant qu'un niveau dangereux ne soit atteint.",
+      "h": "Pensez à une protection qui détecte un déséquilibre entre le courant entrant dans une ligne et celui qui en ressort."
+    },
+    "es": {
+      "q": "¿Bajo qué principio de funcionamiento interrumpe un interruptor diferencial (relé de corriente residual) un circuito eléctrico?",
+      "o": [
+        "Compara la corriente entrante y saliente, cortando el circuito al detectar un desvío por fuga corporal.",
+        "Mide de forma continua la humedad ambiental y apaga toda la electricidad del edificio si supera el 50 %.",
+        "Solo interrumpe la corriente tras cuatro minutos continuos de exposición humana a más de 100 voltios.",
+        "Aísla pasivamente el suelo frente a los cuadros eléctricos mediante alfombrillas de goma y tarimas de madera."
+      ],
+      "e": "El interruptor diferencial verifica que la corriente que entra en la línea sea igual a la que sale. Si parte de la corriente se desvía a través de una persona, surge una diferencia y el dispositivo corta el circuito antes de alcanzar un nivel peligroso.",
+      "h": "Piensa en un dispositivo de protección que detecta el desequilibrio entre la corriente que entra y la que regresa."
+    },
+    "it": {
+      "q": "In base a quale principio di funzionamento un interruttore differenziale (salvavita / RCD) interrompe un circuito elettrico?",
+      "o": [
+        "Confronta corrente entrante e uscente e interrompe il circuito appena una dispersione corporea crea squilibrio.",
+        "Misura continuamente l'umidità dell'ambiente e stacca tutta la corrente dell'edificio appena supera il 50%.",
+        "Interviene soltanto dopo quattro minuti continui di esposizione umana a tensioni superiori a 100 Volt.",
+        "Isola passivamente il pavimento davanti ai quadri elettrici con tappeti in gomma e pedane isolanti in legno."
+      ],
+      "e": "L'interruttore differenziale controlla che la corrente in ingresso nella linea sia uguale a quella in uscita. Se avviene una dispersione attraverso il corpo umano si crea uno squilibrio e il circuito viene interrotto prima di raggiungere livelli pericolosi.",
+      "h": "Pensa a un dispositivo di sicurezza che rileva una differenza tra la corrente che entra nella linea e quella che ne esce."
+    },
+    "ru": {
+      "q": "На каком принципе действия основано отключение цепи устройством защитного отключения (УЗО / реле тока утечки)?",
+      "o": [
+        "Сравнивает входящий и выходящий токи в линии и размыкает цепь при разнице из-за утечки через человека.",
+        "Постоянно измеряет влажность воздуха в помещении и полностью обесточивает здание, когда она превышает 50%.",
+        "Срабатывает лишь после четырёх минут непрерывного воздействия напряжения свыше 100 Вольт на человека.",
+        "Пассивно изолирует пол перед электрощитами с помощью диэлектрических резиновых ковриков и деревянных настилов."
+      ],
+      "e": "УЗО работает по принципу равенства тока, входящего в линию и выходящего из неё. При прохождении тока утечки через человека возникает дисбаланс, и устройство отключает цепь до наступления опасного поражения.",
+      "h": "Вспомните защитный прибор, который улавливает расхождение между входящим и возвращающимся током."
+    },
+    "ar": {
+      "q": "وفق أي مبدأ عمل يقوم قاطع التسريب الأرضي (Kaçak Akım Rölesi / RCD) بفصل الدائرة الكهربائية؟",
+      "o": [
+        "يقارن بين التيار الداخل والخارج ويفصل الدائرة فورًا عند نشوء فرق بسبب تسرب عبر الجسم.",
+        "يقيس نسبة الرطوبة في الغرفة باستمرار ويفصل كهرباء المبنى بالكامل عندما تتجاوز 50%.",
+        "لا يفصل الدائرة إلا بعد تعرّض جسم الإنسان لأكثر من 100 فولت لمدة أربع دقائق متواصلة.",
+        "يعزل الأرضية أسفل لوحات الكهرباء بشكل سلبي بوضع حصائر مطاطية سميكة وشبكات خشبية."
+      ],
+      "e": "يراقب قاطع التسريب الأرضي تساوي التيار الداخل إلى الدائرة والخارج منها. وعند مرور تيار عبر جسم الإنسان يحدث فرق بين التيارين، فيبادر القاطع بفصل الدائرة قبل بلوغ مستوى خطير.",
+      "h": "فكّر في جهاز حماية يرصد أي اختلال بين مقدار التيار الداخل إلى الخط ومقدار التيار الراجع منه."
+    }
+  },
+  {
+    "id": "isg-08",
+    "topic": "isg",
+    "tier": 4,
+    "answer": 2,
+    "source": "İSG - Kişisel Koruyucu Donanım",
+    "tr": {
+      "q": "Kimyasal filtre tipi maskeler zararlı gazları nasıl etkisiz hâle getirir ve basit toz maskelerinin temel sınırı nedir?",
+      "o": [
+        "Kimyasal filtreler zehirli gazları soğutucu sıvıyla dondurur; basit toz maskeleri tüm çözücü buharlarına karşı haftalarca tam koruma sağlar.",
+        "Kimyasal filtreler yalnızca 50 mikrondan büyük parçacıkları tutar; basit toz maskeleri oksijen tüpü gibi sürekli temiz solunum havası üretir.",
+        "Kimyasal filtreler aktif granül kömürle gazları emip reaksiyona sokar; selülozik toz maskeleri kısa ömürlüdür ve 0,2–5 mikron tozu tutar.",
+        "Kimyasal filtreler yalnızca kaynak ışınlarından gözleri korur; basit toz maskeleri göz, yüz ve kulakları tamamen örten kask ekipmanıdır."
+      ],
+      "e": "Kimyasal filtre tipi maskelerde havadaki zararlı gaz, duman ve toksin partiküller aktif granül kömür tarafından emilerek reaksiyona sokulur. Genellikle selülozik elyaftan yapılan basit toz maskeleri ise çok kısa kullanım süresine sahiptir ve yalnızca 0,2–5 mikron arası tozlara karşı ağız ile burun bölgesini kapatır.",
+      "h": "Zararlı gazları emen özel granül kömür bileşenini ve basit selülozik maskelerin kısa ömrü ile mikron aralığını hatırlayın."
+    },
+    "en": {
+      "q": "How do chemical-filter masks neutralize hazardous gases, and what defines the limits of simple cellulosic dust masks?",
+      "o": [
+        "Chemical filters freeze toxic gases using liquid coolant; simple dust masks reliably block strong solvent vapors for several weeks.",
+        "Chemical filters trap only airborne particles above 50 microns; simple dust masks generate clean breathing oxygen like a compressed tank.",
+        "Chemical filters bind gases with granular activated charcoal; simple cellulosic masks wear out fast and block only 0.2–5 micron dust.",
+        "Chemical filters shield only the eyes against bright welding arcs; simple dust masks enclose the entire head, face, and ears tightly."
+      ],
+      "e": "Chemical-filter respirators use activated granular charcoal to adsorb and react with airborne gases, smoke, and toxic particles. By contrast, simple cellulosic-fiber dust masks last only briefly and cover just the mouth and nose against 0.2–5 micron dust.",
+      "h": "Recall the carbon-based granular medium that binds gases and the short lifespan of simple 0.2–5 micron cellulosic dust masks."
+    },
+    "de": {
+      "q": "Wie machen chemische Filtermasken schädliche Gase unschädlich, und welche Grenzen haben einfache Staubmasken aus Zellulosefaser?",
+      "o": [
+        "Chemische Filter frieren giftige Gase mit Kühlflüssigkeit ein; einfache Staubmasken schützen mehrere Wochen lang sicher vor Lösungsmitteldämpfen.",
+        "Chemische Filter halten nur grobe Partikel über 50 Mikrometer zurück; einfache Staubmasken liefern sauberen Sauerstoff wie eine Druckgasflasche.",
+        "Chemische Filter binden Gase mit körniger Aktivkohle; einfache Zellulosemasken halten sehr kurz und schützen nur gegen 0,2–5 Mikrometer Staub.",
+        "Chemische Filter schützen lediglich die Augen vor hellem Schweißlichtbogen; einfache Staubmasken umschließen Kopf, Gesicht und Ohren vollständig."
+      ],
+      "e": "Bei chemischen Filtermasken werden schädliche Gase, Rauch und toxische Partikel durch körnige Aktivkohle adsorbiert und zur Reaktion gebracht. Einfache Staubmasken aus Zellulosefaser haben eine sehr kurze Standzeit und bedecken Mund und Nase nur gegen 0,2–5 µm großen Staub.",
+      "h": "Denken Sie an das körnige Aktivkohlematerial zur Gasbindung und die sehr kurze Einsatzdauer einfacher Staubmasken."
+    },
+    "fr": {
+      "q": "Comment les masques à filtre chimique neutralisent-ils les gaz nocifs, et quelles sont les limites des simples masques anti-poussières en cellulose ?",
+      "o": [
+        "Les filtres chimiques gèlent les gaz toxiques avec un liquide réfrigérant ; les masques anti-poussières simples bloquent les solvants des semaines.",
+        "Les filtres chimiques ne retiennent que les particules de plus de 50 microns ; les masques simples produisent de l'oxygène pur comme une bouteille.",
+        "Les filtres chimiques neutralisent les gaz par charbon actif granulé ; les masques cellulosiques durent peu et ne filtrent que 0,2–5 microns.",
+        "Les filtres chimiques protègent uniquement les yeux de l'arc de soudage ; les masques anti-poussières simples enveloppent toute la tête et les oreilles."
+      ],
+      "e": "Dans les masques à filtre chimique, les gaz, fumées et particules toxiques sont absorbés et neutralisés par du charbon actif en granulés. Les simples masques en cellulose ont une durée d'utilisation très brève et ne couvrent que la bouche et le nez contre les poussières de 0,2 à 5 microns.",
+      "h": "Rappelez-vous le matériau carboné en granulés qui capte les gaz et la très courte durée de vie des masques simples en cellulose."
+    },
+    "es": {
+      "q": "¿Cómo neutralizan los gases nocivos las mascarillas con filtro químico y qué limita a las mascarillas simples de polvo celulósico?",
+      "o": [
+        "Los filtros químicos congelan los gases tóxicos con líquido refrigerante; las mascarillas simples bloquean vapores de disolventes por semanas.",
+        "Los filtros químicos solo detienen partículas mayores de 50 micras; las mascarillas simples producen oxígeno limpio como un cilindro portátil.",
+        "Los filtros químicos captan gases con carbón activo granulado; las mascarillas celulósicas duran muy poco y solo filtran polvo de 0,2–5 micras.",
+        "Los filtros químicos solo protegen los ojos del arco de soldadura; las mascarillas simples cubren por completo cabeza, rostro y oídos."
+      ],
+      "e": "Las mascarillas con filtro químico emplean carbón activo granulado para absorber y hacer reaccionar gases, humos y partículas tóxicas. Las mascarillas simples de celulosa tienen una vida útil muy corta y solo cubren boca y nariz contra polvo de 0,2–5 micras.",
+      "h": "Recuerda el material de carbón granulado que capta gases y la corta duración de las mascarillas celulósicas simples."
+    },
+    "it": {
+      "q": "Come neutralizzano i gas nocivi le maschere a filtro chimico e quali sono i limiti delle semplici mascherine antipolvere in cellulosa?",
+      "o": [
+        "I filtri chimici congelano i gas tossici con liquido refrigerante; le semplici mascherine antipolvere bloccano i vapori di solventi per settimane.",
+        "I filtri chimici trattengono solo particelle oltre 50 micron; le semplici mascherine generano ossigeno pulito come una bombola respiratoria.",
+        "I filtri chimici neutralizzano gas con carbone attivo granulare; le mascherine in cellulosa durano poco e filtrano solo polveri da 0,2–5 micron.",
+        "I filtri chimici proteggono solo gli occhi dall'arco di saldatura; le semplici mascherine antipolvere avvolgono tutta la testa e le orecchie."
+      ],
+      "e": "Nei filtri chimici gas nocivi, fumi e particelle tossiche vengono assorbiti e fatti reagire dal carbone attivo granulare. Le semplici mascherine in fibra di cellulosa durano pochissimo e proteggono solo bocca e naso da polveri tra 0,2 e 5 micron.",
+      "h": "Ricorda il materiale a base di carbone granulare che cattura i gas e la brevissima durata delle mascherine semplici in cellulosa."
+    },
+    "ru": {
+      "q": "Как маски с химическим фильтром обезвреживают вредные газы и в чём ограниченность простых целлюлозных пылевых масок?",
+      "o": [
+        "Химические фильтры замораживают токсичные газы хладагентом; простые пылевые маски неделями надёжно защищают от паров растворителей.",
+        "Химические фильтры задерживают лишь частицы крупнее 50 микрон; простые пылевые маски вырабатывают чистый кислород как баллон.",
+        "Химические фильтры связывают газы активным гранулированным углём; целлюлозные маски служат недолго и держат лишь пыль 0,2–5 микрон.",
+        "Химические фильтры защищают только глаза от дуги сварки; простые пылевые маски полностью герметизируют всю голову вместе с ушами."
+      ],
+      "e": "В масках с химическим фильтром вредные газы, дым и токсичные частицы поглощаются и вступают в реакцию на активном гранулированном угле. Простые пылевые маски из целлюлозного волокна служат очень недолго и прикрывают только рот и нос от пыли размером 0,2–5 микрон.",
+      "h": "Вспомните гранулированный угольный сорбент для газов и крайне короткий срок службы простых целлюлозных масок."
+    },
+    "ar": {
+      "q": "كيف تُبطل الأقنعة ذات المرشح الكيميائي مفعول الغازات الضارة، وما حدود أقنعة الغبار السليلوزية البسيطة؟",
+      "o": [
+        "تُجمّد المرشحات الكيميائية الغازات السامة بسائل تبريد خاص، بينما تحجب أقنعة الغبار البسيطة أبخرة المذيبات القوية لعدة أسابيع.",
+        "تحتجز المرشحات الكيميائية الجسيمات الأكبر من 50 ميكرونًا فقط، بينما تولّد أقنعة الغبار البسيطة أكسجينًا نقيًا مثل أسطوانة التنفس.",
+        "تمتص المرشحات الكيميائية الغازات بالفحم الحبيبي النشط؛ وأقنعة السليلوز قصيرة العمر ولا تحجب سوى غبار 0.2–5 ميكرون عن الفم والأنف.",
+        "تحمي المرشحات الكيميائية العينين فقط من إشعاع اللحام الساطع، بينما تغطي أقنعة الغبار البسيطة الرأس والوجه والأذنين بالكامل."
+      ],
+      "e": "في أقنعة المرشح الكيميائي يُمتص الغاز والدخان والجسيمات السامة وتتفاعل بواسطة الفحم الحبيبي النشط. أما أقنعة الغبار البسيطة المصنوعة من ألياف سليلوزية فمدة استخدامها قصيرة جدًا ولا تغطي إلا الفم والأنف ضد غبار يتراوح بين 0.2 و5 ميكرون.",
+      "h": "تذكّر مادة الفحم الحبيبي النشط المستخدمة لامتصاص الغازات، والعمر القصير لأقنعة الغبار السليلوزية البسيطة."
+    }
+  },
+  {
+    "id": "isg-09",
+    "topic": "isg",
+    "tier": 5,
+    "answer": 1,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Yangın güvenliğinde söndürme mekanizması, yangın sınıfı önceliği ve bina güvenlik kuralı eşleştirmelerinden hangisi doğrudur?",
+      "o": [
+        "Kuru kimyevi toz soğutma yaparak söndürür; C sınıfı gaz yangınında vana kapatılmadan alev söndürülür; söndürücüye ulaşma mesafesi en fazla 50 m'dir.",
+        "Kuru kimyevi toz zincir reaksiyonunu kırar; C sınıfı gaz yangınında önce gaz akışı kesilir; söndürücüye ulaşma mesafesi en fazla 25 m'dir.",
+        "Köpük kimyasal zincir reaksiyonunu kırar; B sınıfı sıvı yangınlarında tazyikli su önerilir; kaçış kapıları mesai bitiminde kilitlenebilir.",
+        "Karbondioksit katı maddeleri soğutarak söndürür; B sınıfı yangınlarda buhar değil doğrudan sıvı yanar; kaçış merdiveni sadece 5 kat üstünde zorunludur."
+      ],
+      "e": "Kuru kimyevi tozlar (KKT) yanmadaki kimyasal zincir reaksiyonunu engeller, C sınıfı yanıcı gaz yangınlarında yeniden alevlenmeyi önlemek için ilk ve en önemli adım gaz akışını kesmektir ve söndürme cihazına ulaşma mesafesi en fazla 25 metredir.",
+      "h": "Gaz yangınında yakıt akışını kesmenin önceliğini, KKT'nin zincir kıran etkisini ve standart 25 m erişim sınırını birlikte değerlendirin."
+    },
+    "en": {
+      "q": "In fire safety, which pairing of extinguishing mechanism, fire-class priority, and building rule is accurate?",
+      "o": [
+        "Dry chemical powder works by cooling fuel; in Class C gas fires extinguish flames before shutting the valve; maximum travel to an extinguisher is 50 m.",
+        "Dry chemical powder breaks the chain reaction; in Class C gas fires shutting off gas flow comes first; maximum reach to an extinguisher is 25 m.",
+        "Foam breaks the chemical chain reaction; in Class B liquid fires high-pressure water is recommended; escape doors may be locked after work hours.",
+        "Carbon dioxide works by cooling solids; in Class B liquid fires the liquid itself burns rather than its vapors; escape stairs are only mandatory above 5 floors."
+      ],
+      "e": "Dry chemical powder halts fire by breaking the chemical chain reaction, Class C flammable-gas fires require cutting off gas flow first so flames do not reignite, and the maximum travel distance to a fire extinguisher is 25 meters.",
+      "h": "Check together the chain-breaking action of dry powder, the priority of stopping fuel flow in gas fires, and the 25 m reach rule."
+    },
+    "de": {
+      "q": "Welche Kombination aus Löschwirkung, Brandklassen-Priorität und Gebäudeschutzregel ist im Brandschutz korrekt?",
+      "o": [
+        "Trockenlöschpulver löscht durch Abkühlung; bei Gasbränden der Klasse C wird erst die Flamme gelöscht, bevor das Ventil geschlossen wird; der Weg zum Feuerlöscher darf bis zu 50 m betragen.",
+        "Trockenlöschpulver bricht die Kettenreaktion; bei Gasbränden der Klasse C hat das Absperren der Gaszufuhr Vorrang; der maximale Weg zum Feuerlöscher beträgt 25 m.",
+        "Schaum bricht die chemische Kettenreaktion; bei Flüssigkeitsbränden der Klasse B wird starker Wasserstrahl empfohlen; Fluchttüren dürfen nach Feierabend abgeschlossen werden.",
+        "Kohlendioxid wirkt durch Abkühlung von Feststoffen; bei Klasse-B-Bränden brennt direkt die Flüssigkeit statt ihrer Dämpfe; Fluchttreppen sind erst ab 5 Etagen vorgeschrieben."
+      ],
+      "e": "Trockenlöschpulver stoppt die chemische Kettenreaktion der Verbrennung, bei Gasbränden der Klasse C ist das Schließen der Gaszufuhr der wichtigste erste Schritt gegen Wiederentzündung, und die maximale Entfernung zum Feuerlöscher beträgt 25 Meter.",
+      "h": "Prüfen Sie gemeinsam die kettenbrechende Wirkung von Pulver, das Absperren bei Gasbränden und die 25-Meter-Abstandsregel."
+    },
+    "fr": {
+      "q": "En sécurité incendie, quelle combinaison entre mécanisme d'extinction, priorité par classe de feu et règle du bâtiment est exacte ?",
+      "o": [
+        "La poudre chimique sèche éteint par refroidissement ; pour un feu de gaz de classe C, on éteint la flamme avant de fermer la vanne ; la distance maximale vers un extincteur est de 50 m.",
+        "La poudre chimique sèche rompt la réaction en chaîne ; pour un feu de gaz de classe C, on coupe d'abord le gaz ; la distance maximale vers un extincteur est de 25 m.",
+        "La mousse rompt la réaction en chaîne ; pour les liquides de classe B, l'eau sous pression est conseillée ; les portes d'évacuation peuvent être verrouillées après les horaires de travail.",
+        "Le dioxyde de carbone agit en refroidissant les solides ; dans un feu de classe B, c'est le liquide lui-même qui brûle plutôt que ses vapeurs ; l'escalier de secours n'est exigé qu'au-delà de 5 étages."
+      ],
+      "e": "La poudre chimique sèche inhibe la réaction chimique en chaîne, l'étape prioritaire d'un feu de gaz de classe C est de couper le flux de gaz pour éviter toute réinflammation, et la distance maximale pour atteindre un extincteur est de 25 mètres.",
+      "h": "Vérifiez ensemble l'action inhibitrice de la poudre sèche, la coupure prioritaire du gaz et la limite de 25 mètres."
+    },
+    "es": {
+      "q": "En seguridad contra incendios, ¿qué combinación de mecanismo de extinción, prioridad por clase de fuego y norma edilicia es correcta?",
+      "o": [
+        "El polvo químico seco actúa por enfriamiento; en fuegos de gas clase C se apaga la llama antes de cerrar la válvula; la distancia máxima al extintor es de 50 m.",
+        "El polvo químico seco rompe la reacción en cadena; en fuegos de gas clase C primero se corta el gas; la distancia máxima al extintor es de 25 m.",
+        "La espuma rompe la reacción química en cadena; en líquidos de clase B se recomienda agua a presión; las puertas de evacuación pueden cerrarse con llave tras la jornada.",
+        "El CO₂ extingue enfriando materiales sólidos; en incendios de clase B arde el líquido y no sus vapores; las escaleras de escape solo son obligatorias a partir de 5 pisos."
+      ],
+      "e": "El polvo químico seco detiene el fuego rompiendo la reacción química en cadena, en los incendios de gases inflamables (clase C) lo primordial es cerrar el flujo de gas para evitar reigniciones y la distancia máxima a un extintor es de 25 metros.",
+      "h": "Combina la ruptura de la reacción en cadena del polvo seco, el corte prioritario del gas y el límite de 25 metros."
+    },
+    "it": {
+      "q": "Nella sicurezza antincendio, quale abbinamento tra meccanismo di estinzione, priorità di classe di fuoco e norma dell'edificio è corretto?",
+      "o": [
+        "La polvere chimica agisce per raffreddamento; negli incendi di gas di classe C si spegne la fiamma prima di chiudere la valvola; la distanza massima dall'estintore è di 50 m.",
+        "La polvere chimica spezza la reazione a catena; negli incendi di gas di classe C si chiude prima il gas; la distanza massima dall'estintore è di 25 m.",
+        "La schiuma spezza la reazione chimica a catena; nei liquidi di classe B è consigliata acqua a getto; le porte di fuga possono essere chiuse a chiave fuori orario.",
+        "La CO₂ spegne raffreddando i solidi; negli incendi di classe B brucia il liquido stesso anziché i suoi vapori; le scale di fuga sono obbligatorie solo oltre i 5 piani."
+      ],
+      "e": "La polvere chimica estingue interrompendo la reazione chimica a catena, negli incendi di gas infiammabili (classe C) è fondamentale interrompere prima il flusso di gas per evitare riaccensioni e la distanza massima per raggiungere un estintore è di 25 metri.",
+      "h": "Verifica insieme l'azione inibitrice della polvere, la chiusura prioritaria del gas e la regola dei 25 metri."
+    },
+    "ru": {
+      "q": "Какое сочетание механизма тушения, приоритета по классу пожара и строительной нормы пожарной безопасности является верным?",
+      "o": [
+        "Сухой химический порошок тушит охлаждением; при пожаре газа класса C сначала сбивают пламя, не перекрывая вентиль; расстояние до огнетушителя — до 50 м.",
+        "Сухой порошок разрывает цепную реакцию; при пожаре газа класса C сначала перекрывают подачу газа; максимальный путь до огнетушителя — 25 м.",
+        "Пена разрывает цепную реакцию; при горении жидкостей класса B рекомендуют напорную воду; эвакуационные двери можно запирать после рабочего дня.",
+        "CO₂ действует за счёт охлаждения твёрдых тел; при пожаре класса B горит сама жидкость, а не её пары; пожарные лестницы обязательны только выше 5 этажей."
+      ],
+      "e": "Огнетушащие порошки останавливают горение, прерывая химическую цепную реакцию; при пожарах горючих газов (класс C) главный первый шаг — перекрыть подачу газа, а максимальное расстояние до огнетушителя составляет 25 метров.",
+      "h": "Сопоставьте обрыв цепной реакции порошком, первоочередное перекрытие газа и стандартный предел в 25 метров."
+    },
+    "ar": {
+      "q": "في السلامة من الحرائق، أي اقتران بين آلية الإطفاء وأولوية فئة الحريق وقاعدة المباني يُعد صحيحًا؟",
+      "o": [
+        "تُطفئ البودرة الكيميائية الجافة بالتبريد؛ وفي حرائق الغاز من الفئة C يُطفأ اللهب قبل إغلاق الصمام؛ وأقصى مسافة للطفاية 50 مترًا.",
+        "تكسر البودرة الجافة التفاعل المتسلسل؛ وفي حرائق الغاز الفئة C يُقطع تدفق الغاز أولًا؛ وأقصى مسافة للوصول إلى الطفاية 25 مترًا.",
+        "تكسر الرغوة التفاعل الكيميائي المتسلسل؛ وفي سوائل الفئة B يُنصح بالماء المضغوط؛ ويجوز إقفال أبواب الهروب بعد انتهاء الدوام.",
+        "يُطفئ CO₂ المواد الصلبة بالتبريد؛ وفي حرائق الفئة B يحترق السائل نفسه لا أبخرته؛ وسلالم الهروب إلزامية فقط فوق 5 طوابق."
+      ],
+      "e": "تعمل البودرة الكيميائية الجافة على كسر التفاعل الكيميائي المتسلسل للاحتراق، وفي حرائق الغازات القابلة للاشتعال (الفئة C) يُعد قطع تدفق الغاز الخطوة الأهم لمنع تجدد الاشتعال، كما لا تزيد مسافة الوصول إلى جهاز الإطفاء عن 25 مترًا.",
+      "h": "اربط بين كسر التفاعل المتسلسل بالبودرة، وأولوية إغلاق مصدر الغاز، والحد الأقصى لمسافة الوصول وهو 25 مترًا."
+    }
+  },
+  {
+    "id": "isg-10",
+    "topic": "isg",
+    "tier": 5,
+    "answer": 3,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Masa başında sinir-tendon hasarını önleyen ve yerden yük kaldırırken bel fıtığı riskini azaltan doğru ergonomik davranış çifti hangisidir?",
+      "o": [
+        "Yazarken her iki bileği sürekli masa kenarına dayamak; yerden ağırlık alırken dizleri hiç bükmeden belden öne eğilmek.",
+        "Klavye ve fareyi kol dairesinin tamamen dışına yerleştirmek; yükü vücuttan uzak tutarak gövdeyi çevirip kaldırmak.",
+        "Kolları masa yüzeyinden aşağıda tutarak yazmak; ağır nesneleri kalçaları bükmeden ani bir hareketle yerden çekmek.",
+        "Araçları 'kol dairesi' içinde tutup bileği kenara dayamamak; yükü kalça ve dizlerden eğilip vücuda yakın kaldırmak."
+      ],
+      "e": "Kolların masa yüzeyinden aşağıda kalması ve bileklerin sürekli masa kenarına dayanması sinir-tendon hasarına yol açar; çalışma araçları kol dairesi içinde olmalıdır. Bel fıtığı riskini azaltmak için dizleri bükmeden eğilme ve dönmeden kaçınılmalı, kalça ve dizlerden eğilerek yük vücuda yakın tutulmalıdır.",
+      "h": "Bilek basısını önleyen masa üstü yerleşim alanı ile omurgayı koruyan bacak destekli kaldırma tekniğini birleştirin."
+    },
+    "en": {
+      "q": "Which pair of ergonomic habits helps prevent wrist nerve-tendon injury at a desk and lowers herniated-disc risk when lifting from the floor?",
+      "o": [
+        "Resting both wrists continuously on the sharp desk edge while typing, and bending straight at the waist with locked knees to lift loads.",
+        "Placing the keyboard and mouse outside the arm circle to stretch farther, and twisting the torso while holding loads at arm's length.",
+        "Keeping forearms lower than the tabletop surface during typing, and pulling heavy objects rapidly off the floor without bending hips.",
+        "Keeping tools inside the 'arm circle' without pressing wrists on the edge, and lifting from hips and knees with weight close to the body."
+      ],
+      "e": "Letting arms drop below desk height and pressing wrists continuously on the desk edge can cause nerve-tendon injury, so tools should stay inside the arm circle. To prevent herniated discs, avoid bending with straight knees or twisting; bend at the hips and knees and hold loads close to the body.",
+      "h": "Combine the desk reach zone that avoids wrist edge pressure with the leg-powered lifting technique that protects the spine."
+    },
+    "de": {
+      "q": "Welches Paar ergonomischer Verhaltensweisen beugt Nerven-Sehnen-Schäden am Schreibtisch vor und senkt das Bandscheibenrisiko beim Heben vom Boden?",
+      "o": [
+        "Beide Handgelenke dauerhaft auf die scharfe Tischkante stützen und Lasten mit gestreckten Knien aus dem Rücken heraus anheben.",
+        "Tastatur und Maus außerhalb des Greifraums platzieren und Lasten mit verdrehtem Oberkörper weit vom eigenen Körper weg tragen.",
+        "Unterarme tiefer als die Tischplatte halten und schwere Gegenstände ruckartig ohne Hüftbeugung vom Boden nach oben ziehen.",
+        "Geräte im 'Armkreis' halten ohne Handgelenkdruck auf der Kante, und Lasten aus Hüfte und Knien eng am Körper anheben."
+      ],
+      "e": "Unter der Tischkante hängende Arme und dauerhaft aufgestützte Handgelenke fördern Nerven-Sehnen-Schäden, weshalb Arbeitsmittel im Armkreis liegen sollten. Zur Vorbeugung von Bandscheibenvorfällen hebt man aus Hüfte und Knien und trägt Lasten körpernah.",
+      "h": "Verbinden Sie den entspannten Greifbereich ohne Druck auf der Tischkante mit dem rückenschonenden Heben aus den Beinen."
+    },
+    "fr": {
+      "q": "Quelle paire de bonnes pratiques ergonomiques prévient les lésions nerfs-tendons au bureau et réduit le risque de hernie discale lors du levage au sol ?",
+      "o": [
+        "Appuyer continuellement les deux poignets sur le bord du bureau en tapant, et se pencher du dos jambes tendues pour soulever.",
+        "Placer clavier et souris hors du cercle de portée des bras, et pivoter le buste en portant la charge loin du corps.",
+        "Garder les avant-bras plus bas que le plateau de la table, et soulever brusquement les objets lourds sans fléchir les hanches.",
+        "Garder les outils dans le « cercle des bras » sans écraser les poignets, et lever en pliant hanches et genoux près du corps."
+      ],
+      "e": "Des bras sous le niveau du plateau et des poignets appuyés en permanence sur l'arête provoquent des lésions nerveuses et tendineuses ; les outils doivent rester dans le cercle des bras. Pour éviter la hernie discale, il faut fléchir hanches et genoux sans torsion et porter le poids près du corps.",
+      "h": "Associez la zone de portée évitant la pression sur les poignets à la technique de levage par les jambes protégeant la colonne."
+    },
+    "es": {
+      "q": "¿Qué par de hábitos ergonómicos previene lesiones nervio-tendinosas en el escritorio y reduce el riesgo de hernia discal al levantar peso del suelo?",
+      "o": [
+        "Apoyar ambas muñecas continuamente contra el borde de la mesa al escribir y agacharse desde la cintura sin doblar las rodillas.",
+        "Colocar el teclado y el ratón fuera del círculo de alcance de los brazos y girar el tronco llevando la carga lejos del cuerpo.",
+        "Mantener los antebrazos por debajo de la superficie de la mesa y levantar objetos pesados de golpe sin flexionar las caderas.",
+        "Dejar teclado y ratón en el «círculo del brazo» sin apoyar muñecas en el borde, y alzar desde caderas y rodillas junto al cuerpo."
+      ],
+      "e": "Tener los brazos por debajo de la mesa y presionar las muñecas contra el borde puede causar daño nervioso y tendinoso; el área de trabajo debe quedar dentro del círculo del brazo. Para prevenir hernias discales, evite doblarse con rodillas rectas o girar: flexione caderas y rodillas y acerque el peso al cuerpo.",
+      "h": "Combina la zona de alcance que evita la presión en las muñecas con el levantamiento apoyado en piernas y carga cercana."
+    },
+    "it": {
+      "q": "Quale coppia di abitudini ergonomiche previene lesioni nervo-tendinee alla scrivania e riduce il rischio di ernia del disco nel sollevamento da terra?",
+      "o": [
+        "Appoggiare continuamente entrambi i polsi sul bordo della scrivania mentre si digita e piegarsi dalla schiena a ginocchia tese per sollevare.",
+        "Collocare tastiera e mouse fuori dal raggio naturale delle braccia e ruotare il busto tenendo il carico pesante lontano dal corpo.",
+        "Tenere gli avambracci più in basso del piano del tavolo e tirare su oggetti pesanti di scatto senza piegare le anche o le ginocchia.",
+        "Tenere tastiera e mouse nel «cerchio delle braccia» senza premere i polsi sul bordo, e sollevare da anche e ginocchia col peso vicino."
+      ],
+      "e": "Braccia sotto il piano della scrivania e polsi premuti di continuo sul bordo favoriscono danni a nervi e tendini; gli strumenti devono restare nel cerchio delle braccia. Per prevenire l'ernia del disco, si solleva piegando anche e ginocchia evitando torsioni e tenendo il peso vicino al corpo.",
+      "h": "Unisci la zona di appoggio che evita pressione sui polsi alla tecnica di sollevamento con le gambe che protegge la colonna."
+    },
+    "ru": {
+      "q": "Какая пара эргономичных привычек предотвращает повреждение нервов и сухожилий за столом и снижает риск грыжи позвоночника при подъёме груза с пола?",
+      "o": [
+        "Постоянно опираться запястьями на край стола при наборе текста и наклоняться за грузом с полностью прямыми коленями.",
+        "Располагать клавиатуру и мышь вне зоны досягаемости рук и поворачивать корпус, удерживая тяжёлый груз на вытянутых руках.",
+        "Держать предплечья ниже уровня столешницы при работе и рывком поднимать тяжести с пола, не сгибая бёдер и коленей.",
+        "Держать устройства в «круге рук», не прижимая запястья к краю стола, и поднимать груз за счёт бёдер и коленей ближе к телу."
+      ],
+      "e": "Положение рук ниже столешницы и постоянный упор запястий в край стола вызывают поражение нервов и сухожилий, поэтому инструменты должны находиться в пределах «круга рук». Для профилактики грыжи нужно избегать наклонов с прямыми ногами и скручиваний, сгибая колени и бёдра и держа груз близко к корпусу.",
+      "h": "Объедините удобную зону досягаемости без давления на запястья с безопасным подъёмом тяжестей за счёт ног."
+    },
+    "ar": {
+      "q": "أي زوج من العادات الإرغونومية يمنع إصابات الأعصاب والأوتار عند المكتب ويقلّل خطر الانزلاق الغضروفي عند رفع الأثقال من الأرض؟",
+      "o": [
+        "إسناد المعصمين باستمرار على حافة المكتب أثناء الكتابة، والانحناء من الظهر دون ثني الركبتين عند رفع الأثقال.",
+        "وضع لوحة المفاتيح والفأرة خارج نطاق دائرة الذراعين، ولفّ الجذع مع حمل الثقل الثقيل بعيدًا عن الجسم.",
+        "إبقاء الساعدين أدنى من سطح المكتب أثناء العمل وسحب الأجسام الثقيلة بحركة مفاجئة دون ثني الوركين.",
+        "إبقاء الأدوات داخل «دائرة الذراع» دون ضغط المعصمين على الحافة، والرفع بثني الوركين والركبتين قرب الجسم."
+      ],
+      "e": "يؤدي انخفاض الذراعين عن سطح المكتب والضغط المستمر للمعصمين على حافته إلى إصابات الأعصاب والأوتار، لذا ينبغي بقاء الأدوات ضمن دائرة الذراع. وللوقاية من الانزلاق الغضروفي يجب تجنب الانحناء بركبتين مستقيمتين أو الالتفاف، والاعتماد على ثني الوركين والركبتين وتقريب الحمل من الجسم.",
+      "h": "اجمع بين نطاق العمل المريح الذي يجنّب المعصمين الضغط على الحافة، وتقنية الرفع المعتمدة على الساقين لحماية العمود الفقري."
+    }
+  }
+]

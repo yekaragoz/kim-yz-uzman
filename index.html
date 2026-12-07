@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kim Yapay Zeka ve Veri Bilimi Hakkında Uzman Olmak İster?</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <meta name="description" content="44 ders kaynağı tabanlı, 8 dilli, Kim Milyoner Olmak İster formatında Yapay Zeka ve Veri Bilimi bilgi yarışması.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Exo+2:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Tektur:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Animated AI Neural Network Background -->
+  <canvas id="neural-bg" aria-hidden="true"></canvas>
+  <!-- Ambient Aurora Glows (Purple / Blue / Cyan) -->
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora aurora-purple"></div>
+    <div class="aurora aurora-blue"></div>
+    <div class="aurora aurora-cyan"></div>
+  </div>
+  <!-- Victory Confetti Canvas -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Persistent Top HUD Header -->
+  <header class="topbar" id="topbar">
+    <button type="button" class="brand-btn" id="btn-brand-home" aria-label="Home">
+      <span class="brand-orb brand-logo-frame" aria-hidden="true">
+        <img src="assets/logo.jpg" alt="" class="brand-logo-img">
+      </span>
+      <span class="brand-text" data-i18n="shortTitle">YZ &amp; Veri Bilimi Uzmanı</span>
+    </button>
+
+    <div class="topbar-controls">
+      <!-- Compact "Diller" (Languages) Dropdown Tab with Country Flags -->
+      <div class="lang-menu-wrap" id="topbar-lang-wrap">
+        <button type="button" class="icon-pill lang-menu-trigger" id="btn-lang-menu" aria-expanded="false" aria-haspopup="menu">
+          <span class="lang-trigger-flag" id="topbar-flag-slot"></span>
+          <span data-i18n="languagesTab">Diller</span>
+          <span class="lang-caret" aria-hidden="true">▾</span>
+        </button>
+        <div class="lang-dropdown glass-panel hidden" id="topbar-lang-dropdown" role="menu" aria-label="Language menu"></div>
+      </div>
+
+      <!-- Theme Toggle Button (Dark / Light) -->
+      <button type="button" class="icon-pill theme-toggle" id="btn-theme-toggle" aria-pressed="false" title="Tema Değiştir">
+        <span class="theme-icon" id="theme-icon" aria-hidden="true">☀️</span>
+        <span class="theme-label" id="theme-label" data-i18n="themeLight">Aydınlık</span>
+      </button>
+
+      <!-- Sound Toggle Button -->
+      <button type="button" class="icon-pill sound-toggle" id="btn-sound-top" aria-pressed="true">
+        <span class="sound-eq" aria-hidden="true">
+          <i></i><i></i><i></i>
+        </span>
+        <span class="sound-label" id="sound-label-top" data-i18n="soundOn">Ses Açık</span>
+      </button>
+
+      <!-- Local Admin Panel Link -->
+      <a href="admin.html" class="icon-pill admin-link-pill" id="link-admin" title="Admin Paneli">
+        <span aria-hidden="true">⚙️</span>
+        <span>Admin</span>
+      </a>
+
+      <!-- Mobile Level Ladder Trigger (shown during quiz on small screens) -->
+      <button type="button" class="icon-pill mobile-ladder-btn hidden" id="btn-mobile-ladder">
+        <span class="ladder-btn-icon" aria-hidden="true">🏆</span>
+        <span id="mobile-ladder-text">1 / 15</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <!-- ==================== SCREEN 1: HOME / LOBBY ==================== -->
+    <section class="screen screen-home active" id="screen-home" aria-labelledby="home-title">
+      <div class="home-stage">
+        <!-- LEFT AI & DATA SCIENCE VISUAL RAIL -->
+        <aside class="visual-rail visual-rail-left" aria-hidden="true">
+          <!-- Visual 1: Artificial Neural Network (YSA) -->
+          <div class="visual-card glass-panel float-a">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visYsaTitle">Yapay Sinir Ağı (YSA)</span>
+              <span class="vis-tag" data-i18n="visYsaTag">İleri Yayılım</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 132" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="synGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#a855f7" stop-opacity="0.7"/>
+                  <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.65"/>
+                  <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.8"/>
+                </linearGradient>
+              </defs>
+              <!-- Synaptic Connections Layer 1 -> 2 -->
+              <g stroke="url(#synGrad)" stroke-width="1.2" opacity="0.58">
+                <line x1="34" y1="30" x2="96" y2="20"/><line x1="34" y1="30" x2="96" y2="50"/><line x1="34" y1="30" x2="96" y2="80"/><line x1="34" y1="30" x2="96" y2="110"/>
+                <line x1="34" y1="66" x2="96" y2="20"/><line x1="34" y1="66" x2="96" y2="50"/><line x1="34" y1="66" x2="96" y2="80"/><line x1="34" y1="66" x2="96" y2="110"/>
+                <line x1="34" y1="102" x2="96" y2="20"/><line x1="34" y1="102" x2="96" y2="50"/><line x1="34" y1="102" x2="96" y2="80"/><line x1="34" y1="102" x2="96" y2="110"/>
+                <!-- Layer 2 -> 3 -->
+                <line x1="96" y1="20" x2="156" y2="26"/><line x1="96" y1="20" x2="156" y2="66"/><line x1="96" y1="20" x2="156" y2="106"/>
+                <line x1="96" y1="50" x2="156" y2="26"/><line x1="96" y1="50" x2="156" y2="66"/><line x1="96" y1="50" x2="156" y2="106"/>
+                <line x1="96" y1="80" x2="156" y2="26"/><line x1="96" y1="80" x2="156" y2="66"/><line x1="96" y1="80" x2="156" y2="106"/>
+                <line x1="96" y1="110" x2="156" y2="26"/><line x1="96" y1="110" x2="156" y2="66"/><line x1="96" y1="110" x2="156" y2="106"/>
+                <!-- Layer 3 -> Out -->
+                <line x1="156" y1="26" x2="210" y2="46"/><line x1="156" y1="26" x2="210" y2="86"/>
+                <line x1="156" y1="66" x2="210" y2="46"/><line x1="156" y1="66" x2="210" y2="86"/>
+                <line x1="156" y1="106" x2="210" y2="46"/><line x1="156" y1="106" x2="210" y2="86"/>
+              </g>
+              <!-- Active Signal Highlight Paths -->
+              <path class="signal-path" d="M34 30 L96 50 L156 26 L210 46" stroke="#22d3ee" stroke-width="2.1" stroke-dasharray="5 5"/>
+              <path class="signal-path delay" d="M34 102 L96 80 L156 106 L210 86" stroke="#a855f7" stroke-width="2" stroke-dasharray="5 5"/>
+              <!-- Input Nodes -->
+              <g class="nn-node-purple">
+                <circle cx="34" cy="30" r="8" fill="#a855f7" fill-opacity="0.25" stroke="#a855f7" stroke-width="2"/>
+                <circle cx="34" cy="66" r="8" fill="#a855f7" fill-opacity="0.25" stroke="#a855f7" stroke-width="2"/>
+                <circle cx="34" cy="102" r="8" fill="#a855f7" fill-opacity="0.25" stroke="#a855f7" stroke-width="2"/>
+              </g>
+              <!-- Hidden Layer 1 -->
+              <g>
+                <circle cx="96" cy="20" r="7.5" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+                <circle cx="96" cy="50" r="7.5" fill="#3b82f6" fill-opacity="0.35" stroke="#22d3ee" stroke-width="2"/>
+                <circle cx="96" cy="80" r="7.5" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+                <circle cx="96" cy="110" r="7.5" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+              </g>
+              <!-- Hidden Layer 2 -->
+              <g>
+                <circle cx="156" cy="26" r="7.5" fill="#22d3ee" fill-opacity="0.3" stroke="#22d3ee" stroke-width="2"/>
+                <circle cx="156" cy="66" r="7.5" fill="#3b82f6" fill-opacity="0.25" stroke="#3b82f6" stroke-width="2"/>
+                <circle cx="156" cy="106" r="7.5" fill="#a855f7" fill-opacity="0.3" stroke="#a855f7" stroke-width="2"/>
+              </g>
+              <!-- Output Nodes -->
+              <g>
+                <circle cx="210" cy="46" r="9" fill="#22d3ee" fill-opacity="0.32" stroke="#22d3ee" stroke-width="2.2"/>
+                <circle cx="210" cy="86" r="9" fill="#a855f7" fill-opacity="0.25" stroke="#a855f7" stroke-width="2"/>
+              </g>
+              <text x="34" y="126" text-anchor="middle" class="svg-axis-lbl">x₁..x₃</text>
+              <text x="126" y="126" text-anchor="middle" class="svg-axis-lbl">W⁽ˡ⁾ · a + b</text>
+              <text x="210" y="126" text-anchor="middle" class="svg-axis-lbl">ŷ</text>
+            </svg>
+          </div>
+
+          <!-- Visual 2: Scatter Plot & OLS Regression -->
+          <div class="visual-card glass-panel float-b">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visScatterTitle">Scatter Plot &amp; Regresyon</span>
+              <span class="vis-tag cyan" data-i18n="visScatterTag">OLS • R² = 0.94</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Subtle Grid -->
+              <g class="svg-grid-lines" stroke-width="1">
+                <line x1="28" y1="20" x2="224" y2="20"/>
+                <line x1="28" y1="48" x2="224" y2="48"/>
+                <line x1="28" y1="76" x2="224" y2="76"/>
+                <line x1="76" y1="14" x2="76" y2="104"/>
+                <line x1="130" y1="14" x2="130" y2="104"/>
+                <line x1="184" y1="14" x2="184" y2="104"/>
+              </g>
+              <!-- Axes -->
+              <path d="M28 14 V104 H226" class="svg-axis" stroke-width="1.6"/>
+              <!-- Confidence Ribbon -->
+              <polygon points="36,99 216,31 216,15 36,84" fill="#3b82f6" fill-opacity="0.14"/>
+              <!-- OLS Regression Line -->
+              <line x1="36" y1="92" x2="216" y2="23" stroke="url(#synGrad)" stroke-width="2.4" stroke-linecap="round"/>
+              <!-- Cluster / Scatter Data Points -->
+              <g fill="#22d3ee">
+                <circle cx="46" cy="84" r="3.6"/><circle cx="62" cy="89" r="3.2"/><circle cx="74" cy="72" r="3.8"/>
+                <circle cx="90" cy="77" r="3.2"/><circle cx="106" cy="61" r="3.8"/><circle cx="122" cy="64" r="3.4"/>
+                <circle cx="142" cy="48" r="3.8"/><circle cx="160" cy="52" r="3.4"/><circle cx="178" cy="36" r="3.8"/>
+                <circle cx="196" cy="33" r="3.5"/><circle cx="210" cy="22" r="4"/>
+              </g>
+              <g fill="#a855f7" opacity="0.88">
+                <circle cx="54" cy="95" r="3.1"/><circle cx="84" cy="64" r="3.2"/><circle cx="116" cy="54" r="3.2"/>
+                <circle cx="136" cy="60" r="3.1"/><circle cx="152" cy="40" r="3.4"/><circle cx="188" cy="44" r="3.1"/>
+                <circle cx="204" cy="28" r="3.3"/>
+              </g>
+              <text x="128" y="121" text-anchor="middle" class="svg-axis-lbl">ŷ = β₀ + β₁x + ε</text>
+            </svg>
+          </div>
+
+          <!-- Visual 3: Convex Loss & Gradient Descent -->
+          <div class="visual-card glass-panel float-c">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visLossTitle">Gradyan İnişi</span>
+              <span class="vis-tag purple" data-i18n="visLossTag">Kayıp Minimizasyonu</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 116" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M24 12 V94 H224" class="svg-axis" stroke-width="1.5"/>
+              <!-- Convex Loss Curve J(w) -->
+              <path d="M40 20 Q124 152 208 20" stroke="#a855f7" stroke-width="2.4" fill="none"/>
+              <!-- Gradient Descent Trajectory -->
+              <path d="M56 44 L76 66 L100 81 L124 86" stroke="#22d3ee" stroke-width="1.8" stroke-dasharray="3 3"/>
+              <circle cx="56" cy="44" r="4" fill="#a855f7"/>
+              <circle cx="76" cy="66" r="4" fill="#3b82f6"/>
+              <circle cx="100" cy="81" r="4" fill="#06b6d4"/>
+              <circle class="pulse-dot" cx="124" cy="86" r="5.5" fill="#22d3ee" stroke="#ffffff" stroke-width="1.5"/>
+              <text x="124" y="110" text-anchor="middle" class="svg-axis-lbl">θ ← θ − η · ∇J(θ)</text>
+              <text x="166" y="42" class="svg-axis-lbl">min J(θ*)</text>
+            </svg>
+          </div>
+
+          <!-- Visual 4 (Left): Confusion Matrix Heatmap -->
+          <div class="visual-card glass-panel float-a">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visConfTitle">Karmaşıklık Matrisi</span>
+              <span class="vis-tag cyan" data-i18n="visConfTag">F1 = 0.96 • Doğruluk</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="95" y="14" text-anchor="middle" class="svg-axis-lbl">Pred +</text>
+              <text x="175" y="14" text-anchor="middle" class="svg-axis-lbl">Pred −</text>
+              <text x="26" y="43" text-anchor="middle" class="svg-axis-lbl">Act +</text>
+              <text x="26" y="81" text-anchor="middle" class="svg-axis-lbl">Act −</text>
+              <!-- TP -->
+              <rect x="56" y="21" width="76" height="34" rx="7" fill="#10b981" fill-opacity="0.34" stroke="#34d399" stroke-width="1.6"/>
+              <text x="94" y="42" text-anchor="middle" class="svg-cell-val">TP 92%</text>
+              <!-- FN -->
+              <rect x="138" y="21" width="76" height="34" rx="7" fill="#a855f7" fill-opacity="0.16" stroke="#a855f7" stroke-opacity="0.5" stroke-width="1.2"/>
+              <text x="176" y="42" text-anchor="middle" class="svg-axis-lbl">FN 3%</text>
+              <!-- FP -->
+              <rect x="56" y="61" width="76" height="34" rx="7" fill="#3b82f6" fill-opacity="0.16" stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1.2"/>
+              <text x="94" y="82" text-anchor="middle" class="svg-axis-lbl">FP 4%</text>
+              <!-- TN -->
+              <rect x="138" y="61" width="76" height="34" rx="7" fill="#22d3ee" fill-opacity="0.3" stroke="#22d3ee" stroke-width="1.6"/>
+              <text x="176" y="82" text-anchor="middle" class="svg-cell-val">TN 96%</text>
+            </svg>
+          </div>
+
+          <!-- Visual 5 (Left): ROC Curve & AUC -->
+          <div class="visual-card glass-panel float-b">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visRocTitle">ROC Eğrisi &amp; AUC</span>
+              <span class="vis-tag purple" data-i18n="visRocTag">AUC = 0.97</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="svg-grid-lines" stroke-width="1">
+                <line x1="30" y1="22" x2="222" y2="22"/>
+                <line x1="30" y1="54" x2="222" y2="54"/>
+                <line x1="94" y1="12" x2="94" y2="94"/>
+                <line x1="158" y1="12" x2="158" y2="94"/>
+              </g>
+              <path d="M30 12 V94 H224" class="svg-axis" stroke-width="1.5"/>
+              <!-- Random classifier diagonal -->
+              <line x1="30" y1="94" x2="222" y2="14" stroke="#94a3b8" stroke-opacity="0.45" stroke-width="1.3" stroke-dasharray="4 3"/>
+              <!-- Shaded AUC Area -->
+              <path d="M30 94 C34 38 56 18 118 15 C166 13 200 14 222 14 L222 94 Z" fill="#22d3ee" fill-opacity="0.16"/>
+              <!-- ROC Curve -->
+              <path d="M30 94 C34 38 56 18 118 15 C166 13 200 14 222 14" stroke="url(#synGrad)" stroke-width="2.6" fill="none"/>
+              <!-- Optimal threshold dot -->
+              <circle class="pulse-dot" cx="56" cy="28" r="4.8" fill="#22d3ee" stroke="#ffffff" stroke-width="1.4"/>
+              <text x="128" y="108" text-anchor="middle" class="svg-axis-lbl">FPR (1 − Specificity)</text>
+              <text x="16" y="54" text-anchor="middle" class="svg-axis-lbl" transform="rotate(-90 16 54)">TPR</text>
+            </svg>
+          </div>
+
+          <!-- Visual 6 (Left): K-Means Clustering -->
+          <div class="visual-card glass-panel float-c">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visClusterTitle">K-Means Kümeleme</span>
+              <span class="vis-tag cyan" data-i18n="visClusterTag">K = 3 • Merkezler</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 10 V96 H226" class="svg-axis" stroke-width="1.4"/>
+              <!-- Cluster 1 (Purple) -->
+              <circle cx="64" cy="40" r="24" fill="#a855f7" fill-opacity="0.11" stroke="#a855f7" stroke-opacity="0.5" stroke-dasharray="3 3"/>
+              <g fill="#c084fc"><circle cx="52" cy="34" r="3"/><circle cx="72" cy="30" r="3"/><circle cx="58" cy="52" r="3"/><circle cx="75" cy="48" r="2.8"/></g>
+              <circle cx="64" cy="40" r="4.8" fill="#a855f7" stroke="#ffffff" stroke-width="1.4"/>
+              <!-- Cluster 2 (Blue) -->
+              <circle cx="132" cy="70" r="22" fill="#3b82f6" fill-opacity="0.12" stroke="#3b82f6" stroke-opacity="0.5" stroke-dasharray="3 3"/>
+              <g fill="#60a5fa"><circle cx="120" cy="64" r="3"/><circle cx="144" cy="66" r="3"/><circle cx="128" cy="82" r="3"/><circle cx="140" cy="78" r="2.8"/></g>
+              <circle cx="132" cy="70" r="4.8" fill="#3b82f6" stroke="#ffffff" stroke-width="1.4"/>
+              <!-- Cluster 3 (Cyan) -->
+              <circle cx="186" cy="34" r="23" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.55" stroke-dasharray="3 3"/>
+              <g fill="#67e8f9"><circle cx="174" cy="26" r="3"/><circle cx="196" cy="28" r="3"/><circle cx="178" cy="44" r="3"/><circle cx="198" cy="42" r="2.8"/></g>
+              <circle class="pulse-dot" cx="186" cy="34" r="4.8" fill="#22d3ee" stroke="#ffffff" stroke-width="1.4"/>
+              <text x="124" y="108" text-anchor="middle" class="svg-axis-lbl">argmin &Sigma; &Vert;x &minus; &mu;ₖ&Vert;&sup2;</text>
+            </svg>
+          </div>
+        </aside>
+
+        <!-- CENTER MAIN LOBBY CARD -->
+        <div class="home-card glass-panel">
+        <div class="hero-emblem hero-logo-emblem" aria-hidden="true">
+          <div class="emblem-ring ring-outer"></div>
+          <div class="emblem-ring ring-mid"></div>
+          <div class="emblem-ring ring-inner"></div>
+          <div class="emblem-core emblem-logo-core">
+            <img src="assets/logo.jpg" alt="AI &amp; Data Science Quiz Logo" class="hero-logo-img">
+          </div>
+        </div>
+
+        <div class="hero-kicker" data-i18n="heroKicker">AI TABANLI BİLGİ YARIŞMASI • 44 DERS KAYNAĞI</div>
+        <h1 class="hero-title" id="home-title" data-i18n="gameTitle">Kim Yapay Zeka ve Veri Bilimi Hakkında Uzman Olmak İster?</h1>
+        <p class="hero-subtitle" data-i18n="heroSubtitle">
+          Kolaydan zora 15 aşamalık seviyeyi geç, 4 stratejik jokeri kullan, anında açıklamalarla öğren ve Büyük Yapay Zeka Uzmanı unvanını kazan!
+        </p>
+
+        <!-- Detailed Show Highlights Strip -->
+        <div class="home-features-grid">
+          <div class="feature-mini">
+            <span class="feature-ico" aria-hidden="true">🎯</span>
+            <div class="feature-copy">
+              <strong data-i18n="feat1Title">15 Aşama</strong>
+              <span data-i18n="feat1Desc">Kolaydan uzmana kademeli zorluk</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <span class="feature-ico" aria-hidden="true">⚡</span>
+            <div class="feature-copy">
+              <strong data-i18n="feat2Title">4 Stratejik Joker</strong>
+              <span data-i18n="feat2Desc">50:50 • Seyirci • YZ • Değiştir</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <span class="feature-ico" aria-hidden="true">🛡️</span>
+            <div class="feature-copy">
+              <strong data-i18n="feat3Title">2 Güvenli Baraj</strong>
+              <span data-i18n="feat3Desc">5. ve 10. seviyede garantili puan</span>
+            </div>
+          </div>
+          <div class="feature-mini">
+            <span class="feature-ico" aria-hidden="true">💡</span>
+            <div class="feature-copy">
+              <strong data-i18n="feat4Title">Anında Açıklama</strong>
+              <span data-i18n="feat4Desc">Her soru sonunda kaynaklı özet</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Collapsible "Diller" (Languages) Tab — hidden until clicked -->
+        <div class="home-section home-lang-section">
+          <div class="home-lang-tab-row">
+            <button type="button" class="btn-lang-tab" id="btn-home-lang-tab" aria-expanded="false" aria-controls="home-lang-drawer">
+              <span class="lang-tab-left">
+                <span id="home-flag-slot"></span>
+                <span class="lang-tab-title" data-i18n="languagesTab">Diller</span>
+                <span class="lang-tab-current" id="home-lang-current">Türkçe</span>
+              </span>
+              <span class="lang-tab-arrow" aria-hidden="true">▾</span>
+            </button>
+          </div>
+          <div class="home-lang-drawer hidden" id="home-lang-drawer">
+            <div class="home-lang-grid" id="home-lang-grid" role="group" aria-label="Language selection"></div>
+          </div>
+        </div>
+
+        <!-- Category / Mode Selector -->
+        <div class="home-section">
+          <div class="section-label">
+            <span class="label-dot cyan"></span>
+            <span data-i18n="selectMode">Yarışma Kategorisi</span>
+          </div>
+          <div class="mode-grid" id="mode-grid" role="radiogroup" aria-label="Quiz category"></div>
+        </div>
+
+        <!-- Primary Action Row: Start + Audio Toggle -->
+        <div class="home-actions">
+          <button type="button" class="btn-primary-hero" id="btn-start-game">
+            <span class="btn-glow"></span>
+            <span class="btn-play-icon" aria-hidden="true">▶</span>
+            <span data-i18n="startGame">Oyuna Başla</span>
+          </button>
+
+          <button type="button" class="btn-secondary-hero sound-toggle" id="btn-sound-home" aria-pressed="true">
+            <span class="sound-eq" aria-hidden="true">
+              <i></i><i></i><i></i>
+            </span>
+            <span id="sound-label-home" data-i18n="musicAndSfxOn">Müzik &amp; Ses: Açık</span>
+          </button>
+        </div>
+
+        <!-- Music Vibe Switcher & Local MP3 Loader -->
+        <div class="music-vibe-bar" role="group" aria-label="Background music style">
+          <button type="button" class="vibe-pill active" id="btn-music-fun" data-music-style="fun">
+            <span aria-hidden="true">🎻</span>
+            <span data-i18n="musicFun">Eğlenceli Drama</span>
+          </button>
+          <button type="button" class="vibe-pill" id="btn-music-tension" data-music-style="tension">
+            <span aria-hidden="true">🎬</span>
+            <span data-i18n="musicTension">Gerilim Modu</span>
+          </button>
+          <label class="vibe-pill mp3-pick-pill" id="lbl-music-mp3">
+            <span aria-hidden="true">🎵</span>
+            <span id="mp3-pick-label" data-i18n="musicUploadMp3">MP3 Seç</span>
+            <input type="file" id="input-custom-mp3" accept="audio/*" hidden>
+          </label>
+          <button type="button" class="vibe-clear-btn hidden" id="btn-clear-mp3" title="MP3 Kaldır">✕</button>
+        </div>
+
+        <!-- Live Stats Strip -->
+        <div class="home-stats">
+          <div class="stat-chip">
+            <span class="stat-val" id="stat-bank-count">0</span>
+            <span class="stat-lbl" data-i18n="statQuestions">Soru Havuzu</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-val">8</span>
+            <span class="stat-lbl" data-i18n="statLanguages">Dil Desteği</span>
+          </div>
+          <div class="stat-chip">
+            <span class="stat-val">4+1</span>
+            <span class="stat-lbl" data-i18n="statJokers">Stratejik Joker</span>
+          </div>
+          <div class="stat-chip highlight">
+            <span class="stat-val" id="stat-best-score">0 XP</span>
+            <span class="stat-lbl" data-i18n="statBestScore">En Yüksek Skor</span>
+          </div>
+        </div>
+
+        <!-- Career Telemetry & Mastery Progress -->
+        <div class="career-panel">
+          <div class="career-row">
+            <div class="career-item">
+              <span class="career-lbl" data-i18n="careerHighestRank">En Yüksek Ünvan</span>
+              <strong class="career-val accent" id="career-best-rank">—</strong>
+            </div>
+            <div class="career-item">
+              <span class="career-lbl" data-i18n="careerGamesPlayed">Tamamlanan Oyun</span>
+              <strong class="career-val" id="career-games">0</strong>
+            </div>
+            <div class="career-item mastery-col">
+              <div class="mastery-head">
+                <span class="career-lbl" data-i18n="careerMastery">Soru Keşfi</span>
+                <strong class="career-val" id="career-mastery-text">0 / 112</strong>
+              </div>
+              <div class="mastery-track">
+                <div class="mastery-fill" id="career-mastery-bar" style="width: 0%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Covered 9 Subject Domains -->
+        <div class="home-topics-block">
+          <div class="section-label compact">
+            <span class="label-dot"></span>
+            <span data-i18n="topicsCoveredLabel">Kapsanan Ders Alanları (9 Konu)</span>
+          </div>
+          <div class="home-topics-strip" id="home-topics-strip"></div>
+        </div>
+
+        <!-- Keyboard Shortcuts Footer -->
+        <div class="shortcuts-bar">
+          <span aria-hidden="true">⌨️</span>
+          <span data-i18n="shortcutsHint">Klavye: A–D veya 1–4 şık seçimi • Enter sonraki soru • M ses aç/kapat</span>
+        </div>
+      </div>
+
+        <!-- RIGHT AI & DATA SCIENCE VISUAL RAIL -->
+        <aside class="visual-rail visual-rail-right" aria-hidden="true">
+          <!-- Visual 4: Batch Normalization & Z-Score Equation + Gaussian Bell Shift -->
+          <div class="visual-card glass-panel float-b">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visNormTitle">Batch Normalizasyon</span>
+              <span class="vis-tag cyan" data-i18n="visNormTag">Standartlaştırma</span>
+            </div>
+            <div class="formula-box" dir="ltr">
+              <div class="math-frac-row">
+                <span class="math-lhs">x&#770; =</span>
+                <span class="math-frac">
+                  <span class="math-num">x &minus; &mu;<sub>B</sub></span>
+                  <span class="math-den">&radic;(&sigma;&sup2;<sub>B</sub> + &epsilon;)</span>
+                </span>
+              </div>
+              <div class="math-sub-eq">y<sub>i</sub> = &gamma; &middot; x&#770;<sub>i</sub> + &beta;</div>
+            </div>
+            <svg class="vis-svg compact" viewBox="0 0 240 68" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="16" y1="56" x2="224" y2="56" class="svg-axis" stroke-width="1.3"/>
+              <!-- Raw shifted distribution -->
+              <path d="M98 56 C120 56 138 18 164 18 C190 18 202 56 220 56" stroke="#a855f7" stroke-width="1.8" stroke-dasharray="4 3" fill="#a855f7" fill-opacity="0.1"/>
+              <!-- Normalized N(0,1) distribution -->
+              <path d="M40 56 C68 56 84 10 108 10 C132 10 148 56 176 56 Z" fill="#22d3ee" fill-opacity="0.2" stroke="#22d3ee" stroke-width="2.2"/>
+              <line x1="108" y1="10" x2="108" y2="56" stroke="#22d3ee" stroke-width="1.2" stroke-dasharray="2 2"/>
+              <text x="108" y="66" text-anchor="middle" class="svg-axis-lbl">&mu; = 0, &sigma; = 1</text>
+            </svg>
+          </div>
+
+          <!-- Visual 5: Activation Curves (ReLU & Sigmoid) + Softmax -->
+          <div class="visual-card glass-panel float-a">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visActTitle">ReLU &amp; Sigmoid</span>
+              <span class="vis-tag purple" data-i18n="visActTag">Aktivasyon + Softmax</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="svg-grid-lines" stroke-width="1">
+                <line x1="20" y1="24" x2="220" y2="24"/>
+                <line x1="20" y1="54" x2="220" y2="54"/>
+                <line x1="20" y1="84" x2="220" y2="84"/>
+              </g>
+              <!-- X/Y Axes -->
+              <line x1="20" y1="84" x2="220" y2="84" class="svg-axis" stroke-width="1.4"/>
+              <line x1="120" y1="12" x2="120" y2="94" class="svg-axis" stroke-width="1.4"/>
+              <!-- Sigmoid Curve -->
+              <path d="M26 82 C74 82 96 76 120 52 C144 28 166 22 214 22" stroke="#a855f7" stroke-width="2.4" fill="none"/>
+              <!-- ReLU Curve -->
+              <path d="M26 84 L120 84 L198 14" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+              <!-- Legend -->
+              <circle cx="38" cy="18" r="3.5" fill="#22d3ee"/><text x="46" y="21" class="svg-axis-lbl">ReLU</text>
+              <circle cx="152" cy="98" r="3.5" fill="#a855f7"/><text x="160" y="101" class="svg-axis-lbl">&sigma;(z)</text>
+            </svg>
+            <div class="formula-mini" dir="ltr">P(y<sub>i</sub>) = e<sup>z<sub>i</sub></sup> / &Sigma; e<sup>z<sub>j</sub></sup> &nbsp;&bull;&nbsp; L = &minus;&Sigma; y log(&#375;)</div>
+          </div>
+
+          <!-- Visual 6: CNN Convolution Kernel & Feature Map -->
+          <div class="visual-card glass-panel float-c">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visCnnTitle">CNN Evrişim Katmanı</span>
+              <span class="vis-tag" data-i18n="visCnnTag">Özellik Haritası</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- 4x4 Input Tensor Grid -->
+              <g stroke="#3b82f6" stroke-opacity="0.5" stroke-width="1.1">
+                <rect x="20" y="16" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.16"/>
+                <rect x="40" y="16" width="18" height="18" rx="3" fill="#22d3ee" fill-opacity="0.28"/>
+                <rect x="60" y="16" width="18" height="18" rx="3" fill="#22d3ee" fill-opacity="0.22"/>
+                <rect x="80" y="16" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.1"/>
+                <rect x="20" y="36" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.12"/>
+                <rect x="40" y="36" width="18" height="18" rx="3" fill="#a855f7" fill-opacity="0.32"/>
+                <rect x="60" y="36" width="18" height="18" rx="3" fill="#22d3ee" fill-opacity="0.3"/>
+                <rect x="80" y="36" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.14"/>
+                <rect x="20" y="56" width="18" height="18" rx="3" fill="#a855f7" fill-opacity="0.16"/>
+                <rect x="40" y="56" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.18"/>
+                <rect x="60" y="56" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.16"/>
+                <rect x="80" y="56" width="18" height="18" rx="3" fill="#a855f7" fill-opacity="0.22"/>
+                <rect x="20" y="76" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.1"/>
+                <rect x="40" y="76" width="18" height="18" rx="3" fill="#3b82f6" fill-opacity="0.14"/>
+                <rect x="60" y="76" width="18" height="18" rx="3" fill="#a855f7" fill-opacity="0.2"/>
+                <rect x="80" y="76" width="18" height="18" rx="3" fill="#22d3ee" fill-opacity="0.18"/>
+              </g>
+              <!-- Highlighted 2x2 Kernel Window -->
+              <rect x="39" y="15" width="40" height="40" rx="4" stroke="#22d3ee" stroke-width="2.2" fill="#22d3ee" fill-opacity="0.1"/>
+              <!-- Projection Rays -->
+              <line x1="79" y1="16" x2="156" y2="34" stroke="#22d3ee" stroke-width="1.3" stroke-dasharray="3 3"/>
+              <line x1="79" y1="54" x2="156" y2="54" stroke="#a855f7" stroke-width="1.3" stroke-dasharray="3 3"/>
+              <!-- Output 2x2 Feature Map -->
+              <g stroke="#a855f7" stroke-width="1.4">
+                <rect x="156" y="32" width="24" height="24" rx="4" fill="#22d3ee" fill-opacity="0.34" stroke="#22d3ee" stroke-width="2"/>
+                <rect x="184" y="32" width="24" height="24" rx="4" fill="#3b82f6" fill-opacity="0.2"/>
+                <rect x="156" y="60" width="24" height="24" rx="4" fill="#a855f7" fill-opacity="0.24"/>
+                <rect x="184" y="60" width="24" height="24" rx="4" fill="#3b82f6" fill-opacity="0.18"/>
+              </g>
+              <text x="59" y="108" text-anchor="middle" class="svg-axis-lbl">Input (N×N)</text>
+              <text x="182" y="100" text-anchor="middle" class="svg-axis-lbl">Conv + Pool</text>
+            </svg>
+            <div class="formula-mini" dir="ltr">Out = &lfloor;(N + 2P &minus; F) / S&rfloor; + 1</div>
+          </div>
+
+          <!-- Visual 8 (Right): MLOps & CI/CD Lifecycle -->
+          <div class="visual-card glass-panel float-b">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visMlopsTitle">MLOps &amp; CI/CD Hattı</span>
+              <span class="vis-tag purple" data-i18n="visMlopsTag">Sürekli Teslimat</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 94" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <!-- Pipeline Connectors -->
+              <path class="signal-path" d="M36 44 H204" stroke="url(#synGrad)" stroke-width="2.4" stroke-dasharray="5 4"/>
+              <!-- Feedback Loop Arc -->
+              <path d="M204 58 C186 86 54 86 36 58" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="3 3" fill="none"/>
+              <!-- Stage Nodes -->
+              <g>
+                <circle cx="36" cy="44" r="14" fill="#a855f7" fill-opacity="0.24" stroke="#a855f7" stroke-width="1.8"/>
+                <text x="36" y="48" text-anchor="middle" class="svg-axis-lbl">Git</text>
+
+                <circle cx="92" cy="44" r="14" fill="#3b82f6" fill-opacity="0.24" stroke="#3b82f6" stroke-width="1.8"/>
+                <text x="92" y="48" text-anchor="middle" class="svg-axis-lbl">CI</text>
+
+                <circle cx="148" cy="44" r="14" fill="#06b6d4" fill-opacity="0.26" stroke="#22d3ee" stroke-width="1.8"/>
+                <text x="148" y="48" text-anchor="middle" class="svg-axis-lbl">Img</text>
+
+                <circle cx="204" cy="44" r="14" fill="#10b981" fill-opacity="0.26" stroke="#34d399" stroke-width="1.8"/>
+                <text x="204" y="48" text-anchor="middle" class="svg-axis-lbl">Prod</text>
+              </g>
+              <text x="120" y="18" text-anchor="middle" class="svg-axis-lbl">Build → Test → Docker → Deploy</text>
+              <text x="120" y="88" text-anchor="middle" class="svg-axis-lbl">Drift Monitor &amp; Retrain</text>
+            </svg>
+          </div>
+
+          <!-- Visual 9 (Right): Training vs Validation Loss (Early Stopping) -->
+          <div class="visual-card glass-panel float-a">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visTrainTitle">Eğitim &amp; Doğrulama</span>
+              <span class="vis-tag cyan" data-i18n="visTrainTag">Early Stopping</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 112" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="svg-grid-lines" stroke-width="1">
+                <line x1="28" y1="26" x2="222" y2="26"/>
+                <line x1="28" y1="58" x2="222" y2="58"/>
+              </g>
+              <path d="M28 12 V94 H224" class="svg-axis" stroke-width="1.5"/>
+              <!-- Early Stopping Vertical Line -->
+              <line x1="138" y1="14" x2="138" y2="94" stroke="#fbbf24" stroke-width="1.5" stroke-dasharray="3 3"/>
+              <!-- Train Loss Curve (falls smoothly) -->
+              <path d="M34 22 C66 56 108 74 218 86" stroke="#22d3ee" stroke-width="2.4" fill="none"/>
+              <!-- Validation Loss Curve (dips then rises = overfitting) -->
+              <path d="M34 28 C70 58 106 66 138 64 C168 62 194 48 218 32" stroke="#a855f7" stroke-width="2.4" fill="none"/>
+              <circle class="pulse-dot" cx="138" cy="64" r="4.5" fill="#fbbf24" stroke="#ffffff" stroke-width="1.3"/>
+              <circle cx="48" cy="18" r="3" fill="#22d3ee"/><text x="55" y="21" class="svg-axis-lbl">Train</text>
+              <circle cx="96" cy="18" r="3" fill="#a855f7"/><text x="103" y="21" class="svg-axis-lbl">Val</text>
+              <text x="178" y="21" class="svg-axis-lbl">Stop</text>
+              <text x="126" y="108" text-anchor="middle" class="svg-axis-lbl">Epoch (Overfitting Guard)</text>
+            </svg>
+          </div>
+
+          <!-- Visual 10 (Right): Transformer Self-Attention Heatmap -->
+          <div class="visual-card glass-panel float-c">
+            <div class="visual-card-head">
+              <span class="vis-title" data-i18n="visAttnTitle">Transformer Öz-Dikkat</span>
+              <span class="vis-tag purple" data-i18n="visAttnTag">Q·Kᵀ / √dₖ</span>
+            </div>
+            <svg class="vis-svg" viewBox="0 0 240 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <text x="68" y="13" text-anchor="middle" class="svg-axis-lbl">T₁</text>
+              <text x="104" y="13" text-anchor="middle" class="svg-axis-lbl">T₂</text>
+              <text x="140" y="13" text-anchor="middle" class="svg-axis-lbl">T₃</text>
+              <text x="176" y="13" text-anchor="middle" class="svg-axis-lbl">T₄</text>
+              <text x="36" y="32" text-anchor="middle" class="svg-axis-lbl">T₁</text>
+              <text x="36" y="54" text-anchor="middle" class="svg-axis-lbl">T₂</text>
+              <text x="36" y="76" text-anchor="middle" class="svg-axis-lbl">T₃</text>
+              <text x="36" y="98" text-anchor="middle" class="svg-axis-lbl">T₄</text>
+              <!-- 4x4 Self-Attention Intensity Matrix -->
+              <g stroke="rgba(255,255,255,0.18)" stroke-width="1">
+                <rect x="52" y="18" width="32" height="19" rx="4" fill="#22d3ee" fill-opacity="0.72"/>
+                <rect x="88" y="18" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.28"/>
+                <rect x="124" y="18" width="32" height="19" rx="4" fill="#a855f7" fill-opacity="0.48"/>
+                <rect x="160" y="18" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.16"/>
+
+                <rect x="52" y="40" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.34"/>
+                <rect x="88" y="40" width="32" height="19" rx="4" fill="#22d3ee" fill-opacity="0.65"/>
+                <rect x="124" y="40" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.22"/>
+                <rect x="160" y="40" width="32" height="19" rx="4" fill="#a855f7" fill-opacity="0.58"/>
+
+                <rect x="52" y="62" width="32" height="19" rx="4" fill="#a855f7" fill-opacity="0.52"/>
+                <rect x="88" y="62" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.2"/>
+                <rect x="124" y="62" width="32" height="19" rx="4" fill="#22d3ee" fill-opacity="0.8"/>
+                <rect x="160" y="62" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.32"/>
+
+                <rect x="52" y="84" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.18"/>
+                <rect x="88" y="84" width="32" height="19" rx="4" fill="#a855f7" fill-opacity="0.62"/>
+                <rect x="124" y="84" width="32" height="19" rx="4" fill="#3b82f6" fill-opacity="0.38"/>
+                <rect x="160" y="84" width="32" height="19" rx="4" fill="#22d3ee" fill-opacity="0.74"/>
+              </g>
+              <text x="210" y="62" text-anchor="middle" class="svg-axis-lbl" transform="rotate(90 210 62)">Softmax</text>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: QUIZ STUDIO ==================== -->
+    <section class="screen screen-quiz" id="screen-quiz" aria-label="Quiz stage">
+      <div class="quiz-layout">
+        <!-- Main Stage Column -->
+        <div class="quiz-stage">
+          <!-- Stage Header: Question Info + Circular Timer + Walk Away -->
+          <div class="stage-hud glass-panel">
+            <div class="stage-meta">
+              <div class="meta-top">
+                <span class="q-counter" id="q-counter">Soru 1 / 15</span>
+                <span class="topic-pill" id="q-topic-pill">Derin Öğrenme</span>
+              </div>
+              <div class="difficulty-row">
+                <span class="difficulty-label" id="q-tier-label">Seviye 1</span>
+                <span class="difficulty-stars" id="q-tier-stars" aria-hidden="true">★☆☆☆☆</span>
+              </div>
+            </div>
+
+            <!-- Circular SVG Countdown Timer -->
+            <div class="timer-widget" id="timer-widget" aria-live="polite">
+              <svg class="timer-svg" viewBox="0 0 84 84">
+                <defs>
+                  <linearGradient id="timerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#22d3ee"/>
+                    <stop offset="50%" stop-color="#3b82f6"/>
+                    <stop offset="100%" stop-color="#a855f7"/>
+                  </linearGradient>
+                </defs>
+                <circle class="timer-track" cx="42" cy="42" r="36"/>
+                <circle class="timer-progress" id="timer-ring" cx="42" cy="42" r="36"/>
+              </svg>
+              <span class="timer-value" id="timer-value">30</span>
+            </div>
+
+            <div class="stage-actions">
+              <button type="button" class="btn-walkaway" id="btn-walkaway" disabled>
+                <span aria-hidden="true">🛡️</span>
+                <span data-i18n="walkAway">Çekil</span>
+              </button>
+              <button type="button" class="btn-ghost-sm" id="btn-quit-home" title="Ana Menü">
+                <span aria-hidden="true">✕</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Jokers / Lifelines Bar -->
+          <div class="jokers-bar" id="jokers-bar" role="group" aria-label="Lifelines">
+            <button type="button" class="joker-btn" id="joker-5050" data-joker="fifty">
+              <span class="joker-icon" aria-hidden="true">50:50</span>
+              <span class="joker-name" data-i18n="joker5050">Yarı Yarıya</span>
+            </button>
+            <button type="button" class="joker-btn" id="joker-audience" data-joker="audience">
+              <span class="joker-icon" aria-hidden="true">👥</span>
+              <span class="joker-name" data-i18n="jokerAudience">Seyirciye Sor</span>
+            </button>
+            <button type="button" class="joker-btn" id="joker-ai" data-joker="ai">
+              <span class="joker-icon" aria-hidden="true">🤖</span>
+              <span class="joker-name" data-i18n="jokerAI">Yapay Zekaya Danış</span>
+            </button>
+            <button type="button" class="joker-btn" id="joker-swap" data-joker="swap">
+              <span class="joker-icon" aria-hidden="true">🔄</span>
+              <span class="joker-name" data-i18n="jokerSwap">Soru Değiştir</span>
+            </button>
+            <button type="button" class="joker-btn joker-double locked" id="joker-double" data-joker="double" disabled>
+              <span class="joker-icon" aria-hidden="true">×2</span>
+              <span class="joker-name" data-i18n="jokerDouble">×2 Çift Cevap</span>
+              <span class="joker-lock-pill" id="joker-double-lock" data-i18n="jokerDoubleLockBadge">🔒 10. Baraj</span>
+            </button>
+          </div>
+
+          <!-- Inline Joker Result Panel (Audience Bar Chart / Ask AI Terminal) -->
+          <div class="joker-panel glass-panel hidden" id="joker-panel" aria-live="polite">
+            <div class="joker-panel-head">
+              <span class="joker-panel-title" id="joker-panel-title"></span>
+              <span class="joker-panel-badge" id="joker-panel-badge"></span>
+            </div>
+            <div class="joker-panel-body" id="joker-panel-body"></div>
+          </div>
+
+          <!-- Millionaire Question Card -->
+          <div class="question-frame">
+            <div class="connector-line" aria-hidden="true"></div>
+            <div class="question-card glass-panel" id="question-card">
+              <div class="question-voice-bar">
+                <button type="button" class="voice-pill" id="btn-speak-question" aria-pressed="false">
+                  <span class="voice-wave" aria-hidden="true">🔊</span>
+                  <span id="speak-question-label" data-i18n="speakQuestion">Soruyu Dinle</span>
+                </button>
+                <button type="button" class="voice-pill subtle" id="btn-auto-read" aria-pressed="true">
+                  <span aria-hidden="true">🗣️</span>
+                  <span id="auto-read-label" data-i18n="autoReadOn">Otomatik Oku: Açık</span>
+                </button>
+              </div>
+              <p class="question-text" id="question-text"></p>
+            </div>
+          </div>
+
+          <!-- 4 Options Grid (A, B, C, D) -->
+          <div class="options-grid" id="options-grid" role="group" aria-label="Answer choices">
+            <button type="button" class="option-btn" data-index="0">
+              <span class="option-diamond" aria-hidden="true">◆</span>
+              <span class="option-letter">A</span>
+              <span class="option-text" id="opt-text-0"></span>
+              <span class="option-status-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="option-btn" data-index="1">
+              <span class="option-diamond" aria-hidden="true">◆</span>
+              <span class="option-letter">B</span>
+              <span class="option-text" id="opt-text-1"></span>
+              <span class="option-status-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="option-btn" data-index="2">
+              <span class="option-diamond" aria-hidden="true">◆</span>
+              <span class="option-letter">C</span>
+              <span class="option-text" id="opt-text-2"></span>
+              <span class="option-status-icon" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="option-btn" data-index="3">
+              <span class="option-diamond" aria-hidden="true">◆</span>
+              <span class="option-letter">D</span>
+              <span class="option-text" id="opt-text-3"></span>
+              <span class="option-status-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <!-- Feedback & Explanation Card -->
+          <div class="feedback-panel glass-panel hidden" id="feedback-panel" aria-live="polite">
+            <!-- Escalating Per-Rank Celebration & Congratulation Banner -->
+            <div class="rankup-banner hidden" id="rankup-banner">
+              <div class="rankup-crest" id="rankup-icon" aria-hidden="true">🌟</div>
+              <div class="rankup-body">
+                <div class="rankup-top-row">
+                  <span class="rankup-badge" id="rankup-badge"></span>
+                  <span class="rankup-xp" id="rankup-xp"></span>
+                </div>
+                <div class="rankup-title" id="rankup-title"></div>
+                <p class="rankup-msg" id="rankup-msg"></p>
+                <div class="rankup-footer">
+                  <span class="rankup-next" id="rankup-next"></span>
+                  <div class="rankup-bar-track">
+                    <div class="rankup-bar-fill" id="rankup-progress-fill" style="width: 0%"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="feedback-top">
+              <div class="feedback-status" id="feedback-status"></div>
+              <div class="feedback-source" id="feedback-source"></div>
+            </div>
+            <p class="feedback-explanation" id="feedback-explanation"></p>
+            <div class="feedback-actions">
+              <button type="button" class="btn-next" id="btn-next-question">
+                <span id="btn-next-label" data-i18n="nextQuestion">Sonraki Soru</span>
+                <span class="next-arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sidebar: 15-Level Prize / Expert Tree -->
+        <aside class="ladder-sidebar glass-panel" id="ladder-sidebar" aria-label="Level ladder">
+          <div class="ladder-header">
+            <div class="ladder-title-wrap">
+              <span class="ladder-icon" aria-hidden="true">⚡</span>
+              <h2 class="ladder-title" data-i18n="levelTree">Seviye Ağacı</h2>
+            </div>
+            <button type="button" class="ladder-close-mobile" id="btn-close-ladder" aria-label="Close">✕</button>
+          </div>
+          <div class="ladder-safe-legend">
+            <span class="safe-dot"></span>
+            <span data-i18n="safeMilestoneHint">5. ve 10. seviye güvenli barajdır</span>
+          </div>
+          <ol class="ladder-list" id="ladder-list"></ol>
+        </aside>
+        <div class="ladder-backdrop hidden" id="ladder-backdrop"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: RESULT / SUMMARY ==================== -->
+    <section class="screen screen-result" id="screen-result" aria-labelledby="result-giant-title">
+      <div class="result-card glass-panel">
+        <!-- Giant Spotlight Title Stage (Celebration or Consolation) -->
+        <div class="result-showcase" id="result-showcase">
+          <div class="spotlight-rays" aria-hidden="true"></div>
+          <div class="sparkle-layer" aria-hidden="true">
+            <span>✦</span><span>★</span><span>✦</span><span>★</span><span>✦</span><span>★</span>
+          </div>
+          <div class="result-badge-orb" id="result-orb" aria-hidden="true">🏆</div>
+          <div class="result-kicker" id="result-kicker"></div>
+          <div class="result-banner-label" id="result-banner-label" data-i18n="rankEarnedBanner">KAZANILAN ÜNVAN</div>
+          <h2 class="result-giant-title" id="result-giant-title"></h2>
+          <p class="result-sub-message" id="result-sub-message"></p>
+          <button type="button" class="btn-replay-sound" id="btn-replay-result-audio">
+            <span id="replay-audio-icon" aria-hidden="true">👏</span>
+            <span id="replay-audio-label" data-i18n="replayApplause">Alkışı Tekrar Çal</span>
+          </button>
+        </div>
+
+        <div class="result-heading-secondary" id="result-heading"></div>
+
+        <div class="result-metrics">
+          <div class="metric-box highlight">
+            <span class="metric-val" id="res-score">0 XP</span>
+            <span class="metric-lbl" data-i18n="finalScore">Kazanılan Puan</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-val" id="res-correct">0 / 15</span>
+            <span class="metric-lbl" data-i18n="correctAnswers">Doğru Cevap</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-val" id="res-accuracy">0%</span>
+            <span class="metric-lbl" data-i18n="accuracy">Başarı Oranı</span>
+          </div>
+          <div class="metric-box">
+            <span class="metric-val" id="res-jokers">0 / 4</span>
+            <span class="metric-lbl" data-i18n="jokersUsed">Kullanılan Joker</span>
+          </div>
+        </div>
+
+        <div class="result-actions">
+          <button type="button" class="btn-primary-hero" id="btn-play-again">
+            <span class="btn-glow"></span>
+            <span aria-hidden="true">↻</span>
+            <span data-i18n="playAgain">Tekrar Oyna</span>
+          </button>
+          <button type="button" class="btn-secondary-hero" id="btn-result-home">
+            <span aria-hidden="true">⌂</span>
+            <span data-i18n="mainMenu">Ana Menü</span>
+          </button>
+        </div>
+
+        <!-- Study Review of Played Questions -->
+        <div class="review-section" id="review-section">
+          <h3 class="review-title" data-i18n="reviewTitle">Soru ve Açıklama Özeti</h3>
+          <div class="review-list" id="review-list"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Confirmation Modal (Walk Away / Return Home) -->
+  <div class="modal-overlay hidden" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card glass-panel">
+      <h3 class="modal-title" id="modal-title"></h3>
+      <p class="modal-desc" id="modal-desc"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary-hero" id="modal-cancel" data-i18n="cancel">Vazgeç</button>
+        <button type="button" class="btn-primary-hero sm" id="modal-confirm" data-i18n="confirm">Onayla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts (works directly via file:// or local HTTP server, zero build step) -->
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

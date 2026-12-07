@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "ops-01",
+    "topic": "ops",
+    "tier": 1,
+    "answer": 1,
+    "source": "YZO 205 - Hafta 1 Operasyonel Yapay Zekaya Giriş",
+    "tr": {
+      "q": "Operasyonel Yapay Zekâ yaşam döngüsünde, eğitilmiş bir modelin canlı ortamda gelen yeni veriler üzerinde tahmin veya sınıflandırma çıktısı üretmesi aşamasına ne ad verilir?",
+      "o": [
+        "Dağıtım",
+        "Çıkarım",
+        "Doğrulama",
+        "İzleme"
+      ],
+      "e": "Çıkarım (Inference), eğitilmiş ve dağıtılmış modelin yeni canlı girdileri işleyerek tahmin veya sınıflandırma sonucu üretmesidir. Dağıtım modeli hedef ortama kurma aşamasıdır; doğrulama ve izleme ise uygunluk ile çalışma gözlemini kapsar.",
+      "h": "Modeli sunucuya kurmak ile kurulu modelin yeni gelen bir girdi için gerçek zamanlı tahmin hesaplaması arasındaki farkı düşün."
+    },
+    "en": {
+      "q": "In the Operational AI lifecycle, what is the stage called when a trained model produces a prediction or classification output on new live input data?",
+      "o": [
+        "Deployment",
+        "Inference",
+        "Validation",
+        "Monitoring"
+      ],
+      "e": "Inference is the stage where a trained model processes new incoming data to generate predictions or classifications. Deployment installs the model into the target environment, whereas validation and monitoring evaluate readiness and runtime behavior.",
+      "h": "Distinguish between installing a model into an environment and actually invoking that trained model to score new incoming inputs."
+    },
+    "de": {
+      "q": "Wie nennt man im Lebenszyklus der Operational AI die Phase, in der ein trainiertes Modell für neue Live-Daten eine Vorhersage oder Klassifikation erzeugt?",
+      "o": [
+        "Bereitstellung",
+        "Inferenz",
+        "Validierung",
+        "Überwachung"
+      ],
+      "e": "Inferenz bezeichnet das Ausführen eines trainierten Modells auf neuen Eingabedaten zur Erzeugung von Vorhersagen oder Klassifikationen. Deployment richtet das Modell in der Zielumgebung ein, während Validierung und Monitoring die Eignung und den Betrieb prüfen.",
+      "h": "Unterscheide zwischen dem Installieren eines Modells auf einem Server und dem aktiven Berechnen einer Vorhersage für neue Eingaben."
+    },
+    "fr": {
+      "q": "Dans le cycle de vie de l'IA opérationnelle, comment appelle-t-on l'étape où un modèle entraîné produit une prédiction ou une classification sur de nouvelles données réelles ?",
+      "o": [
+        "Déploiement",
+        "Inférence",
+        "Validation",
+        "Surveillance"
+      ],
+      "e": "L'inférence consiste pour un modèle entraîné à traiter de nouvelles données entrantes afin de générer une prédiction ou une classification. Le déploiement met le modèle en service dans l'environnement cible, tandis que la validation et la surveillance contrôlent sa conformité et son comportement.",
+      "h": "Distingue l'installation technique du modèle dans l'environnement cible du moment où il calcule concrètement un résultat sur une nouvelle entrée."
+    },
+    "es": {
+      "q": "En el ciclo de vida de la IA Operacional, ¿cómo se denomina la etapa en la que un modelo entrenado genera una predicción o clasificación sobre nuevos datos en vivo?",
+      "o": [
+        "Despliegue",
+        "Inferencia",
+        "Validación",
+        "Monitorización"
+      ],
+      "e": "La inferencia es el proceso mediante el cual un modelo ya entrenado produce resultados o predicciones a partir de nuevos datos de entrada. El despliegue instala el modelo en el entorno destino, mientras que la validación y la monitorización verifican su aptitud y desempeño.",
+      "h": "Diferencia entre instalar el modelo en un servidor y hacer que ese modelo entrenado evalúe datos nuevos para emitir un resultado."
+    },
+    "it": {
+      "q": "Nel ciclo di vita dell'IA Operativa, come si chiama la fase in cui un modello addestrato produce una previsione o una classificazione su nuovi dati reali?",
+      "o": [
+        "Distribuzione",
+        "Inferenza",
+        "Validazione",
+        "Monitoraggio"
+      ],
+      "e": "L'inferenza è la fase in cui un modello addestrato elabora nuovi dati in ingresso per generare una previsione o una classificazione. Il deployment installa il modello nell'ambiente di destinazione, mentre validazione e monitoraggio ne verificano idoneità e funzionamento.",
+      "h": "Distingui tra l'installazione tecnica del modello nell'ambiente operativo e l'esecuzione del modello per ricavare una previsione da un nuovo input."
+    },
+    "ru": {
+      "q": "Как в жизненном цикле операционного ИИ называется этап, на котором обученная модель формирует прогноз или классификацию для новых поступающих данных?",
+      "o": [
+        "Развёртывание",
+        "Инференс",
+        "Валидация",
+        "Мониторинг"
+      ],
+      "e": "Инференс (вывод) — это процесс получения прогнозов или классификаций от уже обученной модели на новых данных. Развёртывание отвечает за установку модели в целевую среду, а валидация и мониторинг — за проверку пригодности и наблюдение за работой.",
+      "h": "Отдели этап установки модели в целевой среде от момента, когда обученная модель вычисляет результат по новому входному запросу."
+    },
+    "ar": {
+      "q": "في دورة حياة الذكاء الاصطناعي التشغيلي، ماذا تسمى المرحلة التي يُنتج فيها النموذج المدرَّب تنبؤاً أو تصنيفاً لبيانات حية جديدة؟",
+      "o": [
+        "مرحلة النشر",
+        "مرحلة الاستدلال",
+        "مرحلة التحقق",
+        "مرحلة المراقبة"
+      ],
+      "e": "الاستدلال (Inference) هو تشغيل النموذج المدرَّب على مدخلات جديدة لإصدار تنبؤ أو تصنيف. أما النشر فيتعلق بتثبيت النموذج في بيئة التشغيل، بينما يركز التحقق والمراقبة على الجاهزية والأداء أثناء العمل.",
+      "h": "فرّق بين تثبيت النموذج في بيئة التشغيل وبين قيامه فعلياً بحساب نتيجة لبيانات مدخلة جديدة."
+    }
+  },
+  {
+    "id": "ops-02",
+    "topic": "ops",
+    "tier": 1,
+    "answer": 2,
+    "source": "YZO 205 - İşletim Sistemleri, VM ve Linux",
+    "tr": {
+      "q": "Altında ayrı bir ana işletim sistemi bulunmadan doğrudan fiziksel sunucu donanımı üzerinde çalışan ve veri merkezlerinde VMware ESXi gibi örneklerle kullanılan hipervizör türü hangisidir?",
+      "o": [
+        "Tip 2 hipervizör",
+        "Konteyner orkestrasyon katmanı",
+        "Tip 1 hipervizör",
+        "Kullanıcı alanı kabuk öykünücüsü"
+      ],
+      "e": "Tip 1 (Bare-metal) hipervizörler doğrudan fiziksel donanım üzerinde çalışır ve VMware ESXi ya da KVM tabanlı sunucu platformları gibi veri merkezi ortamlarında tercih edilir. Tip 2 hipervizörler ise mevcut bir ana işletim sistemi üzerinde uygulama olarak çalışır.",
+      "h": "Masaüstünde Windows üstüne kurulan uygulama tipi sanallaştırma yerine, doğrudan donanıma kurulan sunucu katmanının adını hatırla."
+    },
+    "en": {
+      "q": "Which type of hypervisor runs directly on physical server hardware without an underlying host operating system, as used in data centers with platforms like VMware ESXi?",
+      "o": [
+        "Type-2 hypervisor",
+        "Container orchestration layer",
+        "Type-1 hypervisor",
+        "User-space shell emulator"
+      ],
+      "e": "A Type-1 (bare-metal) hypervisor runs directly on physical hardware and is standard in server and data-center environments such as VMware ESXi or KVM platforms. In contrast, a Type-2 (hosted) hypervisor runs as an application on top of a host OS.",
+      "h": "Contrast desktop virtualization apps installed on Windows or macOS with the virtualization layer installed straight onto raw server hardware."
+    },
+    "de": {
+      "q": "Welcher Hypervisor-Typ läuft ohne darunterliegendes Host-Betriebssystem direkt auf der physischen Serverhardware, wie etwa VMware ESXi in Rechenzentren?",
+      "o": [
+        "Typ-2-Hypervisor",
+        "Container-Orchestrierungsschicht",
+        "Typ-1-Hypervisor",
+        "Shell-Emulator im Benutzerraum"
+      ],
+      "e": "Ein Typ-1-Hypervisor (Bare-Metal) läuft direkt auf der physischen Hardware und wird in Server- und Rechenzentrumsumgebungen wie VMware ESXi oder KVM eingesetzt. Ein Typ-2-Hypervisor läuft hingegen als Anwendung auf einem Host-Betriebssystem.",
+      "h": "Grenze Virtualisierungsprogramme auf einem Desktop-Betriebssystem von der Schicht ab, die unmittelbar auf der nackten Hardware ausgeführt wird."
+    },
+    "fr": {
+      "q": "Quel type d'hyperviseur s'exécute directement sur le matériel physique d'un serveur sans système d'exploitation hôte sous-jacent, comme VMware ESXi en centre de données ?",
+      "o": [
+        "Hyperviseur de type 2",
+        "Couche d'orchestration de conteneurs",
+        "Hyperviseur de type 1",
+        "Émulateur de shell en espace utilisateur"
+      ],
+      "e": "Un hyperviseur de type 1 (bare-metal) fonctionne directement sur le matériel physique et s'utilise dans les serveurs et centres de données, comme VMware ESXi ou KVM. L'hyperviseur de type 2 s'exécute comme une application au-dessus d'un système hôte.",
+      "h": "Oppose les logiciels de virtualisation installés sur un poste Windows aux hyperviseurs installés directement sur la machine physique nue."
+    },
+    "es": {
+      "q": "¿Qué tipo de hipervisor se ejecuta directamente sobre el hardware físico del servidor sin un sistema operativo anfitrión debajo, como VMware ESXi en centros de datos?",
+      "o": [
+        "Hipervisor de tipo 2",
+        "Capa de orquestación de contenedores",
+        "Hipervisor de tipo 1",
+        "Emulador de shell en espacio de usuario"
+      ],
+      "e": "El hipervisor de tipo 1 (bare-metal) opera directamente sobre el hardware físico y es habitual en servidores y centros de datos como VMware ESXi o plataformas basadas en KVM. El hipervisor de tipo 2 se ejecuta como una aplicación sobre un sistema operativo anfitrión.",
+      "h": "Diferencia las herramientas que se instalan sobre Windows o macOS de la capa de virtualización instalada directamente en el hardware físico."
+    },
+    "it": {
+      "q": "Quale tipo di hypervisor viene eseguito direttamente sull'hardware fisico del server senza un sistema operativo host sottostante, come VMware ESXi nei data center?",
+      "o": [
+        "Hypervisor di tipo 2",
+        "Livello di orchestrazione dei container",
+        "Hypervisor di tipo 1",
+        "Emulatore di shell in spazio utente"
+      ],
+      "e": "Un hypervisor di tipo 1 (bare-metal) gira direttamente sull'hardware fisico ed è tipico di server e data center, come VMware ESXi o soluzioni basate su KVM. L'hypervisor di tipo 2 gira invece come applicazione su un sistema operativo host.",
+      "h": "Confronta il software di virtualizzazione installato sopra un sistema desktop con lo strato che poggia direttamente sull'hardware nudo."
+    },
+    "ru": {
+      "q": "Какой тип гипервизора работает непосредственно на физическом оборудовании сервера без базовой хостовой ОС, как например VMware ESXi в дата-центрах?",
+      "o": [
+        "Гипервизор 2-го типа",
+        "Слой оркестрации контейнеров",
+        "Гипервизор 1-го типа",
+        "Эмулятор оболочки в пространстве пользователя"
+      ],
+      "e": "Гипервизор 1-го типа (bare-metal) запускается напрямую на физическом оборудовании и применяется на серверах и в ЦОД (например, VMware ESXi или KVM). Гипервизор 2-го типа работает как обычное приложение поверх хостовой ОС.",
+      "h": "Сравни настольные программы виртуализации поверх Windows со слоем виртуализации, устанавливаемым прямо на «голое» железо."
+    },
+    "ar": {
+      "q": "ما نوع مراقب الأجهزة الافتراضية (Hypervisor) الذي يعمل مباشرة على العتاد الفيزيائي للخادم دون نظام تشغيل مضيف تحته، مثل VMware ESXi في مراكز البيانات؟",
+      "o": [
+        "مراقب من النوع الثاني",
+        "طبقة تنسيق الحاويات",
+        "مراقب من النوع الأول",
+        "محاكي صدفة في مساحة المستخدم"
+      ],
+      "e": "يعمل مراقب الأجهزة الافتراضية من النوع الأول (Bare-metal) مباشرة فوق العتاد الفيزيائي، وهو الشائع في الخوادم ومراكز البيانات مثل VMware ESXi. أما النوع الثاني فيعمل كتطبيق فوق نظام تشغيل مضيف مثل Windows.",
+      "h": "ميّز بين برنامج المحاكاة الافتراضية المثبَّت كتطبيق على سطح المكتب وبين الطبقة المثبَّتة مباشرة على العتاد الخام."
+    }
+  },
+  {
+    "id": "ops-03",
+    "topic": "ops",
+    "tier": 1,
+    "answer": 0,
+    "source": "YZO 205 - Git, GitHub, Docker ve Jenkins",
+    "tr": {
+      "q": "Git çalışma akışında, değiştirilmiş bir dosya üzerinde git add komutunu çalıştırmak tam olarak ne yapar?",
+      "o": [
+        "Seçili değişiklikleri hazırlama alanına taşır.",
+        "Değişiklikleri yerel commit geçmişine kalıcı kaydeder.",
+        "Yerel commitleri uzak GitHub deposuna gönderir.",
+        "Uzak depodaki güncellemeleri çekerek mevcut çalışma dalıyla birleştirir."
+      ],
+      "e": "git add komutu değişikliği uzak depoya göndermez veya commit oluşturmaz; yalnızca çalışma dizinindeki seçili değişiklikleri bir sonraki commit içine dahil edilmek üzere hazırlama alanına (staging area) taşır.",
+      "h": "Git'teki dört temel alanın sırasını hatırla: çalışma dizini, hazırlama alanı, yerel depo ve uzak depo. Bu komut ilk geçişi yapar."
+    },
+    "en": {
+      "q": "In a Git workflow, what is the exact effect of running the git add command on a modified file?",
+      "o": [
+        "It moves the selected changes into the staging area for the next commit.",
+        "It permanently records the changes into local commit history.",
+        "It uploads local commits directly to the remote repository.",
+        "It fetches updates from the remote repository and merges them into the branch."
+      ],
+      "e": "git add does not create a commit or send anything to a remote server; it selects changes from the working directory and places them in the staging area. Recording locally requires git commit, and sending remotely requires git push.",
+      "h": "Recall Git's four areas in sequence: working directory, staging area, local repository, and remote repository. This command performs the very first step."
+    },
+    "de": {
+      "q": "Welche genaue Wirkung hat der Befehl git add auf eine geänderte Datei im Git-Workflow?",
+      "o": [
+        "Er übernimmt ausgewählte Änderungen in den Staging-Bereich für den nächsten Commit.",
+        "Er speichert die Änderungen direkt in der lokalen Commit-Historie.",
+        "Er lädt lokale Commits direkt in das entfernte Repository hoch.",
+        "Er ruft Änderungen aus dem entfernten Repository ab und führt sie mit dem Branch zusammen."
+      ],
+      "e": "git add überträgt nichts an ein Remote-Repository und erstellt noch keinen Commit, sondern wählt Änderungen aus dem Arbeitsverzeichnis für den Staging-Bereich aus. Erst git commit speichert lokal und git push überträgt sie entfernt.",
+      "h": "Denke an die Reihenfolge der vier Git-Bereiche: Arbeitsverzeichnis, Staging-Bereich, lokales Repository und Remote-Repository."
+    },
+    "fr": {
+      "q": "Dans un flux de travail Git, quel est l'effet exact de la commande git add sur un fichier modifié ?",
+      "o": [
+        "Elle place les modifications choisies dans la zone de transit.",
+        "Elle enregistre directement les modifications dans l'historique local.",
+        "Elle publie directement les commits locaux sur le dépôt distant.",
+        "Elle récupère les mises à jour distantes et les fusionne dans la branche active."
+      ],
+      "e": "La commande git add ne publie pas vers le dépôt distant et ne crée pas encore de commit : elle sélectionne les modifications du répertoire de travail pour les préparer dans la staging area avant git commit.",
+      "h": "Rappelle-toi les quatre zones de Git dans l'ordre : répertoire de travail, zone de transit, dépôt local et dépôt distant."
+    },
+    "es": {
+      "q": "En un flujo de trabajo de Git, ¿cuál es el efecto exacto de ejecutar el comando git add sobre un archivo modificado?",
+      "o": [
+        "Mueve los cambios elegidos al área de preparación.",
+        "Registra los cambios directamente en el historial local.",
+        "Sube directamente los commits locales al repositorio remoto.",
+        "Descarga los cambios del repositorio remoto y los fusiona en la rama actual."
+      ],
+      "e": "git add no sube código al repositorio remoto ni crea un commit todavía; únicamente mueve los cambios elegidos desde el directorio de trabajo al área de preparación (staging area) antes de ejecutar git commit.",
+      "h": "Recuerda la secuencia de las cuatro áreas de Git: directorio de trabajo, área de preparación, repositorio local y repositorio remoto."
+    },
+    "it": {
+      "q": "In un flusso di lavoro Git, qual è l'effetto esatto del comando git add su un file modificato?",
+      "o": [
+        "Sposta le modifiche scelte nell'area di staging per il prossimo commit.",
+        "Registra subito le modifiche nella cronologia locale.",
+        "Carica subito i commit locali nel repository remoto.",
+        "Scarica gli aggiornamenti dal repository remoto e li unisce al branch attivo."
+      ],
+      "e": "Il comando git add non invia nulla al repository remoto e non crea ancora un commit: seleziona le modifiche dalla directory di lavoro collocandole nella staging area in preparazione di git commit.",
+      "h": "Ricorda l'ordine delle quattro aree di Git: directory di lavoro, area di staging, repository locale e repository remoto."
+    },
+    "ru": {
+      "q": "Какое точное действие выполняет команда git add для изменённого файла в рабочем процессе Git?",
+      "o": [
+        "Добавляет выбранные правки в область индексации.",
+        "Сразу фиксирует правки в локальной истории коммитов.",
+        "Отправляет локальные коммиты в удалённый репозиторий.",
+        "Загружает обновления из удалённого репозитория и сливает их с веткой."
+      ],
+      "e": "Команда git add не отправляет код в удалённый репозиторий и не создаёт коммит — она лишь добавляет выбранные правки из рабочего каталога в staging area перед выполнением git commit.",
+      "h": "Вспомни последовательность четырёх областей Git: рабочий каталог, staging area, локальный репозиторий и удалённый репозиторий."
+    },
+    "ar": {
+      "q": "في سير عمل Git، ما الأثر الدقيق لتشغيل الأمر git add على ملف جرى تعديله؟",
+      "o": [
+        "ينقل التعديلات المختارة إلى منطقة التجهيز.",
+        "يسجّل التغييرات فوراً في سجل المستودع المحلي.",
+        "يرفع الالتزامات المحلية مباشرة إلى المستودع البعيد.",
+        "يجلب التحديثات من المستودع البعيد ويدمجها في الفرع الحالي."
+      ],
+      "e": "الأمر git add لا يرفع الملفات إلى المستودع البعيد ولا ينشئ التزاماً بعد؛ بل يختار التعديلات من دليل العمل ويضعها في منطقة التجهيز (staging area) تمهيداً للأمر git commit.",
+      "h": "تذكّر ترتيب المناطق الأربع في Git: دليل العمل، ثم منطقة التجهيز، ثم المستودع المحلي، ثم المستودع البعيد."
+    }
+  },
+  {
+    "id": "ops-04",
+    "topic": "ops",
+    "tier": 2,
+    "answer": 3,
+    "source": "YZO 205 - DevOps",
+    "tr": {
+      "q": "DevOps dönüşümünü yalnızca araçlara indirgemeden değerlendirmek için kullanılan CALMS modelindeki beş harf sırasıyla hangi bileşenleri temsil eder?",
+      "o": [
+        "Bulut, Çevik, Günlükleme, Mikroservis, Güvenlik",
+        "Kod, Mimari, Yaşam döngüsü, İzleme, Ölçekleme",
+        "İş birliği, API'ler, Linux, Yönetim, Betikleme",
+        "Kültür, Otomasyon, Yalın, Ölçüm, Paylaşım"
+      ],
+      "e": "CALMS çerçevesi Kültür (Culture), Otomasyon (Automation), Yalın çalışma (Lean), Ölçüm (Measurement) ve Paylaşım (Sharing) bileşenlerinden oluşur. DevOps dönüşümünde araçlar kadar ekip kültürü ve ortak öğrenme de belirleyicidir.",
+      "h": "Bu model teknoloji veya bulut ürünlerinden ziyade ekip kültürü, tekrarlı işlerin otomatikleştirilmesi, küçük iş parçaları, veriyle takip ve bilgi paylaşımına odaklanır."
+    },
+    "en": {
+      "q": "In the CALMS framework used to evaluate DevOps adoption beyond tools alone, what do the five letters stand for?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS stands for Culture, Automation, Lean, Measurement, and Sharing. All five pillars evolve together so that DevOps is not reduced merely to buying tools.",
+      "h": "Focus on organizational pillars rather than software products: shared team mindset, automated repetition, small work batches, metrics, and open knowledge exchange."
+    },
+    "de": {
+      "q": "Wofür stehen die fünf Buchstaben des CALMS-Modells, mit dem eine DevOps-Transformation über reine Werkzeuge hinaus bewertet wird?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS steht für Culture (Kultur), Automation (Automatisierung), Lean (schlankes Arbeiten), Measurement (Messung) und Sharing (Teilen). Die fünf Säulen zeigen, dass DevOps weit mehr als nur ein Werkzeugsatz ist.",
+      "h": "Suche nach Prinzipien für Zusammenarbeit, kleine Arbeitspakete, Kennzahlen und Wissensaustausch statt nach reinen Technikbegriffen."
+    },
+    "fr": {
+      "q": "Dans le modèle CALMS utilisé pour évaluer une démarche DevOps au-delà des seuls outils, que représentent les cinq lettres ?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS signifie Culture, Automation (automatisation), Lean (travail allégé), Measurement (mesure) et Sharing (partage). Ces cinq piliers progressent ensemble pour éviter de réduire DevOps à de simples outils.",
+      "h": "Pense aux piliers humains et méthodologiques : état d'esprit collectif, automatisation, petits lots, mesure par les données et partage des connaissances."
+    },
+    "es": {
+      "q": "En el marco CALMS utilizado para evaluar la transformación DevOps más allá de las herramientas, ¿qué significan sus cinco letras?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS corresponde a Culture (Cultura), Automation (Automatización), Lean (trabajo ágil y ligero), Measurement (Medición) y Sharing (Compartir). Su propósito es valorar personas, procesos y datos junto con la tecnología.",
+      "h": "Busca pilares organizativos y de proceso —como cultura común, lotes pequeños, métricas e intercambio de conocimiento— en lugar de nombres técnicos."
+    },
+    "it": {
+      "q": "Nel modello CALMS usato per valutare l'adozione di DevOps oltre i soli strumenti, che cosa rappresentano le cinque lettere?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS sta per Culture (cultura), Automation (automazione), Lean (lavoro snello), Measurement (misurazione) e Sharing (condivisione). Questi cinque pilastri impediscono di ridurre DevOps al solo acquisto di software.",
+      "h": "Cerca i pilastri organizzativi legati a cultura condivisa, piccoli lotti di lavoro, dati misurabili e scambio di conoscenze."
+    },
+    "ru": {
+      "q": "Что означают пять букв в модели CALMS, используемой для оценки внедрения DevOps не только на уровне инструментов?",
+      "o": [
+        "Cloud, Agile, Logging, Microservices, Security",
+        "Code, Architecture, Lifecycle, Monitoring, Scaling",
+        "Collaboration, APIs, Linux, Management, Scripting",
+        "Culture, Automation, Lean, Measurement, Sharing"
+      ],
+      "e": "CALMS расшифровывается как Culture (культура), Automation (автоматизация), Lean (бережливый подход), Measurement (измерение) и Sharing (обмен знаниями). Модель подчёркивает, что DevOps — это не просто набор инструментов.",
+      "h": "Ищи сочетание организационных принципов — командной культуры, малых партий работы, метрик и обмена опытом — а не перечень технологий."
+    },
+    "ar": {
+      "q": "في إطار عمل CALMS المستخدَم لتقييم تبنّي DevOps بما يتجاوز الأدوات وحدها، ماذا تمثل الحروف الخمسة بالترتيب؟",
+      "o": [
+        "Cloud وAgile وLogging وMicroservices وSecurity",
+        "Code وArchitecture وLifecycle وMonitoring وScaling",
+        "Collaboration وAPIs وLinux وManagement وScripting",
+        "Culture وAutomation وLean وMeasurement وSharing"
+      ],
+      "e": "يرمز CALMS إلى الثقافة (Culture) والأتمتة (Automation) والعمل الرشيق المرن (Lean) والقياس (Measurement) والمشاركة (Sharing). وتنمو هذه الركائز معاً حتى لا يُختزل DevOps في شراء أدوات فقط.",
+      "h": "ابحث عن الركائز التنظيمية والمنهجية مثل الثقافة المشتركة والدفعات الصغيرة والقياس وتبادل المعرفة بدلاً من أسماء تقنيات بحتة."
+    }
+  },
+  {
+    "id": "ops-05",
+    "topic": "ops",
+    "tier": 2,
+    "answer": 0,
+    "source": "YZO 205 - CI/CD Ders Sunumu",
+    "tr": {
+      "q": "CI/CD süreçlerinde Sürekli Dağıtım (Continuous Deployment) ile Sürekli Teslimat (Continuous Delivery) arasındaki temel fark nedir?",
+      "o": [
+        "Sürekli Dağıtım uygun sürümü otomatik canlıya alır; Sürekli Teslimat manuel onaya izin verir.",
+        "Sürekli Dağıtım yalnızca birim testlerini çalıştırır; Sürekli Teslimat hazırlık ortamını atlar.",
+        "Sürekli Dağıtım her sürümde manuel onay ister; Sürekli Teslimat her commiti kapısız yayınlar.",
+        "Sürekli Dağıtım yalnızca konteynerlerde geçerlidir; Sürekli Teslimat yerelde Sürekli Geliştirme demektir."
+      ],
+      "e": "Her iki yaklaşım da CI ve otomatik testlere dayanır; ayırıcı nokta üretim öncesinde ayrı bir insan onayı gerekip gerekmemesidir. Sürekli Teslimat üretime hazır sürüm üretirken, Sürekli Dağıtım uygun değişikliği üretime otomatik taşır.",
+      "h": "Ayırıcı soruya odaklan: Üretime geçişten hemen önce ayrı bir yetkili onayı bulunuyor mu, yoksa tüm kapıları geçen değişiklik otomatik mi canlıya alınıyor?"
+    },
+    "en": {
+      "q": "What is the key difference between Continuous Deployment and Continuous Delivery in a CI/CD workflow?",
+      "o": [
+        "Continuous Deployment pushes passing builds live automatically; Continuous Delivery allows manual approval.",
+        "Continuous Deployment automates only unit test suites, while Continuous Delivery skips staging environments.",
+        "Continuous Deployment requires manual sign-off every time, while Continuous Delivery bypasses quality gates.",
+        "Continuous Deployment works only with containers, while Continuous Delivery means local Continuous Development."
+      ],
+      "e": "Both practices share version control, CI, and automated testing, but differ at the final step to production. Continuous Delivery keeps the artifact always deployable with an optional manual approval, while Continuous Deployment deploys automatically.",
+      "h": "Ask the single distinguishing question: is there still a human approval step right before going to production, or is that transition fully automated?"
+    },
+    "de": {
+      "q": "Worin liegt der wesentliche Unterschied zwischen Continuous Deployment und Continuous Delivery in einem CI/CD-Prozess?",
+      "o": [
+        "Continuous Deployment veröffentlicht bestandene Builds automatisch; Continuous Delivery lässt Freigaben zu.",
+        "Continuous Deployment automatisiert nur Unit-Tests, während Continuous Delivery die Staging-Umgebung überspringt.",
+        "Continuous Deployment erfordert immer manuelle Freigabe, während Continuous Delivery ohne Quality Gates ausliefert.",
+        "Continuous Deployment gilt nur für Container, während Continuous Delivery lokal Continuous Development bedeutet."
+      ],
+      "e": "Beide Ansätze bauen auf CI und automatisierten Tests auf; der Unterschied liegt beim letzten Schritt in die Produktion. Continuous Delivery hält ein auslieferbares Artefakt mit möglicher Freigabe bereit, Continuous Deployment stellt automatisch bereit.",
+      "h": "Stelle die zentrale Trennfrage: Gibt es unmittelbar vor dem Produktivgang noch eine manuelle Freigabe oder erfolgt der Übergang vollautomatisch?"
+    },
+    "fr": {
+      "q": "Quelle est la différence fondamentale entre le déploiement continu (Continuous Deployment) et la livraison continue (Continuous Delivery) dans un flux CI/CD ?",
+      "o": [
+        "Le déploiement continu publie automatiquement tout build validé ; la livraison continue permet une approbation.",
+        "Le déploiement continu n'automatise que les tests unitaires, et la livraison continue ignore l'environnement staging.",
+        "Le déploiement continu exige une approbation manuelle, tandis que la livraison continue ignore les portes qualité.",
+        "Le déploiement continu vise les conteneurs seuls, et la livraison continue désigne le Continuous Development local."
+      ],
+      "e": "Les deux pratiques reposent sur l'intégration continue et les tests automatisés, mais se distinguent au passage en production. La livraison continue conserve une version prête avec validation contrôlée possible, alors que le déploiement continu l'envoie automatiquement.",
+      "h": "Pose-toi la question décisive : une approbation humaine est-elle encore requise juste avant l'entrée en production ?"
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental entre el despliegue continuo (Continuous Deployment) y la entrega continua (Continuous Delivery) en CI/CD?",
+      "o": [
+        "El despliegue continuo publica automáticamente los cambios validados; la entrega continua admite aprobación manual.",
+        "El despliegue continuo solo automatiza pruebas unitarias, mientras la entrega continua omite el entorno de Staging.",
+        "El despliegue continuo exige aprobación manual siempre, mientras la entrega continua ignora las puertas de calidad.",
+        "El despliegue continuo sirve solo para contenedores, mientras la entrega continua significa Continuous Development."
+      ],
+      "e": "Ambas prácticas comparten CI y pruebas automáticas, pero difieren en el paso final hacia producción. La entrega continua mantiene un artefacto listo con aprobación opcional, mientras que el despliegue continuo lo pasa automáticamente.",
+      "h": "Céntrate en la pregunta decisiva: ¿se requiere todavía una aprobación humana justo antes de pasar el cambio a producción?"
+    },
+    "it": {
+      "q": "Qual è la differenza principale tra Continuous Deployment e Continuous Delivery in un flusso CI/CD?",
+      "o": [
+        "Il Continuous Deployment rilascia in automatico ogni modifica validata; il Continuous Delivery consente approvazione.",
+        "Il Continuous Deployment automatizza soltanto i test unitari, mentre il Continuous Delivery salta l'ambiente staging.",
+        "Il Continuous Deployment impone sempre approvazione manuale, mentre il Continuous Delivery ignora i quality gate.",
+        "Il Continuous Deployment vale soltanto per i container, mentre il Continuous Delivery indica Continuous Development."
+      ],
+      "e": "Entrambi si basano su CI e test automatizzati, ma si differenziano nell'ultimo passaggio verso la produzione. Il Continuous Delivery prepara un artefatto sempre rilasciabile con eventuale approvazione manuale, mentre il Continuous Deployment lo rilascia in automatico.",
+      "h": "Chiediti se immediatamente prima dell'ingresso in produzione sia ancora prevista una decisione manuale oppure se il passaggio avvenga in automatico."
+    },
+    "ru": {
+      "q": "В чём заключается главное различие между непрерывным развёртыванием (Continuous Deployment) и непрерывной доставкой (Continuous Delivery) в CI/CD?",
+      "o": [
+        "Continuous Deployment выводит проверенные сборки в продакшен сам, а Continuous Delivery допускает одобрение.",
+        "Continuous Deployment автоматизирует только юнит-тесты, а Continuous Delivery пропускает среду Staging.",
+        "Continuous Deployment всегда требует ручного одобрения, а Continuous Delivery обходится без ворот качества.",
+        "Continuous Deployment нужен лишь для контейнеров, а Continuous Delivery означает Continuous Development."
+      ],
+      "e": "Оба подхода опираются на CI и автотесты, но различаются на финальном шаге вывода в продакшен. Continuous Delivery обеспечивает постоянную готовность артефакта с контролируемым одобрением, а Continuous Deployment выполняет выкладку автоматически.",
+      "h": "Задай главный разграничивающий вопрос: нужно ли отдельное одобрение человека прямо перед выкладкой в продакшен?"
+    },
+    "ar": {
+      "q": "ما الفرق الجوهري بين النشر المستمر (Continuous Deployment) والتسليم المستمر (Continuous Delivery) في خطوط CI/CD؟",
+      "o": [
+        "يطلق النشر المستمر الإصدار الناجح آليًا؛ ويسمح التسليم المستمر بموافقة يدوية.",
+        "يؤتمت النشر المستمر اختبارات الوحدة فقط، بينما يتجاوز التسليم المستمر بيئة التجهيز بالكامل.",
+        "يفرض النشر المستمر موافقة يدوية دائمًا، بينما يطلق التسليم المستمر التعديلات دون بوابات جودة.",
+        "يقتصر النشر المستمر على الحاويات فقط، بينما يعني التسليم المستمر التطوير المستمر محليًا."
+      ],
+      "e": "يشترك النهجان في التكامل المستمر والاختبارات الآلية، لكن الفارق يظهر في الخطوة الأخيرة نحو الإنتاج: فالتسليم المستمر يُبقي الحزمة جاهزة بقرار إطلاق محكوم، أما النشر المستمر فيطلقها آلياً دون موافقة بشرية منفصلة.",
+      "h": "اسأل السؤال الفاصل: هل توجد موافقة بشرية قبل الانتقال المباشر إلى بيئة الإنتاج أم يتم الانتقال آلياً بالكامل؟"
+    }
+  },
+  {
+    "id": "ops-06",
+    "topic": "ops",
+    "tier": 2,
+    "answer": 2,
+    "source": "YZO 205 - İşletim Sistemleri, VM ve Linux",
+    "tr": {
+      "q": "Bir Linux terminalinde ls -l çıktısında görülen -rwxr-x--- izin dizisi nasıl yorumlanır?",
+      "o": [
+        "Sahibin yalnızca okuyabildiği, grubun tam yetkili olduğu ve diğer kullanıcıların çalıştırabildiği bir dizindir.",
+        "Sahibin yalnızca okuyup yazabildiği, hem grubun hem de diğer kullanıcıların okuyup çalıştırabildiği bir normal dosyadır.",
+        "Normal dosya: sahip okur/yazar/çalıştırır, grup okur/çalıştırır, diğerlerinin yetkisi yoktur.",
+        "Tüm kullanıcıların okuyup çalıştırabildiği, yalnızca kök grubun yazma yetkisinin engellendiği normal bir dosyadır."
+      ],
+      "e": "İlk karakter olan '-' dosya türünün normal dosya olduğunu gösterir. Ardından gelen üçlüler sırasıyla sahip (rwx: okuma, yazma, çalıştırma), grup (r-x: okuma, çalıştırma) ve diğer kullanıcılar (---: yetki yok) içindir.",
+      "h": "On karakterlik diziyi dört parçaya böl: ilk karakter türdür, sonraki üçlüler sırasıyla sahip, grup ve diğer kullanıcı yetkilerini gösterir."
+    },
+    "en": {
+      "q": "When running ls -l in a Linux terminal, how should the permission string -rwxr-x--- be interpreted?",
+      "o": [
+        "A directory where the owner has read-only access, the group has full permissions, and others can execute.",
+        "A regular file where the owner can read and write only, while both the group and others can read and execute.",
+        "Regular file: owner can read/write/execute, group can read/execute, and others have no access.",
+        "A regular file where all users can read and execute, while only the root group is blocked from writing."
+      ],
+      "e": "The leading '-' marks a regular file rather than a directory ('d'). The three triplets then define permissions for owner (rwx: read, write, execute), group (r-x: read, execute), and others (---: no access).",
+      "h": "Split the ten-character string into the file-type prefix plus three triplets: owner, group, and others, where a hyphen means permission denied."
+    },
+    "de": {
+      "q": "Wie ist die Berechtigungszeichenfolge -rwxr-x--- in der Ausgabe von ls -l in einem Linux-Terminal zu lesen?",
+      "o": [
+        "Ein Verzeichnis, in dem der Eigentümer nur lesen darf, die Gruppe volle Rechte hat und andere ausführen dürfen.",
+        "Eine reguläre Datei, die der Eigentümer nur lesen und schreiben darf, während Gruppe und andere lesen und ausführen dürfen.",
+        "Reguläre Datei: Eigentümer liest/schreibt/führt aus, Gruppe liest/führt aus, sonstige haben keine Rechte.",
+        "Eine reguläre Datei, die alle Benutzer lesen und ausführen dürfen, während nur der Root-Gruppe das Schreiben verwehrt ist."
+      ],
+      "e": "Das erste Zeichen '-' kennzeichnet eine reguläre Datei. Die folgenden drei Dreiergruppen gelten der Reihe nach für Eigentümer (rwx), Gruppe (r-x) und sonstige Benutzer (---: keine Berechtigungen).",
+      "h": "Teile die zehn Zeichen in das Typzeichen am Anfang und drei Blöcke zu je drei Zeichen für Eigentümer, Gruppe und Übrige auf."
+    },
+    "fr": {
+      "q": "Dans un terminal Linux, comment interpréter la chaîne de permissions -rwxr-x--- affichée par la commande ls -l ?",
+      "o": [
+        "Un répertoire où le propriétaire a seulement la lecture, le groupe dispose de tous les droits et les autres peuvent exécuter.",
+        "Un fichier ordinaire que le propriétaire peut seulement lire et modifier, tandis que le groupe et les autres peuvent lire et exécuter.",
+        "Fichier ordinaire : propriétaire lecture/écriture/exécution, groupe lecture/exécution, aucun droit pour les autres.",
+        "Un fichier ordinaire que tous les utilisateurs peuvent lire et exécuter, seul le groupe root étant privé d'écriture."
+      ],
+      "e": "Le premier tiret '-' indique un fichier ordinaire (un répertoire commencerait par 'd'). Les trois groupes suivants définissent les droits du propriétaire (rwx), du groupe (r-x) et des autres utilisateurs (---, aucun accès).",
+      "h": "Découpe les dix caractères en un indicateur de type suivi de trois triplets : propriétaire, groupe et autres utilisateurs."
+    },
+    "es": {
+      "q": "Al ejecutar ls -l en una terminal Linux, ¿cómo se interpreta la cadena de permisos -rwxr-x---?",
+      "o": [
+        "Un directorio donde el propietario solo tiene lectura, el grupo tiene acceso total y otros pueden ejecutar.",
+        "Un archivo regular donde el propietario solo puede leer y escribir, mientras que el grupo y otros pueden leer y ejecutar.",
+        "Archivo regular: propietario lee/escribe/ejecuta, grupo lee/ejecuta y otros carecen de permisos.",
+        "Un archivo regular que todos los usuarios pueden leer y ejecutar, bloqueando escritura solo al grupo root."
+      ],
+      "e": "El primer guion '-' indica que es un archivo regular y no un directorio. Los tres bloques siguientes asignan permisos al propietario (rwx: lectura, escritura y ejecución), al grupo (r-x: lectura y ejecución) y a otros (---: sin permisos).",
+      "h": "Divide los diez caracteres en el tipo inicial más tres tríos de permisos: propietario, grupo y resto de usuarios."
+    },
+    "it": {
+      "q": "Eseguendo ls -l in un terminale Linux, come si interpreta la stringa di permessi -rwxr-x---?",
+      "o": [
+        "Una directory in cui il proprietario ha solo lettura, il gruppo ha pieno accesso e gli altri possono eseguire.",
+        "Un file regolare che il proprietario può solo leggere e scrivere, mentre gruppo e altri possono leggere ed eseguire.",
+        "File regolare: proprietario legge/scrive/esegue, gruppo legge/esegue, nessun permesso per gli altri.",
+        "Un file regolare che tutti gli utenti possono leggere ed eseguire, con scrittura negata solo al gruppo root."
+      ],
+      "e": "Il primo carattere '-' indica un file regolare anziché una directory ('d'). Le tre terne successive rappresentano i permessi per proprietario (rwx), gruppo (r-x) e altri utenti (---, nessun permesso).",
+      "h": "Suddividi i dieci caratteri nel prefisso del tipo di file seguito da tre terne: proprietario, gruppo e altri utenti."
+    },
+    "ru": {
+      "q": "Как расшифровывается строка прав доступа -rwxr-x--- в выводе команды ls -l в терминале Linux?",
+      "o": [
+        "Каталог, в котором владелец имеет право только на чтение, группа — полные права, а остальные — на выполнение.",
+        "Обычный файл, который владелец может только читать и изменять, а группа и остальные — читать и выполнять.",
+        "Обычный файл: владелец читает/пишет/выполняет, группа читает/выполняет, у остальных прав нет.",
+        "Обычный файл, который все пользователи могут читать и выполнять, а запись запрещена только группе root."
+      ],
+      "e": "Первый символ '-' обозначает обычный файл (для каталога стояла бы буква 'd'). Далее идут три тройки прав: владелец (rwx — чтение, запись, выполнение), группа (r-x — чтение и выполнение) и остальные пользователи (--- — прав нет).",
+      "h": "Разбей строку из десяти символов на тип файла в начале и три тройки прав: для владельца, группы и остальных пользователей."
+    },
+    "ar": {
+      "q": "عند تشغيل الأمر ls -l في طرفية لينكس، كيف تُفسَّر سلسلة الصلاحيات -rwxr-x---؟",
+      "o": [
+        "مجلد يملك فيه المالك صلاحية القراءة فقط، والمجموعة صلاحيات كاملة، والآخرون صلاحية التنفيذ.",
+        "ملف عادي يمكن للمالك قراءته والكتابة فيه فقط، بينما يمكن للمجموعة والآخرين قراءته وتنفيذه.",
+        "ملف عادي: للمالك القراءة والكتابة والتنفيذ، وللمجموعة القراءة والتنفيذ، ودون صلاحيات للآخرين.",
+        "ملف عادي يمكن لجميع المستخدمين قراءته وتنفيذه مع منع الكتابة عن مجموعة الجذر فقط."
+      ],
+      "e": "يشير الرمز الأول '-' إلى أنه ملف عادي وليس مجلداً. وتحدد الثلاثيات التالية بالترتيب صلاحيات المالك (rwx: قراءة وكتابة وتنفيذ)، والمجموعة (r-x: قراءة وتنفيذ)، وبقية المستخدمين (---: دون صلاحيات).",
+      "h": "قسّم السلسلة المكونة من عشرة رموز إلى رمز نوع الملف أولاً ثم ثلاث مجموعات من ثلاثة رموز للمالك والمجموعة والآخرين."
+    }
+  },
+  {
+    "id": "ops-07",
+    "topic": "ops",
+    "tier": 3,
+    "answer": 1,
+    "source": "YZO 205 - Hafta 1 Operasyonel Yapay Zekaya Giriş",
+    "tr": {
+      "q": "Finansal sahtecilik tespiti yapan bir sistemde dolandırıcılık yöntemleri değiştiği için aynı işlem özelliklerinin artık farklı gerçek risk anlamına gelmeye başlaması ve bunun etiketli sonuçlar ya da iş geri bildirimiyle fark edilmesi hangi kavramla açıklanır?",
+      "o": [
+        "Veri kayması",
+        "Kavram kayması",
+        "Yapılandırma sapması",
+        "Aşırı uyum"
+      ],
+      "e": "Kavram kayması (Concept Drift), girdiler ile doğru sonuç arasındaki ilişkinin zamanla değişmesidir ve genellikle etiketli sonuç veya iş geri bildirimiyle tespit edilir. Veri kayması ise kamera ya da sensör değişimi gibi nedenlerle girdi dağılımının farklılaşmasıdır.",
+      "h": "Burada değişen şey yalnızca girdi verisinin istatistiksel dağılımı değil, aynı girdinin gerçek dünyada artık hangi sonuca karşılık geldiğidir."
+    },
+    "en": {
+      "q": "In a financial fraud detection system, fraud tactics evolve so that the same transaction features now correspond to a different true risk outcome, and detecting the degradation requires labeled outcomes or business feedback. What is this phenomenon called?",
+      "o": [
+        "Data drift",
+        "Concept drift",
+        "Configuration drift",
+        "Overfitting"
+      ],
+      "e": "Concept drift occurs when the underlying relationship between input features and the true target changes over time, making past decision patterns outdated and requiring labeled outcomes to diagnose. Data drift, by contrast, refers to a shift in the input data distribution itself.",
+      "h": "Notice that what changed here is not merely the input distribution from a sensor or camera, but the real-world meaning mapping inputs to the correct outcome."
+    },
+    "de": {
+      "q": "In einem Betrugserkennungssystem ändern sich die Betrugsmethoden so, dass dieselben Transaktionsmerkmale nun ein anderes tatsächliches Risiko bedeuten und der Leistungsabfall erst durch gelabelte Ergebnisse oder Geschäftsfeedback sichtbar wird. Wie heißt dieses Phänomen?",
+      "o": [
+        "Datendrift",
+        "Konzeptdrift",
+        "Konfigurationsdrift",
+        "Überanpassung"
+      ],
+      "e": "Bei Konzeptdrift verändert sich die Beziehung zwischen Eingabemerkmalen und dem tatsächlichen Zielergebnis, weshalb gelabelte Resultate zur Erkennung nötig sind. Datendrift bezeichnet dagegen eine Verschiebung der Eingabeverteilung selbst.",
+      "h": "Hier verschiebt sich nicht bloß die statistische Verteilung der Eingaben, sondern der Zusammenhang zwischen denselben Eingaben und der richtigen Zielklasse."
+    },
+    "fr": {
+      "q": "Dans un système de détection de fraude financière, les méthodes frauduleuses évoluent si bien que les mêmes caractéristiques de transaction correspondent désormais à un risque réel différent, et la dégradation exige des résultats étiquetés ou un retour métier pour être détectée. De quel phénomène s'agit-il ?",
+      "o": [
+        "Dérive des données",
+        "Dérive de concept",
+        "Dérive de configuration",
+        "Surapprentissage"
+      ],
+      "e": "La dérive de concept survient lorsque la relation entre les variables d'entrée et la cible réelle évolue dans le temps, nécessitant des résultats étiquetés pour la diagnostiquer. La dérive des données correspond plutôt à un changement de distribution des entrées.",
+      "h": "Observe que ce qui change ici n'est pas uniquement la distribution statistique des entrées, mais la relation qui relie ces entrées au résultat attendu."
+    },
+    "es": {
+      "q": "En un sistema de detección de fraude financiero, las tácticas cambian de modo que las mismas características de una transacción pasan a implicar un riesgo real distinto, y detectarlo exige resultados etiquetados o retroalimentación del negocio. ¿Cómo se denomina este fenómeno?",
+      "o": [
+        "Deriva de datos",
+        "Deriva de concepto",
+        "Deriva de configuración",
+        "Sobreajuste"
+      ],
+      "e": "La deriva de concepto ocurre cuando cambia la relación entre las entradas y el resultado verdadero, por lo que los patrones antiguos pierden validez y se necesitan etiquetas reales para detectarla. La deriva de datos afecta únicamente a la distribución de las entradas.",
+      "h": "Fíjate en que aquí no cambia solo la distribución de los datos entrantes, sino el significado real que vincula esas entradas con el objetivo."
+    },
+    "it": {
+      "q": "In un sistema antifrode finanziario le tattiche cambiano e le stesse caratteristiche di una transazione finiscono per indicare un rischio reale diverso, richiedendo esiti etichettati o feedback di business per rilevare il calo. Come si chiama questo fenomeno?",
+      "o": [
+        "Deriva dei dati",
+        "Deriva di concetto",
+        "Deriva di configurazione",
+        "Overfitting"
+      ],
+      "e": "La deriva di concetto si verifica quando cambia la relazione fra gli input e il risultato corretto nel mondo reale, rendendo necessari esiti etichettati per individuarla. La deriva dei dati riguarda invece il cambiamento della sola distribuzione degli input.",
+      "h": "Nota che a cambiare non è solo la distribuzione statistica degli ingressi, ma il legame stesso tra gli input e l'esito corretto."
+    },
+    "ru": {
+      "q": "В системе выявления финансового мошенничества тактика злоумышленников меняется, из-за чего те же признаки транзакции начинают означать иной реальный риск, а падение качества выявляется лишь по размеченным исходам или обратной связи бизнеса. Как называется это явление?",
+      "o": [
+        "Дрейф данных",
+        "Дрейф концепции",
+        "Дрейф конфигурации",
+        "Переобучение"
+      ],
+      "e": "Дрейф концепции возникает, когда меняется сама взаимосвязь между входными признаками и целевым результатом, поэтому для его выявления нужны истинные метки. Дрейф данных, напротив, означает сдвиг распределения самих входных признаков.",
+      "h": "Обрати внимание: изменилось не просто распределение входных данных, а соответствие между одними и теми же признаками и правильным исходом."
+    },
+    "ar": {
+      "q": "في نظام لكشف الاحتيال المالي، تتغير أساليب المحتالين بحيث تصبح خصائص المعاملة نفسها تشير إلى مستوى خطر حقيقي مختلف، ولا يُكشف تراجع الأداء إلا عبر نتائج مُوسَّمة أو تغذية راجعة من العمل. ما اسم هذه الظاهرة؟",
+      "o": [
+        "انجراف البيانات",
+        "انجراف المفهوم",
+        "انحراف التهيئة",
+        "فرط التخصيص"
+      ],
+      "e": "يحدث انجراف المفهوم عندما تتغير العلاقة بين المدخلات والنتيجة الصحيحة بمرور الوقت، ما يجعل الأنماط السابقة غير صالحة ويتطلب نتائج مُوسَّمة لرصد التراجع. أما انجراف البيانات فيعني تغيّر توزيع بيانات الإدخال نفسها.",
+      "h": "انتبه إلى أن المتغيّر هنا ليس توزيع المدخلات فقط، بل العلاقة الفعلية التي تربط المدخلات نفسها بالنتيجة الصحيحة."
+    }
+  },
+  {
+    "id": "ops-08",
+    "topic": "ops",
+    "tier": 3,
+    "answer": 3,
+    "source": "YZO 205 - İşletim Sistemleri, VM ve Linux",
+    "tr": {
+      "q": "Konteynerler neden sanal makinelere (VM) kıyasla genellikle daha küçük boyutlu olur ve çok daha hızlı başlatılır?",
+      "o": [
+        "Çekirdek planlamasını devre dışı bırakıp yalıtımsız donanımda çalıştıkları için.",
+        "Her örneğin içine sıkıştırılmış bir konuk işletim sistemi çekirdeği gömüp açılışta sanal BIOS öykündükleri için.",
+        "Sanal disk anlık görüntülerini paylaşan Tip 2 hipervizör kullandıkları için.",
+        "Ayrı konuk işletim sistemi başlatmak yerine ana çekirdeği paylaşıp süreçleri yalıttıkları için."
+      ],
+      "e": "Her sanal makine kendi tam konuk işletim sistemi ve çekirdeğini çalıştırırken, konteynerler ana sistemin çekirdeğini paylaşır ve süreç düzeyinde namespace/cgroup sınırlarıyla yalıtılır. Bu sayede konteynerler daha hafif ve hızlıdır.",
+      "h": "İki mimariyi çekirdek (kernel) açısından karşılaştır: biri her örnek için tam işletim sistemi taşırken diğeri ana makinenin çekirdeğini ortak kullanır."
+    },
+    "en": {
+      "q": "Why do containers generally have a smaller footprint and start much faster than Virtual Machines (VMs)?",
+      "o": [
+        "Because they bypass kernel scheduling and execute directly on hardware without isolation.",
+        "Because containers embed a compressed guest operating system kernel inside each instance and emulate virtual BIOS at boot.",
+        "Because they use a Type-2 hypervisor that shares virtual disk snapshots across hosts.",
+        "Because containers share the host OS kernel with process isolation instead of booting a separate guest OS."
+      ],
+      "e": "Each virtual machine runs its own full guest operating system and kernel, whereas containers share the host OS kernel and rely on process-level isolation (namespaces and cgroups). This eliminates guest OS overhead and enables rapid startup.",
+      "h": "Compare how both architectures handle the operating system kernel: one duplicates a full guest OS per instance, while the other shares the host kernel."
+    },
+    "de": {
+      "q": "Warum benötigen Container in der Regel weniger Ressourcen und starten deutlich schneller als virtuelle Maschinen (VMs)?",
+      "o": [
+        "Weil sie die Kernel-Planung umgehen und ohne Isolation auf Hardware laufen.",
+        "Weil Container in jeder Instanz einen komprimierten Gast-Kernel einbetten und beim Start ein virtuelles BIOS emulieren.",
+        "Weil sie einen Typ-2-Hypervisor mit gemeinsamen Disk-Snapshots nutzen.",
+        "Weil Container den Host-Kernel per Prozessisolation teilen, statt ein separates Gast-OS zu starten."
+      ],
+      "e": "Jede virtuelle Maschine startet ein eigenes Gastbetriebssystem samt Kernel, während Container den Host-Kernel teilen und über Namespaces sowie cgroups auf Prozessebene isoliert werden. Dadurch sind sie kleiner und starten rascher.",
+      "h": "Vergleiche beide Ansätze auf Kernel-Ebene: Eine Technologie startet pro Instanz ein komplettes Gastbetriebssystem, die andere teilt den Host-Kernel."
+    },
+    "fr": {
+      "q": "Pourquoi les conteneurs sont-ils généralement plus légers et démarrent-ils bien plus vite que les machines virtuelles (VM) ?",
+      "o": [
+        "Parce qu'ils contournent le noyau et s'exécutent sans isolation sur le matériel.",
+        "Parce qu'ils embarquent un noyau invité compressé dans chaque instance en émulant un BIOS virtuel au démarrage.",
+        "Parce qu'ils utilisent un hyperviseur de type 2 partageant des instantanés disque.",
+        "Parce qu'ils partagent le noyau hôte avec isolation de processus au lieu de démarrer un OS invité complet."
+      ],
+      "e": "Chaque machine virtuelle exécute son propre système d'exploitation et son noyau invité, tandis que les conteneurs partagent le noyau hôte avec une isolation au niveau des processus (namespaces et cgroups), ce qui réduit la taille et le temps de démarrage.",
+      "h": "Compare le rôle du noyau (kernel) dans les deux cas : l'un duplique tout un système invité par instance, l'autre mutualise le noyau de l'hôte."
+    },
+    "es": {
+      "q": "¿Por qué los contenedores suelen ocupar menos espacio y arrancar mucho más rápido que las máquinas virtuales (VM)?",
+      "o": [
+        "Porque omiten el núcleo y se ejecutan directamente sobre hardware sin aislamiento.",
+        "Porque incluyen un núcleo invitado comprimido dentro de cada instancia y emulan una BIOS virtual al iniciar.",
+        "Porque usan un hipervisor de tipo 2 con instantáneas compartidas de disco.",
+        "Porque comparten el núcleo anfitrión con aislamiento de procesos en lugar de iniciar un sistema invitado."
+      ],
+      "e": "Cada máquina virtual ejecuta su propio sistema operativo y núcleo invitado, mientras que los contenedores comparten el núcleo del host usando aislamiento de procesos mediante namespaces y cgroups. Esto reduce el peso y acelera el inicio.",
+      "h": "Compara cómo gestiona el núcleo (kernel) cada arquitectura: una arranca un sistema invitado completo por instancia y la otra comparte el núcleo anfitrión."
+    },
+    "it": {
+      "q": "Perché i container hanno generalmente dimensioni ridotte e si avviano molto più rapidamente rispetto alle macchine virtuali (VM)?",
+      "o": [
+        "Perché aggirano il kernel ed eseguono direttamente su hardware senza isolamento.",
+        "Perché includono un kernel guest compresso in ogni istanza ed emulano un BIOS virtuale all'avvio.",
+        "Perché usano un hypervisor di tipo 2 con snapshot condivisi dei dischi.",
+        "Perché condividono il kernel host con isolamento di processo invece di avviare un intero OS guest."
+      ],
+      "e": "Ogni macchina virtuale avvia il proprio sistema operativo e kernel guest, mentre i container condividono il kernel dell'host applicando isolamento di processo tramite namespace e cgroup, riducendo ingombro e tempi di avvio.",
+      "h": "Confronta l'uso del kernel nelle due architetture: una replica un intero sistema operativo guest per istanza, l'altra condivide il kernel dell'host."
+    },
+    "ru": {
+      "q": "Почему контейнеры обычно занимают меньше места и запускаются значительно быстрее, чем виртуальные машины (VM)?",
+      "o": [
+        "Потому что они обходят ядро и работают прямо на железе без изоляции.",
+        "Потому что контейнеры встраивают сжатое гостевое ядро ОС в каждый экземпляр и эмулируют виртуальный BIOS при старте.",
+        "Потому что они используют гипервизор 2-го типа с общими снимками дисков.",
+        "Потому что контейнеры делят ядро хоста с изоляцией процессов, не загружая отдельную гостевую ОС."
+      ],
+      "e": "Каждая виртуальная машина запускает собственную полноценную гостевую ОС со своим ядром, тогда как контейнеры разделяют ядро хоста и изолируют процессы через namespaces и cgroups. Это резко снижает накладные расходы и ускоряет старт.",
+      "h": "Сравни работу обеих технологий с ядром ОС: одна поднимает отдельную гостевую систему на каждый экземпляр, а другая использует общее ядро хоста."
+    },
+    "ar": {
+      "q": "لماذا تكون الحاويات عموماً أصغر حجماً وأسرع بكثير في بدء التشغيل مقارنةً بالآلات الافتراضية (VMs)؟",
+      "o": [
+        "لأنها تتجاوز النواة وتعمل مباشرة على العتاد دون عزل.",
+        "لأنها تدمج نواة نظام تشغيل ضيف مضغوطة داخل كل نسخة وتحاكي BIOS افتراضياً عند الإقلاع.",
+        "لأنها تعتمد على مراقب من النوع الثاني يشارك لقطات الأقراص.",
+        "لأنها تشارك نواة المضيف مع عزل العمليات بدلاً من إقلاع نظام تشغيل ضيف منفصل."
+      ],
+      "e": "تشغّل كل آلة افتراضية نظام تشغيل ضيف كاملاً بنواته الخاصة، بينما تشارك الحاويات نواة النظام المضيف وتعتمد على عزل العمليات (namespaces وcgroups)، مما يقلل الحجم ويسرّع التشغيل.",
+      "h": "قارن بين المعماريتين من جهة نواة النظام (Kernel): إحداهما تقلع نظام تشغيل ضيف كاملاً لكل نسخة والأخرى تتشارك نواة المضيف."
+    }
+  },
+  {
+    "id": "ops-09",
+    "topic": "ops",
+    "tier": 3,
+    "answer": 2,
+    "source": "YZO 205 - CI/CD Ders Sunumu",
+    "tr": {
+      "q": "CI/CD işlem hattında sürümü Test, Hazırlık (Staging) ve Üretim (Production) ortamlarında ilerletirken neden 'bir kez derle, aynı artifact'ı ilerlet' ilkesi önerilir?",
+      "o": [
+        "Her ortamın veri tabanı parolalarını ve API anahtarlarını derleme sırasında doğrudan çıktı paketinin içine gömmek için.",
+        "Geliştirici bilgisayarında derlenen kod için hazırlık ortamındaki otomatik kalite kapılarını atlamak için.",
+        "Test edilen aynı sürümlü paketi üretime taşıyıp ayar ve gizli bilgileri dışarıdan vermek için.",
+        "Her ortamda kaynak kodu en yeni sabitlenmemiş kütüphanelerle yeniden derleyerek farklı sürümleri karşılaştırmak için."
+      ],
+      "e": "Aynı kaynak kod farklı zamanlarda yeniden derlenirse bağımlılık veya ortam farkları nedeniyle değişik çıktılar oluşabilir. Bir kez üretilip sürümlenen artifact değiştirilmeden ortamlarda ilerletilir; ortama özgü yapılandırma ve secret değerleri güvenli kaynaklardan dışarıdan verilir.",
+      "h": "Test ortamında doğruladığın ikili paketin üretimde çalışan paketle birebir aynı kalmasını ve hassas bilgilerin pakete gömülmemesini düşün."
+    },
+    "en": {
+      "q": "Why does a CI/CD pipeline follow the 'build once, promote the same artifact' principle across Test, Staging, and Production environments?",
+      "o": [
+        "To embed each environment's database passwords and API keys directly inside the compiled binary package.",
+        "To skip automated quality gates in Staging whenever source code compiles cleanly on a developer laptop.",
+        "To deploy the exact tested package to production while supplying config and secrets externally.",
+        "To recompile source code with the newest unpinned dependencies in every environment so each stage exercises different library versions."
+      ],
+      "e": "Rebuilding for each environment can introduce subtle differences from changed dependencies or build conditions. Promoting the exact same versioned artifact preserves traceability, while environment-specific configuration and secrets are injected securely at runtime.",
+      "h": "Think about proving that the exact binary you tested is what reaches production, without hardcoding environment credentials into the package."
+    },
+    "de": {
+      "q": "Warum folgt eine CI/CD-Pipeline über Test-, Staging- und Produktionsumgebungen hinweg dem Prinzip 'einmal bauen, dasselbe Artefakt weiterreichen'?",
+      "o": [
+        "Um Datenbankpasswörter und API-Schlüssel jeder Umgebung beim Kompilieren direkt in die Binärdatei einzubetten.",
+        "Um automatisierte Quality Gates im Staging zu überspringen, sobald der Code lokal fehlerfrei kompiliert.",
+        "Um exakt das getestete Paket in Produktion zu bringen und Konfiguration sowie Secrets extern zuzuführen.",
+        "Um den Quellcode in jeder Umgebung mit unfixierten Abhängigkeiten neu zu kompilieren und unterschiedliche Bibliotheksversionen zu prüfen."
+      ],
+      "e": "Ein erneuter Build pro Umgebung kann durch geänderte Abhängigkeiten oder Build-Bedingungen abweichende Ergebnisse erzeugen. Wird dasselbe versionierte Artefakt unverändert weitergereicht und nur extern konfiguriert, bleibt genau der geprüfte Stand nachvollziehbar.",
+      "h": "Überlege, wie garantiert wird, dass das getestete Paket bitgenau dem produktiven Paket entspricht, ohne Geheimnisse fest einzubauen."
+    },
+    "fr": {
+      "q": "Pourquoi un pipeline CI/CD suit-il le principe « compiler une seule fois, promouvoir le même artefact » à travers les environnements Test, Staging et Production ?",
+      "o": [
+        "Pour intégrer directement les mots de passe de base de données et clés API de chaque environnement dans le binaire compilé.",
+        "Pour ignorer les portes qualité automatisées en préproduction dès que le code compile sur le poste du développeur.",
+        "Pour déployer exactement le paquet testé en production tout en fournissant configuration et secrets séparément.",
+        "Pour recompiler le code source avec les dépendances les plus récentes non figées dans chaque environnement."
+      ],
+      "e": "Recompiler pour chaque environnement risque d'introduire des écarts dus aux dépendances ou au contexte de build. Promouvoir le même artefact versionné assure la traçabilité tout en injectant la configuration et les secrets depuis l'extérieur.",
+      "h": "Demande-toi comment garantir que le paquet testé est strictement identique à celui mis en production, sans y inscrire les secrets en dur."
+    },
+    "es": {
+      "q": "¿Por qué un pipeline de CI/CD sigue el principio de «compilar una vez y promover el mismo artefacto» entre los entornos de Test, Staging y Producción?",
+      "o": [
+        "Para incrustar las contraseñas de base de datos y claves API de cada entorno directamente dentro del binario compilado.",
+        "Para omitir las puertas de calidad automáticas en Staging cuando el código compila bien en el equipo local.",
+        "Para desplegar en producción el mismo paquete probado y aportar configuración y secretos desde el exterior.",
+        "Para recompilar el código con dependencias no fijadas en cada entorno y probar versiones distintas de librerías en cada etapa."
+      ],
+      "e": "Recompilar en cada entorno puede producir resultados distintos por cambios en dependencias o condiciones de compilación. Promover exactamente el mismo artefacto versionado asegura trazabilidad y separa la configuración y los secretos por entorno.",
+      "h": "Piensa en cómo asegurar que el paquete probado sea exactamente el mismo que llega a producción, manteniendo los secretos fuera del artefacto."
+    },
+    "it": {
+      "q": "Perché una pipeline CI/CD applica il principio 'compila una volta, promuovi lo stesso artefatto' tra gli ambienti Test, Staging e Produzione?",
+      "o": [
+        "Per incorporare password di database e chiavi API di ciascun ambiente direttamente dentro il binario compilato.",
+        "Per saltare i quality gate automatici in Staging quando il codice compila senza errori sul portatile dello sviluppatore.",
+        "Per distribuire in produzione l'esatto pacchetto testato fornendo configurazioni e segreti dall'esterno.",
+        "Per ricompilare il codice sorgente con dipendenze non fissate in ogni ambiente così da testare librerie diverse a ogni fase."
+      ],
+      "e": "Ricompilare per ciascun ambiente rischia di creare discrepanze dovute a dipendenze o condizioni di build differenti. Promuovere invariato lo stesso artefatto versionato preserva la tracciabilità, mentre configurazioni e segreti restano esterni.",
+      "h": "Pensa a come assicurare che il pacchetto collaudato sia identico a quello messo in produzione senza inserire credenziali nel pacchetto stesso."
+    },
+    "ru": {
+      "q": "Почему в конвейере CI/CD при продвижении релиза через среды Test, Staging и Production рекомендуют принцип «собрать один раз, продвигать тот же артефакт»?",
+      "o": [
+        "Чтобы встроить пароли баз данных и API-ключи каждой среды непосредственно в скомпилированный бинарный файл.",
+        "Чтобы пропускать автоматические ворота качества в Staging, если код собрался на ноутбуке разработчика.",
+        "Чтобы выкатить в продакшен тот же проверенный пакет, передавая настройки и секреты извне.",
+        "Чтобы пересобирать исходный код с незафиксированными свежими зависимостями в каждой среде ради проверки разных версий библиотек."
+      ],
+      "e": "Повторная сборка для каждой среды способна дать отличающийся результат из-за изменения зависимостей или окружения. Продвижение неизменного версионированного артефакта обеспечивает воспроизводимость, а настройки и секреты подаются отдельно.",
+      "h": "Подумай, как гарантировать, что в продакшен попадёт ровно тот же проверенный пакет, и при этом не зашивать секреты внутрь сборки."
+    },
+    "ar": {
+      "q": "لماذا يعتمد خط أنابيب CI/CD مبدأ «ابنِ مرة واحدة ورقِّ الحزمة (Artifact) نفسها» عبر بيئات الاختبار والتهيئة والإنتاج؟",
+      "o": [
+        "لدمج كلمات مرور قواعد البيانات ومفاتيح API الخاصة بكل بيئة مباشرة داخل الملف التنفيذي أثناء البناء.",
+        "لتجاوز بوابات الجودة الآلية في بيئة التجهيز بمجرد نجاح البناء على حاسوب المطوّر.",
+        "لنشر الحزمة المختبرة نفسها في الإنتاج مع تزويد الإعدادات والأسرار من الخارج.",
+        "لإعادة ترجمة الشيفرة المصدرية باعتماديات غير مثبَّتة في كل بيئة لاختبار إصدارات مختلفة من المكتبات."
+      ],
+      "e": "قد تؤدي إعادة البناء لكل بيئة إلى مخرجات مختلفة بسبب تغيّر الاعتماديات أو ظروف البناء. لذا يضمن تمرير الحزمة المُرقَّمة نفسها دون تعديل تطابق ما اختُبر مع ما يُنشر، مع حقن الإعدادات والأسرار بأمان من الخارج.",
+      "h": "فكّر في كيفية ضمان أن الحزمة التي اختبرتها هي ذاتها التي تصل إلى الإنتاج، دون كتابة الأسرار داخل الحزمة."
+    }
+  },
+  {
+    "id": "ops-10",
+    "topic": "ops",
+    "tier": 3,
+    "answer": 0,
+    "source": "YZO 205 - Git, GitHub, Docker ve Jenkins",
+    "tr": {
+      "q": "Jenkins tabanlı bir CI/CD araç zincirinde görev paylaşımı hangi ifadede doğru açıklanmıştır?",
+      "o": [
+        "Controller Jenkinsfile'ı planlar, agent yürütür; Jenkins derleme yerine Maven veya CMake çağırır.",
+        "Jenkins, Java veya C++ kaynak kodunu doğrudan derleyerek Maven ve CMake araçlarının yerini alır.",
+        "Agent eklenti güvenliğini yönetir; controller ise Jenkinsfile olmadan doğrudan konteyner çalıştırır.",
+        "Jenkins yalnızca bulut tabanlı bir Git barındırma servisidir ve kurum sunucularında hiç çalışmaz."
+      ],
+      "e": "Jenkins açık kaynaklı bir otomasyon sunucusudur; controller işleri planlar ve yapılandırmayı yönetir, agent ise adımları yürütür. Jenkins derleyici değildir; Maven, Gradle, npm veya CMake gibi derleme araçlarını işlem hattı içinde otomatik çalıştırır.",
+      "h": "CI sunucusunun rolünü derleme araçlarının rolünden ayır: biri akışı koordine eder, diğeri kaynak kodu derleyip paketler."
+    },
+    "en": {
+      "q": "Which statement accurately describes how responsibilities are divided in a Jenkins-based CI/CD toolchain?",
+      "o": [
+        "Controller schedules Jenkinsfile, agents run steps, and Jenkins invokes Maven or CMake.",
+        "Jenkins replaces Maven and CMake by compiling Java and C++ source code natively itself.",
+        "Agents manage plugin security while the controller runs production containers without a Jenkinsfile.",
+        "Jenkins operates strictly as a cloud Git hosting platform and cannot run on self-managed servers."
+      ],
+      "e": "Jenkins is a self-hostable automation server where the controller coordinates schedules and configuration while agents run pipeline steps defined in a Jenkinsfile. Rather than compiling code itself, Jenkins automates build tools such as Maven, Gradle, npm, or CMake.",
+      "h": "Separate pipeline orchestration from compilation: one tool triggers and coordinates workflow steps, while language-specific build tools compile the source code."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt die Aufgabenverteilung in einer Jenkins-basierten CI/CD-Werkzeugkette zutreffend?",
+      "o": [
+        "Controller plant das Jenkinsfile, Agents führen aus; Jenkins ruft Maven oder CMake auf.",
+        "Jenkins ersetzt Maven und CMake, indem der Controller Java- oder C++-Code nativ kompiliert.",
+        "Agents verwalten Plugin-Sicherheit, während der Controller Container ohne Jenkinsfile betreibt.",
+        "Jenkins ist ein reiner Cloud-Git-Dienst und lässt sich nicht auf eigenen Servern betreiben."
+      ],
+      "e": "Jenkins ist ein selbst betreibbarer Automatisierungsserver: Der Controller plant Aufträge aus dem Jenkinsfile, und Agents führen die Schritte aus. Jenkins kompiliert nicht selbst, sondern ruft Build-Werkzeuge wie Maven, Gradle, npm oder CMake auf.",
+      "h": "Trenne die Orchestrierung von Abläufen vom eigentlichen Kompilieren: Der CI-Server steuert Schritte, während Build-Tools das Übersetzen übernehmen."
+    },
+    "fr": {
+      "q": "Quelle affirmation décrit correctement la répartition des rôles dans une chaîne d'outils CI/CD basée sur Jenkins ?",
+      "o": [
+        "Le contrôleur planifie le Jenkinsfile, l'agent exécute, et Jenkins appelle Maven ou CMake.",
+        "Jenkins remplace Maven et CMake en compilant nativement tout le code source Java ou C++.",
+        "L'agent gère les plugins tandis que le contrôleur lance les conteneurs sans Jenkinsfile.",
+        "Jenkins est uniquement un service Git cloud impossible à installer sur un serveur interne."
+      ],
+      "e": "Jenkins est un serveur d'automatisation auto-hébergeable dont le contrôleur planifie le pipeline défini dans le Jenkinsfile et dont les agents exécutent les tâches. Il ne compile pas le code lui-même, mais automatise l'appel d'outils comme Maven, Gradle, npm ou CMake.",
+      "h": "Distingue l'orchestration du pipeline de la compilation : le serveur CI déclenche et coordonne, tandis que l'outil de build compile le projet."
+    },
+    "es": {
+      "q": "¿Qué afirmación describe correctamente la división de responsabilidades en una cadena de herramientas CI/CD basada en Jenkins?",
+      "o": [
+        "El controlador programa Jenkinsfile, el agente ejecuta y Jenkins invoca Maven o CMake.",
+        "Jenkins sustituye a Maven y CMake compilando directamente el código fuente Java o C++.",
+        "El agente gestiona los plugins mientras el controlador ejecuta contenedores sin Jenkinsfile.",
+        "Jenkins es solo un servicio Git en la nube y no puede instalarse en servidores propios."
+      ],
+      "e": "Jenkins es un servidor de automatización de código abierto donde el controlador programa trabajos descritos en un Jenkinsfile y los agentes ejecutan los pasos. No reemplaza al compilador, sino que invoca herramientas de build como Maven, Gradle, npm o CMake.",
+      "h": "Separa la coordinación del pipeline de la compilación: un servidor CI automatiza el flujo invocando a las herramientas de construcción del lenguaje."
+    },
+    "it": {
+      "q": "Quale affermazione descrive correttamente la suddivisione dei ruoli in una toolchain CI/CD basata su Jenkins?",
+      "o": [
+        "Il controller pianifica Jenkinsfile, l'agent esegue e Jenkins richiama Maven o CMake.",
+        "Jenkins sostituisce Maven e CMake compilando direttamente il codice sorgente Java o C++.",
+        "L'agent gestisce i plugin mentre il controller avvia i container senza alcun Jenkinsfile.",
+        "Jenkins è solo un servizio Git in cloud e non può essere installato su server interni."
+      ],
+      "e": "Jenkins è un server di automazione installabile sui propri sistemi: il controller pianifica i flussi definiti nel Jenkinsfile e gli agent eseguono le fasi. Jenkins non compila il codice in proprio, ma avvia strumenti di build come Maven, Gradle, npm o CMake.",
+      "h": "Distingui l'orchestrazione della pipeline dalla compilazione: il server CI coordina gli step richiamando gli strumenti di build del progetto."
+    },
+    "ru": {
+      "q": "Какое утверждение точно описывает распределение ролей в цепочке инструментов CI/CD на базе Jenkins?",
+      "o": [
+        "Контроллер планирует Jenkinsfile, агенты выполняют шаги; Jenkins вызывает Maven или CMake.",
+        "Jenkins полностью заменяет Maven и CMake, самостоятельно компилируя код Java или C++.",
+        "Агент отвечает за безопасность плагинов, а контроллер запускает контейнеры без Jenkinsfile.",
+        "Jenkins — это исключительно облачный Git-хостинг, не работающий на собственных серверах."
+      ],
+      "e": "Jenkins — это сервер автоматизации, который можно развернуть на собственной инфраструктуре: контроллер планирует задачи из Jenkinsfile, а агенты выполняют шаги. Он не является компилятором, а запускает инструменты сборки (Maven, Gradle, npm, CMake).",
+      "h": "Отдели оркестрацию конвейера от компиляции: CI-сервер координирует шаги и вызывает внешние инструменты сборки проекта."
+    },
+    "ar": {
+      "q": "أي عبارة تصف بدقة توزيع المسؤوليات في سلسلة أدوات CI/CD القائمة على Jenkins؟",
+      "o": [
+        "يجدول المتحكم Jenkinsfile وتنفّذ الوكلاء الخطوات؛ ويستدعي Jenkins أدوات Maven أو CMake.",
+        "يحل Jenkins محل Maven وCMake عبر ترجمة شيفرات Java وC++ بنفسه دون أدوات خارجية.",
+        "يدير الوكيل أمان الإضافات بينما يشغّل المتحكم حاويات الإنتاج مباشرة دون ملف Jenkinsfile.",
+        "يعمل Jenkins كخدمة استضافة Git سحابية فقط ولا يمكن تثبيته على خوادم داخلية خاصة."
+      ],
+      "e": "Jenkins خادم أتمتة مفتوح المصدر يمكن استضافته ذاتياً؛ حيث ينسّق المتحكم العمل المعرَّف في Jenkinsfile وتنفّذ الوكلاء الخطوات. وهو لا يترجم الشيفرة بنفسه بل يشغّل أدوات البناء مثل Maven وGradle وnpm وCMake.",
+      "h": "افصل بين تنسيق خط الأنابيب وبين الترجمة البرمجية: فخادم CI ينسّق الخطوات ويستدعي أداة البناء المناسبة للغة المشروع."
+    }
+  },
+  {
+    "id": "ops-11",
+    "topic": "ops",
+    "tier": 4,
+    "answer": 1,
+    "source": "YZO 205 - DevOps",
+    "tr": {
+      "q": "DevOps yaşam döngüsünde özellik bayrağı (Feature Flag) mekanizması, dağıtım (Deployment) ile yayınlama (Release) aşamalarını birbirinden nasıl ayırır?",
+      "o": [
+        "Test öncesinde her son kullanıcı için ayrı bir kaynak kod dalını otomatik derleyip imzalayarak.",
+        "Yeni sürümü üretime kurup özelliği ürün kararıyla kontrollü biçimde açmayı sağlayarak.",
+        "Eski konteyner imajlarının tamamı silinmeden üretim sunucularına yeni kod yüklenmesini engelleyerek.",
+        "Sürüm kontrolündeki dallanmayı kaldırıp üretim gizli bilgilerini istemci yapılandırma dosyalarında tutarak."
+      ],
+      "e": "Dağıtım yeni yazılım sürümünün hedef ortama teknik kurulumudur; yayınlama ise özelliğin kullanıcılara açılmasına dair ürün kararıdır. Özellik bayrağı sayesinde sürüm üretime kurulsa bile özellik kapalı tutulup kontrollü kullanıcı gruplarına aşamalı açılabilir.",
+      "h": "Kodun sunucuya teknik olarak yüklenme anı ile yeni işlevin kullanıcı ekranında görünür olma anının aynı olmak zorunda olmadığını düşün."
+    },
+    "en": {
+      "q": "In the DevOps lifecycle, how does a Feature Flag help teams decouple Deployment from Release?",
+      "o": [
+        "By automatically compiling and signing a separate source-code branch for each individual end user before testing.",
+        "By installing code in production while keeping the feature off until a product decision enables it.",
+        "By preventing any new build from reaching production servers until all previous container images are permanently deleted.",
+        "By replacing version-control branching and storing production secrets directly inside client-side configuration files."
+      ],
+      "e": "Deployment is the technical act of installing a software version into the target environment, whereas Release is the product decision to make a capability available to users. A Feature Flag lets teams deploy code dark and enable it progressively without redeploying.",
+      "h": "Separate the technical moment when code lands on production servers from the business moment when users actually start seeing the new functionality."
+    },
+    "de": {
+      "q": "Wie hilft ein Feature-Flag im DevOps-Lebenszyklus dabei, Bereitstellung (Deployment) und Freigabe (Release) voneinander zu entkoppeln?",
+      "o": [
+        "Indem vor dem Test für jeden einzelnen Endnutzer automatisch ein eigener Quellcode-Branch kompiliert und signiert wird.",
+        "Indem neuer Code produktiv installiert wird, die Funktion aber erst per Produktentscheidung aktiviert wird.",
+        "Indem jede Bereitstellung blockiert wird, bis sämtliche älteren Container-Images dauerhaft gelöscht wurden.",
+        "Indem Verzweigungen in der Versionskontrolle entfallen und Produktions-Secrets direkt in Client-Konfigurationsdateien abgelegt werden."
+      ],
+      "e": "Deployment bezeichnet die technische Installation einer Version in der Zielumgebung, während Release die Produktentscheidung zur Freischaltung für Nutzer ist. Ein Feature-Flag trennt beide Zeitpunkte, sodass neue Funktionen kontrolliert zugeschaltet werden können.",
+      "h": "Trenne den technischen Zeitpunkt der Installation auf dem Server vom fachlichen Zeitpunkt, zu dem die Funktion für Benutzer sichtbar wird."
+    },
+    "fr": {
+      "q": "Dans le cycle de vie DevOps, comment un indicateur de fonctionnalité (Feature Flag) permet-il de dissocier le déploiement (Deployment) de la mise en disponibilité (Release) ?",
+      "o": [
+        "En compilant et signant automatiquement une branche de code distincte pour chaque utilisateur final avant les tests.",
+        "En installant le code en production tout en gardant la fonction désactivée jusqu'à décision produit.",
+        "En empêchant tout déploiement tant que toutes les anciennes images de conteneurs n'ont pas été supprimées.",
+        "En remplaçant les branches Git par le stockage direct des secrets de production côté client."
+      ],
+      "e": "Le déploiement est l'installation technique d'une version dans l'environnement cible, tandis que la release est la décision produit d'ouvrir la fonctionnalité aux utilisateurs. Le Feature Flag permet de déployer du code inactif puis de l'activer progressivement.",
+      "h": "Distingue l'instant technique où le code est installé sur les serveurs de la décision métier qui rend la nouvelle fonction visible aux utilisateurs."
+    },
+    "es": {
+      "q": "En el ciclo de vida DevOps, ¿cómo ayuda una bandera de características (Feature Flag) a separar el despliegue (Deployment) del lanzamiento (Release)?",
+      "o": [
+        "Compilando y firmando automáticamente una rama de código fuente distinta para cada usuario final antes de las pruebas.",
+        "Instalando la versión en producción mientras la función sigue apagada hasta que producto decida activarla.",
+        "Bloqueando la instalación de código en producción hasta eliminar definitivamente todas las imágenes de contenedor anteriores.",
+        "Sustituyendo las ramas de control de versiones y guardando secretos de producción en archivos de configuración del cliente."
+      ],
+      "e": "El despliegue es la instalación técnica de la nueva versión en el entorno objetivo, mientras que el lanzamiento es la decisión de producto de habilitar la función a los usuarios. Una Feature Flag desacopla ambos momentos sin necesidad de volver a desplegar.",
+      "h": "Distingue el momento técnico de instalar la versión en producción del momento comercial en que la funcionalidad se habilita para los usuarios."
+    },
+    "it": {
+      "q": "Nel ciclo di vita DevOps, in che modo un Feature Flag permette di separare la distribuzione tecnica (Deployment) dal rilascio agli utenti (Release)?",
+      "o": [
+        "Compilando e firmando automaticamente un branch di codice separato per ogni singolo utente finale prima dei test.",
+        "Installando il codice in produzione ma tenendo la funzione spenta fino a una decisione controllata di prodotto.",
+        "Impedendo qualunque installazione in produzione finché tutte le immagini container precedenti non vengono cancellate.",
+        "Sostituendo i branch del controllo versione e salvando i segreti di produzione nella configurazione lato client."
+      ],
+      "e": "Il deployment è l'installazione tecnica della versione sull'ambiente di destinazione, mentre la release è la decisione di prodotto di rendere visibile la funzione agli utenti. Il Feature Flag separa i due momenti consentendo un'attivazione controllata.",
+      "h": "Distingui l'atto tecnico di installare il codice in produzione dalla decisione di prodotto di rendere attiva la nuova funzionalità per gli utenti."
+    },
+    "ru": {
+      "q": "Каким образом механизм флагов функций (Feature Flags) в жизненном цикле DevOps разделяет развёртывание (Deployment) и выпуск для пользователей (Release)?",
+      "o": [
+        "Автоматически компилируя и подписывая отдельную ветку исходного кода для каждого конечного пользователя до тестов.",
+        "Устанавливая код в продакшен с выключенной функцией до контролируемого продуктового решения об её открытии.",
+        "Блокируя любую установку в продакшен, пока не будут безвозвратно удалены все прежние образы контейнеров.",
+        "Заменяя ветвление в системе контроля версий прямым хранением продакшен-секретов в клиентских файлах конфигурации."
+      ],
+      "e": "Развёртывание — это техническая установка версии в целевую среду, а релиз — продуктовое решение открыть новую возможность пользователям. Feature Flag позволяет выкатить код выключенным и постепенно открывать доступ без повторного развёртывания.",
+      "h": "Раздели технический момент установки новой версии на сервер и бизнесовый момент, когда функция становится видимой пользователям."
+    },
+    "ar": {
+      "q": "في دورة حياة DevOps، كيف تساعد راية الميزات (Feature Flag) الفرق على فصل النشر التقني (Deployment) عن الإطلاق للمستخدمين (Release)؟",
+      "o": [
+        "عبر ترجمة فرع شيفرة منفصل وتوقيعه آلياً لكل مستخدم نهائي قبل الاختبارات.",
+        "بتثبيت الإصدار في الإنتاج مع إبقاء الميزة مُعطَّلة حتى يتخذ قرار منتج بتفعيلها تدريجياً.",
+        "بمنع تثبيت أي إصدار جديد على خوادم الإنتاج حتى تُحذف جميع صور الحاويات القديمة نهائياً.",
+        "باستبدال الفروع في نظام التحكم بالإصدارات وحفظ أسرار الإنتاج داخل ملفات تهيئة العميل."
+      ],
+      "e": "النشر (Deployment) هو التثبيت التقني للإصدار في بيئة التشغيل، بينما الإطلاق (Release) هو قرار المنتج بإتاحة الميزة للمستخدمين. وتتيح راية الميزات نشر الشيفرة مع إبقائها مغلقة ثم فتحها تدريجياً بتحكم كامل.",
+      "h": "ميّز بين اللحظة التقنية التي يثبَّت فيها الإصدار على الخادم وبين القرار التجاري بإظهار الميزة الجديدة للمستخدمين."
+    }
+  },
+  {
+    "id": "ops-12",
+    "topic": "ops",
+    "tier": 4,
+    "answer": 3,
+    "source": "YZO 205 - Git, GitHub, Docker ve Jenkins",
+    "tr": {
+      "q": "Bir Dockerfile yazarken RUN ile CMD yönergeleri arasındaki temel fark nedir?",
+      "o": [
+        "RUN kayıt defterinden temel imajı seçer; CMD konteynerdeki kök dışı kullanıcıyı belirler.",
+        "RUN çalışma zamanında kalıcı veri birimi bağlar; CMD .dockerignore dosyalarını temizler.",
+        "RUN yalnızca konteyner açılırken çalışır; CMD docker build sırasında sistem paketleri kurar.",
+        "RUN imaj derlerken komut yürütüp katman üretir; CMD konteynerin açılış komutunu belirler."
+      ],
+      "e": "Dockerfile içindeki RUN yönergesi docker build aşamasında (örneğin bağımlılık kurulumu için) yürütülerek imaj katmanı oluşturur; CMD ise konteyner başlatıldığında çalıştırılacak varsayılan komutu belirler. Ayrıca katman sırası ve .dockerignore kullanımı build hızını, imaj boyutunu ve güvenliği etkiler.",
+      "h": "İki yönergeyi zamanlama açısından ayır: biri şablon niteliğindeki imajı inşa ederken, diğeri o şablondan bir konteyner örneği başlatılırken devreye girer."
+    },
+    "en": {
+      "q": "When authoring a Dockerfile, what is the fundamental difference between the RUN and CMD instructions?",
+      "o": [
+        "RUN picks the base image from a registry, while CMD assigns the non-root container user.",
+        "RUN mounts persistent storage volumes at runtime, while CMD deletes .dockerignore files.",
+        "RUN executes only on container startup, while CMD installs packages during docker build.",
+        "RUN runs commands at build time to add layers; CMD sets the default startup command."
+      ],
+      "e": "In a Dockerfile, RUN executes at build time (such as installing dependencies) and commits the result into a new image layer, while CMD specifies the default startup command when a container is instantiated from that image. Proper layer ordering and .dockerignore also optimize build speed, size, and security.",
+      "h": "Separate build time from container startup time: one instruction bakes steps into the immutable image template, while the other defines what runs when an instance launches."
+    },
+    "de": {
+      "q": "Worin besteht beim Schreiben eines Dockerfile der grundlegende Unterschied zwischen den Anweisungen RUN und CMD?",
+      "o": [
+        "RUN wählt das Basis-Image aus der Registry, während CMD den Nicht-Root-Benutzer festlegt.",
+        "RUN bindet persistente Volumes zur Laufzeit ein, während CMD Dateien in .dockerignore löscht.",
+        "RUN startet erst beim Containerstart, während CMD Pakete während docker build installiert.",
+        "RUN führt Build-Befehle für Image-Schichten aus; CMD setzt den Standard-Startbefehl."
+      ],
+      "e": "RUN läuft während docker build (z. B. zum Installieren von Paketen) und erzeugt eine neue Image-Schicht, während CMD den Standard-Startbefehl festlegt, sobald ein Container aus dem Image gestartet wird. Schichtreihenfolge und .dockerignore beeinflussen zudem Build-Dauer, Größe und Sicherheit.",
+      "h": "Unterscheide Build-Zeit und Laufzeit: Eine Anweisung formt die unveränderliche Image-Vorlage, die andere bestimmt den Prozess beim Containerstart."
+    },
+    "fr": {
+      "q": "Lors de l'écriture d'un Dockerfile, quelle est la différence essentielle entre les instructions RUN et CMD ?",
+      "o": [
+        "RUN choisit l'image de base du registre, tandis que CMD définit l'utilisateur non-root.",
+        "RUN monte des volumes persistants à l'exécution, tandis que CMD efface .dockerignore.",
+        "RUN s'exécute seulement au démarrage du conteneur, tandis que CMD installe au build.",
+        "RUN exécute des commandes au build par couches ; CMD fixe la commande de démarrage."
+      ],
+      "e": "Dans un Dockerfile, RUN s'exécute lors du docker build pour créer une couche de l'image (par exemple installer des dépendances), tandis que CMD indique la commande par défaut exécutée au lancement du conteneur. L'ordre des couches et .dockerignore optimisent aussi vitesse, taille et sécurité.",
+      "h": "Sépare le temps de construction (build) du temps d'exécution : l'une façonne le modèle d'image, l'autre indique quoi lancer au démarrage de l'instance."
+    },
+    "es": {
+      "q": "Al redactar un Dockerfile, ¿cuál es la diferencia fundamental entre las instrucciones RUN y CMD?",
+      "o": [
+        "RUN elige la imagen base del registro, mientras CMD fija el usuario no privilegiado.",
+        "RUN monta volúmenes persistentes al ejecutar, mientras CMD borra archivos .dockerignore.",
+        "RUN solo se ejecuta al iniciar el contenedor y CMD instala paquetes en docker build.",
+        "RUN ejecuta comandos al construir capas de imagen; CMD fija el comando de arranque."
+      ],
+      "e": "En un Dockerfile, RUN se ejecuta durante docker build (por ejemplo, instalando paquetes) generando capas de la imagen, mientras que CMD establece el comando predeterminado al iniciar un contenedor. Además, el orden de capas y .dockerignore influyen en velocidad, tamaño y seguridad.",
+      "h": "Diferencia el momento de construir la imagen del momento de arrancar el contenedor: una instruye la receta de capas y la otra el proceso inicial."
+    },
+    "it": {
+      "q": "Nella scrittura di un Dockerfile, qual è la differenza fondamentale tra le istruzioni RUN e CMD?",
+      "o": [
+        "RUN sceglie l'immagine base dal registro, mentre CMD imposta l'utente non privilegiato.",
+        "RUN monta i volumi persistenti a runtime, mentre CMD elimina i file in .dockerignore.",
+        "RUN gira soltanto all'avvio del container, mentre CMD installa pacchetti in docker build.",
+        "RUN esegue comandi in build creando layer; CMD imposta il comando predefinito d'avvio."
+      ],
+      "e": "Nel Dockerfile l'istruzione RUN gira in fase di docker build creando un nuovo layer dell'immagine, mentre CMD stabilisce il comando di avvio predefinito quando si istanzia un container. Anche l'ordine dei layer e .dockerignore incidono su tempi di build, dimensioni e sicurezza.",
+      "h": "Separa la fase di costruzione dell'immagine dalla fase di avvio del container: una crea i layer del template, l'altra avvia il processo dell'istanza."
+    },
+    "ru": {
+      "q": "В чём принципиальное различие между инструкциями RUN и CMD при написании Dockerfile?",
+      "o": [
+        "RUN выбирает базовый образ из реестра, а CMD задаёт непривилегированного пользователя.",
+        "RUN подключает постоянные тома во время работы, а CMD удаляет файлы .dockerignore.",
+        "RUN выполняется только при старте контейнера, а CMD ставит пакеты при сборке образа.",
+        "RUN запускает команды при сборке, создавая слои; CMD задаёт стартовую команду."
+      ],
+      "e": "Инструкция RUN выполняется на этапе docker build (например, для установки пакетов) и фиксирует результат в слое образа, тогда как CMD определяет стартовую команду при запуске контейнера. Порядок слоёв и файл .dockerignore также влияют на скорость сборки, размер образа и безопасность.",
+      "h": "Раздели этап сборки неизменяемого образа и этап запуска контейнера: одна инструкция формирует слои, другая задаёт стартовый процесс."
+    },
+    "ar": {
+      "q": "عند كتابة ملف Dockerfile، ما الفرق الأساسي بين تعليمتي RUN وCMD؟",
+      "o": [
+        "تختار RUN الصورة الأساسية من السجل، بينما تحدد CMD المستخدم غير الجذري.",
+        "تربط RUN وحدات التخزين الدائمة وقت التشغيل، بينما تحذف CMD ملفات .dockerignore.",
+        "تُنفَّذ RUN فقط عند بدء تشغيل الحاوية، بينما تثبّت CMD الحزم أثناء عملية البناء.",
+        "تنفّذ RUN أوامر أثناء البناء لإنشاء الطبقات؛ وتحدد CMD أمر التشغيل الافتراضي."
+      ],
+      "e": "تعمل تعليمة RUN أثناء مرحلة البناء (docker build) لإضافة طبقة جديدة للصورة مثل تثبيت الحزم، بينما تحدد CMD الأمر الافتراضي الذي يبدأ عند تشغيل الحاوية من تلك الصورة. كما يؤثر ترتيب الطبقات وملف .dockerignore في سرعة البناء وحجم الصورة وأمانها.",
+      "h": "فرّق بين وقت بناء قالب الصورة الثابت وبين وقت تشغيل نسخة الحاوية: إحداهما تبني الطبقات والأخرى تحدد ما يُشغَّل عند الإقلاع."
+    }
+  },
+  {
+    "id": "ops-13",
+    "topic": "ops",
+    "tier": 4,
+    "answer": 0,
+    "source": "YZO 205 - CI/CD Ders Sunumu",
+    "tr": {
+      "q": "Yeni sürümün canlı trafiğin yalnızca %5'ine açıldığı bir kanarya (Canary) dağıtımında, kanarya grubunun hata oranı ve gecikme ölçümlerinin neden genel servis ortalamasından ayrı izlenmesi gerekir?",
+      "o": [
+        "%5'lik gruptaki hata artışı %95'lik sağlıklı trafik ortalamasında gizlenip geri almayı geciktirebileceği için.",
+        "Kanarya dağıtımı kullanıcıların %100'ü aynı anda geçene kadar iki tam ortamı kapalı tutup hiç canlı metrik üretmediği için.",
+        "Kanarya dağıtımı yeni örnekleri başlatmadan önce tüm eski örnekleri durdurduğu ve genel servis ortalamasını erişilemez kıldığı için.",
+        "Kanarya grubu gözlemlenebilirlik araçlarını devre dışı bırakıp yalnızca trafik %100'e ulaştığında durum bildirdiği için."
+      ],
+      "e": "Kanarya dağıtımında yeni sürüm sınırlı bir trafik payıyla (%5 gibi) sınanır. Bu küçük dilimdeki hata veya gecikme sıçraması genel ortalama içinde maskelenebileceğinden, kanarya grubu ayrı izlenir ve eşik aşılırsa trafik hızla geri çekilir.",
+      "h": "Yalnızca yirmide birlik küçük bir gruptaki ciddi bir hata artışının, tüm kullanıcıların ortalamasına bakıldığında ne kadar küçük görüneceğini hesapla."
+    },
+    "en": {
+      "q": "During a Canary deployment where a new release receives only 5% of live traffic, why must the canary cohort's error rate and latency be monitored separately from the overall service average?",
+      "o": [
+        "Because an error spike in 5% of traffic gets masked by 95% healthy traffic in the global average.",
+        "Because Canary deployments keep two full idle environments offline until 100% of users switch at once, generating no live metrics.",
+        "Because Canary deployments stop all old instances before starting new ones, making overall service averages unavailable during rollout.",
+        "Because Canary cohorts bypass observability tools completely and only report health once traffic reaches 100%."
+      ],
+      "e": "Canary releases limit blast radius by exposing a small traffic slice (such as 5%) first. Monitoring that slice separately prevents healthy majority traffic from diluting early error or latency spikes, enabling timely rollback against predefined thresholds.",
+      "h": "Consider how easily a severe error jump in a small 5% traffic slice gets diluted when averaged together with the other 95% of healthy requests."
+    },
+    "de": {
+      "q": "Warum müssen bei einem Canary-Deployment, bei dem die neue Version zunächst nur 5 % des Live-Traffics erhält, Fehlerrate und Latenz der Canary-Gruppe getrennt vom Gesamtdurchschnitt überwacht werden?",
+      "o": [
+        "Weil ein Fehleranstieg in 5 % Traffic im Gesamtdurchschnitt durch 95 % gesunden Verkehr verdeckt wird.",
+        "Weil Canary-Deployments zwei komplette Umgebungen offline halten, bis 100 % der Nutzer gleichzeitig umgeschaltet werden.",
+        "Weil Canary-Deployments alle alten Instanzen stoppen, bevor neue starten, sodass kein Gesamtdurchschnitt verfügbar ist.",
+        "Weil Canary-Gruppen sämtliche Observability-Werkzeuge umgehen und erst bei 100 % Traffic Statusdaten melden."
+      ],
+      "e": "Beim Canary-Deployment wird das Risiko über einen kleinen Traffic-Anteil begrenzt. Nur eine getrennte Auswertung der Canary-Kohorte verhindert, dass der gesunde Hauptverkehr frühe Fehler- oder Latenzspitzen im Mittelwert verdeckt.",
+      "h": "Überlege, wie stark eine hohe Fehlerquote in nur 5 % der Anfragen verwässert wird, wenn man sie mit 95 % gesunden Anfragen mittelt."
+    },
+    "fr": {
+      "q": "Lors d'un déploiement canari (Canary) où la nouvelle version ne reçoit que 5 % du trafic réel, pourquoi faut-il surveiller le taux d'erreur et la latence du groupe canari séparément de la moyenne globale ?",
+      "o": [
+        "Parce qu'un pic d'erreurs sur 5 % du trafic est masqué par les 95 % sains dans la moyenne globale.",
+        "Parce qu'un déploiement canari maintient deux environnements complets hors ligne jusqu'au basculement simultané de 100 % des utilisateurs.",
+        "Parce qu'un déploiement canari arrête toutes les anciennes instances avant de lancer les nouvelles, rendant la moyenne globale indisponible.",
+        "Parce que le groupe canari contourne les outils d'observabilité et ne renvoie des métriques qu'une fois 100 % du trafic migré."
+      ],
+      "e": "Le déploiement canari limite l'impact d'une nouvelle version en l'exposant d'abord à une faible fraction du trafic. Suivre cette cohorte à part évite que les 95 % sains diluent une hausse d'erreurs ou de latence et permet un retrait rapide.",
+      "h": "Calcule mentalement à quel point une forte hausse d'erreurs sur seulement 5 % du trafic passe inaperçue lorsqu'elle est diluée dans la moyenne générale."
+    },
+    "es": {
+      "q": "En un despliegue canario (Canary) donde la nueva versión recibe solo el 5 % del tráfico en vivo, ¿por qué deben supervisarse la tasa de error y la latencia del grupo canario por separado del promedio global?",
+      "o": [
+        "Porque un repunte de errores en el 5 % queda oculto por el 95 % sano en el promedio global.",
+        "Porque el despliegue canario mantiene dos entornos completos apagados hasta migrar al 100 % de los usuarios simultáneamente.",
+        "Porque el despliegue canario detiene todas las instancias antiguas antes de arrancar las nuevas, dejando sin promedio global al servicio.",
+        "Porque la cohorte canario omite las herramientas de observabilidad y solo informa métricas al alcanzar el 100 % del tráfico."
+      ],
+      "e": "El despliegue canario acota el riesgo exponiendo la nueva versión a un porcentaje pequeño de tráfico antes de ampliarlo. Medir esa cohorte por separado evita que la mayoría sana enmascare picos tempranos de error o latencia y permite aplicar rollback a tiempo.",
+      "h": "Piensa en cuánto se diluye un aumento grave de errores dentro de apenas un 5 % del tráfico si solo observas el promedio de todo el servicio."
+    },
+    "it": {
+      "q": "Durante un rilascio Canary in cui la nuova versione riceve solo il 5% del traffico reale, perché tasso di errore e latenza del gruppo Canary vanno monitorati separatamente dalla media globale del servizio?",
+      "o": [
+        "Perché un picco di errori nel 5% resta nascosto dal 95% sano nella media globale del servizio.",
+        "Perché il rilascio Canary tiene spenti due ambienti completi finché il 100% degli utenti non passa contemporaneamente alla nuova versione.",
+        "Perché il rilascio Canary spegne tutte le vecchie istanze prima di avviare le nuove, rendendo indisponibile la media globale.",
+        "Perché la coorte Canary aggira gli strumenti di osservabilità e riporta lo stato solo al raggiungimento del 100% del traffico."
+      ],
+      "e": "Il rilascio Canary limita l'esposizione iniziale a una piccola quota di traffico. Monitorare quella coorte separatamente impedisce che la maggioranza sana diluisca i picchi di errore o latenza, consentendo di fermare o invertire il rollout tempestivamente.",
+      "h": "Valuta quanto facilmente un forte aumento di errori in appena il 5% delle richieste venga attenuato se sommato alla media del restante 95%."
+    },
+    "ru": {
+      "q": "Почему при канареечном развёртывании (Canary), когда новая версия получает лишь 5 % живого трафика, долю ошибок и задержку канареечной группы нужно отслеживать отдельно от общего среднего по сервису?",
+      "o": [
+        "Потому что всплеск ошибок в 5 % трафика растворяется в общем среднем на фоне 95 % здорового трафика.",
+        "Потому что канареечное развёртывание держит две полные среды выключенными до одновременного переключения 100 % пользователей.",
+        "Потому что канареечное развёртывание останавливает все старые экземпляры до запуска новых, из-за чего общее среднее недоступно.",
+        "Потому что канареечная группа обходит инструменты наблюдаемости и передаёт метрики лишь после перехода на 100 % трафика."
+      ],
+      "e": "Канареечное развёртывание ограничивает риск, открывая новую версию малой доле пользователей. Отдельный мониторинг этой группы не даёт здоровому большинству скрыть рост ошибок или задержек в общем среднем, позволяя вовремя выполнить откат.",
+      "h": "Прикинь, насколько малозаметным окажется серьёзный скачок ошибок в 5 % запросов, если усреднить его с оставшимися 95 % здорового трафика."
+    },
+    "ar": {
+      "q": "أثناء نشر الكناري (Canary) الذي يستقبل فيه الإصدار الجديد 5% فقط من حركة المرور الحية، لماذا يجب مراقبة معدل الأخطاء والكمون لشريحة الكناري بشكل منفصل عن المتوسط العام للخدمة؟",
+      "o": [
+        "لأن ارتفاع الأخطاء في 5% من الطلبات يختفي في المتوسط العام وسط 95% من الحركة السليمة.",
+        "لأن نشر الكناري يُبقي بيئتين كاملتين متوقفتين حتى ينتقل 100% من المستخدمين دفعة واحدة دون قياسات حية.",
+        "لأن نشر الكناري يوقف جميع النسخ القديمة قبل تشغيل النسخ الجديدة فتصبح المتوسطات العامة غير متاحة.",
+        "لأن شريحة الكناري تتجاوز أدوات القابلية للملاحظة ولا ترسل أي قياسات قبل بلوغ 100% من الحركة."
+      ],
+      "e": "يحدّ نشر الكناري من نطاق المخاطرة عبر توجيه نسبة محدودة من الحركة أولاً. وتمنع مراقبة هذه الشريحة منفصلةً تمويه الارتفاع المبكر للأخطاء أو الكمون ضمن الأغلبية السليمة، مما يتيح التراجع الفوري عند تجاوز العتبة.",
+      "h": "تأمل كيف يتضاءل أثر ارتفاع كبير في أخطاء 5% فقط من الطلبات عند مزجه بمتوسط 95% من الطلبات السليمة."
+    }
+  },
+  {
+    "id": "ops-14",
+    "topic": "ops",
+    "tier": 5,
+    "answer": 2,
+    "source": "YZO 205 - Çalışma Dokümanı",
+    "tr": {
+      "q": "Konteynerleştirilmiş bir yapay zekâ servisini çalıştıran Kubernetes kümesinde temel nesnelerin görevi ve kapsamı hangi seçenekte doğru verilmiştir?",
+      "o": [
+        "Pod kaynak koddan imaj derler; Namespace ise dış HTTP trafiğini yönlendirir.",
+        "Secret tek başına şifreleme, erişim denetimi ve anahtar döndürmeyi eksiksiz çözer.",
+        "Deployment Pod kopyaları ve güncellemeyi, Service ise kararlı ağ erişimini yönetir; imajlar hazır çekilir.",
+        "ConfigMap konteyner çalışma zamanının yerini alarak ana makine süreçlerini yürütür; Ingress ise kesinti anında Pod kopyalarını ölçeklendirir."
+      ],
+      "e": "Kubernetes konteyner imajı oluşturmaz; registry içindeki hazır imajları çalıştırıp istenen durumu korur. Deployment Pod kopyalarını ve güncelleme stratejisini yönetirken, Service Pod'lara kararlı ağ erişimi ve yük dağıtımı sağlar; Secret nesnesi ise tek başına tüm güvenlik gereksinimlerini karşılamaz.",
+      "h": "Kubernetes'in imaj üretici değil orkestratör olduğunu hatırla; ayrıca kopya sayısını yöneten nesne ile kararlı ağ erişimi sunan nesneyi eşleştir."
+    },
+    "en": {
+      "q": "In a Kubernetes cluster running a containerized AI service, which statement accurately describes its core objects and scope?",
+      "o": [
+        "Pod compiles container images from Git, while Namespace routes external HTTP traffic.",
+        "Secret alone guarantees encryption, access control, and key rotation without extra policies.",
+        "Deployment manages Pod replicas and updates, Service provides stable networking, and images are pulled pre-built.",
+        "ConfigMap replaces the container runtime to execute host processes, while Ingress automatically scales Pod replica counts during outages."
+      ],
+      "e": "Kubernetes does not build container images; it schedules and maintains pre-built images pulled from a registry. A Deployment controls Pod replica counts and rolling updates, a Service exposes Pods through stable networking, and Secret still requires access control, encryption, and rotation policies.",
+      "h": "Remember that Kubernetes orchestrates pre-built images rather than building them, then pair the object controlling replicas with the one providing stable networking."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt die Kernobjekte und den Aufgabenbereich eines Kubernetes-Clusters für einen containerisierten KI-Dienst zutreffend?",
+      "o": [
+        "Ein Pod kompiliert Images aus Git, während ein Namespace HTTP-Traffic routet.",
+        "Ein Secret allein garantiert Verschlüsselung, Zugriffsschutz und Rotation ohne weitere Richtlinien.",
+        "Deployment steuert Pod-Replikate und Updates, Service sichert stabilen Netzzugriff, und Images werden vorgefertigt geladen.",
+        "Eine ConfigMap ersetzt die Container-Laufzeitumgebung auf dem Host, während ein Ingress bei Ausfällen automatisch die Pod-Anzahl skaliert."
+      ],
+      "e": "Kubernetes baut keine Container-Images, sondern betreibt vorgefertigte Images aus einer Registry. Deployment steuert Pod-Replikate und Updates, Service sorgt für stabilen Netzwerkzugriff und Lastverteilung, und ein Secret ersetzt keine umfassende Sicherheitsrichtlinie.",
+      "h": "Denke daran, dass Kubernetes fertige Images orchestriert statt sie zu bauen, und ordne Replikat-Verwaltung sowie stabilen Netzwerkzugriff richtig zu."
+    },
+    "fr": {
+      "q": "Dans un cluster Kubernetes hébergeant un service d'IA conteneurisé, quelle affirmation décrit exactement ses objets clés et son périmètre ?",
+      "o": [
+        "Un Pod compile les images depuis Git, tandis qu'un Namespace route le trafic HTTP.",
+        "Secret garantit seul chiffrement, contrôle d'accès et rotation sans autre politique.",
+        "Deployment gère les réplicas de Pods et les mises à jour, Service offre un accès réseau stable et les images sont déjà construites.",
+        "Un ConfigMap remplace le moteur d'exécution de conteneurs sur l'hôte, tandis qu'un Ingress ajuste automatiquement le nombre de Pods en cas de panne."
+      ],
+      "e": "Kubernetes ne construit pas les images : il orchestre des images déjà publiées dans un registre. Le Deployment pilote les réplicas et les mises à jour des Pods, le Service assure un accès réseau stable, et un Secret ne suffit pas à lui seul à couvrir toute la sécurité.",
+      "h": "Rappelle-toi que Kubernetes orchestre des images existantes sans les compiler, puis associe gestion des réplicas et accès réseau stable aux bons objets."
+    },
+    "es": {
+      "q": "En un clúster de Kubernetes que ejecuta un servicio de IA en contenedores, ¿qué afirmación describe con precisión sus objetos principales y su alcance?",
+      "o": [
+        "Pod compila imágenes desde Git, mientras Namespace enruta el tráfico HTTP externo.",
+        "Secret garantiza solo cifrado, control de acceso y rotación sin políticas extra.",
+        "Deployment gestiona réplicas y actualizaciones de Pods, Service da acceso de red estable y las imágenes ya vienen construidas.",
+        "ConfigMap reemplaza el entorno de ejecución de contenedores en el host, mientras Ingress escala automáticamente las réplicas de Pods ante fallos."
+      ],
+      "e": "Kubernetes no construye imágenes de contenedor, sino que ejecuta y mantiene imágenes ya almacenadas en un registro. Deployment administra las réplicas y actualizaciones de Pods, Service provee acceso de red estable y Secret requiere políticas adicionales de acceso, cifrado y rotación.",
+      "h": "Recuerda que Kubernetes orquesta imágenes ya construidas en lugar de compilarlas, y vincula correctamente el control de réplicas y el acceso de red estable."
+    },
+    "it": {
+      "q": "In un cluster Kubernetes che esegue un servizio di IA containerizzato, quale affermazione descrive correttamente gli oggetti principali e il loro ambito?",
+      "o": [
+        "Un Pod compila immagini da Git, mentre un Namespace instrada il traffico HTTP.",
+        "Secret risolve da solo cifratura, controllo accessi e rotazione senza altre policy.",
+        "Deployment gestisce repliche e aggiornamenti dei Pod, Service offre rete stabile e le immagini vengono scaricate già pronte.",
+        "Una ConfigMap sostituisce il runtime dei container sull'host, mentre un Ingress scala automaticamente le repliche dei Pod durante i guasti."
+      ],
+      "e": "Kubernetes non crea immagini container, ma esegue e governa immagini precompilate dal registry. Deployment controlla repliche e rolling update dei Pod, Service garantisce connettività di rete stabile, mentre Secret richiede comunque policy di sicurezza, accesso e rotazione.",
+      "h": "Ricorda che Kubernetes orchestra immagini già pronte senza costruirle, e abbina gli oggetti giusti a gestione delle repliche e rete stabile."
+    },
+    "ru": {
+      "q": "Какое утверждение точно описывает основные объекты и область ответственности Kubernetes при запуске контейнеризированного ИИ-сервиса?",
+      "o": [
+        "Pod собирает образы из Git, а Namespace маршрутизирует внешний HTTP-трафик.",
+        "Secret сам по себе решает шифрование, контроль доступа и ротацию без других политик.",
+        "Deployment управляет репликами Pod и обновлениями, Service даёт стабильный сетевой доступ, а образы берутся готовыми.",
+        "ConfigMap заменяет среду выполнения контейнеров на хосте, а Ingress автоматически масштабирует число реплик Pod при сбоях."
+      ],
+      "e": "Kubernetes не собирает образы контейнеров, а запускает готовые образы из реестра и поддерживает желаемое состояние. Deployment управляет репликами Pod и стратегией обновлений, Service даёт стабильную сетевую доступность, а Secret не заменяет полноценные политики безопасности.",
+      "h": "Помни, что Kubernetes оркестрирует уже собранные образы, и правильно сопоставь объекты для управления репликами и стабильной сетевой доступности."
+    },
+    "ar": {
+      "q": "في عنقود Kubernetes يشغّل خدمة ذكاء اصطناعي داخل حاويات، أي عبارة تصف بدقة كائناته الأساسية ونطاق عمله؟",
+      "o": [
+        "يبني Pod الصور من Git، بينما يوجّه Namespace حركة HTTP الخارجية.",
+        "يضمن Secret وحده التشفير والتحكم بالوصول والتدوير دون سياسات إضافية.",
+        "يدير Deployment نسخ Pod وتحديثها، ويمنح Service شبكة مستقرة، وتُسحب الصور مبنية مسبقاً من السجل.",
+        "يحل ConfigMap محل بيئة تشغيل الحاويات لتشغيل عمليات المضيف، بينما يوسّع Ingress عدد نسخ Pod آلياً أثناء الأعطال."
+      ],
+      "e": "لا يبني Kubernetes صور الحاويات، بل يشغّل صوراً جاهزة من السجل ويحافظ على الحالة المرغوبة. ويدير Deployment نسخ Pod والتحديثات، ويمنح Service وصولاً شبكياً مستقراً، بينما يحتاج Secret إلى سياسات تشفير وصلاحيات وتدوير إضافية.",
+      "h": "تذكّر أن Kubernetes ينسّق صوراً مبنيّة مسبقاً ولا يبنيها، ثم اربط بين الكائن المسؤول عن النسخ والكائن المسؤول عن استقرار الشبكة."
+    }
+  },
+  {
+    "id": "ops-15",
+    "topic": "ops",
+    "tier": 5,
+    "answer": 1,
+    "source": "YZO 205 - Çalışma Dokümanı",
+    "tr": {
+      "q": "Operasyonel bir yapay zekâ ortamında yapılandırma sapmasını (configuration drift) önlemek için Terraform ve Ansible birlikte kullanıldığında temel görevleri birbirini nasıl tamamlar?",
+      "o": [
+        "Terraform mevcut sunucularda ajansız paket günceller; Ansible durum dosyasıyla bulut ağı kurar.",
+        "Terraform durum dosyasıyla altyapıyı oluşturur; Ansible çoğunlukla ajansız yazılım yapılandırır.",
+        "Terraform kaynak kodu konteyner imajına derler; Ansible orkestrasyonda Kubernetes'in yerini alır.",
+        "İkisi de dağıtım sonrası elle SSH düzenlemesi ister çünkü hiçbiri istenen durumu yeniden uygulamaz."
+      ],
+      "e": "Terraform istenen altyapı durumunu kodla bildirir ve state dosyasıyla ağ, sanal makine ve veri tabanı gibi kaynakların yaşam döngüsünü yönetir. Ansible ise çoğunlukla ajan kurulumu gerektirmeden hedef makinelerde paket kurulumu, dosya ve servis yapılandırmasını otomatikleştirerek Terraform'u tamamlar.",
+      "h": "İki aracı yaşam döngüsü sorumluluğuna göre ayır: biri sunucu ve ağ gibi kaynakları oluşturup durumunu izler, diğeri o sunucuların içindeki işletim sistemi ve yazılımları yapılandırır."
+    },
+    "en": {
+      "q": "When Terraform and Ansible are combined to prevent configuration drift in an operational AI infrastructure, how do their primary roles complement each other?",
+      "o": [
+        "Terraform updates OS packages agentlessly, while Ansible provisions cloud networks via state files.",
+        "Terraform provisions infrastructure via state files; Ansible usually configures hosts agentlessly.",
+        "Terraform compiles code into container images, while Ansible replaces Kubernetes for orchestration.",
+        "Both require manual SSH edits afterward because neither tool can reapply a desired target state."
+      ],
+      "e": "Terraform focuses on declarative infrastructure provisioning and resource lifecycle management (networks, VMs, databases) tracked through a state file, whereas Ansible focuses on typically agentless configuration management (packages, files, services) on those machines. Used together, they curb configuration drift.",
+      "h": "Divide the job into two layers: creating and tracking the lifecycle of cloud/server resources versus configuring packages, files, and services inside those servers."
+    },
+    "de": {
+      "q": "Wie ergänzen sich Terraform und Ansible, wenn sie gemeinsam eingesetzt werden, um Konfigurationsdrift in einer Operational-AI-Infrastruktur zu verhindern?",
+      "o": [
+        "Terraform aktualisiert OS-Pakete agentenlos, während Ansible Cloud-Netze per State-Datei anlegt.",
+        "Terraform stellt Infrastruktur per State-Datei bereit; Ansible konfiguriert meist agentenlos.",
+        "Terraform kompiliert Code in Container-Images, während Ansible Kubernetes als Orchestrator ersetzt.",
+        "Beide erfordern manuelle SSH-Eingriffe, da keines von beiden einen Sollzustand neu anwenden kann."
+      ],
+      "e": "Terraform beschreibt den gewünschten Infrastrukturzustand deklarativ und verwaltet Ressourcen wie Netze, VMs und Datenbanken mithilfe einer State-Datei. Ansible ergänzt dies meist agentenlos durch das Einrichten von Paketen, Dateien und Diensten auf den Zielsystemen.",
+      "h": "Trenne die Bereitstellung von Infrastruktur-Ressourcen (Netze, VMs, Datenbanken) von der anschließenden Konfiguration der Software auf diesen Systemen."
+    },
+    "fr": {
+      "q": "Lorsque Terraform et Ansible sont associés pour limiter la dérive de configuration dans une infrastructure d'IA opérationnelle, comment leurs rôles se complètent-ils ?",
+      "o": [
+        "Terraform met à jour les paquets sans agent, tandis qu'Ansible provisionne les réseaux via un fichier d'état.",
+        "Terraform provisionne l'infrastructure via un fichier d'état ; Ansible configure les hôtes sans agent.",
+        "Terraform compile le code en images de conteneurs, tandis qu'Ansible remplace totalement Kubernetes.",
+        "Les deux imposent des retouches SSH manuelles car aucun outil ne réapplique un état attendu."
+      ],
+      "e": "Terraform déclare l'état souhaité de l'infrastructure et gère le cycle de vie des ressources (réseaux, VM, bases de données) via un fichier d'état. Ansible le complète en automatisant, le plus souvent sans agent, la configuration des paquets, fichiers et services sur ces machines.",
+      "h": "Distingue la création et le suivi du cycle de vie des ressources d'infrastructure de la configuration logicielle à l'intérieur des serveurs."
+    },
+    "es": {
+      "q": "Cuando Terraform y Ansible se combinan para evitar la deriva de configuración en una infraestructura de IA operacional, ¿cómo se complementan sus funciones principales?",
+      "o": [
+        "Terraform actualiza paquetes sin agente y Ansible aprovisiona redes en la nube con archivo de estado.",
+        "Terraform aprovisiona infraestructura con archivo de estado; Ansible suele configurar SO sin agentes.",
+        "Terraform compila el código en imágenes de contenedor y Ansible sustituye a Kubernetes en el clúster.",
+        "Ambos exigen ediciones SSH manuales posteriores porque ninguno puede reaplicar un estado deseado."
+      ],
+      "e": "Terraform se centra en declarar y gestionar el ciclo de vida de recursos de infraestructura (redes, máquinas virtuales, bases de datos) apoyándose en un archivo de estado. Ansible suele operar sin agentes para automatizar paquetes, archivos y servicios dentro de esos servidores.",
+      "h": "Separa el aprovisionamiento del ciclo de vida de recursos de infraestructura de la configuración de software y servicios dentro de las máquinas."
+    },
+    "it": {
+      "q": "Quando Terraform e Ansible vengono usati insieme per prevenire la deriva di configurazione in un'infrastruttura di IA operativa, come si completano i rispettivi ruoli?",
+      "o": [
+        "Terraform aggiorna i pacchetti senza agent, mentre Ansible crea reti cloud tramite file di stato.",
+        "Terraform provisiona infrastrutture via file di stato; Ansible di norma configura host senza agent.",
+        "Terraform compila il codice in immagini container, mentre Ansible sostituisce Kubernetes nel cluster.",
+        "Entrambi richiedono modifiche SSH manuali perché nessuno dei due può riapplicare lo stato desiderato."
+      ],
+      "e": "Terraform dichiara lo stato desiderato dell'infrastruttura e governa il ciclo di vita di reti, VM e database tramite file di stato. Ansible lo affianca automatizzando, di solito senza agent, l'installazione di pacchetti e la configurazione di file e servizi sui sistemi target.",
+      "h": "Distingui tra la creazione e il ciclo di vita delle risorse infrastrutturali e la configurazione software dei server una volta creati."
+    },
+    "ru": {
+      "q": "Как взаимно дополняют друг друга Terraform и Ansible при совместном использовании для предотвращения дрейфа конфигурации в инфраструктуре операционного ИИ?",
+      "o": [
+        "Terraform без агентов обновляет системные пакеты, а Ansible создаёт облачные сети через файл состояния.",
+        "Terraform создаёт инфраструктуру через файл состояния; Ansible обычно без агентов настраивает хосты.",
+        "Terraform собирает код в образы контейнеров, а Ansible полностью заменяет оркестратор Kubernetes.",
+        "Оба требуют ручных правок по SSH после запуска, так как ни один не умеет повторно применять состояние."
+      ],
+      "e": "Terraform декларативно описывает желаемую инфраструктуру и управляет жизненным циклом ресурсов (сети, ВМ, БД) с опорой на state-файл. Ansible дополняет его, как правило без агентов автоматизируя установку пакетов, файлов и сервисов на целевых машинах.",
+      "h": "Раздели две задачи: создание и учёт жизненного цикла инфраструктурных ресурсов и настройку ОС с приложениями внутри этих серверов."
+    },
+    "ar": {
+      "q": "عند الجمع بين Terraform وAnsible لمنع انحراف التهيئة (Configuration Drift) في بنية تحتية للذكاء الاصطناعي التشغيلي، كيف يتكامل دوراهما الأساسيان؟",
+      "o": [
+        "يحدّث Terraform حزم النظام دون عملاء، بينما ينشئ Ansible الشبكات السحابية عبر ملف حالة.",
+        "ينشئ Terraform البنية التحتية عبر ملف حالة؛ ويهيئ Ansible الأنظمة غالبًا دون عملاء.",
+        "يبني Terraform صور الحاويات من الشيفرة، بينما يحل Ansible محل Kubernetes في التنسيق الكامل.",
+        "يتطلب كلاهما تعديلات SSH يدوية لاحقًا لأن أيًا منهما لا يستطيع إعادة تطبيق الحالة المرغوبة."
+      ],
+      "e": "يركّز Terraform على تعريف البنية التحتية تصريحياً وإدارة دورة حياة مواردها (شبكات، آلات افتراضية، قواعد بيانات) باستخدام ملف حالة، بينما يكمّله Ansible بأتمتة تثبيت الحزم وتهيئة الملفات والخدمات على تلك الآلات غالباً دون الحاجة لعميل مثبَّت.",
+      "h": "قسّم المهمة إلى طبقتين: إنشاء موارد البنية التحتية وتتبع حالتها مقابل تهيئة نظام التشغيل والبرامج داخل تلك الخوادم."
+    }
+  },
+  {
+    "id": "ops-16",
+    "topic": "ops",
+    "tier": 5,
+    "answer": 3,
+    "source": "YZO 205 - Hafta 1 Operasyonel Yapay Zekaya Giriş",
+    "tr": {
+      "q": "Bir kurum, ilk akışta BT günlüklerini (log) analiz etmek, sunucu olaylarını ilişkilendirmek ve altyapı anomalilerini yakalamak için yapay zekâ kullanmakta; ikinci akışta ise makine öğrenmesi modellerinin veri sürümlemesi, dağıtımı, kayma izlemesi ve yeniden eğitimini yönetmektedir. Bu iki akış sırasıyla hangi operasyon yaklaşımlarına karşılık gelir?",
+      "o": [
+        "BT olay ve günlük analizi için MLOps; makine öğrenmesi model yaşam döngüsü için AIOps.",
+        "BT olay ve günlük analizi için DataOps; genel makine öğrenmesi yeniden eğitimi için LLMOps.",
+        "Sunucu günlük korelasyonu için ModelOps; veri sürümleme ve kayma izleme için DevSecOps.",
+        "BT günlük ve anomali analizi için AIOps; makine öğrenmesi model yaşam döngüsü için MLOps."
+      ],
+      "e": "AIOps, BT operasyonlarında log analizi, olay korelasyonu ve anomali tespiti gibi işler için yapay zekâ kullanmaya odaklanır. MLOps ise makine öğrenmesi modellerinin veri, deney, sürümleme, dağıtım, izleme ve yeniden eğitim yaşam döngüsünü işletir.",
+      "h": "İki terimin yönüne dikkat et: biri 'BT operasyonları için yapay zekâ kullanımı', diğeri ise 'makine öğrenmesi modelleri için operasyon yönetimi' anlamına gelir."
+    },
+    "en": {
+      "q": "An organization builds one workflow that uses AI to analyze IT logs, correlate server incidents, and detect infrastructure anomalies, and a second workflow that manages dataset versioning, model deployment, drift monitoring, and retraining for ML models. Which pair of disciplines matches these two workflows respectively?",
+      "o": [
+        "MLOps for IT incident and log analysis, and AIOps for the machine learning model lifecycle.",
+        "DataOps for IT incident and log analysis, and LLMOps for general machine learning retraining.",
+        "ModelOps for server log correlation, and DevSecOps for dataset versioning and drift monitoring.",
+        "AIOps for IT log and anomaly analysis, and MLOps for the machine learning model lifecycle."
+      ],
+      "e": "AIOps applies artificial intelligence to IT operations such as log analysis, incident correlation, and anomaly detection. MLOps operationalizes the machine learning lifecycle itself, spanning data, experiments, versioning, deployment, drift monitoring, and retraining.",
+      "h": "Pay close attention to directionality: one discipline means 'AI for IT operations,' while the other means 'operations for ML models.'"
+    },
+    "de": {
+      "q": "Ein Unternehmen nutzt im ersten Ablauf KI zur Analyse von IT-Logs, zur Ereigniskorrelation und zur Erkennung von Infrastrukturanomalien; im zweiten Ablauf verwaltet es Datenversionierung, Modell-Deployment, Drift-Überwachung und Retraining für ML-Modelle. Welches Begriffspaar entspricht diesen beiden Abläufen der Reihe nach?",
+      "o": [
+        "MLOps für IT-Vorfalls- und Log-Analyse sowie AIOps für den Lebenszyklus von ML-Modellen.",
+        "DataOps für IT-Vorfalls- und Log-Analyse sowie LLMOps für allgemeines ML-Retraining.",
+        "ModelOps für Server-Log-Korrelation sowie DevSecOps für Datenversionierung und Drift-Überwachung.",
+        "AIOps für IT-Log- und Anomalieanalyse sowie MLOps für den Lebenszyklus von ML-Modellen."
+      ],
+      "e": "AIOps setzt künstliche Intelligenz im IT-Betrieb für Log-Analyse, Vorfallskorrelation und Anomalieerkennung ein. MLOps hingegen betreibt den Lebenszyklus von Machine-Learning-Modellen von Daten und Versionierung über Deployment bis zu Monitoring und Retraining.",
+      "h": "Achte auf die Richtung der Begriffe: Der eine bedeutet 'KI für den IT-Betrieb', der andere 'Betrieb für Machine-Learning-Modelle'."
+    },
+    "fr": {
+      "q": "Une organisation déploie un premier flux utilisant l'IA pour analyser les journaux informatiques, corréler les incidents serveur et détecter des anomalies d'infrastructure, et un second flux gérant le versionnement des données, le déploiement, la surveillance de dérive et le réentraînement des modèles ML. Quelle paire de disciplines correspond respectivement à ces deux flux ?",
+      "o": [
+        "MLOps pour l'analyse des journaux et incidents IT, et AIOps pour le cycle de vie des modèles ML.",
+        "DataOps pour l'analyse des incidents IT, et LLMOps pour le réentraînement général des modèles ML.",
+        "ModelOps pour la corrélation des journaux serveur, et DevSecOps pour le versionnement des données et la dérive.",
+        "AIOps pour l'analyse des journaux et anomalies IT, et MLOps pour le cycle de vie des modèles ML."
+      ],
+      "e": "L'AIOps applique l'intelligence artificielle aux opérations informatiques (analyse de journaux, corrélation d'incidents, détection d'anomalies). Le MLOps industrialise quant à lui le cycle de vie des modèles d'apprentissage automatique, du versionnement au réentraînement.",
+      "h": "Prête attention au sens de chaque discipline : l'une désigne « l'IA au service des opérations IT », l'autre « les opérations au service des modèles ML »."
+    },
+    "es": {
+      "q": "Una organización crea un primer flujo que emplea IA para analizar registros de TI, correlacionar incidentes de servidores y detectar anomalías de infraestructura, y un segundo flujo que gestiona el versionado de datos, despliegue, vigilancia de deriva y reentrenamiento de modelos ML. ¿Qué par de disciplinas corresponde respectivamente a ambos flujos?",
+      "o": [
+        "MLOps para el análisis de registros e incidentes de TI, y AIOps para el ciclo de vida de modelos ML.",
+        "DataOps para el análisis de incidentes de TI, y LLMOps para el reentrenamiento general de modelos ML.",
+        "ModelOps para la correlación de registros de servidor, y DevSecOps para el versionado de datos y control de deriva.",
+        "AIOps para el análisis de registros y anomalías de TI, y MLOps para el ciclo de vida de modelos ML."
+      ],
+      "e": "AIOps utiliza inteligencia artificial en las operaciones de TI para correlacionar incidentes, analizar logs y detectar anomalías. MLOps se enfoca en operar el ciclo de vida de los modelos de machine learning: datos, versiones, despliegue, seguimiento de deriva y reentrenamiento.",
+      "h": "Fíjate en la dirección de cada concepto: uno significa «IA para operaciones de TI» y el otro «operaciones para modelos de ML»."
+    },
+    "it": {
+      "q": "Un'organizzazione adotta un primo flusso che usa l'IA per analizzare log IT, correlare incidenti dei server e rilevare anomalie infrastrutturali, e un secondo flusso che gestisce versionamento dei dati, deployment, monitoraggio della deriva e riaddestramento dei modelli ML. Quale coppia di discipline corrisponde rispettivamente ai due flussi?",
+      "o": [
+        "MLOps per l'analisi di log e incidenti IT, e AIOps per il ciclo di vita dei modelli ML.",
+        "DataOps per l'analisi degli incidenti IT, e LLMOps per il riaddestramento generale dei modelli ML.",
+        "ModelOps per la correlazione dei log server, e DevSecOps per il versionamento dei dati e il controllo della deriva.",
+        "AIOps per l'analisi di log e anomalie IT, e MLOps per il ciclo di vita dei modelli ML."
+      ],
+      "e": "AIOps applica l'intelligenza artificiale alle operazioni IT come analisi dei log, correlazione degli incidenti e rilevamento di anomalie. MLOps gestisce invece l'intero ciclo di vita dei modelli di machine learning, dal versionamento dei dati fino a monitoraggio e riaddestramento.",
+      "h": "Fai attenzione alla direzione dei due concetti: uno significa 'IA per le operazioni IT', l'altro 'operazioni per i modelli di ML'."
+    },
+    "ru": {
+      "q": "Организация выстраивает первый процесс, где ИИ анализирует ИТ-логи, сопоставляет инциденты на серверах и выявляет аномалии инфраструктуры, а второй — управляет версионированием данных, развёртыванием, мониторингом дрейфа и переобучением ML-моделей. Какая пара дисциплин соответствует этим двум процессам по порядку?",
+      "o": [
+        "MLOps — для анализа ИТ-логов и инцидентов, а AIOps — для жизненного цикла моделей машинного обучения.",
+        "DataOps — для анализа ИТ-инцидентов, а LLMOps — для общего переобучения ML-моделей.",
+        "ModelOps — для корреляции серверных логов, а DevSecOps — для версионирования данных и контроля дрейфа.",
+        "AIOps — для анализа ИТ-логов и аномалий, а MLOps — для жизненного цикла моделей машинного обучения."
+      ],
+      "e": "AIOps означает использование ИИ в ИТ-операциях — для анализа журналов, корреляции инцидентов и поиска аномалий. MLOps охватывает эксплуатацию самого жизненного цикла ML-моделей: данные, версии, развёртывание, контроль дрейфа и переобучение.",
+      "h": "Обрати внимание на смысловую направленность: один подход означает «ИИ для ИТ-операций», а другой — «операции для моделей машинного обучения»."
+    },
+    "ar": {
+      "q": "تبني مؤسسة مسار عمل أول يستخدم الذكاء الاصطناعي لتحليل سجلات تقنية المعلومات وربط حوادث الخوادم وكشف شذوذ البنية التحتية، ومساراً ثانياً يدير إصدارات البيانات ونشر النماذج ومراقبة الانجراف وإعادة التدريب لنماذج تعلم الآلة. أي زوج من التخصصات يطابق هذين المسارين بالترتيب؟",
+      "o": [
+        "MLOps لتحليل سجلات وحوادث تقنية المعلومات، وAIOps لدورة حياة نماذج تعلم الآلة.",
+        "DataOps لتحليل حوادث تقنية المعلومات، وLLMOps لإعادة تدريب نماذج تعلم الآلة عموماً.",
+        "ModelOps لربط سجلات الخوادم، وDevSecOps لإدارة إصدارات البيانات ومراقبة الانجراف.",
+        "AIOps لتحليل سجلات وشذوذ تقنية المعلومات، وMLOps لدورة حياة نماذج تعلم الآلة."
+      ],
+      "e": "يركّز AIOps على توظيف الذكاء الاصطناعي في عمليات تقنية المعلومات مثل تحليل السجلات وربط الحوادث وكشف الشذوذ. أما MLOps فيُعنى بتشغيل دورة حياة نماذج تعلم الآلة من البيانات والإصدارات والنشر حتى مراقبة الانجراف وإعادة التدريب.",
+      "h": "انتبه إلى اتجاه كل مصطلح: أحدهما يعني «الذكاء الاصطناعي لعمليات تقنية المعلومات»، والآخر يعني «العمليات التشغيلية لنماذج تعلم الآلة»."
+    }
+  }
+]

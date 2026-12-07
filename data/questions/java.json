@@ -1,0 +1,952 @@
+[
+  {
+    "id": "java-01",
+    "topic": "java",
+    "tier": 1,
+    "answer": 2,
+    "source": "Java - Hafta 1-2",
+    "tr": {
+      "q": "Derlenmiş Java bayt kodunu (bytecode) yorumlayarak bir Java programının yeniden derlenmeden farklı platformlarda çalışmasını sağlayan yazılım bileşeni hangisidir?",
+      "o": [
+        "Makine dili çevirici",
+        "Ağ arabirim denetleyicisi",
+        "Java Sanal Makinesi",
+        "Düz metin düzenleyici"
+      ],
+      "e": "Java kaynak kodu önce makineden bağımsız bayt koduna (bytecode) derlenir. Java Sanal Makinesi (JVM) bu bayt kodunu yorumlayarak 'bir kez yaz, her yerde çalıştır' ilkesini mümkün kılar.",
+      "h": "Java'ya mimariden bağımsızlık ve taşınabilirlik kazandıran sanal makine bileşenini arayın."
+    },
+    "en": {
+      "q": "Which software component interprets compiled Java bytecode so a Java program can run on any platform without recompiling?",
+      "o": [
+        "Assembly translator",
+        "Network Interface Card",
+        "Java Virtual Machine",
+        "Plain text editor"
+      ],
+      "e": "Java source code is compiled into machine-independent bytecode. The Java Virtual Machine (JVM) interprets that bytecode on each platform, enabling Java's 'write once, run anywhere' portability.",
+      "h": "Look for the virtual runtime environment responsible for executing Java bytecode across operating systems."
+    },
+    "de": {
+      "q": "Welche Softwarekomponente interpretiert kompilierten Java-Bytecode, sodass ein Java-Programm ohne erneutes Kompilieren auf verschiedenen Plattformen läuft?",
+      "o": [
+        "Maschinen-Assembler",
+        "Netzwerkschnittstellenkarte",
+        "Java Virtual Machine",
+        "Einfacher Texteditor"
+      ],
+      "e": "Java-Quellcode wird in maschinenunabhängigen Bytecode übersetzt. Die Java Virtual Machine (JVM) interpretiert diesen Bytecode und ermöglicht das Prinzip „Einmal schreiben, überall ausführen“.",
+      "h": "Gesucht ist die virtuelle Laufzeitumgebung, die Java-Bytecode plattformübergreifend ausführt."
+    },
+    "fr": {
+      "q": "Quel composant logiciel interprète le bytecode Java compilé afin qu'un programme Java puisse s'exécuter sur toute plateforme sans recompilation ?",
+      "o": [
+        "Assembleur matériel",
+        "Carte d'interface réseau",
+        "Java Virtual Machine",
+        "Éditeur de texte brut"
+      ],
+      "e": "Le code source Java est compilé en bytecode indépendant de la machine. La Java Virtual Machine (JVM) interprète ce bytecode, permettant le principe « écrire une fois, exécuter partout ».",
+      "h": "Cherchez la machine virtuelle qui exécute le bytecode Java quel que soit le système d'exploitation."
+    },
+    "es": {
+      "q": "¿Qué componente de software interpreta el bytecode de Java compilado para que un programa pueda ejecutarse en cualquier plataforma sin volver a compilarse?",
+      "o": [
+        "Traductor ensamblador",
+        "Tarjeta de interfaz de red",
+        "Java Virtual Machine",
+        "Editor de texto plano"
+      ],
+      "e": "El código fuente de Java se compila en bytecode independiente de la máquina. La Java Virtual Machine (JVM) interpreta ese bytecode, haciendo posible el principio de «escribir una vez, ejecutar en cualquier lugar».",
+      "h": "Busca la máquina virtual encargada de ejecutar el bytecode de Java en distintos sistemas operativos."
+    },
+    "it": {
+      "q": "Quale componente software interpreta il bytecode Java compilato permettendo a un programma di girare su qualsiasi piattaforma senza ricompilarlo?",
+      "o": [
+        "Traduttore assembler",
+        "Scheda di interfaccia di rete",
+        "Java Virtual Machine",
+        "Editor di testo semplice"
+      ],
+      "e": "Il codice sorgente Java viene compilato in bytecode indipendente dall'architettura. La Java Virtual Machine (JVM) interpreta questo bytecode, realizzando il principio 'scrivi una volta, esegui ovunque'.",
+      "h": "Cerca la macchina virtuale che esegue il bytecode Java indipendentemente dal sistema operativo."
+    },
+    "ru": {
+      "q": "Какой программный компонент интерпретирует скомпилированный Java bytecode, позволяя запускать программу на любой платформе без перекомпиляции?",
+      "o": [
+        "Ассемблер процессора",
+        "Сетевая интерфейсная карта",
+        "Виртуальная машина Java",
+        "Текстовый редактор кода"
+      ],
+      "e": "Исходный код Java компилируется в платформенно-независимый bytecode. Виртуальная машина Java (JVM) интерпретирует этот байт-код, обеспечивая принцип «написано один раз — работает везде».",
+      "h": "Ищите виртуальную машину, которая исполняет байт-код Java на разных операционных системах."
+    },
+    "ar": {
+      "q": "ما المكوّن البرمجي الذي يفسّر شيفرة Java bytecode المُصرَّفة ليتيح تشغيل البرنامج على أي منصة دون إعادة تصريف؟",
+      "o": [
+        "مجمّع لغة الآلة",
+        "بطاقة واجهة الشبكة الحاسوبية",
+        "آلة Java الافتراضية",
+        "محرر النصوص البسيط"
+      ],
+      "e": "يُصرَّف كود Java المصدري إلى bytecode مستقل عن نوع الجهاز. وتقوم آلة Java الافتراضية (JVM) بتفسير هذا الكود لتنفيذه على أي نظام تشغيل وفق مبدأ «اكتب مرة وشغّل في كل مكان».",
+      "h": "ابحث عن الآلة الافتراضية المسؤولة عن تشغيل bytecode عبر أنظمة التشغيل المختلفة."
+    }
+  },
+  {
+    "id": "java-02",
+    "topic": "java",
+    "tier": 1,
+    "answer": 0,
+    "source": "Java - 20 Pratik Örnek",
+    "tr": {
+      "q": "Java'da System.out.println() ile System.out.print() metotları arasındaki temel fark nedir?",
+      "o": [
+        "println metni yazıp alt satıra geçer; print ise aynı satırda kalır",
+        "println yalnızca int sayıları, print ise yalnızca String metinleri yazar",
+        "println klavyeden kullanıcı girdisi okur; print ise konsola çıktı yazar",
+        "println kaynak kodu bayt koduna derler; print ise onu JVM'de çalıştırır"
+      ],
+      "e": "System.out.println() çıktıyı yazdırdıktan sonra imleci yeni bir satıra indirir. System.out.print() ise satır sonu eklemez, bu yüzden sonraki çıktı hemen yanından devam eder.",
+      "h": "Metodun sonundaki 'ln' ekinin İngilizce 'line' (satır) kelimesinden geldiğini hatırlayın."
+    },
+    "en": {
+      "q": "What is the main difference between System.out.println() and System.out.print() in Java?",
+      "o": [
+        "println prints text and starts a new line, whereas print stays on the same line",
+        "println outputs only int numeric values, whereas print outputs only String values",
+        "println reads user input from the keyboard, whereas print displays console output",
+        "println compiles Java source code to bytecode, whereas print runs it on the JVM"
+      ],
+      "e": "System.out.println() outputs the text followed by a line break so the next output starts on a new line. System.out.print() omits the line break, continuing directly on the same line.",
+      "h": "Remember that the 'ln' suffix stands for 'line'."
+    },
+    "de": {
+      "q": "Was ist der wesentliche Unterschied zwischen System.out.println() und System.out.print() in Java?",
+      "o": [
+        "println gibt Text aus und wechselt die Zeile, während print in der Zeile bleibt",
+        "println gibt nur ganze int-Zahlen aus, während print nur String-Texte ausgibt",
+        "println liest Eingaben über die Tastatur ein, während print auf der Konsole ausgibt",
+        "println kompiliert Java-Quellcode zu Bytecode, während print ihn in der JVM startet"
+      ],
+      "e": "System.out.println() schreibt die Ausgabe und fügt am Ende einen Zeilenumbruch hinzu. System.out.print() verzichtet auf den Zeilenumbruch, sodass die nächste Ausgabe direkt dahinter erscheint.",
+      "h": "Das Kürzel 'ln' am Ende steht für 'line' (Zeile)."
+    },
+    "fr": {
+      "q": "Quelle est la principale différence entre System.out.println() et System.out.print() en Java ?",
+      "o": [
+        "println affiche le texte puis passe à la ligne, tandis que print reste en ligne",
+        "println affiche uniquement des nombres int, tandis que print affiche des String",
+        "println lit les saisies depuis le clavier, tandis que print écrit en console",
+        "println compile le code source en bytecode, tandis que print l'exécute sur la JVM"
+      ],
+      "e": "System.out.println() affiche la chaîne puis ajoute un retour à la ligne. System.out.print() n'ajoute pas de saut de ligne, si bien que l'affichage suivant continue immédiatement à la suite.",
+      "h": "Pensez à la signification du suffixe « ln » (pour « line », ligne)."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia principal entre System.out.println() y System.out.print() en Java?",
+      "o": [
+        "println imprime texto y salta de línea, mientras que print sigue en la misma línea",
+        "println solo imprime valores numéricos int, mientras que print solo imprime String",
+        "println lee datos escritos por el teclado, mientras que print muestra en consola",
+        "println compila el código fuente a bytecode, mientras que print lo ejecuta en JVM"
+      ],
+      "e": "System.out.println() imprime el contenido y añade un salto de línea al final. En cambio, System.out.print() mantiene el cursor en la misma línea para la siguiente impresión.",
+      "h": "Recuerda que el sufijo 'ln' proviene de 'line' (línea)."
+    },
+    "it": {
+      "q": "Qual è la differenza principale tra System.out.println() e System.out.print() in Java?",
+      "o": [
+        "println stampa il testo e va a capo, mentre print resta sulla stessa riga",
+        "println stampa soltanto numeri int, mentre print stampa soltanto testi String",
+        "println legge i dati inseriti da tastiera, mentre print scrive sulla console",
+        "println compila il codice sorgente in bytecode, mentre print lo esegue sulla JVM"
+      ],
+      "e": "System.out.println() visualizza il testo e inserisce un ritorno a capo. System.out.print() non va a capo, quindi l'output successivo prosegue subito accanto.",
+      "h": "Ricorda che il suffisso 'ln' abbrevia la parola 'line' (riga)."
+    },
+    "ru": {
+      "q": "В чём основное различие между System.out.println() и System.out.print() в Java?",
+      "o": [
+        "println печатает текст с переносом строки, а print остаётся на той же строке",
+        "println выводит только целые числа int, а print — только текстовые строки String",
+        "println считывает пользовательский ввод с клавиатуры, а print выводит в консоль",
+        "println компилирует исходный код в байт-код, а print запускает программу в JVM"
+      ],
+      "e": "Метод System.out.println() выводит текст и добавляет перевод строки, чтобы следующий вывод начинался с новой строки. Метод System.out.print() не переносит строку, и следующий текст печатается сразу следом.",
+      "h": "Обратите внимание на окончание 'ln', которое сокращённо означает 'line' (строка)."
+    },
+    "ar": {
+      "q": "ما الفرق الأساسي بين System.out.println() و System.out.print() في لغة Java؟",
+      "o": [
+        "يطبع println النص وينتقل لسطر جديد، بينما يبقى print على السطر نفسه",
+        "يطبع println أرقام int الصحيحة فقط، بينما يطبع print نصوص String فقط",
+        "يقرأ println مدخلات المستخدم من لوحة المفاتيح، بينما يطبع print على الشاشة",
+        "يصرّف println الكود المصدري إلى bytecode، بينما يشغّل print البرنامج على JVM"
+      ],
+      "e": "يقوم System.out.println() بطباعة النص وإضافة سطر جديد بعده. أما System.out.print() فلا يضيف سطراً جديداً، فتستمر الطباعة التالية بجانبه مباشرة.",
+      "h": "تذكّر أن اللاحقة 'ln' هي اختصار لكلمة 'line' أي سطر."
+    }
+  },
+  {
+    "id": "java-03",
+    "topic": "java",
+    "tier": 2,
+    "answer": 3,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Java'nın tanımlayıcı (identifier) adlandırma kurallarına göre aşağıdakilerden hangisi GEÇERSİZ bir tanımlayıcıdır?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "Java'da tanımlayıcılar harf, rakam, alt çizgi (_) ve dolar işareti ($) içerebilir; ancak mutlaka bir harf, alt çizgi (_) veya dolar işareti ($) ile başlamalıdır. 2ndValue rakamla başladığı için geçersizdir.",
+      "h": "Tanımlayıcının içinde değil, ilk karakterinde hangi karakter türünün yasak olduğunu kontrol edin."
+    },
+    "en": {
+      "q": "According to Java identifier rules, which of the following is an INVALID identifier?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "Java identifiers may contain letters, digits, underscores (_), and dollar signs ($), but must start with a letter, _, or $. Because 2ndValue begins with a digit, it is invalid.",
+      "h": "Check the first character of each candidate—digits are allowed inside identifiers, but not everywhere."
+    },
+    "de": {
+      "q": "Welcher der folgenden Bezeichner (Identifier) ist laut den Java-Regeln UNGÜLTIG?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "Java-Bezeichner dürfen Buchstaben, Ziffern, Unterstriche (_) und Dollarzeichen ($) enthalten, müssen aber mit einem Buchstaben, _ oder $ beginnen. Da 2ndValue mit einer Ziffer beginnt, ist es ungültig.",
+      "h": "Achten Sie auf das erste Zeichen: Ziffern sind in Bezeichnern erlaubt, aber nicht an jeder Position."
+    },
+    "fr": {
+      "q": "Selon les règles des identificateurs (identifiers) en Java, lequel des noms suivants est INVALIDE ?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "En Java, un identificateur peut contenir des lettres, des chiffres, _ et $, mais doit commencer par une lettre, _ ou $. Comme 2ndValue débute par un chiffre, il est invalide.",
+      "h": "Observez le tout premier caractère : un chiffre est permis dans un identificateur, mais pas au début."
+    },
+    "es": {
+      "q": "Según las reglas de identificadores (identifiers) de Java, ¿cuál de los siguientes es INVÁLIDO?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "Los identificadores en Java pueden incluir letras, dígitos, _ y $, pero deben comenzar con una letra, _ o $. Como 2ndValue empieza con un dígito, no es válido.",
+      "h": "Revisa el carácter inicial de cada opción: un dígito no puede ir en cualquier posición."
+    },
+    "it": {
+      "q": "Secondo le regole sugli identificatori (identifiers) di Java, quale dei seguenti nomi NON è valido?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "In Java un identificatore può contenere lettere, cifre, _ e $, ma deve iniziare con una lettera, _ o $. Poiché 2ndValue inizia con una cifra, non è valido.",
+      "h": "Controlla il primo carattere di ogni nome: le cifre sono ammesse, ma non in apertura."
+    },
+    "ru": {
+      "q": "Согласно правилам именования идентификаторов (identifiers) в Java, какой из следующих вариантов НЕДОПУСТИМ?",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "Идентификатор в Java может состоять из букв, цифр, _ и $, но обязан начинаться с буквы, _ или $. Вариант 2ndValue начинается с цифры, поэтому он недопустим.",
+      "h": "Проверьте первый символ каждого варианта: цифры разрешены в имени, но не на первой позиции."
+    },
+    "ar": {
+      "q": "وفقاً لقواعد تسمية المعرّفات (Identifiers) في Java، أيٌّ من الأسماء التالية غير صالح؟",
+      "o": [
+        "_totalCount",
+        "$price",
+        "radius2",
+        "2ndValue"
+      ],
+      "e": "يمكن أن يحتوي المعرّف في Java على أحرف وأرقام والشرطة السفلية (_) وعلامة الدولار ($)، ولكن يجب أن يبدأ بحرف أو _ أو $. وبما أن 2ndValue يبدأ برقم فهو غير صالح.",
+      "h": "تفقّد الحرف الأول في كل اسم؛ الأرقام مسموحة داخل المعرّف ولكن ليس في بدايته."
+    }
+  },
+  {
+    "id": "java-04",
+    "topic": "java",
+    "tier": 2,
+    "answer": 1,
+    "source": "Java - Operatörler Hızlı Referans",
+    "tr": {
+      "q": "int a = 5; int b = a++; kod bloğu çalıştırıldıktan sonra a ve b değişkenlerinin değerleri ne olur?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "a++ sonradan artırma (postfix) operatörüdür. Önce a değişkeninin mevcut değeri (5) b'ye atanır, ardından a değeri 1 artırılarak 6 yapılır.",
+      "h": "Postfix (++ sonda) kullanımında önce mevcut değer kullanılır, artırma işlemi sonrasında gerçekleşir."
+    },
+    "en": {
+      "q": "After executing the Java statements int a = 5; int b = a++; what are the resulting values of a and b?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "Because a++ is the postfix increment operator, Java first assigns the current value of a (5) to b and then increments a to 6. Had ++a (prefix) been used instead, both would be 6.",
+      "h": "With postfix increment (++ after the variable), the old value is used in the assignment before the variable is incremented."
+    },
+    "de": {
+      "q": "Welche Werte haben die Variablen a und b nach der Ausführung von int a = 5; int b = a++; in Java?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "a++ ist der Postfix-Inkrementoperator: Zuerst wird der aktuelle Wert von a (5) an b zugewiesen, und erst danach wird a auf 6 erhöht.",
+      "h": "Bei der Postfix-Form (++ hinter der Variable) erfolgt die Zuweisung noch mit dem alten Wert, die Erhöhung danach."
+    },
+    "fr": {
+      "q": "Après l'exécution de int a = 5; int b = a++; en Java, quelles sont les valeurs finales de a et b ?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "L'opérateur a++ est une incrémentation postfixée : la valeur actuelle de a (5) est d'abord affectée à b, puis a est incrémenté à 6.",
+      "h": "En notation postfixée (++ après la variable), l'ancienne valeur est d'abord utilisée avant l'incrémentation."
+    },
+    "es": {
+      "q": "Tras ejecutar int a = 5; int b = a++; en Java, ¿cuáles son los valores finales de a y b?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "Como a++ es el operador de incremento postfijo (postfix), primero se asigna a b el valor actual de a (5) y después a se incrementa a 6.",
+      "h": "En el incremento postfijo (++ detrás de la variable), primero se asigna el valor previo y luego se suma 1."
+    },
+    "it": {
+      "q": "Dopo aver eseguito int a = 5; int b = a++; in Java, quali sono i valori finali di a e b?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "a++ è l'operatore di incremento postfisso (postfix): prima assegna a b il valore corrente di a (5), e solo dopo incrementa a portandolo a 6.",
+      "h": "Con il ++ posto dopo la variabile, nell'assegnazione entra il vecchio valore prima che avvenga l'incremento."
+    },
+    "ru": {
+      "q": "Какие значения получат переменные a и b после выполнения кода int a = 5; int b = a++; в Java?",
+      "o": [
+        "a = 5, b = 6",
+        "a = 6, b = 5",
+        "a = 6, b = 6",
+        "a = 5, b = 5"
+      ],
+      "e": "a++ — это постфиксный инкремент: сначала текущее значение a (5) присваивается переменной b, а затем a увеличивается на 1 и становится равным 6.",
+      "h": "При постфиксном инкременте (++ после переменной) сначала используется старое значение, а увеличение происходит потом."
+    },
+    "ar": {
+      "q": "بعد تنفيذ العبارتين int a = 5; int b = a++; في لغة Java، ما القيم النهائية للمتغيرين a و b؟",
+      "o": [
+        "a = 5 و b = 6",
+        "a = 6 و b = 5",
+        "a = 6 و b = 6",
+        "a = 5 و b = 5"
+      ],
+      "e": "المعامل a++ هو زيادة لاحقة (Postfix)، لذا تُسنَد أولاً القيمة الحالية لـ a وهي 5 إلى b، ثم تُزاد قيمة a بمقدار 1 لتصبح 6.",
+      "h": "في الزيادة اللاحقة (عندما يأتي ++ بعد المتغير) يُستخدم المتغير بقيمته القديمة أولاً ثم يُزاد."
+    }
+  },
+  {
+    "id": "java-05",
+    "topic": "java",
+    "tier": 3,
+    "answer": 2,
+    "source": "Java - Hafta 1-2",
+    "tr": {
+      "q": "35°C değerini Fahrenheit'a çevirmek için yazılan (9 / 5) * 35 + 32 ifadesi derlenip çökmeden çalışıyor ancak 95 yerine 67 sonucunu üretiyor. Bu hangi hata türüdür ve nedeni nedir?",
+      "o": [
+        "Sözdizimi hatası; parantezler çarpma * operatörüyle birlikte kullanılamaz",
+        "Çalışma zamanı hatası; 9 / 5 bölme işlemi JVM'nin anında çökmesine yol açar",
+        "Mantık hatası; 9 / 5 tamsayı bölmesi olduğu için 1.8 yerine 1 üretir",
+        "Derleme hatası; tüm tamsayı sabitlerinin sonuna mutlaka L eki yazılmalıdır"
+      ],
+      "e": "Program derlenip çökmeden çalıştığı ancak yanlış sonuç ürettiği için bu bir mantık hatasıdır (logic error). Java'da iki tamsayının bölümü (9 / 5) kesirli kısmı atarak 1 verir; doğru sonuç için 9.0 / 5 yazılmalıdır.",
+      "h": "Programın hata vermeden yanlış sayı hesaplaması ve iki int değerin bölünme davranışı üzerinde düşünün."
+    },
+    "en": {
+      "q": "In Java, (9 / 5) * 35 + 32 compiles and runs without crashing, yet produces 67 instead of 95 when converting 35°C to Fahrenheit. What kind of error is this, and why does it occur?",
+      "o": [
+        "Syntax error, because parentheses cannot be combined with the * operator",
+        "Runtime error, because dividing 9 by 5 immediately causes the JVM to crash",
+        "Logic error, because integer division 9 / 5 yields 1 instead of 1.8",
+        "Compilation error, because every integer literal must end with the suffix L"
+      ],
+      "e": "Because the program compiles and finishes normally but yields an unintended result, it is a logic error. In Java, dividing two integers (9 / 5) truncates the decimal part to 1; using 9.0 / 5 fixes it.",
+      "h": "Think about the error category for code that runs cleanly with the wrong result, and how Java handles dividing two integers."
+    },
+    "de": {
+      "q": "In Java lässt sich (9 / 5) * 35 + 32 ohne Absturz ausführen, liefert bei der Umrechnung von 35 °C in Fahrenheit aber 67 statt 95. Um welche Fehlerart handelt es sich und warum?",
+      "o": [
+        "Syntaxfehler, weil Klammern nicht mit dem Operator * kombiniert werden dürfen",
+        "Laufzeitfehler, weil die Division 9 / 5 die JVM unmittelbar zum Absturz bringt",
+        "Logikfehler, weil die Ganzzahldivision 9 / 5 nur 1 statt 1.8 ergibt",
+        "Kompilierfehler, weil jedes Ganzzahlliteral immer auf das Suffix L enden muss"
+      ],
+      "e": "Da das Programm fehlerfrei startet und durchläuft, aber ein falsches Ergebnis liefert, liegt ein Logikfehler (Logic Error) vor. Die Ganzzahldivision 9 / 5 schneidet den Nachkommateil ab und ergibt 1 statt 1.8.",
+      "h": "Überlegen Sie, wie Fehler heißen, bei denen Code zwar läuft, aber falsch rechnet, und was bei der Division zweier Ganzzahlen passiert."
+    },
+    "fr": {
+      "q": "En Java, (9 / 5) * 35 + 32 se compile et s'exécute sans planter, mais donne 67 au lieu de 95 pour convertir 35 °C en Fahrenheit. De quel type d'erreur s'agit-il et pourquoi ?",
+      "o": [
+        "Erreur de syntaxe, car les parenthèses sont interdites avec l'opérateur *",
+        "Erreur d'exécution, car la division 9 / 5 provoque un plantage immédiat de la JVM",
+        "Erreur de logique, car la division entière 9 / 5 donne 1 au lieu de 1.8",
+        "Erreur de compilation, car chaque littéral entier doit porter le suffixe L"
+      ],
+      "e": "Un programme qui se compile et s'exécute sans erreur mais produit un mauvais résultat comporte une erreur de logique (logic error). En Java, la division entière 9 / 5 supprime la partie décimale et donne 1 au lieu de 1.8.",
+      "h": "Identifiez le type d'erreur qui produit un résultat inexact sans plantage, ainsi que l'effet de la division entre deux entiers."
+    },
+    "es": {
+      "q": "En Java, (9 / 5) * 35 + 32 compila y se ejecuta sin fallar, pero devuelve 67 en lugar de 95 al convertir 35 °C a Fahrenheit. ¿Qué tipo de error es y por qué ocurre?",
+      "o": [
+        "Error de sintaxis, porque los paréntesis no pueden combinarse con el operador *",
+        "Error de ejecución, porque dividir 9 entre 5 provoca el bloqueo de la JVM",
+        "Error de lógica, porque la división entera 9 / 5 da 1 en lugar de 1.8",
+        "Error de compilación, porque todo literal entero exige siempre el sufijo L"
+      ],
+      "e": "Cuando un programa compila y termina sin interrumpirse pero entrega un resultado incorrecto, se trata de un error de lógica (logic error). En Java, la división entera 9 / 5 descarta los decimales y evalúa a 1; escribir 9.0 / 5 lo corrige.",
+      "h": "Recuerda qué error genera un cálculo incorrecto sin detener el programa y cómo actúa Java al dividir dos enteros."
+    },
+    "it": {
+      "q": "In Java, (9 / 5) * 35 + 32 compila ed esegue senza errori, ma restituisce 67 invece di 95 convertendo 35 °C in Fahrenheit. Che tipo di errore è e qual è la causa?",
+      "o": [
+        "Errore di sintassi, perché le parentesi non possono accompagnare l'operatore *",
+        "Errore di runtime, perché la divisione 9 / 5 provoca il blocco immediato della JVM",
+        "Errore di logica, perché la divisione intera 9 / 5 dà 1 invece di 1.8",
+        "Errore di compilazione, perché ogni letterale intero richiede sempre il suffisso L"
+      ],
+      "e": "Se il codice compila e gira senza interrompersi ma calcola il valore sbagliato, si tratta di un errore di logica (logic error). In Java la divisione fra interi 9 / 5 tronca la parte decimale restituendo 1 anziché 1.8.",
+      "h": "Considera la categoria di errore che produce risultati errati senza crash e il risultato della divisione tra due int."
+    },
+    "ru": {
+      "q": "В Java выражение (9 / 5) * 35 + 32 компилируется и выполняется без сбоя, но при переводе 35 °C в Фаренгейты даёт 67 вместо 95. Что это за ошибка и почему она возникает?",
+      "o": [
+        "Синтаксическая ошибка, так как скобки нельзя сочетать с оператором *",
+        "Ошибка времени выполнения, так как деление 9 / 5 приводит к сбою JVM",
+        "Логическая ошибка, так как целочисленное 9 / 5 даёт 1 вместо 1.8",
+        "Ошибка компиляции, так как к целым литералам всегда нужен суффикс L"
+      ],
+      "e": "Если программа успешно компилируется и работает без сбоев, но выдаёт неверный ответ, это логическая ошибка (logic error). В Java деление двух целых чисел 9 / 5 отбрасывает дробную часть и даёт 1; чтобы получить 1.8, нужно писать 9.0 / 5.",
+      "h": "Вспомните тип ошибок, не вызывающих падения программы, и особенность деления двух int в Java."
+    },
+    "ar": {
+      "q": "في Java، يُصرَّف التعبير (9 / 5) * 35 + 32 ويعمل دون تعطل، لكنه يعطي 67 بدلاً من 95 عند تحويل 35 درجة مئوية إلى فهرنهايت. ما نوع هذا الخطأ وما سببه؟",
+      "o": [
+        "خطأ نحوي لأنه لا يجوز الجمع بين الأقواس ومعامل الضرب *",
+        "خطأ وقت التشغيل لأن قسمة 9 على 5 تُعطّل آلة JVM فورًا",
+        "خطأ منطقي لأن القسمة الصحيحة 9 / 5 تعطي 1 بدلًا من 1.8",
+        "خطأ تصريف لأن كل قيمة صحيحة تتطلب دائمًا اللاحقة L"
+      ],
+      "e": "عندما يعمل البرنامج دون توقف مفاجئ ولكنه ينتج نتيجة غير صحيحة يكون ذلك خطأً منطقياً (Logic Error). ففي Java تحذف قسمة عددين صحيحين (9 / 5) الجزء العشري وتعطي 1 بدلاً من 1.8، ويُعالج ذلك بكتابة 9.0 / 5.",
+      "h": "فكّر في نوع الخطأ الذي لا يُوقف البرنامج لكنه يعطي ناتجاً خاطئاً، وكيف تتعامل Java مع قسمة عددين صحيحين."
+    }
+  },
+  {
+    "id": "java-06",
+    "topic": "java",
+    "tier": 3,
+    "answer": 3,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Java'da 5.0 gibi bir kayan noktalı literal varsayılan olarak hangi veri türünde kabul edilir ve bir sayıyı açıkça float türünde belirtmek için sonuna hangi ek yazılır?",
+      "o": [
+        "Varsayılan tür float'tur; float için sonuna L veya l eklenir",
+        "Varsayılan tür int'tir; float için sonuna D veya d eklenir",
+        "Varsayılan tür long'dur; float için sonuna B veya b eklenir",
+        "Varsayılan tür double'dır; float için sonuna F veya f eklenir"
+      ],
+      "e": "Java'da ondalık nokta içeren kayan noktalı literaller varsayılan olarak 64 bitlik double türündedir. Bir literali 32 bitlik float türünde belirtmek için sonuna f veya F eklenir (örneğin 5.0F).",
+      "h": "Ondalıklı sayılarda Java varsayılan olarak daha yüksek hassasiyetli 64 bitlik türü seçer; float için ise türün baş harfi kullanılır."
+    },
+    "en": {
+      "q": "In Java, what is the default data type of a floating-point literal like 5.0, and which suffix explicitly specifies a float literal?",
+      "o": [
+        "Default is float; append L or l to specify float",
+        "Default is int; append D or d to specify float",
+        "Default is long; append B or b to specify float",
+        "Default is double; append F or f to specify float"
+      ],
+      "e": "In Java, any floating-point literal with a decimal point defaults to the 64-bit double type. To declare a 32-bit float literal explicitly, you append f or F (such as 5.0F).",
+      "h": "Java defaults decimals to the higher-precision 64-bit floating-point type, and uses float's initial letter as its suffix."
+    },
+    "de": {
+      "q": "Welchen Standarddatentyp hat ein Gleitkommaliteral wie 5.0 in Java, und welches Suffix kennzeichnet ausdrücklich ein float-Literal?",
+      "o": [
+        "Standard ist float; für float hängt man L oder l an",
+        "Standard ist int; für float hängt man D oder d an",
+        "Standard ist long; für float hängt man B oder b an",
+        "Standard ist double; für float hängt man F oder f an"
+      ],
+      "e": "In Java werden Gleitkommaliterale mit Dezimalpunkt standardmäßig als 64-Bit-double behandelt. Um explizit ein 32-Bit-float-Literal anzugeben, hängt man f oder F an (z. B. 5.0F).",
+      "h": "Java wählt standardmäßig den genaueren 64-Bit-Typ, und für float dient dessen Anfangsbuchstabe als Suffix."
+    },
+    "fr": {
+      "q": "En Java, quel est le type par défaut d'un littéral à virgule flottante comme 5.0, et quel suffixe indique explicitement un littéral float ?",
+      "o": [
+        "Par défaut float ; on ajoute L ou l pour float",
+        "Par défaut int ; on ajoute D ou d pour float",
+        "Par défaut long ; on ajoute B ou b pour float",
+        "Par défaut double ; on ajoute F ou f pour float"
+      ],
+      "e": "En Java, un littéral décimal comme 5.0 est par défaut de type double (64 bits). Pour indiquer explicitement un littéral float (32 bits), on ajoute le suffixe f ou F (ex. 5.0F).",
+      "h": "Java choisit par défaut le type décimal 64 bits le plus précis, et le suffixe de float reprend son initiale."
+    },
+    "es": {
+      "q": "En Java, ¿cuál es el tipo de dato predeterminado de un literal de punto flotante como 5.0 y qué sufijo indica explícitamente un literal float?",
+      "o": [
+        "El predeterminado es float; se añade L o l para float",
+        "El predeterminado es int; se añade D o d para float",
+        "El predeterminado es long; se añade B o b para float",
+        "El predeterminado es double; se añade F o f para float"
+      ],
+      "e": "En Java, los literales con punto decimal son por defecto de tipo double (64 bits). Para especificar un literal float (32 bits) se agrega el sufijo f o F, como en 5.0F.",
+      "h": "Por defecto Java elige el tipo decimal de 64 bits más preciso, y el sufijo de float es su letra inicial."
+    },
+    "it": {
+      "q": "In Java, qual è il tipo di dato predefinito per un letterale in virgola mobile come 5.0 e quale suffisso indica esplicitamente un float?",
+      "o": [
+        "Predefinito float; si aggiunge L o l per float",
+        "Predefinito int; si aggiunge D o d per float",
+        "Predefinito long; si aggiunge B o b per float",
+        "Predefinito double; si aggiunge F o f per float"
+      ],
+      "e": "In Java i letterali con punto decimale sono considerati per default di tipo double (64 bit). Per indicare esplicitamente un float (32 bit) occorre aggiungere f o F, ad esempio 5.0F.",
+      "h": "Per i numeri decimali Java usa di default il tipo a 64 bit più preciso, mentre per float si usa la sua iniziale."
+    },
+    "ru": {
+      "q": "Какой тип данных по умолчанию имеет вещественный литерал вроде 5.0 в Java и какой суффикс явно указывает тип float?",
+      "o": [
+        "По умолчанию float; для float добавляют L или l",
+        "По умолчанию int; для float добавляют D или d",
+        "По умолчанию long; для float добавляют B или b",
+        "По умолчанию double; для float добавляют F или f"
+      ],
+      "e": "Вещественные литералы с десятичной точкой в Java по умолчанию имеют 64-битный тип double. Чтобы явно задать 32-битный литерал float, в конце дописывают f или F (например, 5.0F).",
+      "h": "По умолчанию Java выбирает более точный 64-битный вещественный тип, а суффикс для float совпадает с его первой буквой."
+    },
+    "ar": {
+      "q": "في لغة Java، ما نوع البيانات الافتراضي لقيمة عشرية ثابتة مثل 5.0، وما اللاحقة التي تحددها صراحةً من النوع float؟",
+      "o": [
+        "النوع الافتراضي هو float، وتُضاف L أو l لتحديد float",
+        "النوع الافتراضي هو int، وتُضاف D أو d لتحديد float",
+        "النوع الافتراضي هو long، وتُضاف B أو b لتحديد float",
+        "النوع الافتراضي هو double، وتُضاف F أو f لتحديد float"
+      ],
+      "e": "في Java تُعد القيم العشرية الثابتة مثل 5.0 من النوع double (64 بت) افتراضياً. ولتحديدها من النوع float (32 بت) يُضاف الحرف f أو F في نهايتها مثل 5.0F.",
+      "h": "تختار Java افتراضياً النوع العشري الأدق ذي 64 بت، وتستخدم الحرف الأول من float كلاحقة له."
+    }
+  },
+  {
+    "id": "java-07",
+    "topic": "java",
+    "tier": 4,
+    "answer": 0,
+    "source": "Java - Hafta 5",
+    "tr": {
+      "q": "int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\"); kodu çalıştırıldığında ne olur?",
+      "o": [
+        "Hiçbir şey yazdırılmaz; else içteki if ile eşleşir ve dıştaki if yanlıştır",
+        "Ekrana B yazdırılır; çünkü else her zaman en dıştaki if koşulu ile eşleşir",
+        "Ekrana A yazdırılır; çünkü else bloğu ilk koşulun sonucunu tersine çevirir",
+        "Sözdizimi hatası oluşur; iç içe if ifadeleri süslü parantez { } gerektirir"
+      ],
+      "e": "Java'da else bloğu aynı blok içindeki kendisinden önce gelen en yakın if ile eşleşir; burada else, if (i > k) ifadesine aittir. Dıştaki if (i > j) koşulu yanlış olduğu için iç blok hiç çalışmaz ve ekrana hiçbir şey yazılmaz.",
+      "h": "Süslü parantez { } olmadığında else anahtar sözcüğünün hangi if ile eşleştiğini (dangling else kuralı) kontrol edin."
+    },
+    "en": {
+      "q": "What happens when the Java code int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\"); is executed?",
+      "o": [
+        "Nothing is printed, because else binds to the inner if while the outer if is false",
+        "B is printed, because an unbraced else always pairs directly with the outermost if",
+        "A is printed, because the trailing else clause automatically negates the first if",
+        "A syntax error occurs, because nested if statements always require curly braces { }"
+      ],
+      "e": "In Java, an else clause always matches the nearest preceding unmatched if in the same block—here, if (i > k). Since the outer condition i > j (1 > 2) is false, the entire inner if-else is skipped and nothing is printed.",
+      "h": "Apply Java's dangling-else rule: without curly braces { }, which if does the else attach to?"
+    },
+    "de": {
+      "q": "Was geschieht bei Ausführung von int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\"); in Java?",
+      "o": [
+        "Nichts wird ausgegeben, da else zum inneren if gehört und das äußere if falsch ist",
+        "Es wird B ausgegeben, weil ein else ohne Klammern immer zum äußersten if gehört",
+        "Es wird A ausgegeben, weil der abschließende else-Zweig die erste Bedingung umkehrt",
+        "Ein Syntaxfehler tritt auf, weil verschachtelte if-Anweisungen stets { } erfordern"
+      ],
+      "e": "In Java gehört ein else stets zum unmittelbar vorhergehenden if im selben Block, also hier zu if (i > k). Da das äußere if (i > j) falsch ist, wird der innere Zweig gar nicht betreten und nichts ausgegeben.",
+      "h": "Prüfen Sie ohne geschweifte Klammern { }, an welches if das else gebunden wird."
+    },
+    "fr": {
+      "q": "Que se passe-t-il à l'exécution du code Java int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\"); ?",
+      "o": [
+        "Rien ne s'affiche, car else s'associe au if interne et le if externe est faux",
+        "B s'affiche, car un else sans accolades se rattache toujours au if le plus externe",
+        "A s'affiche, car la branche else inverse automatiquement la toute première condition",
+        "Une erreur de syntaxe survient, car des if imbriqués exigent toujours des accolades { }"
+      ],
+      "e": "En Java, un else se rattache au if non apparié le plus proche dans le même bloc, soit ici if (i > k). Comme i > j est faux, le bloc interne if-else n'est jamais exécuté et rien ne s'affiche.",
+      "h": "Sans accolades { }, vérifiez à quel if le mot-clé else se rattache réellement."
+    },
+    "es": {
+      "q": "¿Qué ocurre al ejecutar en Java int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\");?",
+      "o": [
+        "No se imprime nada, pues else se une al if interno y el if externo es falso",
+        "Se imprime B, porque un else sin llaves siempre se asocia con el if más externo",
+        "Se imprime A, porque la rama else invierte automáticamente la primera condición",
+        "Ocurre un error de sintaxis, porque los if anidados exigen siempre llaves { }"
+      ],
+      "e": "En Java, la cláusula else se asocia con el if anterior más cercano dentro del mismo bloque, es decir if (i > k). Como la condición externa i > j es falsa, el bloque interno no se ejecuta y no se imprime nada.",
+      "h": "Sin llaves { }, recuerda con cuál de los dos if se empareja exactamente la cláusula else."
+    },
+    "it": {
+      "q": "Cosa accade eseguendo in Java int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\");?",
+      "o": [
+        "Non stampa nulla, perché else si lega all'if interno e l'if esterno è falso",
+        "Stampa B, perché un ramo else senza graffe si associa sempre all'if più esterno",
+        "Stampa A, perché il ramo else finale inverte automaticamente la prima condizione",
+        "Si verifica un errore di sintassi, perché gli if annidati richiedono sempre { }"
+      ],
+      "e": "In Java, else si lega all'if precedente più vicino nello stesso blocco, quindi a if (i > k). Poiché l'if esterno i > j è falso, l'intero blocco interno viene saltato e non appare alcun output.",
+      "h": "In assenza di parentesi graffe { }, verifica a quale dei due if appartiene effettivamente il ramo else."
+    },
+    "ru": {
+      "q": "Что произойдёт при выполнении кода Java int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\");?",
+      "o": [
+        "Ничего не выведется, так как else связан с внутренним if, а внешний if ложен",
+        "Выведется B, так как ветка else без скобок всегда относится к внешнему if",
+        "Выведется A, так как ветка else автоматически инвертирует самое первое условие",
+        "Возникнет синтаксическая ошибка, так как вложенные if всегда требуют скобок { }"
+      ],
+      "e": "В Java ветка else всегда связывается с ближайшим предшествующим if в том же блоке — здесь это if (i > k). Поскольку внешнее условие i > j ложно, внутренняя конструкция вообще не выполняется и экран остаётся пустым.",
+      "h": "Вспомните правило привязки else без фигурных скобок { }: к какому именно if он относится?"
+    },
+    "ar": {
+      "q": "ماذا يحدث عند تنفيذ الكود التالي في Java: int i = 1, j = 2, k = 3; if (i > j) if (i > k) System.out.println(\"A\"); else System.out.println(\"B\"); ؟",
+      "o": [
+        "لا يُطبع شيء؛ لأن else ترتبط بـ if الداخلية والشرط الخارجي خاطئ",
+        "تُطبع B لأن else دون أقواس ترتبط دائمًا بأبعد جملة if خارجية",
+        "تُطبع A لأن فرع else الأخير يعكس تلقائيًا نتيجة الشرط الأول",
+        "يحدث خطأ نحوي لأن جمل if المتداخلة تتطلب دائمًا أقواسًا معقوفة { }"
+      ],
+      "e": "في Java ترتبط else بأقرب if سابقة لها ضمن الكتلة نفسها، أي if (i > k). وبما أن الشرط الخارجي i > j خاطئ (1 > 2)، يتم تخطي الكتلة الداخلية بالكامل ولا يُطبع أي نص.",
+      "h": "في غياب الأقواس المعقوفة { }، تذكّر القاعدة التي تحدد بأي if ترتبط عبارة else."
+    }
+  },
+  {
+    "id": "java-08",
+    "topic": "java",
+    "tier": 4,
+    "answer": 2,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "JDK 14 ile gelen switch ifadelerinde (switch expression) yield anahtar sözcüğünün görevi nedir?",
+      "o": [
+        "Geleneksel for ve while döngülerinde break deyiminin yerini almak",
+        "Hata ayıklayıcıda programın akışını bir kesme noktasında duraklatmak",
+        "Eşleşen bir case içindeki çok satırlı bloktan bir değer döndürmek",
+        "Bir switch ifadesini default dalı gerektirmeyen bir deyime dönüştürmek"
+      ],
+      "e": "JDK 14 ile tanıtılan switch ifadeleri bir değer döndürür. Eşleşen case dalında birden fazla komut içeren bir süslü parantez bloğu ({ }) kullanıldığında, döndürülecek değeri belirtmek için yield anahtar sözcüğü kullanılır.",
+      "h": "Tek satırlık basit değer yerine bir { } kod bloğu içinden switch ifadesine sonuç geri döndüren anahtar sözcüğü düşünün."
+    },
+    "en": {
+      "q": "In JDK 14 and later, what is the role of the yield keyword inside a switch expression?",
+      "o": [
+        "Replacing the standard break statement inside traditional for loops",
+        "Pausing program execution at an active breakpoint inside a debugger",
+        "Returning a value from a multi-statement block in a matched case",
+        "Converting a switch expression into a switch statement without default"
+      ],
+      "e": "Java 14 switch expressions return a value and must cover all possible cases. When a matched case uses a multi-statement block ({ }) rather than a single expression, yield is used to return that block's resulting value.",
+      "h": "Think about how a switch expression retrieves a result when a case branch contains a full { } block instead of a single value."
+    },
+    "de": {
+      "q": "Welche Aufgabe hat das Schlüsselwort yield in einem switch-Ausdruck (switch expression) ab JDK 14?",
+      "o": [
+        "Es ersetzt die normale break-Anweisung in herkömmlichen for-Schleifen",
+        "Es pausiert die Programmausführung an einem Breakpoint im Debugger",
+        "Es gibt einen Wert aus einem mehrzeiligen case-Codeblock zurück",
+        "Es wandelt einen switch-Ausdruck in eine switch-Anweisung ohne default um"
+      ],
+      "e": "Switch-Ausdrücke ab Java 14 liefern einen Rückgabewert. Wenn ein passender case-Zweig einen Codeblock ({ }) mit mehreren Anweisungen enthält, gibt yield den Ergebniswert des Blocks zurück.",
+      "h": "Überlegen Sie, wie ein case-Block mit geschweiften Klammern { } seinen berechneten Wert an den switch-Ausdruck zurückgibt."
+    },
+    "fr": {
+      "q": "À partir du JDK 14, quel est le rôle du mot-clé yield dans une expression switch (switch expression) ?",
+      "o": [
+        "Remplacer l'instruction break dans les boucles for traditionnelles",
+        "Mettre le programme en pause sur un point d'arrêt dans un débogueur",
+        "Renvoyer une valeur depuis un bloc d'instructions d'un case correspondant",
+        "Transformer une expression switch en instruction switch sans clause default"
+      ],
+      "e": "Introduit avec Java 14, un switch expression renvoie une valeur. Lorsqu'une branche case contient un bloc { } de plusieurs instructions plutôt qu'une valeur simple, le mot-clé yield permet de renvoyer le résultat.",
+      "h": "Demandez-vous comment un bloc { } contenant plusieurs instructions renvoie sa valeur dans un switch expression."
+    },
+    "es": {
+      "q": "A partir de JDK 14, ¿cuál es la función de la palabra clave yield dentro de una expresión switch (switch expression)?",
+      "o": [
+        "Reemplazar la instrucción break dentro de los bucles for tradicionales",
+        "Pausar la ejecución del programa en un punto de interrupción del depurador",
+        "Devolver un valor desde un bloque de instrucciones de un case coincidente",
+        "Convertir una expresión switch en una sentencia switch sin rama default"
+      ],
+      "e": "Las expresiones switch de Java 14 devuelven un valor. Cuando el resultado de un case se calcula dentro de un bloque { } con varias instrucciones, se usa yield para devolver ese valor.",
+      "h": "Piensa en cómo devuelve su resultado una rama case cuando contiene un bloque { } completo en lugar de un valor simple."
+    },
+    "it": {
+      "q": "A partire da JDK 14, qual è il ruolo della parola chiave yield all'interno di una switch expression?",
+      "o": [
+        "Sostituire l'istruzione break all'interno dei cicli for tradizionali",
+        "Mettere in pausa l'esecuzione su un punto di interruzione nel debugger",
+        "Restituire un valore da un blocco di più istruzioni in un case abbinato",
+        "Trasformare una switch expression in uno switch statement privo di default"
+      ],
+      "e": "Le switch expression introdotte in Java 14 restituiscono un valore. Quando un ramo case utilizza un blocco { } con più istruzioni anziché un valore diretto, yield serve a restituire il risultato del blocco.",
+      "h": "Rifletti su come un blocco { } con più istruzioni consegna il proprio risultato alla switch expression."
+    },
+    "ru": {
+      "q": "Какова роль ключевого слова yield внутри выражения switch (switch expression), появившегося в JDK 14?",
+      "o": [
+        "Заменять стандартный оператор break внутри обычных циклов for",
+        "Приостанавливать выполнение программы на точке останова в отладчике",
+        "Возвращать значение из блока нескольких инструкций в ветке case",
+        "Превращать выражение switch в обычный оператор switch без ветки default"
+      ],
+      "e": "Выражения switch в Java 14 возвращают значение. Если в ветке case вместо одного простого значения используется блок { } с несколькими операторами, результат возвращается с помощью ключевого слова yield.",
+      "h": "Подумайте, как ветка case возвращает результат выражения switch, если внутри неё целый блок { }."
+    },
+    "ar": {
+      "q": "ابتداءً من JDK 14، ما وظيفة الكلمة المفتاحية yield داخل تعبير switch (switch expression)؟",
+      "o": [
+        "استبدال عبارة break القياسية داخل حلقات for التقليدية",
+        "إيقاف تنفيذ البرنامج مؤقتًا عند نقطة توقف داخل المصحح",
+        "إرجاع قيمة من كتلة شيفرة متعددة العبارات في حالة case",
+        "تحويل تعبير switch إلى جملة switch تستغني عن فرع default"
+      ],
+      "e": "تُعيد تعبيرات switch في Java 14 قيمةً ناتجة. وعندما تحتاج حالة case إلى كتلة { } تحتوي على أكثر من عبارة لحساب النتيجة، تُستخدم الكلمة المفتاحية yield لإرجاع تلك القيمة.",
+      "h": "فكّر في الكيفية التي تُرجع بها كتلة { } متعددة العبارات قيمتها الناتجة إلى تعبير switch."
+    }
+  },
+  {
+    "id": "java-09",
+    "topic": "java",
+    "tier": 5,
+    "answer": 1,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "Her iki ifade için de başlangıçta int x = 1; olduğu varsayılırsa, önce (x > 1) & (x++ < 10), ardından ayrı olarak (1 > x) && (1 > x++) değerlendirildikten sonra x'in değerleri ne olur?",
+      "o": [
+        "İlkinde 1, ikincisinde 1",
+        "İlkinde 2, ikincisinde 1",
+        "İlkinde 1, ikincisinde 2",
+        "İlkinde 2, ikincisinde 2"
+      ],
+      "e": "Her iki ifadede de sol taraf (x > 1 ve 1 > x) yanlıştır. Ancak & kısa devre yapmadığı için sağdaki x++ çalışır ve x değeri 2 olur; && ise kısa devre yaptığı için sağ tarafı hiç değerlendirmez ve x değeri 1 kalır.",
+      "h": "Tek & ile çift && arasındaki kısa devre (short-circuit) farkını sol koşul yanlışken değerlendirin."
+    },
+    "en": {
+      "q": "Starting separately with int x = 1; for each expression, what is the value of x after evaluating (x > 1) & (x++ < 10) and after evaluating (1 > x) && (1 > x++)?",
+      "o": [
+        "1 in the first, 1 in the second",
+        "2 in the first, 1 in the second",
+        "1 in the first, 2 in the second",
+        "2 in the first, 2 in the second"
+      ],
+      "e": "In both expressions the left operand evaluates to false. Because & does not short-circuit, it still evaluates x++ < 10 and increments x to 2, whereas && short-circuits on false and skips 1 > x++, leaving x at 1.",
+      "h": "Compare how non-short-circuit & and short-circuit && behave when their left-hand condition is already false."
+    },
+    "de": {
+      "q": "Angenommen, int x = 1; gilt jeweils zu Beginn: Welchen Wert hat x nach der Auswertung von (x > 1) & (x++ < 10) sowie nach der getrennten Auswertung von (1 > x) && (1 > x++)?",
+      "o": [
+        "1 im ersten, 1 im zweiten",
+        "2 im ersten, 1 im zweiten",
+        "1 im ersten, 2 im zweiten",
+        "2 im ersten, 2 im zweiten"
+      ],
+      "e": "In beiden Ausdrücken ist die linke Seite falsch. Da & keinen Kurzschluss nutzt, wird x++ < 10 dennoch ausgewertet und x wird 2; && bricht per Kurzschluss (Short-Circuit) ab, sodass 1 > x++ übersprungen wird und x bei 1 bleibt.",
+      "h": "Vergleichen Sie das Kurzschlussverhalten von & und &&, wenn die linke Bedingung bereits falsch ist."
+    },
+    "fr": {
+      "q": "En partant séparément de int x = 1; pour chaque expression, quelle est la valeur de x après (x > 1) & (x++ < 10) puis après (1 > x) && (1 > x++) ?",
+      "o": [
+        "1 dans la première, 1 dans la seconde",
+        "2 dans la première, 1 dans la seconde",
+        "1 dans la première, 2 dans la seconde",
+        "2 dans la première, 2 dans la seconde"
+      ],
+      "e": "Dans les deux cas, l'opérande gauche est faux. L'opérateur & ne court-circuite pas et évalue quand même x++ < 10 (x devient 2), alors que && court-circuite dès le côté gauche faux et n'évalue pas 1 > x++ (x reste 1).",
+      "h": "Comparez le comportement court-circuit de && et non court-circuit de & lorsque le côté gauche est faux."
+    },
+    "es": {
+      "q": "Partiendo por separado de int x = 1; en cada expresión, ¿qué valor toma x tras evaluar (x > 1) & (x++ < 10) y tras evaluar (1 > x) && (1 > x++)?",
+      "o": [
+        "1 en la primera, 1 en la segunda",
+        "2 en la primera, 1 en la segunda",
+        "1 en la primera, 2 en la segunda",
+        "2 en la primera, 2 en la segunda"
+      ],
+      "e": "En ambas expresiones el lado izquierdo es falso. Como & no realiza cortocircuito, evalúa igualmente x++ < 10 e incrementa x a 2; en cambio, && hace cortocircuito y omite 1 > x++, dejando x en 1.",
+      "h": "Compara cómo actúan & (sin cortocircuito) y && (con cortocircuito) cuando la parte izquierda ya es falsa."
+    },
+    "it": {
+      "q": "Partendo separatamente da int x = 1; per ciascuna espressione, qual è il valore di x dopo (x > 1) & (x++ < 10) e dopo (1 > x) && (1 > x++)?",
+      "o": [
+        "1 nella prima, 1 nella seconda",
+        "2 nella prima, 1 nella seconda",
+        "1 nella prima, 2 nella seconda",
+        "2 nella prima, 2 nella seconda"
+      ],
+      "e": "In entrambe le espressioni il lato sinistro è falso. L'operatore & non usa lo short-circuit e valuta comunque x++ < 10 portando x a 2, mentre && interrompe subito la valutazione saltando 1 > x++ e lasciando x a 1.",
+      "h": "Confronta la valutazione short-circuit di && con quella completa di & quando la condizione a sinistra è falsa."
+    },
+    "ru": {
+      "q": "Если для каждого выражения отдельно задано int x = 1;, чему будет равно x после вычисления (x > 1) & (x++ < 10) и после вычисления (1 > x) && (1 > x++)?",
+      "o": [
+        "1 в первом, 1 во втором",
+        "2 в первом, 1 во втором",
+        "1 в первом, 2 во втором",
+        "2 в первом, 2 во втором"
+      ],
+      "e": "В обоих выражениях левая часть ложна. Оператор & не использует сокращённое вычисление, поэтому правая часть x++ < 10 всё равно выполняется и x становится 2; оператор && при ложной левой части пропускает 1 > x++, и x остаётся равным 1.",
+      "h": "Сравните, вычисляют ли правый операнд операторы & и &&, когда левая часть уже равна false."
+    },
+    "ar": {
+      "q": "بافتراض أن int x = 1; مستقلاً قبل كل تعبير، ما قيمة x بعد تقييم (x > 1) & (x++ < 10) وبعد تقييم (1 > x) && (1 > x++)؟",
+      "o": [
+        "1 في الأولى، و1 في الثانية",
+        "2 في الأولى، و1 في الثانية",
+        "1 في الأولى، و2 في الثانية",
+        "2 في الأولى، و2 في الثانية"
+      ],
+      "e": "في كلا التعبيرين يكون الطرف الأيسر خاطئاً. لأن المعامل & لا يختصر التقييم فإنه ينفّذ الطرف الأيمن x++ < 10 فتصبح x مساوية 2، أما && فيختصر التقييم (Short-circuit) ويتجاهل 1 > x++ فتبقى x مساوية 1.",
+      "h": "قارن بين & و && من حيث اختصار التقييم (Short-circuit) عندما يكون الشرط الأيسر خاطئاً."
+    }
+  },
+  {
+    "id": "java-10",
+    "topic": "java",
+    "tier": 5,
+    "answer": 3,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "Java'da operatör önceliği ve birleşme yönü (associativity) hakkında aşağıdaki ifadelerden hangisi DOĞRUDUR?",
+      "o": [
+        "İkili + ve - operatörleri sağdan sola, atama operatörleri ise soldan sağa birleşir",
+        "Mantıksal || operatörü && operatöründen, && ise ! operatöründen daha yüksek önceliklidir",
+        "İlişkisel karşılaştırma operatörleri, çarpma ve kalan operatörlerinden daha yüksek önceliklidir",
+        "Atama dışındaki ikili operatörler soldan sağa, atama operatörleri ise sağdan sola birleşir"
+      ],
+      "e": "Java'da atama operatörleri sağdan sola birleşirken (örneğin a = b = c = 5), diğer tüm ikili operatörler soldan sağa birleşir. Ayrıca öncelik sırası *, /, % > +, - > <, > ve ! > ^ > && > || biçimindedir.",
+      "h": "Zincirleme atama ifadelerinin (a = b = 5) hangi yönden değerlendirildiğini ve diğer ikili operatörlerle farkını hatırlayın."
+    },
+    "en": {
+      "q": "Which statement about Java operator precedence and associativity is CORRECT?",
+      "o": [
+        "Binary + and - associate right-to-left, while assignment operators associate left-to-right",
+        "Logical || has higher precedence than logical &&, which in turn has higher precedence than !",
+        "Relational comparison operators have higher precedence than multiplication and remainder operators",
+        "Binary operators associate left-to-right except assignments, which associate right-to-left"
+      ],
+      "e": "In Java, all binary operators except assignment operators are left-associative, while assignment operators are right-associative (as in a = b = c = 5). In precedence, *, /, % outrank <, >, and ! outranks && and ||.",
+      "h": "Think about the evaluation direction of chained assignments like a = b = 5 compared to standard binary operators."
+    },
+    "de": {
+      "q": "Welche Aussage über Operatorrangfolge (Precedence) und Assoziativität in Java ist KORREKT?",
+      "o": [
+        "Binäres + und - sind rechtsassoziativ, während alle Zuweisungsoperatoren linksassoziativ sind",
+        "Der logische Operator || hat eine höhere Priorität als &&, und && eine höhere Priorität als !",
+        "Relationale Vergleichsoperatoren haben eine höhere Priorität als Multiplikations- und Restoperatoren",
+        "Binäre Operatoren sind linksassoziativ außer Zuweisungen, die rechtsassoziativ ausgewertet werden"
+      ],
+      "e": "In Java werden alle binären Operatoren außer Zuweisungsoperatoren von links nach rechts ausgewertet, während Zuweisungsoperatoren rechtsassoziativ sind (z. B. a = b = c = 5). Zudem haben *, /, % Vorrang vor <, >, und ! vor && und ||.",
+      "h": "Denken Sie an die Auswertungsrichtung verketteter Zuweisungen wie a = b = 5 im Vergleich zu gewöhnlichen binären Operatoren."
+    },
+    "fr": {
+      "q": "Quelle affirmation concernant la priorité et l'associativité des opérateurs en Java est EXACTE ?",
+      "o": [
+        "Les opérateurs binaires + et - s'associent de droite à gauche, et l'affectation de gauche à droite",
+        "L'opérateur logique || a une priorité supérieure à &&, qui lui-même a une priorité supérieure à !",
+        "Les opérateurs relationnels de comparaison ont une priorité supérieure à la multiplication et au reste",
+        "Les opérateurs binaires s'associent de gauche à droite, sauf l'affectation qui va de droite à gauche"
+      ],
+      "e": "En Java, tous les opérateurs binaires hormis ceux d'affectation sont associatifs de gauche à droite, alors que l'affectation est associative de droite à gauche (comme a = b = c = 5). De plus, *, /, % priment sur <, > et ! prime sur && et ||.",
+      "h": "Pensez au sens d'évaluation d'affectations en chaîne comme a = b = 5 par rapport aux autres opérateurs binaires."
+    },
+    "es": {
+      "q": "¿Qué afirmación sobre la precedencia y asociatividad de los operadores en Java es CORRECTA?",
+      "o": [
+        "Los operadores binarios + y - se asocian de derecha a izquierda, y la asignación de izquierda a derecha",
+        "El operador lógico || tiene mayor precedencia que &&, y este a su vez tiene mayor precedencia que !",
+        "Los operadores relacionales de comparación tienen mayor precedencia que la multiplicación y el resto",
+        "Los operadores binarios se asocian de izquierda a derecha, salvo la asignación que va de derecha a izquierda"
+      ],
+      "e": "En Java, todos los operadores binarios salvo los de asignación son asociativos de izquierda a derecha, mientras que las asignaciones se evalúan de derecha a izquierda (como a = b = c = 5). Además, *, /, % preceden a <, >, y ! precede a && y ||.",
+      "h": "Recuerda en qué dirección se evalúan las asignaciones encadenadas como a = b = 5 frente al resto de operadores binarios."
+    },
+    "it": {
+      "q": "Quale affermazione su precedenza e associatività degli operatori in Java è CORRETTA?",
+      "o": [
+        "Gli operatori binari + e - si associano da destra a sinistra, e l'assegnazione da sinistra a destra",
+        "L'operatore logico || ha precedenza maggiore rispetto a &&, che a sua volta ha precedenza su !",
+        "Gli operatori relazionali di confronto hanno precedenza maggiore della moltiplicazione e del resto",
+        "Gli operatori binari si associano da sinistra a destra, tranne l'assegnazione che va da destra a sinistra"
+      ],
+      "e": "In Java tutti gli operatori binari tranne quelli di assegnazione si associano da sinistra a destra, mentre l'assegnazione si associa da destra a sinistra (come in a = b = c = 5). Inoltre *, /, % precedono <, > e ! precede && e ||.",
+      "h": "Rifletti sul verso di valutazione delle assegnazioni a catena come a = b = 5 rispetto agli altri operatori binari."
+    },
+    "ru": {
+      "q": "Какое утверждение о приоритете и ассоциативности операторов в Java является ВЕРНЫМ?",
+      "o": [
+        "Бинарные + и - ассоциативны справа налево, а операторы присваивания — слева направо",
+        "Логический оператор || имеет более высокий приоритет, чем &&, а && — выше, чем !",
+        "Операторы сравнения имеют более высокий приоритет, чем умножение и остаток от деления",
+        "Бинарные операторы ассоциативны слева направо, кроме присваивания — оно справа налево"
+      ],
+      "e": "В Java все бинарные операторы, за исключением операторов присваивания, вычисляются слева направо, тогда как присваивание ассоциативно справа налево (например, a = b = c = 5). При этом *, /, % выше <, >, а ! выше && и ||.",
+      "h": "Вспомните направление вычисления цепочки присваиваний вроде a = b = 5 по сравнению с обычными бинарными операторами."
+    },
+    "ar": {
+      "q": "أي عبارة مما يلي صحيحة حول أولوية المعاملات واتجاه ترابطها (Associativity) في لغة Java؟",
+      "o": [
+        "يرتبط المعاملان الثنائيان + و - من اليمين إلى اليسار، بينما ترتبط معاملات الإسناد من اليسار إلى اليمين",
+        "يمتلك المعامل المنطقي || أولوية أعلى من المعامل &&، ويمتلك المعامل && أولوية أعلى من المعامل !",
+        "تمتلك معاملات المقارنة العلائقية أولوية أعلى من معاملات الضرب والقسمة وباقي القسمة",
+        "ترتبط المعاملات الثنائية من اليسار إلى اليمين، باستثناء معاملات الإسناد فترتبط من اليمين إلى اليسار"
+      ],
+      "e": "في Java تترابط جميع المعاملات الثنائية عدا معاملات الإسناد من اليسار إلى اليمين، أما معاملات الإسناد فتترابط من اليمين إلى اليسار (مثل a = b = c = 5). كما أن أولوية *, /, % أعلى من <, >، وأولوية ! أعلى من && و ||.",
+      "h": "فكّر في اتجاه تقييم عبارات الإسناد المتسلسلة مثل a = b = 5 مقارنة ببقية المعاملات الثنائية."
+    }
+  }
+]

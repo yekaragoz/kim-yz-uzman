@@ -1,0 +1,952 @@
+[
+  {
+    "id": "met-01",
+    "topic": "met",
+    "tier": 1,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Atmosferin Bileşenleri",
+    "tr": {
+      "q": "Dünya atmosferinin hacimsel olarak yaklaşık %99'unu hangi iki gaz oluşturur?",
+      "o": [
+        "Oksijen ve karbondioksit",
+        "Azot ve oksijen",
+        "Azot ve su buharı",
+        "Karbondioksit ve ozon"
+      ],
+      "e": "Atmosferde hacimsel olarak yaklaşık %78 azot ve %21 oksijen bulunur; bu iki gaz toplam hacmin yaklaşık %99'unu oluşturur. Su buharı, karbondioksit ve ozon ise çok daha küçük oranlarda yer alır.",
+      "h": "Kuru havada baskın olan ve zamana göre oranı neredeyse değişmeyen iki ana sabit gazı düşünün."
+    },
+    "en": {
+      "q": "Which two gases make up approximately 99% of Earth's atmosphere by volume?",
+      "o": [
+        "Oxygen and carbon dioxide",
+        "Nitrogen and oxygen",
+        "Nitrogen and water vapor",
+        "Carbon dioxide and ozone"
+      ],
+      "e": "By volume, Earth's atmosphere consists of about 78% nitrogen and 21% oxygen, accounting for roughly 99% of all atmospheric gases. Water vapor, carbon dioxide, and ozone represent only small fractions.",
+      "h": "Focus on the two permanent primary gases that dominate dry air, leaving less than 1% for variable and trace gases."
+    },
+    "de": {
+      "q": "Welche beiden Gase machen volumenmäßig rund 99 % der Erdatmosphäre aus?",
+      "o": [
+        "Sauerstoff und Kohlenstoffdioxid",
+        "Stickstoff und Sauerstoff",
+        "Stickstoff und Wasserdampf",
+        "Kohlenstoffdioxid und Ozon"
+      ],
+      "e": "Die Erdatmosphäre besteht volumenmäßig aus etwa 78 % Stickstoff und 21 % Sauerstoff, zusammen also rund 99 %. Wasserdampf, Kohlenstoffdioxid und Ozon sind dagegen nur in deutlich geringeren Anteilen enthalten.",
+      "h": "Denken Sie an die beiden dauerhaften Hauptgase der trockenen Luft, neben denen Spurengase weniger als 1 % ausmachen."
+    },
+    "fr": {
+      "q": "Quels deux gaz constituent environ 99 % du volume de l'atmosphère terrestre ?",
+      "o": [
+        "L'oxygène et le dioxyde de carbone",
+        "L'azote et l'oxygène",
+        "L'azote et la vapeur d'eau",
+        "Le dioxyde de carbone et l'ozone"
+      ],
+      "e": "En volume, l'atmosphère terrestre comprend environ 78 % d'azote et 21 % d'oxygène, soit près de 99 % au total. La vapeur d'eau, le dioxyde de carbone et l'ozone n'en représentent qu'une très faible part.",
+      "h": "Pensez aux deux gaz permanents majeurs qui dominent l'air sec, laissant moins de 1 % aux gaz traces et variables."
+    },
+    "es": {
+      "q": "¿Qué dos gases constituyen aproximadamente el 99 % del volumen de la atmósfera terrestre?",
+      "o": [
+        "Oxígeno y dióxido de carbono",
+        "Nitrógeno y oxígeno",
+        "Nitrógeno y vapor de agua",
+        "Dióxido de carbono y ozono"
+      ],
+      "e": "En volumen, la atmósfera terrestre contiene alrededor de un 78 % de nitrógeno y un 21 % de oxígeno, lo que suma aproximadamente el 99 %. El vapor de agua, el dióxido de carbono y el ozono ocupan proporciones mucho menores.",
+      "h": "Piensa en los dos gases permanentes principales que dominan el aire seco y dejan menos del 1 % para los gases variables y traza."
+    },
+    "it": {
+      "q": "Quali due gas costituiscono circa il 99% in volume dell'atmosfera terrestre?",
+      "o": [
+        "Ossigeno e anidride carbonica",
+        "Azoto e ossigeno",
+        "Azoto e vapore acqueo",
+        "Anidride carbonica e ozono"
+      ],
+      "e": "In volume l'atmosfera terrestre è composta per circa il 78% da azoto e per il 21% da ossigeno, pari a circa il 99% del totale. Vapore acqueo, anidride carbonica e ozono sono presenti in percentuali molto più basse.",
+      "h": "Considera i due gas permanenti principali che dominano l'aria secca, lasciando meno dell'1% ai gas variabili e in traccia."
+    },
+    "ru": {
+      "q": "Какие два газа составляют около 99% объёма атмосферы Земли?",
+      "o": [
+        "Кислород и углекислый газ",
+        "Азот и кислород",
+        "Азот и водяной пар",
+        "Углекислый газ и озон"
+      ],
+      "e": "По объёму атмосфера Земли примерно на 78% состоит из азота и на 21% из кислорода, что в сумме составляет около 99%. Водяной пар, углекислый газ и озон занимают лишь незначительную долю.",
+      "h": "Вспомните два основных постоянных газа сухого воздуха, на фоне которых все остальные газы занимают около 1%."
+    },
+    "ar": {
+      "q": "ما الغازان اللذان يشكّلان نحو 99% من حجم الغلاف الجوي للأرض؟",
+      "o": [
+        "الأكسجين وثاني أكسيد الكربون",
+        "النيتروجين والأكسجين",
+        "النيتروجين وبخار الماء",
+        "ثاني أكسيد الكربون والأوزون"
+      ],
+      "e": "يتكوّن الغلاف الجوي حجمياً من نحو 78% نيتروجين و21% أكسجين، أي ما يقارب 99% من إجمالي الغازات. أما بخار الماء وثاني أكسيد الكربون والأوزون فتوجد بنسب ضئيلة جداً.",
+      "h": "فكّر في الغازين الدائمين الرئيسيين اللذين يهيمنان على الهواء الجاف ويتركان أقل من 1% للغازات المتغيرة والنادرة."
+    }
+  },
+  {
+    "id": "met-02",
+    "topic": "met",
+    "tier": 1,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Atmosfer Katmanları",
+    "tr": {
+      "q": "Bulutların ve bilinen hava olaylarının neredeyse tamamı atmosferin hangi katmanında meydana gelir?",
+      "o": [
+        "Stratosfer",
+        "Mezosfer",
+        "Troposfer",
+        "Termosfer"
+      ],
+      "e": "Havadaki su buharının yaklaşık %99'u ve atmosfer kütlesinin yaklaşık %80'i troposferde yer aldığı için bulutlar ile hava olaylarının neredeyse tamamı bu tabakada oluşur. Bu katmanda sıcaklık yükseklikle birlikte ortalama her 1000 metrede 6,5 °C azalır.",
+      "h": "Yer çekimi nedeniyle hava kütlesinin ve su buharının büyük çoğunluğunun toplandığı en alt katmanı düşünün."
+    },
+    "en": {
+      "q": "In which layer of the atmosphere do almost all clouds and weather phenomena occur?",
+      "o": [
+        "Stratosphere",
+        "Mesosphere",
+        "Troposphere",
+        "Thermosphere"
+      ],
+      "e": "Nearly all clouds and weather events develop in the troposphere because it holds roughly 99% of atmospheric water vapor and about 80% of the atmosphere's mass. Temperature in this layer decreases with altitude at an average rate of 6.5°C per 1,000 meters.",
+      "h": "Focus on the lowest layer of the atmosphere, where gravity concentrates most of the air mass and nearly all water vapor."
+    },
+    "de": {
+      "q": "In welcher Schicht der Atmosphäre entstehen nahezu alle Wolken und Wettererscheinungen?",
+      "o": [
+        "Stratosphäre",
+        "Mesosphäre",
+        "Troposphäre",
+        "Thermosphäre"
+      ],
+      "e": "Fast alle Wolken und Wetterphänomene entstehen in der Troposphäre, da sich dort rund 99 % des atmosphärischen Wasserdampfs und etwa 80 % der Luftmasse befinden. Die Temperatur sinkt in dieser Schicht im Mittel um 6,5 °C pro 1.000 Meter Höhe.",
+      "h": "Achten Sie auf die unterste Atmosphärenschicht, in der die Schwerkraft den Großteil der Luftmasse und fast den gesamten Wasserdampf bindet."
+    },
+    "fr": {
+      "q": "Dans quelle couche de l'atmosphère se produisent la quasi-totalité des nuages et des phénomènes météorologiques ?",
+      "o": [
+        "La stratosphère",
+        "La mésosphère",
+        "La troposphère",
+        "La thermosphère"
+      ],
+      "e": "Presque tous les nuages et phénomènes météorologiques se forment dans la troposphère, car elle renferme environ 99 % de la vapeur d'eau et 80 % de la masse atmosphérique. La température y diminue en moyenne de 6,5 °C par 1 000 mètres d'altitude.",
+      "h": "Cherchez la couche la plus proche du sol, là où la gravité concentre la majeure partie de la masse d'air et presque toute la vapeur d'eau."
+    },
+    "es": {
+      "q": "¿En qué capa de la atmósfera se producen casi todas las nubes y los fenómenos meteorológicos?",
+      "o": [
+        "Estratosfera",
+        "Mesosfera",
+        "Troposfera",
+        "Termosfera"
+      ],
+      "e": "Casi todas las nubes y fenómenos del tiempo se forman en la troposfera porque concentra cerca del 99 % del vapor de agua atmosférico y alrededor del 80 % de la masa del aire. En ella, la temperatura desciende en promedio 6,5 °C por cada 1.000 metros de altura.",
+      "h": "Piensa en la capa más baja de la atmósfera, donde la gravedad concentra la mayor parte de la masa de aire y casi todo el vapor de agua."
+    },
+    "it": {
+      "q": "In quale strato dell'atmosfera si verificano quasi tutte le nubi e i fenomeni meteorologici?",
+      "o": [
+        "Stratosfera",
+        "Mesosfera",
+        "Troposfera",
+        "Termosfera"
+      ],
+      "e": "Quasi tutte le nubi e i fenomeni meteorologici si sviluppano nella troposfera, poiché contiene circa il 99% del vapore acqueo atmosferico e circa l'80% della massa dell'atmosfera. In questo strato la temperatura diminuisce in media di 6,5 °C ogni 1.000 metri di quota.",
+      "h": "Pensa allo strato più vicino al suolo, dove la gravità concentra gran parte della massa d'aria e quasi tutto il vapore acqueo."
+    },
+    "ru": {
+      "q": "В каком слое атмосферы формируется почти вся облачность и происходят основные погодные явления?",
+      "o": [
+        "В стратосфере",
+        "В мезосфере",
+        "В тропосфере",
+        "В термосфере"
+      ],
+      "e": "Почти все облака и погодные явления образуются в тропосфере, поскольку в ней сосредоточено около 99% атмосферного водяного пара и примерно 80% массы атмосферы. Температура здесь убывает с высотой в среднем на 6,5 °C на каждые 1000 метров.",
+      "h": "Подумайте о самом нижнем слое атмосферы, где сила тяжести удерживает основную массу воздуха и почти всю влагу."
+    },
+    "ar": {
+      "q": "في أي طبقة من طبقات الغلاف الجوي تتكوّن معظم السحب والظواهر الجوية تقريباً؟",
+      "o": [
+        "الستراتوسفير",
+        "الميزوسفير",
+        "التروبوسفير",
+        "الثرموسفير"
+      ],
+      "e": "تحدث معظم السحب والظواهر الجوية في طبقة التروبوسفير لأنها تحتوي على نحو 99% من بخار الماء وقرابة 80% من كتلة الغلاف الجوي. وتنخفض درجة الحرارة فيها مع الارتفاع بمعدل وسطي يبلغ 6.5 درجة مئوية لكل 1000 متر.",
+      "h": "فكّر في الطبقة الأقرب إلى سطح الأرض حيث تجمع الجاذبية معظم كتلة الهواء وبخار الماء."
+    }
+  },
+  {
+    "id": "met-03",
+    "topic": "met",
+    "tier": 2,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Atmosferde Isı İletimi",
+    "tr": {
+      "q": "Meteorolojide atmosferdeki ısı enerjisinin hava akımları yoluyla yatay doğrultuda taşınmasına ne ad verilir?",
+      "o": [
+        "Adveksiyon",
+        "Kondüksiyon",
+        "Konveksiyon",
+        "Işınım"
+      ],
+      "e": "Atmosferde enerjinin yatay olarak taşınması adveksiyon olarak adlandırılır; örneğin kutuplardan tropiklere soğuk hava veya tropiklerden kutuplara sıcak hava taşınması bu süreçle gerçekleşir. Konveksiyon düşey taşınımı, kondüksiyon temasla iletimi, ışınım ise elektromanyetik enerji aktarımını ifade eder.",
+      "h": "Isınan havanın düşeyde yükselmesi ile sıcak veya soğuk havanın yeryüzüne paralel sürüklenmesini birbirinden ayırın."
+    },
+    "en": {
+      "q": "In meteorology, what is the horizontal transfer of heat energy in the atmosphere by air currents called?",
+      "o": [
+        "Advection",
+        "Conduction",
+        "Convection",
+        "Radiation"
+      ],
+      "e": "Advection is the horizontal transport of thermal energy in the atmosphere, such as cold air moving equatorward or warm air moving poleward. In contrast, convection transfers heat vertically, conduction requires direct molecular contact, and radiation transfers energy through electromagnetic waves.",
+      "h": "Distinguish vertical rising-and-sinking heat transport from sideways movement of warm or cold air across regions."
+    },
+    "de": {
+      "q": "Wie bezeichnet man in der Meteorologie den horizontalen Transport von Wärmeenergie durch Luftströmungen?",
+      "o": [
+        "Advektion",
+        "Konduktion",
+        "Konvektion",
+        "Strahlung"
+      ],
+      "e": "Als Advektion bezeichnet man den horizontalen Energietransport in der Atmosphäre, etwa wenn kalte Polarluft südwärts oder warme Luft polwärts strömt. Konvektion beschreibt hingegen den vertikalen Austausch, Konduktion die Wärmeleitung durch Kontakt und Strahlung den elektromagnetischen Energietransfer.",
+      "h": "Trennen Sie den vertikalen Aufstieg warmer Luft vom seitlichen Heranführen wärmerer oder kälterer Luftmassen."
+    },
+    "fr": {
+      "q": "En météorologie, comment appelle-t-on le transfert horizontal d'énergie thermique par les courants d'air ?",
+      "o": [
+        "L'advection",
+        "La conduction",
+        "La convection",
+        "Le rayonnement"
+      ],
+      "e": "L'advection désigne le transport horizontal de chaleur dans l'atmosphère, comme le déplacement d'air froid vers les tropiques ou d'air chaud vers les pôles. La convection correspond au transport vertical, la conduction au transfert par contact moléculaire et le rayonnement aux ondes électromagnétiques.",
+      "h": "Distinguez le mouvement vertical ascendant de l'air chaud du déplacement latéral des masses d'air d'une région à l'autre."
+    },
+    "es": {
+      "q": "En meteorología, ¿cómo se denomina la transferencia horizontal de energía térmica mediante corrientes de aire?",
+      "o": [
+        "Advección",
+        "Conducción",
+        "Convección",
+        "Radiación"
+      ],
+      "e": "La advección es el transporte horizontal de energía térmica en la atmósfera, como el desplazamiento de aire frío hacia latitudes bajas o de aire cálido hacia los polos. La convección actúa en sentido vertical, la conducción requiere contacto molecular y la radiación opera por ondas electromagnéticas.",
+      "h": "Diferencia el ascenso vertical del aire caliente del traslado lateral de masas de aire cálido o frío entre regiones."
+    },
+    "it": {
+      "q": "In meteorologia, come si chiama il trasferimento orizzontale di energia termica mediante le correnti d'aria?",
+      "o": [
+        "Avvezione",
+        "Conduzione",
+        "Convezione",
+        "Irraggiamento"
+      ],
+      "e": "L'avvezione è il trasporto orizzontale di calore nell'atmosfera, come l'arrivo di aria fredda dalle regioni polari o di aria calda dai tropici. La convezione riguarda il moto verticale, la conduzione il contatto diretto tra molecole e l'irraggiamento le onde elettromagnetiche.",
+      "h": "Distingui il trasporto verticale dell'aria che sale dallo spostamento laterale di masse d'aria calde o fredde."
+    },
+    "ru": {
+      "q": "Как в метеорологии называется горизонтальный перенос тепловой энергии воздушными потоками в атмосфере?",
+      "o": [
+        "Адвекция",
+        "Кондукция",
+        "Конвекция",
+        "Радиация"
+      ],
+      "e": "Адвекцией называют горизонтальный перенос тепла в атмосфере — например, перемещение холодного воздуха из полярных широт в тропики или тёплого в обратном направлении. Конвекция отвечает за вертикальный перенос, кондукция требует контакта молекул, а радиация переносит энергию электромагнитными волнами.",
+      "h": "Отделите вертикальный подъём тёплого воздуха от его бокового переноса ветром из одного региона в другой."
+    },
+    "ar": {
+      "q": "في علم الأرصاد الجوية، ماذا يُطلق على الانتقال الأفقي للطاقة الحرارية في الغلاف الجوي بواسطة التيارات الهوائية؟",
+      "o": [
+        "التأفق",
+        "التوصيل",
+        "الحمل الحراري",
+        "الإشعاع"
+      ],
+      "e": "يُعرَف النقل الأفقي للطاقة الحرارية في الغلاف الجوي بالتأفق، مثل تحرّك الهواء البارد من القطبين نحو المناطق المدارية أو العكس. أما الحمل الحراري فيختص بالانتقال الرأسي، والتوصيل يتطلب التلامس المباشر، والإشعاع يتم عبر الموجات الكهرومغناطيسية.",
+      "h": "ميّز بين صعود الهواء الدافئ عمودياً وبين اندفاع الكتل الهوائية الدافئة أو الباردة أفقياً عبر المناطق."
+    }
+  },
+  {
+    "id": "met-04",
+    "topic": "met",
+    "tier": 2,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Lokal Rüzgar Sistemleri",
+    "tr": {
+      "q": "Gündüz saatlerinde deniz melteminin denizden karaya doğru esmesinin temel nedeni nedir?",
+      "o": [
+        "Denizin karadan daha hızlı ısınarak yükselen kıyı havasını iç kesimlere itmesi",
+        "Kara üzerindeki yüksek nemin yüzey basıncını artırıp deniz havasını çekmesi",
+        "Öğle saatlerinde kara üzerinde yoğunlaşan soğuk havanın aşağı çökmesi",
+        "Karanın denizden daha çabuk ısınarak karada alçak, denizde yüksek basınç oluşturması"
+      ],
+      "e": "Gündüzleri karalar denizlere göre daha çabuk ısındığından kara üzerindeki ısınan hava yükselir ve alçak basınç merkezi oluşturur; daha serin kalan deniz üzerinde ise görece yüksek basınç oluşur. Bu basınç farkı, öğleden sonra en yüksek hızına ulaşan deniz meltemini doğurur.",
+      "h": "Rüzgarın daima yüksek basınçtan alçak basınca doğru estiğini ve gündüz hangi yüzeyin daha hızlı ısındığını hatırlayın."
+    },
+    "en": {
+      "q": "Why does a sea breeze blow from the sea toward the land during the daytime?",
+      "o": [
+        "Water warms faster than land, pushing rising coastal air back inland",
+        "High humidity over land raises surface pressure and pulls ocean air inward",
+        "Dense cool air sinks over land at midday, forcing coastal air inland",
+        "Land warms faster than water, creating lower pressure over land than over the sea"
+      ],
+      "e": "During the day, land heats more rapidly than the sea, causing air over land to rise and create a local low-pressure center while the cooler sea retains higher pressure. Air therefore flows from sea to land, with sea breeze speed peaking in the afternoon.",
+      "h": "Remember that wind blows from higher to lower pressure, and consider which surface heats up more quickly under sunlight."
+    },
+    "de": {
+      "q": "Warum weht tagsüber der Seewind vom Meer in Richtung Land?",
+      "o": [
+        "Das Meer erwärmt sich schneller als das Land und drückt aufsteigende Luft landeinwärts",
+        "Hohe Luftfeuchte über Land erhöht den Bodendruck und zieht Meeresluft an",
+        "Mittags sinkt dichte kalte Luft über Land ab und drängt Küstenluft ins Inland",
+        "Das Land erwärmt sich schneller als das Meer, sodass über Land tieferer Druck entsteht"
+      ],
+      "e": "Tagsüber erwärmt sich das Land rascher als das Meer; die erwärmte Luft über Land steigt auf und bildet ein Tiefdruckgebiet, während über dem kühleren Meer höherer Druck herrscht. Dadurch strömt Luft vom Meer zum Land, am stärksten am Nachmittag.",
+      "h": "Denken Sie daran, dass Wind stets vom höheren zum tieferen Druck weht, und überlegen Sie, welche Oberfläche sich bei Sonne schneller aufheizt."
+    },
+    "fr": {
+      "q": "Pourquoi la brise de mer souffle-t-elle de la mer vers la terre pendant la journée ?",
+      "o": [
+        "La mer se réchauffe plus vite que la terre et repousse l'air ascendant vers l'intérieur",
+        "L'humidité élevée sur terre augmente la pression en surface et attire l'air marin",
+        "L'air froid et dense s'affaisse sur la terre à midi et pousse l'air côtier vers l'intérieur",
+        "La terre se réchauffe plus vite que la mer, créant une pression plus basse sur terre"
+      ],
+      "e": "Le jour, la terre se réchauffe plus vite que la mer : l'air chaud s'élève au-dessus des terres en créant une basse pression, tandis que la mer plus fraîche reste en haute pression. L'air s'écoule donc de la mer vers la terre, avec un maximum dans l'après-midi.",
+      "h": "Rappelez-vous que le vent souffle des hautes vers les basses pressions et identifiez la surface qui se réchauffe le plus vite au soleil."
+    },
+    "es": {
+      "q": "¿Por qué sopla la brisa marina desde el mar hacia la tierra durante el día?",
+      "o": [
+        "El mar se calienta más rápido que la tierra y empuja el aire costero hacia el interior",
+        "La alta humedad sobre la tierra eleva la presión superficial y atrae el aire oceánico",
+        "Al mediodía el aire frío desciende sobre la tierra e impulsa el aire costero tierra adentro",
+        "La tierra se calienta más rápido que el mar, creando menor presión sobre la tierra"
+      ],
+      "e": "Durante el día, la tierra se calienta antes que el mar, por lo que el aire sobre ella asciende y genera un centro de baja presión, mientras sobre el mar más fresco predomina mayor presión. El viento fluye así del mar a la tierra y alcanza su máxima intensidad por la tarde.",
+      "h": "Recuerda que el viento fluye de las altas a las bajas presiones y piensa qué superficie se calienta con mayor rapidez bajo el sol."
+    },
+    "it": {
+      "q": "Perché durante il giorno la brezza di mare soffia dal mare verso la terraferma?",
+      "o": [
+        "L'acqua si scalda più in fretta della terra, spingendo l'aria costiera verso l'interno",
+        "L'elevata umidità sulla terra aumenta la pressione al suolo e richiama aria marina",
+        "A mezzogiorno aria fredda scende sulla terra e forza l'aria costiera verso l'interno",
+        "La terra si scalda più in fretta del mare, creando pressione più bassa sulla terraferma"
+      ],
+      "e": "Di giorno la terra si riscalda più rapidamente del mare: l'aria calda sale formando una bassa pressione, mentre sul mare più fresco resta una pressione maggiore. L'aria fluisce quindi dal mare verso la terra, raggiungendo il massimo nel pomeriggio.",
+      "h": "Ricorda che il vento soffia sempre dall'alta verso la bassa pressione e valuta quale superficie si scalda più velocemente al sole."
+    },
+    "ru": {
+      "q": "Почему днём морской бриз дует с моря в сторону суши?",
+      "o": [
+        "Вода нагревается быстрее суши и выталкивает восходящий прибрежный воздух вглубь берега",
+        "Высокая влажность над сушей повышает давление у земли и притягивает морской воздух",
+        "В полдень плотный холодный воздух опускается над сушей, смещая прибрежный поток внутрь",
+        "Суша нагревается быстрее моря, создавая над собой более низкое давление, чем над водой"
+      ],
+      "e": "Днём суша прогревается быстрее моря: тёплый воздух над ней поднимается, формируя область пониженного давления, тогда как над более прохладным морем давление выше. Из-за этой разницы давлений воздух движется с моря на сушу, достигая максимума после полудня.",
+      "h": "Вспомните, что ветер всегда направлен из области высокого давления в область низкого, и определите, какая поверхность нагревается днём быстрее."
+    },
+    "ar": {
+      "q": "لماذا يهب نسيم البحر من البحر نحو اليابسة خلال ساعات النهار؟",
+      "o": [
+        "لأن البحر يسخن أسرع من اليابسة فيدفع الهواء الصاعد نحو الداخل",
+        "لأن الرطوبة العالية فوق اليابسة ترفع الضغط السطحي وتجذب هواء البحر",
+        "لأن الهواء البارد الكثيف يهبط فوق اليابسة ظهراً فيدفع الهواء الساحلي للداخل",
+        "لأن اليابسة تسخن أسرع من البحر فينشأ فوقها ضغط أقل مقارنة بالبحر"
+      ],
+      "e": "تسخن اليابسة نهاراً أسرع من البحر فيرتفع الهواء الدافئ فوقها مكوناً منطقة ضغط منخفض، بينما يبقى الضغط أعلى فوق البحر الأبرد. ونتيجة لهذا الفرق في الضغط يهب الهواء من البحر إلى اليابسة وتبلغ سرعته ذروتها بعد الظهر.",
+      "h": "تذكّر أن الرياح تهب دائماً من الضغط المرتفع إلى الضغط المنخفض، وفكّر أي السطحين يسخن أسرع تحت أشعة الشمس."
+    }
+  },
+  {
+    "id": "met-05",
+    "topic": "met",
+    "tier": 3,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Nem ve İşba Kavramı",
+    "tr": {
+      "q": "Hava sıcaklığı ile işba (çiy noktası) sıcaklığı arasındaki farkın çok küçük olması (örneğin 15 °C / 13 °C) neyi gösterir?",
+      "o": [
+        "Bağıl nemin çok düşük olduğunu ve yoğuşma beklenmemesi gerektiğini",
+        "Kuvvetli bir ısınmanın hava kütlesini doyma noktasından hızla uzaklaştırdığını",
+        "Havanın doymaya çok yakın olup yüksek sis veya yağış olasılığı taşıdığını",
+        "Su buharının yoğuşabilmesi için çok büyük bir soğuma gerektiğini"
+      ],
+      "e": "İşba sıcaklığı hava sıcaklığına ne kadar yakınsa bağıl nem o kadar yüksek ve hava doymaya o kadar yakındır. Örneğin 15 °C / 13 °C durumunda sıcaklığın yalnızca 2 °C düşmesi yoğuşmayı tetikleyerek sis veya yağış oluşmasına yol açabilir.",
+      "h": "İşba sıcaklığının yoğuşmanın başladığı eşik olduğunu hatırlayın; mevcut sıcaklık bu eşiğe zaten çok yakınsa ne olur?"
+    },
+    "en": {
+      "q": "What does a very small spread between air temperature and dew point temperature (such as 15°C and 13°C) indicate?",
+      "o": [
+        "Very low relative humidity with virtually no chance of condensation",
+        "Strong atmospheric warming pushing the air mass away from saturation",
+        "High humidity near saturation, making fog or precipitation likely",
+        "Extremely dry air requiring substantial cooling before droplets can form"
+      ],
+      "e": "The closer the dew point is to the air temperature, the higher the relative humidity and the nearer the air is to saturation. With readings of 15°C and 13°C, even a 2°C cooling can initiate condensation and produce fog or precipitation.",
+      "h": "Recall that the dew point marks the threshold where water vapor starts condensing, and consider what happens when the air is already close to it."
+    },
+    "de": {
+      "q": "Worauf deutet eine sehr geringe Differenz zwischen Lufttemperatur und Taupunkttemperatur (z. B. 15 °C und 13 °C) hin?",
+      "o": [
+        "Auf sehr niedrige relative Luftfeuchte ohne nennenswerte Kondensationsgefahr",
+        "Auf starke Erwärmung, die die Luftmasse weit von der Sättigung entfernt",
+        "Auf hohe Luftfeuchte nahe der Sättigung mit Nebel- oder Niederschlagsrisiko",
+        "Auf extrem trockene Luft, die erst nach starker Abkühlung kondensiert"
+      ],
+      "e": "Je näher der Taupunkt an der Lufttemperatur liegt, desto höher ist die relative Luftfeuchte und desto näher ist die Luft an der Sättigung. Bei 15 °C und 13 °C genügt bereits eine Abkühlung um 2 °C, um Kondensation in Form von Nebel oder Niederschlag auszulösen.",
+      "h": "Denken Sie daran, dass der Taupunkt die Temperatur bezeichnet, bei der Wasserdampf zu kondensieren beginnt."
+    },
+    "fr": {
+      "q": "Qu'indique un très faible écart entre la température de l'air et celle du point de rosée (par exemple 15 °C et 13 °C) ?",
+      "o": [
+        "Une humidité relative très basse rendant toute condensation improbable",
+        "Un fort réchauffement éloignant rapidement la masse d'air de la saturation",
+        "Une humidité élevée proche de la saturation, favorisant brouillard ou précipitations",
+        "Un air extrêmement sec nécessitant un refroidissement important avant toute condensation"
+      ],
+      "e": "Plus le point de rosée est proche de la température de l'air, plus l'humidité relative est élevée et l'air proche de la saturation. Dans le cas 15 °C / 13 °C, une baisse de seulement 2 °C suffit à déclencher la condensation et à former du brouillard ou des précipitations.",
+      "h": "Rappelez-vous que le point de rosée correspond au seuil thermique où la vapeur d'eau commence à se condenser."
+    },
+    "es": {
+      "q": "¿Qué indica una diferencia muy pequeña entre la temperatura del aire y la del punto de rocío (por ejemplo, 15 °C y 13 °C)?",
+      "o": [
+        "Una humedad relativa muy baja sin apenas probabilidad de condensación",
+        "Un fuerte calentamiento atmosférico que aleja rápidamente la masa de aire de la saturación",
+        "Humedad relativa alta cerca de la saturación, con riesgo de niebla o precipitación",
+        "Un aire extremadamente seco que requiere un gran enfriamiento para condensarse"
+      ],
+      "e": "Cuanto más cerca está el punto de rocío de la temperatura del aire, mayor es la humedad relativa y más próxima se encuentra la saturación. Con 15 °C y 13 °C, bastaría un descenso de 2 °C para iniciar la condensación y producir niebla o precipitación.",
+      "h": "Recuerda que el punto de rocío marca la temperatura a la cual el vapor de agua empieza a condensarse."
+    },
+    "it": {
+      "q": "Che cosa indica uno scarto molto ridotto tra temperatura dell'aria e temperatura di rugiada (ad esempio 15 °C e 13 °C)?",
+      "o": [
+        "Umidità relativa molto bassa con scarsa probabilità di condensazione",
+        "Forte riscaldamento che allontana rapidamente la massa d'aria dalla saturazione",
+        "Umidità elevata vicino alla saturazione, con rischio di nebbia o precipitazioni",
+        "Aria estremamente secca che richiede un notevole raffreddamento prima di condensare"
+      ],
+      "e": "Più la temperatura di rugiada è vicina a quella dell'aria, più alta è l'umidità relativa e più l'aria è prossima alla saturazione. Con 15 °C e 13 °C, un calo di soli 2 °C può innescare la condensazione generando nebbia o precipitazioni.",
+      "h": "Ricorda che il punto di rugiada è la soglia termica alla quale il vapore acqueo inizia a condensarsi."
+    },
+    "ru": {
+      "q": "О чём свидетельствует очень малая разность между температурой воздуха и температурой точки росы (например, 15 °C и 13 °C)?",
+      "o": [
+        "Об очень низкой относительной влажности и отсутствии риска конденсации",
+        "О сильном прогреве, который отдаляет воздушную массу от насыщения",
+        "О высокой влажности вблизи насыщения и вероятности тумана или осадков",
+        "О крайне сухом воздухе, которому требуется сильное охлаждение для конденсации"
+      ],
+      "e": "Чем ближе точка росы к температуре воздуха, тем выше относительная влажность и тем ближе воздух к состоянию насыщения. При значениях 15 °C и 13 °C снижение температуры всего на 2 °C способно вызвать конденсацию с образованием тумана или осадков.",
+      "h": "Вспомните, что точка росы — это температурный порог начала конденсации водяного пара, и оцените, насколько воздух близок к нему."
+    },
+    "ar": {
+      "q": "علامَ يدل الفارق الضئيل جداً بين درجة حرارة الهواء ودرجة حرارة نقطة الندى (مثل 15°م و13°م)؟",
+      "o": [
+        "على رطوبة نسبية منخفضة جدًا مع انعدام شبه تام لاحتمال التكاثف",
+        "على تسخين قوي يبعد الكتلة الهوائية بسرعة عن حالة التشبّع",
+        "على رطوبة نسبية عالية قرب التشبّع، مما يرفع احتمال الضباب أو الهطول",
+        "على هواء شديد الجفاف يحتاج إلى تبريد كبير جدًا قبل حدوث أي تكاثف للرطوبة"
+      ],
+      "e": "كلما اقتربت درجة نقطة الندى من درجة حرارة الهواء ارتفعت الرطوبة النسبية واقترب الهواء من التشبّع. ففي حالة 15°م / 13°م يكفي انخفاض الحرارة بمقدار درجتين مئويتين لبدء التكاثف وتكوّن الضباب أو الهطول.",
+      "h": "تذكّر أن نقطة الندى هي العتبة الحرارية التي يبدأ عندها بخار الماء بالتكاثف، وفكّر فيما يحدث عند الاقتراب منها."
+    }
+  },
+  {
+    "id": "met-06",
+    "topic": "met",
+    "tier": 3,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Bulut Türleri ve Sınıflandırması",
+    "tr": {
+      "q": "Yüksek seviye sirrostratüs bulutlarını, orta seviye altostratüs bulutlarından ayırt etmeye yarayan başlıca görsel özellik hangisidir?",
+      "o": [
+        "Sirrostratüslerin Güneş veya Ay çevresinde hale oluşturabilmesi ve Güneş'i net göstermesi",
+        "Sirrostratüslerin Güneş'i tamamen kapatarak koyu gri ve kalın bir tabaka oluşturması",
+        "Sirrostratüslerin yer seviyesine şiddetli sağanak yağmur ve dolu yağışı bırakması",
+        "Sirrostratüslerin 2000 metrenin altında tabana sahip olup dikey kuleler oluşturması"
+      ],
+      "e": "Tamamen buz kristallerinden oluşan sirrostratüs bulutları yarı saydam yapıları sayesinde Güneş'in rahatça görülmesine izin verir ve hale oluşumuna yol açabilir. Altostratüslerde ise Güneş donuk biçimde seçilir ve hale oluşumu gözlenmez.",
+      "h": "İnce, yüksek irtifalı buz kristali tabakalarından geçen güneş ışığının gökyüzünde oluşturduğu halka biçimli optik olayı düşünün."
+    },
+    "en": {
+      "q": "Which visual characteristic helps distinguish high-level cirrostratus clouds from mid-level altostratus clouds?",
+      "o": [
+        "Cirrostratus clouds can produce optical halos and leave the Sun clearly visible",
+        "Cirrostratus clouds completely block the Sun with a thick, dark gray layer",
+        "Cirrostratus clouds generate heavy downpours and hail reaching the surface",
+        "Cirrostratus clouds form below 2,000 meters with tall vertical convective towers"
+      ],
+      "e": "Made entirely of ice crystals, cirrostratus clouds are transparent enough for the Sun to remain clearly visible and can produce optical halos around the Sun or Moon. In contrast, altostratus clouds obscure the Sun dimly and do not produce halos.",
+      "h": "Think about the ring-like optical phenomenon produced when sunlight passes through the ice crystals of a thin high-altitude veil."
+    },
+    "de": {
+      "q": "Welches visuelle Merkmal hilft, hohe Cirrostratuswolken von mittelhohen Altostratuswolken zu unterscheiden?",
+      "o": [
+        "Cirrostratus kann Halos um Sonne oder Mond erzeugen und lässt die Sonne klar erkennen",
+        "Cirrostratus verdeckt die Sonne vollständig mit einer dicken, dunkelgrauen Schicht",
+        "Cirrostratus verursacht heftige Regenschauer und Hagel bis zum Erdboden",
+        "Cirrostratus bildet unter 2.000 Metern Basis hochreichende konvektive Türme"
+      ],
+      "e": "Cirrostratus besteht vollständig aus Eiskristallen, ist transparent genug, um die Sonne deutlich erkennen zu lassen, und kann Halos erzeugen. Bei Altostratus erscheint die Sonne dagegen nur matt hindurch und es bilden sich keine Halos.",
+      "h": "Denken Sie an die ringförmige Lichterscheinung, die entsteht, wenn Sonnenlicht durch feine Eiskristalle in großer Höhe fällt."
+    },
+    "fr": {
+      "q": "Quelle caractéristique visuelle permet de distinguer les cirrostratus d'altitude élevée des altostratus d'étage moyen ?",
+      "o": [
+        "Les cirrostratus peuvent former un halo et laissent voir clairement le Soleil",
+        "Les cirrostratus masquent totalement le Soleil sous une couche gris foncé épaisse",
+        "Les cirrostratus déclenchent de fortes averses et de la grêle jusqu'au sol",
+        "Les cirrostratus ont une base sous 2 000 mètres et forment de hautes tours convectives"
+      ],
+      "e": "Composés entièrement de cristaux de glace, les cirrostratus restent assez transparents pour laisser voir le Soleil et peuvent produire un halo autour du Soleil ou de la Lune. Les altostratus, eux, rendent le Soleil terne et ne produisent pas de halo.",
+      "h": "Pensez au phénomène optique en anneau qui apparaît lorsque la lumière traverse un fin voile de cristaux de glace en haute altitude."
+    },
+    "es": {
+      "q": "¿Qué rasgo visual ayuda a distinguir las nubes altas cirrostratos de las nubes medias altostratos?",
+      "o": [
+        "Los cirrostratos pueden producir halos ópticos y dejan ver claramente el Sol",
+        "Los cirrostratos ocultan por completo el Sol con una capa gruesa de color gris oscuro",
+        "Los cirrostratos descargan chubascos intensos y granizo hasta la superficie",
+        "Los cirrostratos tienen bases por debajo de 2.000 metros con grandes torres verticales"
+      ],
+      "e": "Formados íntegramente por cristales de hielo, los cirrostratos son transparentes, permiten distinguir el Sol con claridad y pueden generar halos alrededor del Sol o la Luna. Los altostratos, en cambio, atenúan el Sol de forma opaca y no producen halos.",
+      "h": "Piensa en el fenómeno óptico en forma de anillo que aparece cuando la luz atraviesa un fino velo de cristales de hielo a gran altura."
+    },
+    "it": {
+      "q": "Quale caratteristica visiva aiuta a distinguere i cirrostrati di alta quota dagli altostrati di media quota?",
+      "o": [
+        "I cirrostrati possono generare aloni ottici e lasciano scorgere chiaramente il Sole",
+        "I cirrostrati oscurano del tutto il Sole formando uno strato grigio scuro e spesso",
+        "I cirrostrati producono forti rovesci di pioggia e grandine fino al suolo",
+        "I cirrostrati hanno basi sotto i 2.000 metri e sviluppano torri convettive verticali"
+      ],
+      "e": "Composti interamente da cristalli di ghiaccio, i cirrostrati restano trasparenti lasciando vedere bene il Sole e possono creare aloni intorno al Sole o alla Luna. Negli altostrati invece il Sole appare smorto e non si formano aloni.",
+      "h": "Pensa al fenomeno ottico ad anello generato dalla luce che attraversa un sottile velo di cristalli di ghiaccio ad alta quota."
+    },
+    "ru": {
+      "q": "Какой визуальный признак помогает отличить высоко расположенные перисто-слоистые облака (Cirrostratus) от высокослоистых облаков среднего яруса (Altostratus)?",
+      "o": [
+        "Перисто-слоистые облака способны давать гало и позволяют ясно видеть Солнце",
+        "Перисто-слоистые облака полностью скрывают Солнце плотным тёмно-серым слоем",
+        "Перисто-слоистые облака вызывают сильные ливни и выпадение града у поверхности",
+        "Перисто-слоистые облака лежат ниже 2000 метров и образуют мощные вертикальные башни"
+      ],
+      "e": "Состоящие целиком из ледяных кристаллов перисто-слоистые облака прозрачны, не скрывают чёткого вида Солнца и могут формировать оптическое гало вокруг Солнца или Луны. Сквозь высокослоистые облака Солнце просвечивает тускло, а гало не наблюдается.",
+      "h": "Вспомните кольцевое оптическое явление, возникающее при прохождении солнечного света сквозь тонкую ледяную пелену на больших высотах."
+    },
+    "ar": {
+      "q": "ما السمة البصرية التي تساعد على التمييز بين السحب السمحاقية الطبقية المرتفعة (Cirrostratus) والسحب المتوسطة الطبقية (Altostratus)؟",
+      "o": [
+        "السحب السمحاقية الطبقية قد تُحدث هالة ضوئية وتسمح برؤية الشمس بوضوح",
+        "السحب السمحاقية الطبقية تحجب الشمس تماماً بطبقة رمادية داكنة وسميكة",
+        "السحب السمحاقية الطبقية تُنتج أمطاراً غزيرة وبَرَداً يصل إلى سطح الأرض",
+        "السحب السمحاقية الطبقية تتشكّل دون ارتفاع 2000 متر على هيئة أبراج رأسية شاهقة"
+      ],
+      "e": "تتكوّن السحب السمحاقية الطبقية بالكامل من بلورات الجليد، وتكون شفافة بما يكفي لرؤية الشمس بوضوح كما قد تُشكّل هالة ضوئية حول الشمس أو القمر. أما السحب المتوسطة الطبقية فتُظهر الشمس باهتة ولا تتكوّن فيها الهالة.",
+      "h": "فكّر في الظاهرة البصرية الحلقية التي تنشأ عند مرور ضوء الشمس عبر طبقة رقيقة من بلورات الجليد في الأعالي."
+    }
+  },
+  {
+    "id": "met-07",
+    "topic": "met",
+    "tier": 4,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Hava Kütleleri ve Cepheler",
+    "tr": {
+      "q": "Bir soğuk cephe öndeki sıcak cepheye yetiştiğinde, hangi koşulda sıcak tip oklüzyon cephe oluşur?",
+      "o": [
+        "Soğuk cephe gerisindeki hava kütlesi sıcak cephe önündeki hava kütlesinden daha soğuk olduğunda",
+        "Aynı sıcaklıktaki iki hava kütlesi hiçbir düşey yükselme olmadan karşılaştığında",
+        "Hareketsiz bir stasyoner cephe siklon oluşmadan önce tamamen dağıldığında",
+        "Sıcak cephe önündeki hava kütlesi soğuk cephe gerisindeki hava kütlesinden daha soğuk olduğunda"
+      ],
+      "e": "Siklonların gelişimi sırasında soğuk cephe sıcak cepheye yetiştiğinde oklüzyon cephe meydana gelir. Sıcak cephe önündeki hava kütlesi, soğuk cephe gerisindeki hava kütlesine göre daha soğuksa sıcak tip oklüzyon cephe oluşur.",
+      "h": "Sıcak sektörü iki yandan çevreleyen iki serin hava kütlesini karşılaştırın: hangisi daha soğuksa yer yüzeyine yakın kalacaktır."
+    },
+    "en": {
+      "q": "When a cold front overtakes a warm front, under what condition does a warm-type occluded front form?",
+      "o": [
+        "When the air mass behind the cold front is colder than the air mass ahead of the warm front",
+        "When two air masses of identical temperature meet without any vertical lifting",
+        "When a stationary front dissipates completely before a cyclone can develop",
+        "When the air mass ahead of the warm front is colder than the air mass behind the cold front"
+      ],
+      "e": "An occluded front forms during cyclone development when a faster cold front catches up to a warm front. If the cool air ahead of the warm front is colder than the air behind the cold front, a warm-type occlusion develops.",
+      "h": "Compare the two cooler air masses flanking the warm sector and consider which one is colder and therefore remains closest to the surface."
+    },
+    "de": {
+      "q": "Unter welcher Bedingung entsteht eine Warmfrontokklusion, wenn eine Kaltfront eine Warmfront einholt?",
+      "o": [
+        "Wenn die Luftmasse hinter der Kaltfront kälter ist als die Luftmasse vor der Warmfront",
+        "Wenn zwei gleich warme Luftmassen ohne jede Hebung aufeinandertreffen",
+        "Wenn sich eine stationäre Front auflöst, bevor sich eine Zyklone ausbildet",
+        "Wenn die Luftmasse vor der Warmfront kälter ist als die Luftmasse hinter der Kaltfront"
+      ],
+      "e": "Eine Okklusion entsteht während der Zyklonenentwicklung, wenn eine schnellere Kaltfront die vorauslaufende Warmfront einholt. Ist die Luft vor der Warmfront kälter als die Luft hinter der Kaltfront, spricht man von einer Warmfrontokklusion.",
+      "h": "Vergleichen Sie die Temperaturen der beiden kühleren Luftmassen beiderseits des Warmsektors: Die kältere bleibt bodennah."
+    },
+    "fr": {
+      "q": "Lorsqu'un front froid rattrape un front chaud, dans quelle condition se forme un front occlus à caractère chaud ?",
+      "o": [
+        "Lorsque la masse d'air derrière le front froid est plus froide que celle devant le front chaud",
+        "Lorsque deux masses d'air de même température se rencontrent sans soulèvement vertical",
+        "Lorsqu'un front stationnaire se dissipe complètement avant la formation d'une dépression",
+        "Lorsque la masse d'air devant le front chaud est plus froide que celle derrière le front froid"
+      ],
+      "e": "Un front occlus se forme lors du développement d'un cyclone quand un front froid plus rapide rejoint un front chaud. Si l'air situé devant le front chaud est plus froid que celui derrière le front froid, on obtient une occlusion à caractère chaud.",
+      "h": "Comparez les deux masses d'air frais qui encadrent le secteur chaud : la plus froide reste collée au sol."
+    },
+    "es": {
+      "q": "Cuando un frente frío alcanza a un frente cálido, ¿bajo qué condición se forma un frente ocluido cálido?",
+      "o": [
+        "Cuando la masa de aire detrás del frente frío es más fría que la situada delante del frente cálido",
+        "Cuando dos masas de aire de idéntica temperatura confluyen sin ascenso vertical",
+        "Cuando un frente estacionario se disipa por completo antes de desarrollarse un ciclón",
+        "Cuando la masa de aire delante del frente cálido es más fría que la situada detrás del frente frío"
+      ],
+      "e": "Un frente ocluido surge durante la evolución de un ciclón cuando el frente frío alcanza al frente cálido. Si el aire delante del frente cálido es más frío que el aire detrás del frente frío, se forma una oclusión de tipo cálido.",
+      "h": "Compara las dos masas de aire fresco que rodean el sector cálido: la más fría permanece junto a la superficie."
+    },
+    "it": {
+      "q": "Quando un fronte freddo raggiunge un fronte caldo, in quale condizione si forma un fronte occluso caldo?",
+      "o": [
+        "Quando la massa d'aria dietro il fronte freddo è più fredda di quella davanti al fronte caldo",
+        "Quando due masse d'aria della stessa temperatura si incontrano senza sollevamento",
+        "Quando un fronte stazionario si dissolve prima dello sviluppo di un ciclone",
+        "Quando la massa d'aria davanti al fronte caldo è più fredda di quella dietro il fronte freddo"
+      ],
+      "e": "Un fronte occluso nasce nello sviluppo dei cicloni quando il fronte freddo più veloce raggiunge il fronte caldo. Se l'aria davanti al fronte caldo è più fredda di quella dietro il fronte freddo, si forma un'occlusione di tipo caldo.",
+      "h": "Confronta le due masse d'aria più fresche ai lati del settore caldo: quella più fredda resta aderente al suolo."
+    },
+    "ru": {
+      "q": "При каком условии, когда холодный фронт догоняет тёплый, образуется тёплый тип фронта окклюзии?",
+      "o": [
+        "Когда воздушная масса за холодным фронтом холоднее воздушной массы перед тёплым фронтом",
+        "Когда две воздушные массы одинаковой температуры сходятся без вертикального подъёма",
+        "Когда стационарный фронт полностью разрушается до формирования циклона",
+        "Когда воздушная масса перед тёплым фронтом холоднее воздушной массы за холодным фронтом"
+      ],
+      "e": "Фронт окклюзии формируется в развивающемся циклоне, когда более быстрый холодный фронт догоняет тёплый. Если воздух перед тёплым фронтом холоднее воздуха за холодным фронтом, образуется окклюзия тёплого типа.",
+      "h": "Сравните температуру двух прохладных воздушных масс по обе стороны тёплого сектора: более холодная остаётся у поверхности земли."
+    },
+    "ar": {
+      "q": "عندما تلحق الجبهة الباردة بالجبهة الدافئة، في أي حالة تتكوّن الجبهة المقفلة الدافئة؟",
+      "o": [
+        "عندما تكون الكتلة الهوائية خلف الجبهة الباردة أبرد من الكتلة الهوائية أمام الجبهة الدافئة",
+        "عندما تلتقي كتلتان هوائيتان متساويتان في الحرارة دون أي صعود رأسي",
+        "عندما تتلاشى الجبهة المستقرة تماماً قبل نشوء المنخفض الجوي",
+        "عندما تكون الكتلة الهوائية أمام الجبهة الدافئة أبرد من الكتلة الهوائية خلف الجبهة الباردة"
+      ],
+      "e": "تنشأ الجبهة المقفلة أثناء تطوّر الأعاصير عندما تدرك الجبهة الباردة الأسرع الجبهة الدافئة. فإذا كان الهواء أمام الجبهة الدافئة أبرد من الهواء خلف الجبهة الباردة تكوّنت جبهة مقفلة من النوع الدافئ.",
+      "h": "قارن بين الكتلتين الهوائيتين الباردتين على جانبي القطاع الدافئ؛ فالأبرد منهما تبقى ملاصقة لسطح الأرض."
+    }
+  },
+  {
+    "id": "met-08",
+    "topic": "met",
+    "tier": 4,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Türbülans ve Jet Akımları",
+    "tr": {
+      "q": "Açık Hava Türbülansının (CAT) temel meteorolojik nedeni nedir ve havacılık açısından neden özellikle tehlikelidir?",
+      "o": [
+        "Engebeli arazideki yüzey sürtünmesidir; yalnızca iniş sırasında 2000 feet altında görülür",
+        "Jet akımlarındaki ani hız ve yön değişimleridir; meteoroloji radarıyla tespit edilemez",
+        "Yoğun kümülonimbüs bulutlarındaki dikey akımlardır; kanatlarda anında şeffaf buzlanmaya yol açar",
+        "Kıyı şeridindeki gece soğumasıdır; bulutsuz havada pist rüzgar yönünü aniden tersine çevirir"
+      ],
+      "e": "Açık hava türbülansı temel olarak yüksek seviyelerdeki jet akımlarının hız ve yönündeki ani değişimlerden kaynaklanır. Bulutsuz ortamda oluşup görsel olarak veya meteoroloji radarıyla tespit edilemediği için uçuş ekibi ve yolcular hazırlıksız yakalanabilir.",
+      "h": "Üst troposferdeki çok hızlı dar rüzgar şeritlerini ve meteoroloji radarının algılama yapabilmek için neye ihtiyaç duyduğunu düşünün."
+    },
+    "en": {
+      "q": "What is the primary meteorological cause of Clear Air Turbulence (CAT), and why is it especially hazardous to flights?",
+      "o": [
+        "Surface friction over rough terrain; it occurs only below 2,000 feet during landing",
+        "Abrupt speed and direction changes in jet streams; it cannot be detected by weather radar",
+        "Dense cumulonimbus convective updrafts; it causes immediate clear icing on aircraft wings",
+        "Nocturnal cooling along coastlines; it abruptly reverses runway wind direction in clear skies"
+      ],
+      "e": "Clear Air Turbulence is primarily driven by abrupt changes in the speed and direction of high-altitude jet streams. Because it occurs without clouds and cannot be detected visually or by weather radar, crews and passengers are often caught unprepared, making it a leading cause of turbulence injuries.",
+      "h": "Consider fast, narrow high-altitude wind currents and think about what weather radar requires in the air in order to return a signal."
+    },
+    "de": {
+      "q": "Was ist die meteorologische Hauptursache von Klarluftturbulenz (CAT) und warum ist sie für Flüge besonders gefährlich?",
+      "o": [
+        "Bodenreibung über unebenem Gelände; sie tritt nur unter 2.000 Fuß bei der Landung auf",
+        "Plötzliche Tempo- und Richtungswechsel in Jetstreams; im Wetterradar nicht sichtbar",
+        "Dichte Cumulonimbus-Aufwinde; sie führt sofort zu Klareisbildung an den Tragflächen",
+        "Nächtliche Abkühlung an Küsten; sie kehrt bei klarem Himmel plötzlich den Pistenwind um"
+      ],
+      "e": "Klarluftturbulenz entsteht vor allem durch abrupte Geschwindigkeits- und Richtungsänderungen in hochgelegenen Jetstreams. Da sie in wolkenfreier Luft auftritt und weder visuell noch per Wetterradar erkennbar ist, überrascht sie Besatzung und Passagiere oft unvorbereitet.",
+      "h": "Denken Sie an sehr schnelle Starkwindbänder in großen Höhen und daran, was ein Wetterradar zum Erfassen benötigt."
+    },
+    "fr": {
+      "q": "Quelle est la principale cause météorologique de la turbulence en air clair (CAT) et pourquoi est-elle particulièrement dangereuse ?",
+      "o": [
+        "Le frottement sur le relief ; elle ne se produit qu'en dessous de 2 000 pieds à l'atterrissage",
+        "Des variations brusques de vitesse et direction des courants-jets ; invisible au radar météo",
+        "Les ascendances de cumulonimbus denses ; elle provoque un givrage transparent immédiat",
+        "Le refroidissement nocturne côtier ; elle inverse soudainement le vent de piste par ciel clair"
+      ],
+      "e": "La turbulence en air clair est principalement due aux variations soudaines de vitesse et de direction des courants-jets d'altitude. Comme elle survient hors nuages et ne peut être détectée ni visuellement ni au radar météorologique, elle surprend souvent équipages et passagers.",
+      "h": "Pensez aux couloirs de vents très rapides en haute altitude et à ce dont un radar météorologique a besoin pour renvoyer un écho."
+    },
+    "es": {
+      "q": "¿Cuál es la principal causa meteorológica de la turbulencia en aire claro (CAT) y por qué resulta especialmente peligrosa para los vuelos?",
+      "o": [
+        "La fricción superficial en terrenos abruptos; solo ocurre por debajo de 2.000 pies al aterrizar",
+        "Cambios bruscos de velocidad y dirección en la corriente en chorro; el radar no la detecta",
+        "Las corrientes ascendentes en cumulonimbos densos; produce engelamiento transparente inmediato",
+        "El enfriamiento nocturno costero; invierte repentinamente el viento en pista con cielo despejado"
+      ],
+      "e": "La turbulencia en aire claro se debe principalmente a variaciones bruscas de velocidad y dirección en las corrientes en chorro de gran altitud. Al producirse sin nubes y no ser detectable visualmente ni por radar meteorológico, suele sorprender a tripulación y pasajeros.",
+      "h": "Piensa en las franjas estrechas de vientos muy rápidos en altura y en qué necesita un radar meteorológico para detectar un fenómeno."
+    },
+    "it": {
+      "q": "Qual è la causa meteorologica principale della turbolenza in aria chiara (CAT) e perché è particolarmente pericolosa in volo?",
+      "o": [
+        "L'attrito superficiale sui rilievi; si verifica solo sotto i 2.000 piedi in atterraggio",
+        "Variazioni brusche di velocità e direzione nei jet stream; non rilevabile dal radar meteo",
+        "Le intense correnti ascensionali nei cumulonembi; causa ghiacciamento vetroso immediato",
+        "Il raffreddamento notturno costiero; inverte all'improvviso il vento in pista a cielo sereno"
+      ],
+      "e": "La turbolenza in aria chiara deriva soprattutto da improvvisi cambiamenti di velocità e direzione delle correnti a getto in quota. Poiché si verifica in assenza di nubi e non è rilevabile né a vista né con il radar meteorologico, coglie spesso impreparati equipaggio e passeggeri.",
+      "h": "Pensa ai flussi di vento velocissimi in alta quota e a ciò di cui ha bisogno un radar meteorologico per restituire un segnale."
+    },
+    "ru": {
+      "q": "Что является основной метеорологической причиной турбулентности ясного неба (CAT) и почему она особенно опасна для полётов?",
+      "o": [
+        "Поверхностное трение о рельеф; она возникает только ниже 2000 футов при посадке",
+        "Резкие изменения скорости и направления струйных течений; она не обнаруживается метеорадаром",
+        "Мощные восходящие потоки в кучево-дождевых облаках; она вызывает мгновенное обледенение",
+        "Ночное выхолаживание побережья; она внезапно меняет направление ветра на полосе в ясную погоду"
+      ],
+      "e": "Главной причиной турбулентности ясного неба служат резкие изменения скорости и направления высотных струйных течений. Поскольку она возникает в безоблачном воздухе и не фиксируется ни визуально, ни метеорадаром, экипаж и пассажиры часто оказываются к ней не готовы.",
+      "h": "Вспомните узкие зоны сверхбыстрых ветров на больших высотах и подумайте, что именно необходимо метеорадару для получения отражённого сигнала."
+    },
+    "ar": {
+      "q": "ما السبب الجوي الرئيسي لاضطراب الهواء الصافي (CAT)، ولماذا يُعدّ خطيراً بشكل خاص على الرحلات الجوية؟",
+      "o": [
+        "احتكاك الهواء بالتضاريس الوعرة؛ إذ يحدث فقط دون 2000 قدم أثناء الهبوط",
+        "التغيرات المفاجئة في سرعة واتجاه التيارات النفاثة؛ ولا يمكن رصده برادار الطقس",
+        "التيارات الصاعدة الكثيفة في سحب المزن الركامي؛ إذ يسبب تجلّداً شفافاً فورياً على الأجنحة",
+        "التبريد الليلي على السواحل؛ إذ يعكس اتجاه رياح المدرج فجأة في السماء الصافية"
+      ],
+      "e": "ينشأ اضطراب الهواء الصافي أساساً من التغيرات الحادة في سرعة واتجاه التيارات النفاثة على الارتفاعات العالية. ونظراً لحدوثه في هواء خالٍ من السحب وتعذّر رصده بالعين أو برادار الطقس، فإنه يفاجئ الطاقم والركاب ويُعدّ سبباً رئيسياً لإصابات الاضطرابات الجوية.",
+      "h": "فكّر في تيارات الرياح الضيقة شديدة السرعة في الطبقات العليا، وتذكّر ما يحتاجه رادار الطقس في الجو لالتقاط إشارة."
+    }
+  },
+  {
+    "id": "met-09",
+    "topic": "met",
+    "tier": 5,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Altimetre ve Sıcaklık Hatası",
+    "tr": {
+      "q": "Altimetresinde sabit bir gösterge irtifasını koruyan bir uçak, Uluslararası Standart Atmosferden (ISA) belirgin biçimde daha soğuk bir hava kütlesine girdiğinde gerçek irtifası nasıl etkilenir?",
+      "o": [
+        "Gerçek irtifası, altimetrenin gösterdiği değerden daha düşük olur",
+        "Gerçek irtifası, altimetrenin gösterdiği değerden daha yüksek olur",
+        "Aneroid altimetre dış sıcaklığı otomatik düzelttiği için gerçek irtifa değişmez",
+        "Barometrik pencere QNE değerine ayarlanmadıkça altimetre sıfır feet gösterir"
+      ],
+      "e": "Altimetreler ISA koşullarına göre kalibre edilmiş statik basınçla çalışır; hava standart atmosferden soğuk olduğunda basınç yüzeyleri yere doğru sıkışır. Bu nedenle uçağın gerçek irtifası altimetrenin gösterdiği değerden daha düşük kalır ve yüksek arazi geçişlerinde emniyet riski doğurur.",
+      "h": "Soğuk havanın dikeyde büzülerek eşit basınç seviyelerini yer yüzeyine nasıl yaklaştırdığını düşünün."
+    },
+    "en": {
+      "q": "If an aircraft maintains a constant indicated altitude while flying into an air mass much colder than the International Standard Atmosphere (ISA), how is its true altitude affected?",
+      "o": [
+        "Its true altitude becomes lower than the altitude shown on the altimeter",
+        "Its true altitude becomes higher than the altitude shown on the altimeter",
+        "Its true altitude stays identical because aneroid altimeters self-correct for temperature",
+        "Its altimeter immediately drops to zero feet unless the barometric window is set to QNE"
+      ],
+      "e": "Because altimeters measure static pressure calibrated to ISA, air colder than standard compresses pressure levels closer to the ground. Consequently, the aircraft's true altitude is lower than the indicated altitude, posing a terrain-clearance hazard.",
+      "h": "Think about how colder air contracts vertically, bringing fixed pressure surfaces closer to Earth's surface compared with standard conditions."
+    },
+    "de": {
+      "q": "Wie verhält sich die wahre Flughöhe, wenn ein Flugzeug bei konstanter angezeigter Höhe in eine Luftmasse fliegt, die deutlich kälter als die Internationale Standardatmosphäre (ISA) ist?",
+      "o": [
+        "Die wahre Flughöhe ist niedriger als der vom Höhenmesser angezeigte Wert",
+        "Die wahre Flughöhe ist höher als der vom Höhenmesser angezeigte Wert",
+        "Die wahre Flughöhe bleibt gleich, da Dosenhöhenmesser die Temperatur selbst ausgleichen",
+        "Der Höhenmesser fällt sofort auf null Fuß, sofern das Fenster nicht auf QNE steht"
+      ],
+      "e": "Höhenmesser arbeiten über den statischen Druck nach ISA-Kalibrierung; in kälterer Luft als normal rücken die Druckflächen näher an den Boden. Dadurch liegt die wahre Flughöhe des Flugzeugs unter dem angezeigten Wert, was über bergigem Gelände gefährlich sein kann.",
+      "h": "Überlegen Sie, wie sich kältere Luft vertikal zusammenzieht und Flächen gleichen Drucks näher an die Erdoberfläche verlagert."
+    },
+    "fr": {
+      "q": "Si un avion maintient une altitude indiquée constante en entrant dans une masse d'air nettement plus froide que l'Atmosphère Standard Internationale (ISA), comment évolue son altitude vraie ?",
+      "o": [
+        "Son altitude vraie devient inférieure à celle indiquée par l'altimètre",
+        "Son altitude vraie devient supérieure à celle indiquée par l'altimètre",
+        "Son altitude vraie reste identique car l'altimètre anéroïde corrige automatiquement la température",
+        "L'altimètre retombe aussitôt à zéro pied si la fenêtre barométrique n'est pas réglée sur QNE"
+      ],
+      "e": "L'altimètre étant calibré sur la pression statique de l'atmosphère ISA, un air plus froid que la norme comprime les surfaces isobares vers le sol. L'altitude vraie de l'avion est donc inférieure à l'altitude indiquée, ce qui crée un risque vis-à-vis du relief.",
+      "h": "Songez à la manière dont un air plus froid se contracte verticalement, rapprochant les niveaux de pression constante du sol."
+    },
+    "es": {
+      "q": "Si una aeronave mantiene una altitud indicada constante al entrar en una masa de aire mucho más fría que la Atmósfera Estándar Internacional (ISA), ¿cómo se ve afectada su altitud verdadera?",
+      "o": [
+        "Su altitud verdadera resulta menor que la indicada en el altímetro",
+        "Su altitud verdadera resulta mayor que la indicada en el altímetro",
+        "Su altitud verdadera no varía porque el altímetro aneroide corrige la temperatura automáticamente",
+        "El altímetro cae de inmediato a cero pies salvo que la ventanilla barométrica marque QNE"
+      ],
+      "e": "Como el altímetro mide presión estática calibrada según la ISA, un aire más frío que el estándar comprime las superficies de presión hacia el suelo. Así, la altitud verdadera de la aeronave queda por debajo de la indicada, generando riesgo frente al terreno.",
+      "h": "Piensa en cómo el aire más frío se contrae verticalmente, acercando los niveles de igual presión a la superficie terrestre."
+    },
+    "it": {
+      "q": "Se un aeromobile mantiene costante la quota indicata entrando in una massa d'aria molto più fredda dell'Atmosfera Standard Internazionale (ISA), come varia la sua altitudine reale?",
+      "o": [
+        "L'altitudine reale risulta inferiore al valore indicato dall'altimetro",
+        "L'altitudine reale risulta superiore al valore indicato dall'altimetro",
+        "L'altitudine reale rimane invariata perché l'altimetro aneroide compensa la temperatura",
+        "L'altimetro scende subito a zero piedi se la finestra barometrica non è regolata su QNE"
+      ],
+      "e": "Poiché l'altimetro misura la pressione statica tarata sull'ISA, l'aria più fredda dello standard comprime i livelli isobarici verso il suolo. Di conseguenza l'altitudine reale dell'aereo è inferiore a quella indicata, creando un pericolo rispetto ai rilievi.",
+      "h": "Considera come l'aria più fredda si contragga verticalmente, avvicinando le superfici a pressione costante alla superficie terrestre."
+    },
+    "ru": {
+      "q": "Как изменится истинная высота самолёта, если при неизменном показании высотомера он войдёт в воздушную массу значительно холоднее Международной стандартной атмосферы (ISA)?",
+      "o": [
+        "Истинная высота окажется ниже значения, показываемого высотомером",
+        "Истинная высота окажется выше значения, показываемого высотомером",
+        "Истинная высота не изменится, так как анероидный высотомер сам компенсирует температуру",
+        "Высотомер сразу упадёт до нуля футов, если в окне давления не выставлено QNE"
+      ],
+      "e": "Высотомер измеряет статическое давление и откалиброван по стандартной атмосфере ISA, а в более холодном воздухе изобарические поверхности опускаются ближе к земле. В результате истинная высота самолёта ниже приборной, что опасно при полёте над возвышенным рельефом.",
+      "h": "Подумайте, как холодный воздух сжимается по вертикали, приближая уровни одинакового давления к земной поверхности."
+    },
+    "ar": {
+      "q": "إذا حافظت طائرة على ارتفاع مُشار إليه ثابت عند دخولها كتلة هوائية أبرد بكثير من الغلاف الجوي القياسي الدولي (ISA)، فكيف يتأثر ارتفاعها الحقيقي؟",
+      "o": [
+        "يكون ارتفاعها الحقيقي أقل من الارتفاع الذي يعرضه مقياس الارتفاع",
+        "يكون ارتفاعها الحقيقي أعلى من الارتفاع الذي يعرضه مقياس الارتفاع",
+        "يبقى ارتفاعها الحقيقي مطابقاً لأن مقياس الارتفاع يصحّح الحرارة تلقائياً",
+        "يهبط مؤشر الارتفاع فوراً إلى صفر قدم ما لم يُضبط المقياس على QNE"
+      ],
+      "e": "يعمل مقياس الارتفاع عبر الضغط الساكن المُعايَر وفق الغلاف القياسي ISA؛ وعندما يكون الهواء أبرد من القياسي تنضغط مستويات الضغط نحو سطح الأرض. وبذلك يكون الارتفاع الحقيقي للطائرة أقل من القراءة الظاهرة، مما يشكّل خطراً فوق التضاريس المرتفعة.",
+      "h": "فكّر في كيفية انكماش الهواء البارد رأسياً، مما يقرّب مستويات الضغط المتساوي من سطح الأرض مقارنة بالظروف القياسية."
+    }
+  },
+  {
+    "id": "met-10",
+    "topic": "met",
+    "tier": 5,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Atmosferik Optik ve Saçılma",
+    "tr": {
+      "q": "Rayleigh saçılmasında daha kısa dalga boylu mor ışık mavi ışıktan bile daha fazla saçıldığı halde, öğle saatlerinde gökyüzünü neden mor değil de mavi görürüz?",
+      "o": [
+        "Atmosferdeki azot molekülleri tüm mor dalga boylarını troposfere ulaşmadan soğurduğu için",
+        "Bulut damlacıkları yalnızca mavi ışığı yansıtıp daha kısa dalga boylarını tuttuğu için",
+        "İnsan gözü mavi renge karşı mor renge kıyasla daha hassas olduğu için",
+        "Mor ışığın dalga boyu mavi ışıktan daha uzun olduğundan saçılmadan doğrudan geçtiği için"
+      ],
+      "e": "Atmosferdeki oksijen ve azot molekülleri dalga boyuyla ters orantılı olarak en çok moru, ardından mavi ve yeşili her yöne saçar. Ancak insan gözü mavi ışığa karşı daha duyarlı olduğu için açık gökyüzünü mor değil mavi renkte algılarız.",
+      "h": "Yalnızca atmosferdeki ışık fiziğine değil, insan görsel algısının görünür tayfın farklı renklerine verdiği tepkiye de odaklanın."
+    },
+    "en": {
+      "q": "In Rayleigh scattering, air molecules scatter violet light even more strongly than blue light due to its shorter wavelength. Why, then, does the midday sky appear blue rather than violet?",
+      "o": [
+        "Atmospheric nitrogen absorbs all violet wavelengths before they reach the troposphere",
+        "Cloud water droplets reflect only blue light while trapping all shorter visible wavelengths",
+        "Human eyes are more sensitive to blue light than to violet light",
+        "Violet light has a longer wavelength than blue light and passes straight through the air"
+      ],
+      "e": "During Rayleigh scattering, oxygen and nitrogen molecules scatter shorter wavelengths most intensely—violet more than blue, and blue more than green. Because the human eye is more sensitive to blue light than to violet light, we perceive the clear daytime sky as blue.",
+      "h": "Look beyond atmospheric scattering physics alone and consider how the human visual system responds to different parts of the visible spectrum."
+    },
+    "de": {
+      "q": "Bei der Rayleigh-Streuung wird kurzwelligeres violettes Licht noch stärker gestreut als blaues. Warum erscheint der Mittagshimmel dennoch blau und nicht violett?",
+      "o": [
+        "Weil atmosphärischer Stickstoff alle violetten Wellenlängen oberhalb der Troposphäre absorbiert",
+        "Weil Wolkentröpfchen nur blaues Licht reflektieren und kürzere Wellenlängen zurückhalten",
+        "Weil das menschliche Auge für blaues Licht empfindlicher ist als für violettes Licht",
+        "Weil violettes Licht langwelliger als blaues ist und ungestreut durch die Luft dringt"
+      ],
+      "e": "Sauerstoff- und Stickstoffmoleküle streuen kurzwelliges Licht am stärksten — Violett noch stärker als Blau und Grün. Da das menschliche Auge jedoch deutlich empfindlicher auf blaues als auf violettes Licht reagiert, nehmen wir den klaren Taghimmel als blau wahr.",
+      "h": "Betrachten Sie neben der Streuungsphysik auch, wie das menschliche Auge verschiedene Bereiche des sichtbaren Spektrums wahrnimmt."
+    },
+    "fr": {
+      "q": "Lors de la diffusion de Rayleigh, la lumière violette, plus courte en longueur d'onde, est encore plus diffusée que la lumière bleue. Pourquoi le ciel de midi nous paraît-il pourtant bleu plutôt que violet ?",
+      "o": [
+        "Parce que l'azote atmosphérique absorbe tout le violet avant qu'il n'atteigne la troposphère",
+        "Parce que les gouttelettes nuageuses ne réfléchissent que le bleu en piégeant les ondes plus courtes",
+        "Parce que l'œil humain est plus sensible à la lumière bleue qu'à la lumière violette",
+        "Parce que le violet possède une longueur d'onde plus grande que le bleu et traverse l'air sans diffusion"
+      ],
+      "e": "Par diffusion de Rayleigh, les molécules d'oxygène et d'azote diffusent le plus fortement les courtes longueurs d'onde, le violet davantage encore que le bleu puis le vert. Toutefois, l'œil humain étant plus sensible au bleu qu'au violet, nous percevons le ciel diurne en bleu.",
+      "h": "Ne vous limitez pas à la physique de la diffusion : pensez aussi à la sensibilité de la vision humaine face au spectre visible."
+    },
+    "es": {
+      "q": "En la dispersión de Rayleigh, la luz violeta se dispersa incluso más que la azul por tener menor longitud de onda. ¿Por qué vemos entonces el cielo al mediodía azul y no violeta?",
+      "o": [
+        "Porque el nitrógeno atmosférico absorbe todo el violeta antes de llegar a la troposfera",
+        "Porque las gotitas de las nubes solo reflejan luz azul y retienen longitudes de onda menores",
+        "Porque el ojo humano es más sensible a la luz azul que a la luz violeta",
+        "Porque la luz violeta tiene mayor longitud de onda que la azul y atraviesa el aire sin dispersarse"
+      ],
+      "e": "En la dispersión de Rayleigh, las moléculas de oxígeno y nitrógeno dispersan más intensamente las longitudes de onda cortas: primero el violeta, luego el azul y el verde. Sin embargo, como el ojo humano es más sensible al azul que al violeta, percibimos el cielo diurno de color azul.",
+      "h": "Mira más allá de la física atmosférica y piensa en cómo responde el sistema visual humano a los distintos extremos del espectro visible."
+    },
+    "it": {
+      "q": "Nello scattering di Rayleigh la luce violetta, avendo lunghezza d'onda minore, viene diffusa ancor più di quella blu. Perché dunque il cielo di mezzogiorno appare blu anziché violetto?",
+      "o": [
+        "Perché l'azoto atmosferico assorbe tutte le radiazioni violette prima della troposfera",
+        "Perché le goccioline delle nubi riflettono solo il blu trattenendo le onde più corte",
+        "Perché l'occhio umano è più sensibile alla luce blu che alla luce violetta",
+        "Perché il violetto ha lunghezza d'onda maggiore del blu e attraversa l'aria senza diffondersi"
+      ],
+      "e": "Nella diffusione di Rayleigh le molecole di ossigeno e azoto diffondono in modo inversamente proporzionale alla lunghezza d'onda, quindi il violetto più del blu e del verde. Poiché però l'occhio umano è più sensibile al blu rispetto al violetto, percepiamo il cielo sereno di colore blu.",
+      "h": "Oltre alla fisica della diffusione atmosferica, considera come reagisce l'occhio umano ai diversi colori dello spettro visibile."
+    },
+    "ru": {
+      "q": "При рэлеевском рассеянии более коротковолновый фиолетовый свет рассеивается сильнее синего. Почему же днём безоблачное небо кажется нам синим, а не фиолетовым?",
+      "o": [
+        "Азот атмосферы полностью поглощает фиолетовые лучи ещё выше тропосферы",
+        "Облачные капли отражают только синий свет, задерживая более короткие волны",
+        "Человеческий глаз более чувствителен к синему свету, чем к фиолетовому",
+        "Фиолетовый свет имеет большую длину волны, чем синий, и проходит воздух без рассеяния"
+      ],
+      "e": "Молекулы кислорода и азота рассеивают свет обратно пропорционально длине волны — фиолетовый сильнее, чем синий, а синий сильнее зелёного. Однако человеческий глаз заметно чувствительнее к синему цвету, чем к фиолетовому, поэтому дневное небо воспринимается синим.",
+      "h": "Учтите не только физику рассеяния в атмосфере, но и особенности восприятия разных участков видимого спектра человеческим глазом."
+    },
+    "ar": {
+      "q": "في تشتت رايلي يتشتت الضوء البنفسجي الأقصر طولاً موجياً بدرجة أكبر من الضوء الأزرق؛ فلماذا نرى السماء الصافية ظهراً زرقاء وليست بنفسجية؟",
+      "o": [
+        "لأن النيتروجين الجوي يمتص جميع موجات الضوء البنفسجي قبل وصولها إلى التروبوسفير",
+        "لأن قطيرات السحب تعكس الضوء الأزرق فقط وتحجب الموجات الأقصر منه",
+        "لأن العين البشرية أكثر حساسية للضوء الأزرق مقارنة بالضوء البنفسجي",
+        "لأن الطول الموجي للضوء البنفسجي أطول من الأزرق فيمر عبر الهواء دون تشتت"
+      ],
+      "e": "تُشتت جزيئات الأكسجين والنيتروجين الموجات الأقصر بشدة أكبر؛ فيتشتت البنفسجي أكثر من الأزرق ثم الأخضر. غير أن العين البشرية أكثر حساسية للون الأزرق منها للون البنفسجي، ولذلك ندرك السماء النهارية الصافية باللون الأزرق.",
+      "h": "لا تكتفِ بفيزياء التشتت الجوي فحسب، بل فكّر أيضاً في مدى استجابة البصر البشري لألوان الطيف المرئي المختلفة."
+    }
+  }
+]

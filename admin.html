@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="tr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Paneli — Kim Yapay Zeka ve Veri Bilimi Hakkında Uzman Olmak İster?</title>
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Exo+2:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Tektur:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="aurora-layer" aria-hidden="true">
+    <div class="aurora aurora-purple"></div>
+    <div class="aurora aurora-blue"></div>
+    <div class="aurora aurora-cyan"></div>
+  </div>
+
+  <!-- PIN Lock Gate -->
+  <div class="pin-gate hidden" id="pin-gate" role="dialog" aria-modal="true" aria-labelledby="pin-title">
+    <div class="pin-card glass-panel">
+      <div class="pin-orb" aria-hidden="true">🔐</div>
+      <h1 class="pin-title" id="pin-title">Yerel Admin Girişi</h1>
+      <p class="pin-desc">Yarışma soru bankası ve ayarlarını yönetmek için yönetici PIN kodunu girin.</p>
+      <form id="pin-form" class="pin-form" autocomplete="off">
+        <input type="password" id="pin-input" class="admin-input pin-input" placeholder="PIN Kodu" maxlength="16" required>
+        <div class="pin-error hidden" id="pin-error">Hatalı PIN kodu. Tekrar deneyin.</div>
+        <button type="submit" class="btn-primary-hero sm pin-submit">Kilidi Aç</button>
+      </form>
+      <p class="pin-hint" id="pin-hint">Varsayılan yerel PIN: <strong>2025</strong></p>
+      <a href="index.html" class="pin-back-link">← Yarışmaya Dön</a>
+    </div>
+  </div>
+
+  <!-- Admin Topbar -->
+  <header class="topbar admin-topbar">
+    <div class="admin-brand">
+      <span class="brand-orb brand-logo-frame" aria-hidden="true">
+        <img src="assets/logo.jpg" alt="" class="brand-logo-img">
+      </span>
+      <div>
+        <div class="brand-text">YZ &amp; Veri Bilimi — Admin Paneli</div>
+        <div class="admin-subline">Hibrit Yerel Yönetim Stüdyosu</div>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <span class="storage-pill" id="storage-mode-pill" title="Kayıt modu">🟡 Tarayıcı Modu</span>
+      <button type="button" class="icon-pill theme-toggle" id="btn-admin-theme" aria-pressed="false">
+        <span id="admin-theme-icon" aria-hidden="true">☀️</span>
+        <span id="admin-theme-label">Aydınlık</span>
+      </button>
+      <a href="index.html" class="icon-pill admin-link-pill">
+        <span aria-hidden="true">🎮</span>
+        <span>Yarışmaya Dön</span>
+      </a>
+      <button type="button" class="icon-pill hidden" id="btn-admin-lock">
+        <span aria-hidden="true">🔒</span>
+        <span>Kilitle</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="admin-shell">
+    <!-- Mode Info Banner -->
+    <div class="mode-banner glass-panel" id="mode-banner">
+      <span id="mode-banner-text">Depolama durumu kontrol ediliyor...</span>
+    </div>
+
+    <!-- Navigation Tabs -->
+    <nav class="admin-tabs" role="tablist" aria-label="Admin sekmeleri">
+      <button type="button" class="admin-tab active" data-tab="questions" role="tab" aria-selected="true">
+        <span>📚</span> Soru Bankası
+      </button>
+      <button type="button" class="admin-tab" data-tab="settings" role="tab" aria-selected="false">
+        <span>⚙️</span> Yarışma Ayarları
+      </button>
+      <button type="button" class="admin-tab" data-tab="stats" role="tab" aria-selected="false">
+        <span>📊</span> İstatistik &amp; Yedekleme
+      </button>
+    </nav>
+
+    <!-- ==================== TAB 1: QUESTION BANK ==================== -->
+    <section class="admin-section active" id="tab-questions">
+      <!-- KPI Row -->
+      <div class="kpi-grid">
+        <div class="kpi-card glass-panel">
+          <span class="kpi-lbl">Toplam Soru</span>
+          <strong class="kpi-val" id="kpi-total">0</strong>
+        </div>
+        <div class="kpi-card glass-panel accent-green">
+          <span class="kpi-lbl">Aktif Soru</span>
+          <strong class="kpi-val" id="kpi-active">0</strong>
+        </div>
+        <div class="kpi-card glass-panel accent-amber">
+          <span class="kpi-lbl">Pasif Soru</span>
+          <strong class="kpi-val" id="kpi-disabled">0</strong>
+        </div>
+        <div class="kpi-card glass-panel accent-cyan">
+          <span class="kpi-lbl">Konu Başlığı</span>
+          <strong class="kpi-val" id="kpi-topics">9</strong>
+        </div>
+        <div class="kpi-card glass-panel accent-purple">
+          <span class="kpi-lbl">Kayıt Modu</span>
+          <strong class="kpi-val sm" id="kpi-mode">Tarayıcı</strong>
+        </div>
+      </div>
+
+      <!-- Filter & Action Toolbar -->
+      <div class="toolbar glass-panel">
+        <input type="search" id="filter-search" class="admin-input search-input" placeholder="ID, soru, şık veya kaynak ara...">
+        <select id="filter-topic" class="admin-select" aria-label="Konu filtresi">
+          <option value="all">Tüm Konular</option>
+        </select>
+        <select id="filter-tier" class="admin-select" aria-label="Zorluk filtresi">
+          <option value="all">Tüm Zorluklar</option>
+          <option value="1">Seviye 1 ★</option>
+          <option value="2">Seviye 2 ★★</option>
+          <option value="3">Seviye 3 ★★★</option>
+          <option value="4">Seviye 4 ★★★★</option>
+          <option value="5">Seviye 5 ★★★★★</option>
+        </select>
+        <select id="filter-status" class="admin-select" aria-label="Durum filtresi">
+          <option value="all">Tümü (Aktif + Pasif)</option>
+          <option value="active">Yalnızca Aktif</option>
+          <option value="disabled">Yalnızca Pasif</option>
+        </select>
+        <select id="filter-lang" class="admin-select lang-preview-sel" aria-label="Önizleme dili">
+          <option value="tr">TR</option>
+          <option value="en">EN</option>
+          <option value="de">DE</option>
+          <option value="fr">FR</option>
+          <option value="es">ES</option>
+          <option value="it">IT</option>
+          <option value="ru">RU</option>
+          <option value="ar">AR</option>
+        </select>
+        <button type="button" class="btn-primary-hero sm" id="btn-new-question">
+          <span>＋</span> Yeni Soru Ekle
+        </button>
+      </div>
+
+      <!-- Table Meta -->
+      <div class="table-meta-row">
+        <span id="table-count-label">0 soru listeleniyor</span>
+        <button type="button" class="btn-outline-sm hidden" id="btn-reset-local-questions">↺ Tarayıcı Değişikliklerini Temizle</button>
+      </div>
+
+      <!-- Questions Table -->
+      <div class="table-wrap glass-panel">
+        <table class="admin-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Konu</th>
+              <th>Zorluk</th>
+              <th>Soru Önizlemesi</th>
+              <th>Doğru</th>
+              <th>Kaynak</th>
+              <th>Durum</th>
+              <th>İşlemler</th>
+            </tr>
+          </thead>
+          <tbody id="questions-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 2: GAME SETTINGS ==================== -->
+    <section class="admin-section" id="tab-settings">
+      <div class="settings-grid">
+        <!-- Timer Durations -->
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">⏱ Zorluk Kademesi Süreleri (Saniye)</h2>
+          <p class="card-sub">Her zorluk kademesinde yarışmacıya verilen geri sayım süresi (10–180 sn).</p>
+          <div class="tier-inputs">
+            <label class="field-row">
+              <span>1. Kademe (Başlangıç ★)</span>
+              <input type="number" id="cfg-t1" class="admin-input num" min="10" max="180" value="30">
+            </label>
+            <label class="field-row">
+              <span>2. Kademe (Temel ★★)</span>
+              <input type="number" id="cfg-t2" class="admin-input num" min="10" max="180" value="35">
+            </label>
+            <label class="field-row">
+              <span>3. Kademe (Orta ★★★)</span>
+              <input type="number" id="cfg-t3" class="admin-input num" min="10" max="180" value="45">
+            </label>
+            <label class="field-row">
+              <span>4. Kademe (İleri ★★★★)</span>
+              <input type="number" id="cfg-t4" class="admin-input num" min="10" max="180" value="50">
+            </label>
+            <label class="field-row">
+              <span>5. Kademe (Uzman ★★★★★)</span>
+              <input type="number" id="cfg-t5" class="admin-input num" min="10" max="180" value="60">
+            </label>
+          </div>
+        </div>
+
+        <!-- Audio Mixer -->
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">🔊 Ses &amp; Müzik Mikseri</h2>
+          <p class="card-sub">Yarışma fon müziği ve efekt ses düzeylerini canlı ayarlayın.</p>
+          <div class="slider-group">
+            <label class="slider-row">
+              <div class="slider-head"><span>Ana Çıkış Düzeyi</span><strong id="val-master">1.45</strong></div>
+              <input type="range" id="cfg-aud-master" min="0.2" max="2.0" step="0.05" value="1.45">
+            </label>
+            <label class="slider-row">
+              <div class="slider-head"><span>Gerilim Fon Müziği</span><strong id="val-music">0.62</strong></div>
+              <input type="range" id="cfg-aud-music" min="0.0" max="1.2" step="0.04" value="0.62">
+            </label>
+            <label class="slider-row">
+              <div class="slider-head"><span>Efekt &amp; Alkış Sesleri</span><strong id="val-sfx">1.20</strong></div>
+              <input type="range" id="cfg-aud-sfx" min="0.0" max="1.8" step="0.05" value="1.2">
+            </label>
+          </div>
+          <div class="audio-test-row">
+            <button type="button" class="btn-outline-sm" id="btn-test-correct">🎵 Doğru Fanfarı</button>
+            <button type="button" class="btn-outline-sm" id="btn-test-applause">👏 Alkış Testi</button>
+          </div>
+        </div>
+
+        <!-- Milestones & x2 Double Dip Rules -->
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">🛡️ Barajlar &amp; ×2 Çift Cevap Kuralları</h2>
+          <p class="card-sub">Güvenli baraj basamaklarını ve ×2 Çift Cevap jokerinin açılış seviyesini belirleyin.</p>
+          <div class="tier-inputs">
+            <label class="field-row">
+              <span>1. Güvenli Baraj Seviyesi (1–13)</span>
+              <input type="number" id="cfg-safe1" class="admin-input num" min="1" max="13" value="5">
+            </label>
+            <label class="field-row">
+              <span>2. Güvenli Baraj Seviyesi (2–14)</span>
+              <input type="number" id="cfg-safe2" class="admin-input num" min="2" max="14" value="10">
+            </label>
+            <label class="field-row check-row">
+              <span>×2 Çift Cevap Jokeri Aktif</span>
+              <input type="checkbox" id="cfg-double-enabled" checked>
+            </label>
+            <label class="field-row">
+              <span>×2 Açılış Seviyesi (1–14)</span>
+              <input type="number" id="cfg-double-lvl" class="admin-input num" min="1" max="14" value="10">
+            </label>
+          </div>
+        </div>
+
+        <!-- Defaults & PIN Security -->
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">🔐 Varsayılan Arayüz &amp; Yerel PIN</h2>
+          <p class="card-sub">İlk açılış varsayılanları ve yerel admin paneli erişim kilidi.</p>
+          <div class="tier-inputs">
+            <label class="field-row">
+              <span>Varsayılan Dil</span>
+              <select id="cfg-default-lang" class="admin-select">
+                <option value="tr">Türkçe (TR)</option>
+                <option value="en">English (EN)</option>
+                <option value="de">Deutsch (DE)</option>
+                <option value="fr">Français (FR)</option>
+                <option value="es">Español (ES)</option>
+                <option value="it">Italiano (IT)</option>
+                <option value="ru">Русский (RU)</option>
+                <option value="ar">العربية (AR)</option>
+              </select>
+            </label>
+            <label class="field-row">
+              <span>Varsayılan Tema</span>
+              <select id="cfg-default-theme" class="admin-select">
+                <option value="dark">Koyu Tema</option>
+                <option value="light">Aydınlık Tema</option>
+              </select>
+            </label>
+            <label class="field-row check-row">
+              <span>Admin PIN Kilidi Aktif</span>
+              <input type="checkbox" id="cfg-pin-enabled" checked>
+            </label>
+            <label class="field-row">
+              <span>Yönetici PIN Kodu (4–16 karakter)</span>
+              <input type="text" id="cfg-admin-pin" class="admin-input num-wide" minlength="4" maxlength="16" value="2025">
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <div class="settings-actions">
+        <button type="button" class="btn-primary-hero sm" id="btn-save-settings">💾 Ayarları Kaydet</button>
+        <button type="button" class="btn-secondary-hero sm-pad" id="btn-reset-settings">↺ Varsayılan Ayarlara Dön</button>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3: STATS & BACKUP ==================== -->
+    <section class="admin-section" id="tab-stats">
+      <div class="charts-grid">
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">📊 Konulara Göre Soru Dağılımı</h2>
+          <div class="bar-chart" id="chart-topics"></div>
+        </div>
+        <div class="settings-card glass-panel">
+          <h2 class="card-heading">⭐ Zorluk Kademesi Dağılımı (1–5)</h2>
+          <div class="bar-chart" id="chart-tiers"></div>
+        </div>
+      </div>
+
+      <!-- Player Career & History -->
+      <div class="settings-card glass-panel stats-career-card">
+        <div class="stats-card-head">
+          <div>
+            <h2 class="card-heading">🏆 Oyuncu Kariyeri &amp; Son Oyun Geçmişi</h2>
+            <p class="card-sub">Bu tarayıcıda kaydedilen ilerleme ve tamamlanan yarışma turları.</p>
+          </div>
+          <div class="danger-btn-group">
+            <button type="button" class="btn-outline-sm" id="btn-clear-seen">🔄 Keşfedilen Soruları Sıfırla</button>
+            <button type="button" class="btn-danger-sm" id="btn-clear-career">🗑️ Skor &amp; Geçmişi Sıfırla</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid compact-kpi">
+          <div class="kpi-card glass-panel">
+            <span class="kpi-lbl">En Yüksek Skor</span>
+            <strong class="kpi-val" id="st-best-xp">0 XP</strong>
+          </div>
+          <div class="kpi-card glass-panel accent-cyan">
+            <span class="kpi-lbl">En Yüksek Ünvan</span>
+            <strong class="kpi-val sm" id="st-best-rank">—</strong>
+          </div>
+          <div class="kpi-card glass-panel accent-purple">
+            <span class="kpi-lbl">Oynanan Oyun</span>
+            <strong class="kpi-val" id="st-games">0</strong>
+          </div>
+          <div class="kpi-card glass-panel accent-green">
+            <span class="kpi-lbl">Çözülen Farklı Soru</span>
+            <strong class="kpi-val" id="st-seen">0 / 112</strong>
+          </div>
+        </div>
+
+        <div class="table-wrap inner-table">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Tarih</th>
+                <th>Kategori</th>
+                <th>Doğru</th>
+                <th>Kazanılan Puan</th>
+                <th>Ünvan</th>
+                <th>Sonuç</th>
+              </tr>
+            </thead>
+            <tbody id="history-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- Backup & Export -->
+      <div class="settings-card glass-panel">
+        <h2 class="card-heading">💾 Yedekleme, Dışa Aktarma &amp; İçe Aktarma</h2>
+        <p class="card-sub">Sunucusuz çalışırken bile değişikliklerinizi doğrudan <code>js/questions.js</code> veya tam JSON yedeği olarak indirip projeye aktarabilirsiniz.</p>
+        <div class="backup-actions">
+          <button type="button" class="btn-primary-hero sm" id="btn-export-questions-js">⬇️ questions.js İndir</button>
+          <button type="button" class="btn-secondary-hero sm-pad" id="btn-export-config-js">⬇️ config.js İndir</button>
+          <button type="button" class="btn-secondary-hero sm-pad" id="btn-export-json">⬇️ Tam JSON Yedek İndir</button>
+          <label class="btn-outline-sm import-label">
+            <span>⬆️ JSON Yedek İçe Aktar</span>
+            <input type="file" id="input-import-json" accept=".json,application/json" hidden>
+          </label>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== QUESTION EDITOR MODAL ==================== -->
+  <div class="modal-overlay hidden" id="editor-modal" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+    <div class="editor-dialog glass-panel">
+      <div class="editor-head">
+        <h2 class="editor-title" id="editor-title">Soru Düzenle</h2>
+        <button type="button" class="btn-ghost-sm" id="btn-close-editor" aria-label="Kapat">✕</button>
+      </div>
+
+      <form id="editor-form" class="editor-body">
+        <!-- Metadata Grid -->
+        <div class="editor-meta-grid">
+          <label class="field-col">
+            <span>Soru ID</span>
+            <input type="text" id="ed-id" class="admin-input" required placeholder="ör. dla-16">
+          </label>
+          <label class="field-col">
+            <span>Konu</span>
+            <select id="ed-topic" class="admin-select"></select>
+          </label>
+          <label class="field-col">
+            <span>Zorluk (1–5)</span>
+            <select id="ed-tier" class="admin-select">
+              <option value="1">1 — Başlangıç ★</option>
+              <option value="2">2 — Temel ★★</option>
+              <option value="3">3 — Orta ★★★</option>
+              <option value="4">4 — İleri ★★★★</option>
+              <option value="5">5 — Uzman ★★★★★</option>
+            </select>
+          </label>
+          <label class="field-col">
+            <span>Doğru Cevap</span>
+            <select id="ed-answer" class="admin-select">
+              <option value="0">A Şıkkı</option>
+              <option value="1">B Şıkkı</option>
+              <option value="2">C Şıkkı</option>
+              <option value="3">D Şıkkı</option>
+            </select>
+          </label>
+          <label class="field-col span-2">
+            <span>Kaynak Adı</span>
+            <input type="text" id="ed-source" class="admin-input" required placeholder="ör. YZO 201 - Derin Öğrenme">
+          </label>
+          <label class="field-col check-col">
+            <span>Soru Aktif</span>
+            <input type="checkbox" id="ed-active" checked>
+          </label>
+        </div>
+
+        <!-- 8-Language Tabs -->
+        <div class="ed-lang-bar">
+          <div class="ed-lang-tabs" id="ed-lang-tabs"></div>
+          <button type="button" class="btn-outline-sm" id="btn-copy-tr-empty">⚡ TR → Boş Dillere Kopyala</button>
+        </div>
+
+        <!-- Active Language Fields -->
+        <div class="ed-lang-fields" id="ed-lang-fields" dir="ltr">
+          <label class="field-col">
+            <span>Soru Metni (<strong id="ed-cur-lang-lbl">TR</strong>)</span>
+            <textarea id="ed-q" class="admin-textarea" rows="2" required></textarea>
+          </label>
+
+          <div class="ed-options-grid">
+            <label class="field-col">
+              <span>A Şıkkı <em class="paren-warn hidden" id="warn-o0">Parantez kullanılamaz!</em></span>
+              <input type="text" id="ed-o0" class="admin-input" required>
+            </label>
+            <label class="field-col">
+              <span>B Şıkkı <em class="paren-warn hidden" id="warn-o1">Parantez kullanılamaz!</em></span>
+              <input type="text" id="ed-o1" class="admin-input" required>
+            </label>
+            <label class="field-col">
+              <span>C Şıkkı <em class="paren-warn hidden" id="warn-o2">Parantez kullanılamaz!</em></span>
+              <input type="text" id="ed-o2" class="admin-input" required>
+            </label>
+            <label class="field-col">
+              <span>D Şıkkı <em class="paren-warn hidden" id="warn-o3">Parantez kullanılamaz!</em></span>
+              <input type="text" id="ed-o3" class="admin-input" required>
+            </label>
+          </div>
+
+          <label class="field-col">
+            <span>Kısa Açıklama (Cevap sonrası gösterilir)</span>
+            <textarea id="ed-e" class="admin-textarea" rows="2" required></textarea>
+          </label>
+
+          <label class="field-col">
+            <span>Yapay Zeka Danışma İpucu</span>
+            <input type="text" id="ed-h" class="admin-input" required>
+          </label>
+        </div>
+
+        <div class="editor-errors hidden" id="editor-errors"></div>
+
+        <div class="editor-footer">
+          <button type="button" class="btn-secondary-hero sm-pad" id="btn-cancel-editor">Vazgeç</button>
+          <button type="submit" class="btn-primary-hero sm" id="btn-save-question">💾 Soruyu Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast hidden" id="admin-toast" role="status" aria-live="polite"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/questions.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "dlb-01",
+    "topic": "dlb",
+    "tier": 1,
+    "answer": 1,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "Bir görüntüyü Evrişimli Sinir Ağı (CNN) yerine klasik bir Tam Bağlı Ağa (MLP) doğrudan vermenin yarattığı temel yapısal sorun nedir?",
+      "o": [
+        "Klasik MLP ağları yalnızca tek kanallı gri tonlamalı görüntüleri desteklediği için RGB renk kanallarını işleyemez.",
+        "Görüntüyü tek boyutlu vektöre düzleştirmek, piksellerin yatay ve dikey uzamsal komşuluğunu yok eder.",
+        "Klasik MLP ağları her katmandan önce zorunlu olarak Max Pooling uyguladığı için ince kenar detaylarını siler.",
+        "Klasik MLP ağları ağırlıklı toplam hesaplamadan önce giriş vektörünün tüm kenarlarına sıfır dolgu eklenmesini gerektirir."
+      ],
+      "e": "MLP, örneğin 32×32×3 boyutundaki bir görüntüyü 3072 elemanlı tek satırlık bir vektöre düzleştirerek uzamsal komşuluk yapısını bozar. CNN ise yerel bağlantı ve ağırlık paylaşımı sayesinde görüntüyü hacimsel tensör yapısını koruyarak işler.",
+      "h": "Bir yapbozun parçalarını masaya dizmek yerine tek bir ipe yan yana dizdiğinizde hangi bilginin kaybolacağını düşünün."
+    },
+    "en": {
+      "q": "What is the fundamental structural problem when feeding an image directly into a standard Multi-Layer Perceptron (MLP) instead of a Convolutional Neural Network (CNN)?",
+      "o": [
+        "Standard MLPs cannot process RGB color inputs because they only support single-channel grayscale arrays.",
+        "Flattening the image into a 1D vector destroys the horizontal and vertical spatial neighborhoods of pixels.",
+        "Standard MLPs automatically apply Max Pooling before every hidden layer, permanently erasing fine edge details.",
+        "Standard MLPs require zero padding on every side of the input vector before computing weighted sums."
+      ],
+      "e": "An MLP flattens an image (such as 32×32×3 into a 3,072-element 1D vector), destroying its 2D spatial layout. In contrast, a CNN preserves the volumetric height-width-channel tensor using local connectivity and weight sharing.",
+      "h": "Think about what geometric information disappears if you string puzzle pieces into a single straight line instead of laying them out on a table."
+    },
+    "de": {
+      "q": "Welches grundlegende strukturelle Problem entsteht, wenn ein Bild direkt in ein klassisches Mehrschicht-Perzeptron (MLP) statt in ein Convolutional Neural Network (CNN) eingespeist wird?",
+      "o": [
+        "Klassische MLPs können keine RGB-Farbbilder verarbeiten, da sie ausschließlich einkanalige Graustufenbilder unterstützen.",
+        "Das Abflachen des Bildes in einen 1D-Vektor zerstört die horizontale und vertikale Pixel-Nachbarschaft.",
+        "Klassische MLPs wenden vor jeder verdeckten Schicht automatisch Max Pooling an und löschen dadurch feine Kantendetails.",
+        "Klassische MLPs erfordern an allen Seiten des Eingabevektors zwingend Zero Padding, bevor gewichtete Summen berechnet werden."
+      ],
+      "e": "Ein MLP flacht ein Bild (etwa 32×32×3 zu einem Vektor mit 3.072 Elementen) ab und verliert dadurch die räumliche Nachbarschaftsstruktur. Ein CNN erhält dagegen die dreidimensionale Tensorstruktur durch lokale Konnektivität und Gewichtsteilung.",
+      "h": "Überlegen Sie, welche geometrische Information verloren geht, wenn Puzzleteile auf einer einzelnen Schnur aufgereiht werden statt auf einem Tisch zu liegen."
+    },
+    "fr": {
+      "q": "Quel est le problème structurel fondamental lorsqu'on fournit directement une image à un perceptron multicouche (MLP) classique plutôt qu'à un réseau convolutif (CNN) ?",
+      "o": [
+        "Les MLP classiques ne peuvent pas traiter d'images couleur RVB car ils n'acceptent que des tableaux en niveaux de gris à un seul canal.",
+        "L'aplatissement de l'image en un vecteur 1D détruit les relations spatiales de voisinage horizontal et vertical entre les pixels.",
+        "Les MLP classiques appliquent automatiquement un Max Pooling avant chaque couche cachée, effaçant les détails fins des contours.",
+        "Les MLP classiques imposent un remplissage par zéros autour du vecteur d'entrée avant tout calcul de somme pondérée."
+      ],
+      "e": "Un MLP aplatit une image (par exemple 32×32×3 en un vecteur de 3 072 éléments), ce qui fait disparaître la structure spatiale des pixels. Un CNN conserve au contraire le tenseur volumétrique grâce à la connectivité locale et au partage de poids.",
+      "h": "Réfléchissez à l'information géométrique qui disparaît lorsqu'on aligne les pièces d'un puzzle sur un fil au lieu de les disposer sur une table."
+    },
+    "es": {
+      "q": "¿Cuál es el problema estructural fundamental al introducir una imagen directamente en un perceptrón multicapa (MLP) estándar en lugar de una red neuronal convolucional (CNN)?",
+      "o": [
+        "Los MLP estándar no pueden procesar imágenes RGB en color porque solo admiten matrices en escala de grises de un único canal.",
+        "Aplanar la imagen en un vector 1D destruye las relaciones espaciales de vecindad horizontal y vertical entre los píxeles.",
+        "Los MLP estándar aplican Max Pooling automáticamente antes de cada capa oculta, borrando los detalles finos de los bordes.",
+        "Los MLP estándar exigen relleno de ceros en todos los extremos del vector de entrada antes de calcular sumas ponderadas."
+      ],
+      "e": "Un MLP aplana la imagen (por ejemplo, 32×32×3 en un vector de 3.072 elementos), destruyendo su estructura espacial. En cambio, una CNN conserva el tensor volumétrico mediante conectividad local y compartición de pesos.",
+      "h": "Piensa qué información geométrica se pierde si ensartas las piezas de un rompecabezas en una sola fila en lugar de extenderlas sobre una mesa."
+    },
+    "it": {
+      "q": "Qual è il problema strutturale fondamentale quando si fornisce un'immagine direttamente a un percettrone multistrato (MLP) standard anziché a una rete convoluzionale (CNN)?",
+      "o": [
+        "Gli MLP standard non possono elaborare immagini RGB a colori perché supportano solo matrici in scala di grigi a singolo canale.",
+        "L'appiattimento dell'immagine in un vettore 1D distrugge la vicinanza spaziale orizzontale e verticale dei pixel.",
+        "Gli MLP standard applicano automaticamente il Max Pooling prima di ogni strato nascosto, cancellando i dettagli fini dei bordi.",
+        "Gli MLP standard richiedono lo zero padding su tutti i lati del vettore di ingresso prima di calcolare le somme pesate."
+      ],
+      "e": "Un MLP appiattisce un'immagine (ad esempio 32×32×3 in un vettore di 3.072 elementi), distruggendone la struttura spaziale. Una CNN invece mantiene il tensore volumetrico grazie alla connettività locale e alla condivisione dei pesi.",
+      "h": "Pensa a quale informazione geometrica va persa se infili i pezzi di un puzzle lungo un'unica linea invece di disporli su un tavolo."
+    },
+    "ru": {
+      "q": "Какая фундаментальная структурная проблема возникает при прямой подаче изображения в классический многослойный перцептрон (MLP) вместо свёрточной нейронной сети (CNN)?",
+      "o": [
+        "Классические MLP не способны обрабатывать цветные RGB-изображения, поскольку поддерживают только одноканальные массивы в оттенках серого.",
+        "Развёртывание изображения в одномерный вектор разрушает горизонтальные и вертикальные пространственные связи между соседними пикселями.",
+        "Классические MLP автоматически применяют Max Pooling перед каждым скрытым слоем, стирая мелкие детали границ.",
+        "Классические MLP требуют обязательного дополнения нулями со всех сторон входного вектора перед вычислением взвешенных сумм."
+      ],
+      "e": "MLP вытягивает изображение (например, 32×32×3 в одномерный вектор из 3072 элементов), из-за чего теряется пространственная геометрия пикселей. CNN сохраняет объёмную структуру тензора за счёт локальной связности и разделения весов.",
+      "h": "Подумайте, какая геометрическая информация теряется, если нанизать детали пазла на одну нитку вместо того, чтобы разложить их на столе."
+    },
+    "ar": {
+      "q": "ما المشكلة البنيوية الأساسية عند إدخال صورة مباشرةً إلى شبكة متعددة الطبقات كاملة الاتصال (MLP) بدلاً من شبكة عصبية التفافية (CNN)؟",
+      "o": [
+        "لا تستطيع شبكات MLP التقليدية معالجة صور RGB الملونة لأنها لا تدعم سوى الصور الرمادية أحادية القناة.",
+        "تسطيح الصورة إلى متجه أحادي البعد يدمر علاقات الجوار المكانية الأفقية والعمودية بين وحدات البكسل.",
+        "تطبق شبكات MLP تلقائياً عملية Max Pooling قبل كل طبقة مخفية مما يمحو تفاصيل الحواف الدقيقة.",
+        "تتطلب شبكات MLP إضافة حشو صفري على جميع أطراف متجه الإدخال قبل حساب المجموع الموزون."
+      ],
+      "e": "تقوم شبكة MLP بتسطيح الصورة (مثل تحويل 32×32×3 إلى متجه من 3072 عنصراً)، مما يفقد البنية المكانية للبكسلات. أما شبكة CNN فتحافظ على شكل الموتر الحجمي عبر الاتصال المحلي ومشاركة الأوزان.",
+      "h": "فكر في المعلومات الهندسية التي تضيع إذا صففت قطع أحجية الصور على خيط واحد مستقيم بدلاً من ترتيبها على طاولة."
+    }
+  },
+  {
+    "id": "dlb-02",
+    "topic": "dlb",
+    "tier": 1,
+    "answer": 0,
+    "source": "Normalizasyon ve Batch Normalizasyon",
+    "tr": {
+      "q": "Ham girdi verileri ağa verilmeden önce normalize edilmiş olsa bile, derin sinir ağlarında ara katmanların girişinde neden ayrıca Batch Normalization (Yığın Normalizasyonu) uygulanır?",
+      "o": [
+        "Katmanlar boyunca yapılan çarpma ve toplama işlemleri aktivasyon dağılımlarını sürekli kaydırdığı ve öğrenmeyi yavaşlattığı için.",
+        "Başlangıç normalizasyonu 1'den büyük tüm değerleri sildiği ve ara katmanların orijinal piksel ölçeğini geri yüklemesi gerektiği için.",
+        "Batch Normalization, evrişim filtrelerini tam bağlı ağırlıklarla değiştirerek her katmanın tek bir sabit bias kullanmasını sağladığı için.",
+        "Başlangıç normalizasyonu yalnızca eğitim setinde çalıştığı, Batch Normalization ise gizli katmanlarda gradyan güncellemelerini durdurduğu için."
+      ],
+      "e": "Veri başlangıçta normalize edilse bile katmanlar arası doğrusal ve doğrusal olmayan işlemler dağılımı bozarak İç Ortak Değişken Kaymasına (Internal Covariate Shift) yol açar. Batch Normalization her katmanda mini-yığınları yeniden hizalayarak eğitimi hızlandırır ve daha yüksek öğrenme oranlarına olanak tanır.",
+      "h": "Bir fabrika montaj hattında ilk istasyondan düzgün çıkan parçaların ara istasyonlarda tekrar dağılabileceğini ve aralarına düzenleyici koymanın neden gerektiğini düşünün."
+    },
+    "en": {
+      "q": "Even when raw input data is normalized before entering a deep neural network, why is Batch Normalization also applied at the input of hidden layers?",
+      "o": [
+        "Because multiplications and additions across layers continually shift activation distributions and slow down learning.",
+        "Because initial input normalization deletes all values above 1, requiring hidden layers to restore the original pixel scales.",
+        "Because Batch Normalization replaces convolutional filters with fully connected weights so each layer shares a single constant bias.",
+        "Because input normalization only runs on training data, whereas hidden-layer Batch Normalization disables gradient updates completely."
+      ],
+      "e": "Even if inputs start normalized, repeated multiplications and sums through layers cause distributions to drift—a phenomenon called Internal Covariate Shift. Batch Normalization re-aligns mini-batches at every layer, greatly accelerating training and allowing higher learning rates.",
+      "h": "Picture a factory assembly line: even if parts start neatly aligned at station one, what happens as they pass through subsequent stations without checkpoints?"
+    },
+    "de": {
+      "q": "Warum wird in tiefen neuronalen Netzen auch am Eingang verdeckter Schichten Batch Normalization angewendet, selbst wenn die Rohdaten bereits vor dem Netz normalisiert wurden?",
+      "o": [
+        "Weil Multiplikationen und Additionen über die Schichten hinweg die Aktivierungsverteilungen ständig verschieben und das Lernen verlangsamen.",
+        "Weil die Eingangsnormalisierung alle Werte über 1 löscht und die verdeckten Schichten die ursprünglichen Pixelskalen wiederherstellen müssen.",
+        "Weil Batch Normalization Faltungsfilter durch vollverknüpfte Gewichte ersetzt, sodass jede Schicht nur noch einen einzigen Bias nutzt.",
+        "Weil die Eingangsnormalisierung nur auf Trainingsdaten wirkt, während Batch Normalization in verdeckten Schichten Gradientenupdates abschaltet."
+      ],
+      "e": "Auch bei normalisierten Eingaben verschieben sich die Verteilungen durch die Berechnungen jeder Schicht erneut (Internal Covariate Shift). Batch Normalization richtet Mini-Batches schichtweise neu aus, beschleunigt das Training erheblich und erlaubt größere Lernraten.",
+      "h": "Stellen Sie sich ein Fließband vor: Selbst wenn Teile am Anfang sauber geordnet starten, was geschieht zwischen den einzelnen Stationen ohne Qualitätskontrolle?"
+    },
+    "fr": {
+      "q": "Même lorsque les données brutes sont normalisées à l'entrée d'un réseau profond, pourquoi applique-t-on également la Batch Normalization à l'entrée des couches cachées ?",
+      "o": [
+        "Parce que les multiplications et additions à travers les couches déplacent sans cesse la distribution des activations et ralentissent l'apprentissage.",
+        "Parce que la normalisation initiale supprime toutes les valeurs supérieures à 1, obligeant les couches cachées à restaurer l'échelle d'origine.",
+        "Parce que la Batch Normalization remplace les filtres convolutifs par des poids entièrement connectés afin de n'utiliser qu'un seul biais par couche.",
+        "Parce que la normalisation d'entrée ne fonctionne qu'à l'entraînement, tandis que la Batch Normalization désactive la mise à jour des gradients."
+      ],
+      "e": "Même avec des entrées normalisées, les opérations successives des couches font dériver les distributions d'activations (Internal Covariate Shift). La Batch Normalization réaligne les mini-lots à chaque couche, accélérant fortement l'entraînement et autorisant des taux d'apprentissage plus élevés.",
+      "h": "Imaginez une chaîne d'assemblage : même si les pièces arrivent alignées au premier poste, que se passe-t-il en passant d'un poste au suivant sans contrôle intermédiaire ?"
+    },
+    "es": {
+      "q": "Incluso cuando los datos de entrada se normalizan antes de ingresar a una red neuronal profunda, ¿por qué se aplica también Batch Normalization a la entrada de las capas ocultas?",
+      "o": [
+        "Porque las multiplicaciones y sumas entre capas desplazan continuamente las distribuciones de activación y ralentizan el aprendizaje.",
+        "Porque la normalización inicial elimina todos los valores mayores que 1, obligando a las capas ocultas a restaurar las escalas originales.",
+        "Porque Batch Normalization sustituye los filtros convolucionales por pesos totalmente conectados para que cada capa comparta un único sesgo.",
+        "Porque la normalización de entrada solo actúa en entrenamiento, mientras que Batch Normalization desactiva por completo las actualizaciones de gradiente."
+      ],
+      "e": "Aunque las entradas comiencen normalizadas, las operaciones sucesivas alteran la distribución en cada capa (Internal Covariate Shift). Batch Normalization realinea los mini-lotes en cada capa, acelerando notablemente el entrenamiento y permitiendo tasas de aprendizaje mayores.",
+      "h": "Imagina una línea de montaje: aunque las piezas entren bien alineadas en la primera estación, ¿qué ocurre al pasar por las siguientes si no hay control intermedio?"
+    },
+    "it": {
+      "q": "Anche quando i dati grezzi vengono normalizzati prima di entrare in una rete neurale profonda, perché si applica la Batch Normalization anche all'ingresso degli strati nascosti?",
+      "o": [
+        "Perché le moltiplicazioni e somme tra gli strati spostano continuamente la distribuzione delle attivazioni rallentando l'apprendimento.",
+        "Perché la normalizzazione iniziale elimina tutti i valori superiori a 1, costringendo gli strati nascosti a ripristinare le scale originali.",
+        "Perché la Batch Normalization sostituisce i filtri convoluzionali con pesi completamente connessi affinché ogni strato condivida un solo bias.",
+        "Perché la normalizzazione iniziale opera solo in addestramento, mentre la Batch Normalization disattiva del tutto gli aggiornamenti del gradiente."
+      ],
+      "e": "Anche partendo da input normalizzati, le operazioni attraverso gli strati alterano nuovamente la distribuzione dei dati (Internal Covariate Shift). La Batch Normalization riallinea i mini-batch a ogni strato, velocizzando l'addestramento e consentendo learning rate più elevati.",
+      "h": "Immagina una catena di montaggio: anche se i pezzi entrano ordinati alla prima stazione, cosa succede tra una stazione e l'altra senza riallineamento?"
+    },
+    "ru": {
+      "q": "Зачем в глубоких нейронных сетях применять Batch Normalization на входе скрытых слоёв, даже если исходные входные данные уже были нормализованы?",
+      "o": [
+        "Потому что умножения и сложения на каждом слое постоянно смещают распределение активаций и замедляют обучение.",
+        "Потому что начальная нормализация удаляет все значения больше 1, и скрытые слои должны восстанавливать исходный масштаб пикселей.",
+        "Потому что Batch Normalization заменяет свёрточные фильтры полносвязными весами, оставляя лишь одно общее смещение на слой.",
+        "Потому что нормализация входа работает только на обучении, тогда как Batch Normalization полностью отключает обновление градиентов."
+      ],
+      "e": "Даже при нормализованном входе преобразования в слоях вызывают дрейф распределений активаций (Internal Covariate Shift). Batch Normalization заново выравнивает мини-батчи перед каждым слоем, ускоряя сходимость и позволяя использовать более высокий шаг обучения.",
+      "h": "Представьте конвейер на заводе: даже если детали ровно поступают на первый пост, что происходит между последующими станциями без промежуточного выравнивания?"
+    },
+    "ar": {
+      "q": "حتى عندما تُطبَّع البيانات الخام قبل إدخالها إلى شبكة عصبية عميقة، لماذا يُطبَّق التطبيع بالدفعات (Batch Normalization) أيضاً عند مدخل الطبقات المخفية؟",
+      "o": [
+        "لأن عمليات الضرب والجمع عبر الطبقات تزيح توزيعات التنشيطات باستمرار مما يبطئ التعلم.",
+        "لأن التطبيع الأولي يحذف جميع القيم الأكبر من 1، مما يضطر الطبقات المخفية إلى استعادة مقياس البكسلات الأصلي.",
+        "لأن Batch Normalization يستبدل المرشحات الالتفافية بأوزان كاملة الاتصال ليستخدم كل طبقة انحيازاً واحداً ثابتاً.",
+        "لأن تطبيع المدخلات يعمل في التدريب فقط، بينما يعطّل Batch Normalization تحديثات التدرج تماماً."
+      ],
+      "e": "حتى لو كانت المدخلات مُطبَّعة في البداية، فإن العمليات المتكررة عبر الطبقات تُخلّ بتوزيع القيم في ما يُعرف بانزياح المتغير المشترك الداخلي (Internal Covariate Shift). يعيد Batch Normalization محاذاة الدفعات الصغيرة في كل طبقة، مما يسرّع التدريب ويسمح بمعدلات تعلم أعلى.",
+      "h": "تخيل خط تجميع في مصنع: حتى لو بدأت القطع مرتبة في المحطة الأولى، ماذا يحدث لها أثناء انتقالها بين المحطات دون نقطة ضبط وتنظيم؟"
+    }
+  },
+  {
+    "id": "dlb-03",
+    "topic": "dlb",
+    "tier": 1,
+    "answer": 2,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "224×224×64 boyutundaki bir aktivasyon haritasına, boyutu 2×2 ve adımı (stride) 2 olan bir Max Pooling katmanı uygulandığında elde edilen çıktı boyutu ve bu katmandaki öğrenilebilir parametre sayısı nedir?",
+      "o": [
+        "Çıktı boyutu 112×112×32, öğrenilebilir parametre sayısı 256'dır.",
+        "Çıktı boyutu 112×112×64, öğrenilebilir parametre sayısı 64'tür.",
+        "Çıktı boyutu 112×112×64, öğrenilebilir parametre sayısı 0'dır.",
+        "Çıktı boyutu 224×224×32, öğrenilebilir parametre sayısı 0'dır."
+      ],
+      "e": "2×2 ve stride 2 ile Max Pooling yükseklik ve genişliği yarıya indirerek 112×112 yapar, ancak kanal sayısına (64) dokunmaz. Pooling yalnızca kural tabanlı seçim yaptığı ve ağırlık/bias içermediği için öğrenilebilir parametre sayısı 0'dır.",
+      "h": "Ortaklama (Pooling) işleminin kanal derinliğini değiştirip değiştirmediğini ve bu katmanda eğitilen herhangi bir ağırlık olup olmadığını hatırlayın."
+    },
+    "en": {
+      "q": "When a 2×2 Max Pooling layer with stride 2 is applied to a 224×224×64 activation map, what are the resulting output dimensions and the number of learnable parameters in this layer?",
+      "o": [
+        "Output shape 112×112×32 with 256 learnable parameters.",
+        "Output shape 112×112×64 with 64 learnable parameters.",
+        "Output shape 112×112×64 with 0 learnable parameters.",
+        "Output shape 224×224×32 with 0 learnable parameters."
+      ],
+      "e": "A 2×2 Max Pooling layer with stride 2 halves height and width to 112×112 while leaving the channel depth unchanged at 64. Because pooling applies a fixed selection rule with no weights or biases, it has 0 learnable parameters.",
+      "h": "Recall whether pooling alters the channel depth and whether picking the maximum value in each window requires any trained weights."
+    },
+    "de": {
+      "q": "Welche Ausgabegröße und wie viele lernbare Parameter ergeben sich, wenn auf eine 224×224×64-Aktivierungsmap eine 2×2-Max-Pooling-Schicht mit Stride 2 angewendet wird?",
+      "o": [
+        "Ausgabegröße 112×112×32 mit 256 lernbaren Parametern.",
+        "Ausgabegröße 112×112×64 mit 64 lernbaren Parametern.",
+        "Ausgabegröße 112×112×64 mit 0 lernbaren Parametern.",
+        "Ausgabegröße 224×224×32 mit 0 lernbaren Parametern."
+      ],
+      "e": "Ein 2×2-Max-Pooling mit Stride 2 halbiert Höhe und Breite auf 112×112, lässt die Kanalanzahl (64) jedoch unverändert. Da Pooling nur nach einer festen Regel den Maximalwert auswählt und weder Gewichte noch Bias besitzt, hat es 0 lernbare Parameter.",
+      "h": "Überlegen Sie, ob Pooling die Kanalanzahl verändert und ob für das Auswählen des Maximums Gewichte trainiert werden müssen."
+    },
+    "fr": {
+      "q": "Lorsqu'une couche de Max Pooling 2×2 avec un pas (stride) de 2 est appliquée à une carte d'activation de taille 224×224×64, quelles sont les dimensions de sortie et le nombre de paramètres entraînables de cette couche ?",
+      "o": [
+        "Forme de sortie 112×112×32 avec 256 paramètres entraînables.",
+        "Forme de sortie 112×112×64 avec 64 paramètres entraînables.",
+        "Forme de sortie 112×112×64 avec 0 paramètre entraînable.",
+        "Forme de sortie 224×224×32 avec 0 paramètre entraînable."
+      ],
+      "e": "Le Max Pooling 2×2 de pas 2 divise par deux la hauteur et la largeur (112×112) tout en conservant intacts les 64 canaux. Comme il applique une règle fixe sans poids ni biais, il contient exactement 0 paramètre entraînable.",
+      "h": "Rappelez-vous si le pooling modifie la profondeur des canaux et si le fait de retenir le maximum dans une fenêtre nécessite des poids appris."
+    },
+    "es": {
+      "q": "Al aplicar una capa de Max Pooling de 2×2 con paso (stride) 2 a un mapa de activación de 224×224×64, ¿cuáles son las dimensiones de salida y el número de parámetros entrenables de esta capa?",
+      "o": [
+        "Dimensión de salida 112×112×32 con 256 parámetros entrenables.",
+        "Dimensión de salida 112×112×64 con 64 parámetros entrenables.",
+        "Dimensión de salida 112×112×64 con 0 parámetros entrenables.",
+        "Dimensión de salida 224×224×32 con 0 parámetros entrenables."
+      ],
+      "e": "El Max Pooling 2×2 con stride 2 reduce a la mitad la altura y la anchura (112×112) sin alterar los 64 canales. Como solo selecciona el valor máximo mediante una regla fija sin pesos ni sesgos, posee 0 parámetros entrenables.",
+      "h": "Recuerda si el pooling modifica el número de canales y si elegir el máximo de cada ventana implica entrenar algún peso."
+    },
+    "it": {
+      "q": "Applicando uno strato di Max Pooling 2×2 con stride 2 a una mappa di attivazione 224×224×64, quali sono le dimensioni in uscita e il numero di parametri apprendibili di questo strato?",
+      "o": [
+        "Dimensione in uscita 112×112×32 con 256 parametri apprendibili.",
+        "Dimensione in uscita 112×112×64 con 64 parametri apprendibili.",
+        "Dimensione in uscita 112×112×64 con 0 parametri apprendibili.",
+        "Dimensione in uscita 224×224×32 con 0 parametri apprendibili."
+      ],
+      "e": "Un Max Pooling 2×2 con stride 2 dimezza altezza e larghezza a 112×112 mantenendo invariati i 64 canali. Poiché seleziona il massimo secondo una regola fissa senza pesi né bias, ha esattamente 0 parametri apprendibili.",
+      "h": "Ricorda se il pooling modifica la profondità dei canali e se scegliere il valore massimo in una finestra richieda pesi da addestrare."
+    },
+    "ru": {
+      "q": "Какими будут размерность выхода и число обучаемых параметров при применении слоя Max Pooling 2×2 с шагом (stride) 2 к карте активаций размером 224×224×64?",
+      "o": [
+        "Размер выхода 112×112×32 и 256 обучаемых параметров.",
+        "Размер выхода 112×112×64 и 64 обучаемых параметра.",
+        "Размер выхода 112×112×64 и 0 обучаемых параметров.",
+        "Размер выхода 224×224×32 и 0 обучаемых параметров."
+      ],
+      "e": "Max Pooling 2×2 с шагом 2 уменьшает высоту и ширину вдвое до 112×112, не изменяя число каналов (64). Поскольку слой просто выбирает максимум без весов и смещений, у него 0 обучаемых параметров.",
+      "h": "Вспомните, меняет ли пулинг количество каналов и нужны ли обучаемые веса для выбора максимального элемента в окне."
+    },
+    "ar": {
+      "q": "عند تطبيق طبقة Max Pooling بحجم 2×2 وخطوة (stride) تساوي 2 على خريطة تنشيط أبعادها 224×224×64، ما أبعاد الخرج وعدد المعاملات القابلة للتعلم في هذه الطبقة؟",
+      "o": [
+        "أبعاد الخرج 112×112×32 مع 256 معاملاً قابلاً للتعلم.",
+        "أبعاد الخرج 112×112×64 مع 64 معاملاً قابلاً للتعلم.",
+        "أبعاد الخرج 112×112×64 مع 0 معامل قابل للتعلم.",
+        "أبعاد الخرج 224×224×32 مع 0 معامل قابل للتعلم."
+      ],
+      "e": "تخفض طبقة Max Pooling بحجم 2×2 وخطوة 2 الارتفاع والعرض إلى النصف (112×112) دون تغيير عدد القنوات (64). ولأنها تعتمد قاعدة اختيار ثابتة دون أوزان أو انحيازات، فإن عدد معاملاتها القابلة للتعلم يساوي 0.",
+      "h": "تذكر هل تؤثر عملية التجميع (Pooling) على عمق القنوات، وهل يتطلب اختيار القيمة العظمى في كل نافذة أي أوزان مدربة."
+    }
+  },
+  {
+    "id": "dlb-04",
+    "topic": "dlb",
+    "tier": 2,
+    "answer": 3,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "64×64×32 boyutundaki bir giriş tensörüne uzamsal boyutu 3×3 olan 16 adet evrişim filtresi uygulanacaktır. Her bir filtrenin tam boyutu (derinlik dahil) ve oluşacak çıktı aktivasyon haritasının kanal sayısı sırasıyla nedir?",
+      "o": [
+        "Her filtre 3×3×16 boyutundadır; çıktı aktivasyon haritası 32 kanallı olur.",
+        "Her filtre 3×3×1 boyutundadır; çıktı aktivasyon haritası 16 kanallı olur.",
+        "Her filtre 3×3×32 boyutundadır; çıktı aktivasyon haritası 32 kanallı olur.",
+        "Her filtre 3×3×32 boyutundadır; çıktı aktivasyon haritası 16 kanallı olur."
+      ],
+      "e": "Evrişim kuralına göre bir filtrenin derinliği kendisine gelen girişin derinliğiyle (32) aynı olmak zorundadır, bu yüzden her filtre 3×3×32 boyutundadır. Katmanda kullanılan 16 farklı filtre ise 16 kanallı bir çıktı haritası üretir.",
+      "h": "Filtrenin derinliği ile çıktının derinliğini karıştırmayın: biri giriş kanallarını eşleştirir, diğeri kaç farklı özellik arandığını yansıtır."
+    },
+    "en": {
+      "q": "A convolutional layer applies 16 filters of spatial size 3×3 to a 64×64×32 input tensor. What are the full 3D dimensions of each single filter and the channel depth of the resulting output activation map?",
+      "o": [
+        "Each filter has shape 3×3×16, and the output activation map has 32 channels.",
+        "Each filter has shape 3×3×1, and the output activation map has 16 channels.",
+        "Each filter has shape 3×3×32, and the output activation map has 32 channels.",
+        "Each filter has shape 3×3×32, and the output activation map has 16 channels."
+      ],
+      "e": "A convolutional filter's depth must always match the input's channel depth (32), giving each filter a full shape of 3×3×32. Each of the 16 filters produces one output feature map, so the output depth is 16.",
+      "h": "Separate the two depths carefully: one must span all input channels during the dot product, while the other equals the number of distinct filters applied."
+    },
+    "de": {
+      "q": "Eine Faltungsschicht wendet 16 Filter der räumlichen Größe 3×3 auf einen 64×64×32-Eingabetensor an. Wie groß ist jeder einzelne Filter (inklusive Tiefe) und wie viele Kanäle hat die Ausgabekarte?",
+      "o": [
+        "Jeder Filter hat die Form 3×3×16, und die Ausgabekarte hat 32 Kanäle.",
+        "Jeder Filter hat die Form 3×3×1, und die Ausgabekarte hat 16 Kanäle.",
+        "Jeder Filter hat die Form 3×3×32, und die Ausgabekarte hat 32 Kanäle.",
+        "Jeder Filter hat die Form 3×3×32, und die Ausgabekarte hat 16 Kanäle."
+      ],
+      "e": "Die Tiefe eines Faltungsfilters muss zwingend der Kanaltiefe des Eingangs (32) entsprechen, sodass jeder Filter die Form 3×3×32 hat. Da 16 verschiedene Filter angewendet werden, entsteht eine Ausgabekarte mit 16 Kanälen.",
+      "h": "Trennen Sie die beiden Tiefen genau: Die Filtertiefe richtet sich nach dem Eingang, die Ausgabetiefe nach der Anzahl der verwendeten Filter."
+    },
+    "fr": {
+      "q": "Une couche convolutive applique 16 filtres de taille spatiale 3×3 à un tenseur d'entrée 64×64×32. Quelles sont les dimensions complètes de chaque filtre et le nombre de canaux de la carte d'activation en sortie ?",
+      "o": [
+        "Chaque filtre a une forme 3×3×16 et la carte de sortie possède 32 canaux.",
+        "Chaque filtre a une forme 3×3×1 et la carte de sortie possède 16 canaux.",
+        "Chaque filtre a une forme 3×3×32 et la carte de sortie possède 32 canaux.",
+        "Chaque filtre a une forme 3×3×32 et la carte de sortie possède 16 canaux."
+      ],
+      "e": "La profondeur d'un filtre doit impérativement égaler celle de l'entrée (32), donc chaque filtre mesure 3×3×32. Chacun des 16 filtres génère une carte de caractéristiques distincte, donnant 16 canaux en sortie.",
+      "h": "Distinguez bien les deux profondeurs : l'une épouse les canaux d'entrée lors du produit scalaire, l'autre correspond au nombre de filtres."
+    },
+    "es": {
+      "q": "Una capa convolucional aplica 16 filtros de tamaño espacial 3×3 a un tensor de entrada de 64×64×32. ¿Cuáles son las dimensiones completas de cada filtro y la profundidad en canales del mapa de activación de salida?",
+      "o": [
+        "Cada filtro tiene forma 3×3×16 y el mapa de salida tiene 32 canales.",
+        "Cada filtro tiene forma 3×3×1 y el mapa de salida tiene 16 canales.",
+        "Cada filtro tiene forma 3×3×32 y el mapa de salida tiene 32 canales.",
+        "Cada filtro tiene forma 3×3×32 y el mapa de salida tiene 16 canales."
+      ],
+      "e": "La profundidad de cada filtro debe coincidir obligatoriamente con la del tensor de entrada (32), por lo que su tamaño completo es 3×3×32. Como se aplican 16 filtros distintos, el mapa de salida tendrá 16 canales.",
+      "h": "No confundas las dos profundidades: una debe cubrir todos los canales de entrada y la otra depende de cuántos filtros distintos se usen."
+    },
+    "it": {
+      "q": "Uno strato convoluzionale applica 16 filtri di dimensione spaziale 3×3 a un tensore di ingresso 64×64×32. Quali sono le dimensioni complete di ciascun filtro e il numero di canali della mappa di attivazione in uscita?",
+      "o": [
+        "Ogni filtro ha forma 3×3×16 e la mappa in uscita ha 32 canali.",
+        "Ogni filtro ha forma 3×3×1 e la mappa in uscita ha 16 canali.",
+        "Ogni filtro ha forma 3×3×32 e la mappa in uscita ha 32 canali.",
+        "Ogni filtro ha forma 3×3×32 e la mappa in uscita ha 16 canali."
+      ],
+      "e": "La profondità di un filtro deve sempre coincidere con quella dell'ingresso (32), quindi ogni filtro misura 3×3×32. Ognuno dei 16 filtri produce un canale di caratteristiche separato, generando 16 canali in uscita.",
+      "h": "Separa chiaramente le due profondità: una deve corrispondere ai canali in ingresso, l'altra al numero di filtri applicati."
+    },
+    "ru": {
+      "q": "Свёрточный слой применяет 16 фильтров пространственного размера 3×3 ко входному тензору 64×64×32. Каковы полные размеры каждого фильтра и число каналов выходной карты активаций?",
+      "o": [
+        "Каждый фильтр имеет размер 3×3×16, а выходная карта содержит 32 канала.",
+        "Каждый фильтр имеет размер 3×3×1, а выходная карта содержит 16 каналов.",
+        "Каждый фильтр имеет размер 3×3×32, а выходная карта содержит 32 канала.",
+        "Каждый фильтр имеет размер 3×3×32, а выходная карта содержит 16 каналов."
+      ],
+      "e": "Глубина фильтра обязана совпадать с глубиной входа (32), поэтому полный размер каждого фильтра равен 3×3×32. Каждый из 16 фильтров формирует отдельную карту признаков, давая 16 каналов на выходе.",
+      "h": "Различайте две глубины: глубина самого фильтра определяется входными каналами, а глубина выхода — количеством фильтров в слое."
+    },
+    "ar": {
+      "q": "تطبّق طبقة التفافية 16 مرشحاً بحجم مكاني 3×3 على موتر إدخال أبعاده 64×64×32. ما الأبعاد الكاملة لكل مرشح منفرد، وما عدد قنوات خريطة التنشيط الناتجة؟",
+      "o": [
+        "أبعاد كل مرشح 3×3×16، وتحتوي خريطة الخرج على 32 قناة.",
+        "أبعاد كل مرشح 3×3×1، وتحتوي خريطة الخرج على 16 قناة.",
+        "أبعاد كل مرشح 3×3×32، وتحتوي خريطة الخرج على 32 قناة.",
+        "أبعاد كل مرشح 3×3×32، وتحتوي خريطة الخرج على 16 قناة."
+      ],
+      "e": "يجب أن يطابق عمق المرشح عمق الإدخال دائماً (32)، لذا يكون حجم كل مرشح 3×3×32. وبما أن الطبقة تستخدم 16 مرشحاً مختلفاً، فإن خريطة التنشيط الناتجة تمتلك 16 قناة.",
+      "h": "فرّق بين العمقين بدقة: عمق المرشح يطابق قنوات الإدخال، أما عمق الخرج فيساوي عدد المرشحات المطبَّقة."
+    }
+  },
+  {
+    "id": "dlb-05",
+    "topic": "dlb",
+    "tier": 2,
+    "answer": 0,
+    "source": "CNN Normalizasyon Teknikleri Rehberi",
+    "tr": {
+      "q": "Hem diğer görüntülerden (N) hem de diğer kanallardan (C) bağımsız olarak yalnızca tek bir görüntünün tek bir kanalındaki uzamsal boyutlar (H, W) üzerinde hesaplanan ve global kontrast farklarını sildiği için Stil Aktarımı ile GAN modellerinde öne çıkan normalizasyon yöntemi hangisidir?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "Instance Normalization her görüntünün her kanalını kendi (H, W) uzamsal düzleminde izole biçimde standartlaştırır. Bu sayede ışık ve kontrast gibi global stil farklarını ortadan kaldırarak Stil Aktarımı ve GAN mimarilerinde yüksek başarı sağlar.",
+      "h": "Bir albümdeki her fotoğrafın kırmızı kanalının kontrastını diğer fotoğraflara ve diğer renklere hiç bakmadan tek başına düzelten tekniği düşünün."
+    },
+    "en": {
+      "q": "Which normalization method operates independently of both other images (N) and other channels (C)—computing statistics strictly over (H, W) of one channel in one image—making it especially effective for Style Transfer and GANs by removing global contrast differences?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "Instance Normalization standardizes each channel of each single image strictly across its spatial (H, W) dimensions. By stripping away per-image brightness and contrast variations, it excels in neural Style Transfer and GAN architectures.",
+      "h": "Think of the method that adjusts a single color channel of a single photo in total isolation from both the rest of the batch and the other channels."
+    },
+    "de": {
+      "q": "Welche Normalisierungsmethode arbeitet unabhängig von anderen Bildern (N) und anderen Kanälen (C) – also ausschließlich über (H, W) eines einzelnen Kanals eines Bildes – und eignet sich durch das Entfernen globaler Kontrastunterschiede besonders für Style Transfer und GANs?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "Instance Normalization standardisiert jeden Kanal jedes einzelnen Bildes isoliert über seine räumlichen Dimensionen (H, W). Da sie globale Helligkeits- und Kontrastunterschiede entfernt, liefert sie bei Style Transfer und GANs hervorragende Ergebnisse.",
+      "h": "Denken Sie an das Verfahren, das jeden Farbkanal eines einzelnen Fotos völlig isoliert von anderen Fotos und anderen Farbkanälen abgleicht."
+    },
+    "fr": {
+      "q": "Quelle méthode de normalisation agit indépendamment des autres images (N) et des autres canaux (C) — uniquement sur (H, W) d'un seul canal d'une seule image — et excelle en transfert de style et dans les GAN en effaçant les écarts de contraste global ?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "L'Instance Normalization normalise isolément chaque canal de chaque image sur ses dimensions spatiales (H, W). En supprimant les variations globales de luminosité et de contraste, elle s'avère particulièrement adaptée au transfert de style et aux GAN.",
+      "h": "Pensez à la méthode qui règle le contraste d'un seul canal de couleur d'une seule photo sans tenir compte ni du reste du lot ni des autres canaux."
+    },
+    "es": {
+      "q": "¿Qué método de normalización opera de forma independiente tanto de otras imágenes (N) como de otros canales (C) —calculándose solo sobre (H, W) de un canal de una imagen— y destaca en transferencia de estilo y GAN al eliminar diferencias globales de contraste?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "Instance Normalization estandariza cada canal de cada imagen de manera aislada sobre sus dimensiones espaciales (H, W). Al eliminar diferencias globales de brillo y contraste, ofrece excelentes resultados en transferencia de estilo y redes GAN.",
+      "h": "Piensa en la técnica que ajusta el contraste de un único canal de color de una sola fotografía sin mirar otras fotos ni otros canales."
+    },
+    "it": {
+      "q": "Quale metodo di normalizzazione agisce in modo indipendente sia dalle altre immagini (N) sia dagli altri canali (C) — calcolandosi solo su (H, W) di un singolo canale di una singola immagine — ed eccelle nello Style Transfer e nelle GAN eliminando il contrasto globale?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "L'Instance Normalization standardizza isolatamente ciascun canale di ciascuna immagine lungo le dimensioni spaziali (H, W). Rimuovendo le differenze globali di luminosità e contrasto, è particolarmente efficace nello Style Transfer e nelle architetture GAN.",
+      "h": "Pensa alla tecnica che corregge un singolo canale di colore di una singola fotografia senza considerare né le altre immagini del batch né gli altri canali."
+    },
+    "ru": {
+      "q": "Какой метод нормализации работает независимо как от других изображений (N), так и от других каналов (C) — вычисляя статистики строго по (H, W) одного канала одного изображения — и особенно эффективен в переносе стиля и GAN за счёт удаления глобального контраста?",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "Instance Normalization стандартизирует каждый канал каждого отдельного изображения строго по его пространственным осям (H, W). Устраняя индивидуальные различия яркости и контраста, она отлично подходит для переноса стиля (Style Transfer) и GAN.",
+      "h": "Подумайте о методе, который выравнивает один цветовой канал одной фотографии полностью изолированно от остального батча и других каналов."
+    },
+    "ar": {
+      "q": "ما طريقة التطبيع التي تعمل بمعزل عن الصور الأخرى (N) والقنوات الأخرى (C) — بحساب الإحصاءات حصراً عبر الأبعاد المكانية (H, W) لقناة واحدة في صورة واحدة — وتتميز في نقل الأسلوب وشبكات GAN بإزالة فروق التباين العام؟",
+      "o": [
+        "Instance Normalization",
+        "Batch Normalization",
+        "Layer Normalization",
+        "Local Response Normalization"
+      ],
+      "e": "يقوم Instance Normalization بتوحيد كل قناة في كل صورة منفردة عبر أبعادها المكانية (H, W) فقط. وبإزالة فروق الإضاءة والتباين العام بين الصور، يحقق أداءً ممتازاً في نقل الأسلوب (Style Transfer) وشبكات GAN.",
+      "h": "فكر في الطريقة التي تضبط تباين قناة لون واحدة لصورة واحدة بمعزل تام عن بقية الدفعة وعن القنوات اللونية الأخرى."
+    }
+  },
+  {
+    "id": "dlb-06",
+    "topic": "dlb",
+    "tier": 2,
+    "answer": 1,
+    "source": "DR Detection - CoAtNet Hybrid Model",
+    "tr": {
+      "q": "Diyabetik Retinopati tespiti için geliştirilen CoAtNet hibrit boru hattında piksel değerleri 1./255 ile ölçeklenirken, doğrulama (val) ve test ImageDataGenerator yükleyicilerinde neden özellikle shuffle=False ayarı kullanılır?",
+      "o": [
+        "RGB retina fundus görüntülerini CoAtNet0 modeline vermeden önce tek kanallı gri tonlamalı tensörlere dönüştürmek için.",
+        "Örnek sırasını koruyarak tahminlerin karmaşıklık matrisi ve metrikler için gerçek etiketlerle eşleşmesi için.",
+        "Test aşamasında her mini-yığından sonra dengeli sınıf ağırlıklarını dinamik olarak yeniden hesaplamak için.",
+        "ImageDataGenerator'ın 299×299 boyutundaki retina görüntülerini tahmin öncesi 32×32 yamalara bölmesini zorunlu kılmak için."
+      ],
+      "e": "Veri yükleyiciler görüntüleri 299×299 RGB boyutuna getirip 1./255 ile [0, 1] aralığına ölçekler. Doğrulama ve test setlerinde shuffle=False ayarlanması, model.predict çıktılarının test_df.classes içindeki gerçek etiket sırasıyla eşleşmesini garanti ederek doğru karmaşıklık matrisi ve metrik hesabı sağlar.",
+      "h": "Test verileri karıştırılırsa modelin ürettiği tahmin dizisi ile gerçek sınıf etiketleri listesinin karşılaştırılmasında ne gibi bir sorun çıkacağını düşünün."
+    },
+    "en": {
+      "q": "In the Diabetic Retinopathy CoAtNet pipeline, while pixel intensities are rescaled by 1./255, why is shuffle=False explicitly configured on the validation and test ImageDataGenerator loaders?",
+      "o": [
+        "To convert RGB retinal fundus images into single-channel grayscale tensors before feeding them into CoAtNet0.",
+        "To preserve sample order so predictions align with true labels when computing the confusion matrix and metrics.",
+        "To recompute balanced class weights dynamically from each evaluation mini-batch during test inference.",
+        "To force ImageDataGenerator to split 299×299 retinal images into 32×32 patches prior to prediction."
+      ],
+      "e": "The generators resize retinal images to 299×299 RGB and rescale pixels by 1./255 into [0, 1]. Setting shuffle=False on validation and test loaders preserves sample order so model.predict outputs align one-to-one with test_df.classes for accurate confusion matrix and metric calculation.",
+      "h": "Consider what happens when comparing predicted class indices against the stored ground-truth label list if the test generator shuffles the samples."
+    },
+    "de": {
+      "q": "Warum wird in der CoAtNet-Pipeline zur Erkennung diabetischer Retinopathie bei gleichzeitiger Skalierung der Pixelwerte mit 1./255 für die Validierungs- und Test-ImageDataGenerator-Loader explizit shuffle=False gesetzt?",
+      "o": [
+        "Um RGB-Netzhautbilder vor der Übergabe an CoAtNet0 in einkanalige Graustufentensoren umzuwandeln.",
+        "Um die Reihenfolge zu wahren, damit Vorhersagen exakt zu den Labels für Konfusionsmatrix und Metriken passen.",
+        "Um während der Testinferenz nach jedem Mini-Batch die ausgewogenen Klassengewichte dynamisch neu zu berechnen.",
+        "Um ImageDataGenerator zu zwingen, 299×299-Netzhautbilder vor der Vorhersage in 32×32-Ausschnitte zu zerlegen."
+      ],
+      "e": "Die Datenloader skalieren die 299×299-RGB-Bilder mit 1./255 in den Bereich [0, 1]. Durch shuffle=False bei Validierung und Test bleibt die Reihenfolge erhalten, sodass die Ausgaben von model.predict exakt zu test_df.classes für Konfusionsmatrix und Metriken passen.",
+      "h": "Überlegen Sie, was beim Abgleich der vorhergesagten Klassen mit der gespeicherten Liste wahrer Labels passiert, wenn der Test-Loader die Bilder mischt."
+    },
+    "fr": {
+      "q": "Dans le pipeline CoAtNet de détection de la rétinopathie diabétique, tandis que les pixels sont mis à l'échelle par 1./255, pourquoi l'option shuffle=False est-elle explicitement activée sur les générateurs ImageDataGenerator de validation et de test ?",
+      "o": [
+        "Pour convertir les images rétiniennes RVB en tenseurs en niveaux de gris à un canal avant leur passage dans CoAtNet0.",
+        "Pour garder l'ordre des échantillons afin d'aligner prédictions et vraies étiquettes pour les métriques.",
+        "Pour recalculer dynamiquement les poids de classes équilibrés à chaque mini-lot durant l'inférence de test.",
+        "Pour forcer ImageDataGenerator à découper les images rétiniennes 299×299 en vignettes 32×32 avant la prédiction."
+      ],
+      "e": "Les générateurs redimensionnent les images en 299×299 RVB et ramènent les pixels dans [0, 1] via 1./255. L'option shuffle=False en validation et en test préserve l'ordre exact afin que les sorties de model.predict correspondent terme à terme à test_df.classes.",
+      "h": "Demandez-vous ce qui se passerait lors de la comparaison entre les prédictions et la liste des vraies classes si le générateur de test mélangeait les images."
+    },
+    "es": {
+      "q": "En el pipeline de CoAtNet para la detección de retinopatía diabética, mientras los píxeles se reescalan con 1./255, ¿por qué se configura explícitamente shuffle=False en los cargadores ImageDataGenerator de validación y prueba?",
+      "o": [
+        "Para convertir las imágenes retinianas RGB en tensores de escala de grises de un solo canal antes de entrar en CoAtNet0.",
+        "Para mantener el orden de muestras y alinear predicciones con etiquetas reales al calcular matriz y métricas.",
+        "Para recalcular dinámicamente los pesos de clase balanceados en cada mini-lote durante la inferencia de prueba.",
+        "Para obligar a ImageDataGenerator a dividir las imágenes retinianas de 299×299 en parches de 32×32 antes de predecir."
+      ],
+      "e": "Los generadores redimensionan las imágenes a 299×299 RGB y las reescalan con 1./255 al intervalo [0, 1]. Fijar shuffle=False en validación y prueba preserva el orden para que model.predict se alinee exactamente con test_df.classes al calcular la matriz de confusión.",
+      "h": "Piensa qué ocurriría al comparar las predicciones del modelo con la lista almacenada de etiquetas verdaderas si el generador de prueba mezclara los ejemplos."
+    },
+    "it": {
+      "q": "Nella pipeline CoAtNet per il rilevamento della retinopatia diabetica, mentre i pixel sono riscalati con 1./255, perché si imposta esplicitamente shuffle=False sui generatori ImageDataGenerator di validazione e test?",
+      "o": [
+        "Per convertire le immagini retiniche RGB in tensori in scala di grigi a singolo canale prima di fornirle a CoAtNet0.",
+        "Per mantenere l'ordine dei campioni e allineare predizioni ed etichette reali nel calcolo delle metriche.",
+        "Per ricalcolare dinamicamente i pesi bilanciati delle classi a ogni mini-batch durante l'inferenza di test.",
+        "Per forzare ImageDataGenerator a suddividere le immagini retiniche 299×299 in riquadri 32×32 prima della predizione."
+      ],
+      "e": "I generatori ridimensionano le immagini a 299×299 RGB e le normalizzano in [0, 1] con 1./255. Impostare shuffle=False in validazione e test mantiene l'ordine invariato, allineando le predizioni di model.predict a test_df.classes per la matrice di confusione.",
+      "h": "Pensa a cosa accadrebbe confrontando le predizioni del modello con l'elenco delle etichette reali se il generatore di test mescolasse le immagini."
+    },
+    "ru": {
+      "q": "Почему в пайплайне CoAtNet для диагностики диабетической ретинопатии при масштабировании пикселей через 1./255 для валидационного и тестового загрузчиков ImageDataGenerator явно задаётся shuffle=False?",
+      "o": [
+        "Чтобы преобразовать цветные RGB-снимки сетчатки в одноканальные полутоновые тензоры перед подачей в CoAtNet0.",
+        "Чтобы сохранить порядок примеров и точно сопоставить предсказания с истинными метками для матрицы ошибок.",
+        "Чтобы динамически пересчитывать сбалансированные веса классов на каждом мини-батче во время тестирования.",
+        "Чтобы заставить ImageDataGenerator разрезать снимки 299×299 на фрагменты 32×32 перед предсказанием."
+      ],
+      "e": "Генераторы приводят снимки к формату 299×299 RGB и масштабируют пиксели в диапазон [0, 1] через 1./255. Параметр shuffle=False на валидации и тесте сохраняет порядок выборки, чтобы выходы model.predict точно совпадали с test_df.classes при построении матрицы ошибок.",
+      "h": "Подумайте, что произойдёт при сопоставлении предсказаний модели со списком истинных меток, если тестовый генератор перемешает изображения."
+    },
+    "ar": {
+      "q": "في خط معالجة CoAtNet لاكتشاف اعتلال الشبكية السكري، بينما يُعاد تحجيم قيم البكسل بالمعامل 1./255، لماذا يُضبط الخيار shuffle=False صراحةً في محملات ImageDataGenerator الخاصة بالتحقق والاختبار؟",
+      "o": [
+        "لتحويل صور قاع العين الملونة RGB إلى موترات رمادية أحادية القناة قبل إدخالها إلى CoAtNet0.",
+        "للحفاظ على ترتيب العينات لمطابقة التنبؤات مع التسميات الحقيقية عند حساب مصفوفة الالتباس والمقاييس.",
+        "لإعادة حساب أوزان الفئات المتوازنة ديناميكياً بعد كل دفعة صغيرة أثناء الاستدلال الاختباري.",
+        "لإجبار ImageDataGenerator على تقسيم صور الشبكية 299×299 إلى رقع بحجم 32×32 قبل التنبؤ."
+      ],
+      "e": "تقوم مولدات البيانات بتغيير حجم الصور إلى 299×299 RGB وتحجيم البكسلات إلى [0, 1] عبر 1./255. ويضمن تعيين shuffle=False في التحقق والاختبار بقاء ترتيب التنبؤات متطابقاً واحداً لواحد مع test_df.classes لحساب مصفوفة الالتباس والمقاييس بدقة.",
+      "h": "فكر فيما سيحدث عند مقارنة قائمة الفئات المتنبأ بها مع قائمة التسميات الحقيقية المخزنة إذا قام مولد الاختبار ببعثرة ترتيب الصور."
+    }
+  },
+  {
+    "id": "dlb-07",
+    "topic": "dlb",
+    "tier": 3,
+    "answer": 2,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "42×42 uzamsal boyutundaki bir giriş tensörüne, F = 7 (7×7) boyutunda bir evrişim filtresi, sıfır dolgu P = 2 ve adım (stride) S = 2 ile uygulanıyor. Elde edilen çıktının uzamsal boyutu ne olur?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Çıktı boyutu ⌊(N + 2P − F) / S⌋ + 1 formülüyle hesaplanır: ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19.5⌋ + 1 = 19 + 1 = 20. Dolayısıyla çıktı uzamsal boyutu 20×20 olur.",
+      "h": "Dolgunun her iki kenara eklendiğini (2P) unutmayın; bölme sonucunu aşağı yuvarladıktan (floor) sonra 1 ekleyin."
+    },
+    "en": {
+      "q": "A 7×7 convolutional filter (F = 7) is applied to a 42×42 input tensor with zero padding P = 2 and stride S = 2. What is the resulting spatial output size?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Using the CNN output formula ⌊(N + 2P − F) / S⌋ + 1: ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19.5⌋ + 1 = 19 + 1 = 20. Thus the spatial output dimension is 20×20.",
+      "h": "Remember that zero padding is added to both sides (2P), and after dividing by the stride you take the floor before adding 1."
+    },
+    "de": {
+      "q": "Ein 7×7-Faltungsfilter (F = 7) wird mit Zero Padding P = 2 und Stride S = 2 auf einen 42×42-Eingabetensor angewendet. Welche räumliche Ausgabegröße entsteht?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Mit der Formel ⌊(N + 2P − F) / S⌋ + 1 ergibt sich ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19,5⌋ + 1 = 19 + 1 = 20. Die räumliche Ausgabegröße beträgt somit 20×20.",
+      "h": "Beachten Sie, dass Padding auf beiden Seiten hinzugefügt wird (2P) und der Quotient vor dem Addieren von 1 abgerundet (Floor) wird."
+    },
+    "fr": {
+      "q": "Un filtre convolutif 7×7 (F = 7) est appliqué à un tenseur d'entrée 42×42 avec un remplissage par zéros P = 2 et un pas S = 2. Quelle est la taille spatiale de sortie ?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Selon la formule ⌊(N + 2P − F) / S⌋ + 1, on obtient ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19,5⌋ + 1 = 19 + 1 = 20. La sortie spatiale est donc 20×20.",
+      "h": "N'oubliez pas que le padding s'ajoute des deux côtés (2P) et qu'il faut prendre la partie entière inférieure avant d'ajouter 1."
+    },
+    "es": {
+      "q": "Se aplica un filtro convolucional de 7×7 (F = 7) a un tensor de entrada de 42×42 con relleno de ceros P = 2 y paso (stride) S = 2. ¿Cuál es el tamaño espacial de salida?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Aplicando la fórmula ⌊(N + 2P − F) / S⌋ + 1: ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19,5⌋ + 1 = 19 + 1 = 20. Por tanto, el tamaño espacial de salida es 20×20.",
+      "h": "Recuerda sumar el relleno por ambos lados (2P) y redondear hacia abajo (función piso) el resultado de la división antes de sumar 1."
+    },
+    "it": {
+      "q": "Un filtro convoluzionale 7×7 (F = 7) viene applicato a un tensore di ingresso 42×42 con zero padding P = 2 e stride S = 2. Qual è la dimensione spaziale in uscita?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "Con la formula ⌊(N + 2P − F) / S⌋ + 1 si ottiene ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19,5⌋ + 1 = 19 + 1 = 20. La dimensione spaziale di uscita è quindi 20×20.",
+      "h": "Ricorda che il padding si aggiunge su entrambi i lati (2P) e che dopo la divisione per lo stride occorre arrotondare per difetto prima di aggiungere 1."
+    },
+    "ru": {
+      "q": "Свёрточный фильтр 7×7 (F = 7) применяется ко входному тензору 42×42 с нулевым дополнением P = 2 и шагом S = 2. Каким будет пространственный размер выхода?",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "По формуле ⌊(N + 2P − F) / S⌋ + 1 получаем ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19,5⌋ + 1 = 19 + 1 = 20. Следовательно, пространственный размер выхода равен 20×20.",
+      "h": "Не забудьте учесть дополнение с обеих сторон (2P) и округлить результат деления вниз (floor) перед прибавлением единицы."
+    },
+    "ar": {
+      "q": "يُطبَّق مرشح التفافي بحجم 7×7 (F = 7) على موتر إدخال أبعاده المكانية 42×42 مع حشو صفري P = 2 وخطوة S = 2. ما الأبعاد المكانية للخرج الناتج؟",
+      "o": [
+        "18×18",
+        "19×19",
+        "20×20",
+        "21×21"
+      ],
+      "e": "باستخدام الصيغة ⌊(N + 2P − F) / S⌋ + 1 نحصل على: ⌊(42 + 2×2 − 7) / 2⌋ + 1 = ⌊39 / 2⌋ + 1 = ⌊19.5⌋ + 1 = 19 + 1 = 20. وبالتالي تكون الأبعاد المكانية للخرج 20×20.",
+      "h": "تذكر أن الحشو الصفري يُضاف إلى كلا الجانبين (2P)، وبعد القسمة على الخطوة تأخذ الجزء الصحيح الأدنى (floor) ثم تضيف 1."
+    }
+  },
+  {
+    "id": "dlb-08",
+    "topic": "dlb",
+    "tier": 3,
+    "answer": 3,
+    "source": "Derin Öğrenmede Normalizasyon",
+    "tr": {
+      "q": "Donanım belleği kısıtları nedeniyle yığın boyutunun (batch size) 1 veya 2 tutulmak zorunda olduğu yüksek çözünürlüklü tıbbi görüntüleme veya nesne tespiti görevlerinde, Batch Normalization yerine neden Group Normalization tercih edilir?",
+      "o": [
+        "Batch Normalization üçten fazla renk kanalına sahip tensörlerle çalışamadığı, Group Normalization ise sınırsız kanalı desteklediği için.",
+        "Group Normalization aktivasyonlar yerine doğrudan evrişim ağırlık vektörlerini normalize ederek aktivasyon fonksiyonlarını gereksiz kıldığı için.",
+        "Group Normalization her adımda tüm eğitim veri seti üzerinden istatistik topladığı ve çözünürlük duyarlılığını sıfırladığı için.",
+        "Batch Normalization küçük yığınlarda bozulurken, Group Normalization her örneğin kanal gruplarını yığından bağımsız normalize ettiği için."
+      ],
+      "e": "Batch Normalization, yığın boyutu 1–2 gibi çok küçük değerlere indiğinde istatistik kestirimi bozulduğu için çöker. Katman ve Örneklem normalizasyonu arasında bir uzlaşma olan Group Normalization, tek bir örneğin kanallarını gruplara ayırarak yığın boyutundan bağımsız kararlı normalizasyon sağlar.",
+      "h": "Yığın boyutu 1 veya 2 olduğunda yığın üzerinden ortalama-varyans almanın güvenilirliğini ve tek bir örneğin kanallarını alt gruplara bölmenin avantajını düşünün."
+    },
+    "en": {
+      "q": "In high-resolution medical imaging or object detection where GPU memory restricts the batch size to 1 or 2, why is Group Normalization preferred over Batch Normalization?",
+      "o": [
+        "Because Batch Normalization cannot operate on tensors with more than three color channels, whereas Group Normalization supports arbitrary depth.",
+        "Because Group Normalization normalizes convolutional weight vectors directly instead of activations, making non-linear activations unnecessary.",
+        "Because Group Normalization aggregates statistics across the entire training dataset on every step, removing sensitivity to resolution.",
+        "Because Batch Normalization degrades on tiny batches, whereas Group Normalization normalizes channel groups per sample independently."
+      ],
+      "e": "Batch Normalization breaks down when the mini-batch size drops to 1 or 2 due to unreliable batch statistics. Acting as a compromise between Layer and Instance Normalization, Group Normalization partitions each single sample's channels into groups and normalizes them independently of batch size.",
+      "h": "Think about what happens to mini-batch mean and variance estimates when only 1 or 2 images fit in memory, and how splitting one sample's channels into subsets solves it."
+    },
+    "de": {
+      "q": "Warum wird bei hochauflösender medizinischer Bildgebung oder Objekterkennung, wo der GPU-Speicher die Batch-Größe auf 1 oder 2 begrenzt, Group Normalization gegenüber Batch Normalization bevorzugt?",
+      "o": [
+        "Weil Batch Normalization nicht auf Tensoren mit mehr als drei Farbkanälen anwendbar ist, während Group Normalization beliebige Tiefen unterstützt.",
+        "Weil Group Normalization statt der Aktivierungen direkt die Faltungsgewichte normalisiert und Aktivierungsfunktionen überflüssig macht.",
+        "Weil Group Normalization in jedem Schritt Statistiken über den gesamten Trainingsdatensatz mittelt und die Auflösungsabhängigkeit beseitigt.",
+        "Weil Batch Normalization bei winzigen Batches einbricht, während Group Normalization Kanalgruppen je Bild batch-unabhängig normalisiert."
+      ],
+      "e": "Bei Batch-Größen von 1 oder 2 liefert Batch Normalization unzuverlässige Statistiken und bricht ein. Group Normalization bildet einen Kompromiss zwischen Layer und Instance Normalization, indem sie die Kanäle eines einzelnen Beispiels in Gruppen teilt und unabhängig von der Batch-Größe normalisiert.",
+      "h": "Überlegen Sie, wie verlässlich Batch-Mittelwert und Varianz bei nur 1 bis 2 Bildern sind und welchen Ausweg das Gruppieren der Kanäle eines einzelnen Bildes bietet."
+    },
+    "fr": {
+      "q": "En imagerie médicale haute résolution ou en détection d'objets, lorsque la mémoire GPU limite la taille de lot (batch size) à 1 ou 2, pourquoi préfère-t-on Group Normalization à Batch Normalization ?",
+      "o": [
+        "Parce que Batch Normalization ne fonctionne pas sur des tenseurs de plus de trois canaux, contrairement à Group Normalization.",
+        "Parce que Group Normalization normalise directement les vecteurs de poids convolutifs plutôt que les activations, rendant les activations non linéaires inutiles.",
+        "Parce que Group Normalization agrège les statistiques sur tout l'ensemble d'entraînement à chaque itération, supprimant l'effet de la résolution.",
+        "Parce que Batch Normalization se dégrade sur de petits lots, alors que Group Normalization normalise des groupes de canaux par échantillon."
+      ],
+      "e": "Batch Normalization échoue lorsque la taille de lot tombe à 1 ou 2 en raison d'estimations statistiques instables. Compromis entre Layer et Instance Normalization, Group Normalization divise les canaux d'un seul exemple en groupes et les normalise sans dépendre de la taille du lot.",
+      "h": "Réfléchissez à la fiabilité des statistiques de lot avec seulement 1 ou 2 images en mémoire et à l'intérêt de regrouper les canaux d'une même image."
+    },
+    "es": {
+      "q": "En imágenes médicas de alta resolución o detección de objetos, donde la memoria de GPU limita el tamaño de lote (batch size) a 1 o 2, ¿por qué se prefiere Group Normalization frente a Batch Normalization?",
+      "o": [
+        "Porque Batch Normalization no admite tensores con más de tres canales de color, mientras que Group Normalization acepta cualquier profundidad.",
+        "Porque Group Normalization normaliza directamente los vectores de pesos convolucionales en vez de las activaciones, eliminando las funciones de activación.",
+        "Porque Group Normalization acumula estadísticas de todo el conjunto de entrenamiento en cada paso, anulando la sensibilidad a la resolución.",
+        "Porque Batch Normalization se degrada en lotes diminutos, mientras que Group Normalization normaliza grupos de canales en cada muestra."
+      ],
+      "e": "Batch Normalization pierde eficacia cuando el tamaño de lote baja a 1 o 2 debido a estadísticas poco fiables. Como compromiso entre Layer e Instance Normalization, Group Normalization divide los canales de cada muestra en grupos y los normaliza sin depender del tamaño de lote.",
+      "h": "Piensa qué tan fiables son la media y la varianza de un lote de solo 1 o 2 imágenes y cómo ayuda dividir los canales de una sola muestra en grupos."
+    },
+    "it": {
+      "q": "Nell'imaging medico ad alta risoluzione o nell'object detection, dove la memoria GPU limita la batch size a 1 o 2, perché si preferisce Group Normalization rispetto a Batch Normalization?",
+      "o": [
+        "Perché Batch Normalization non può operare su tensori con più di tre canali, mentre Group Normalization gestisce qualsiasi profondità.",
+        "Perché Group Normalization normalizza direttamente i vettori dei pesi convoluzionali anziché le attivazioni, rendendo superflue le attivazioni non lineari.",
+        "Perché Group Normalization aggrega le statistiche sull'intero dataset di addestramento a ogni passo, azzerando la sensibilità alla risoluzione.",
+        "Perché Batch Normalization degrada con batch minuscoli, mentre Group Normalization normalizza gruppi di canali per singolo campione."
+      ],
+      "e": "Batch Normalization fallisce con batch size pari a 1 o 2 perché le statistiche di batch diventano instabili. Compromesso tra Layer e Instance Normalization, Group Normalization suddivide i canali di un singolo campione in gruppi e li normalizza indipendentemente dalla batch size.",
+      "h": "Considera quanto siano affidabili media e varianza calcolate su appena 1 o 2 immagini e come suddividere i canali del singolo esempio risolva il limite."
+    },
+    "ru": {
+      "q": "Почему в высокодетальной медицинской визуализации и детекции объектов, где память GPU ограничивает размер батча до 1 или 2, вместо Batch Normalization выбирают Group Normalization?",
+      "o": [
+        "Потому что Batch Normalization не работает с тензорами, содержащими более трёх цветовых каналов, в отличие от Group Normalization.",
+        "Потому что Group Normalization нормализует непосредственно векторы свёрточных весов вместо активаций, устраняя необходимость в функциях активации.",
+        "Потому что Group Normalization собирает статистики по всему обучающему датасету на каждом шаге, убирая зависимость от разрешения.",
+        "Потому что Batch Normalization деградирует на малых батчах, а Group Normalization нормализует группы каналов в каждом примере отдельно."
+      ],
+      "e": "При размере батча 1–2 оценки среднего и дисперсии в Batch Normalization становятся ненадёжными и качество падает. Group Normalization — компромисс между Layer и Instance Normalization — разбивает каналы одного примера на группы и не зависит от размера батча.",
+      "h": "Подумайте, насколько точны статистики по батчу из 1–2 изображений и как разбиение каналов одного образца на группы устраняет эту зависимость."
+    },
+    "ar": {
+      "q": "في التصوير الطبي عالي الدقة أو اكتشاف الكائنات حيث تفرض ذاكرة GPU حجم دفعة (batch size) يساوي 1 أو 2، لماذا يُفضَّل Group Normalization على Batch Normalization؟",
+      "o": [
+        "لأن Batch Normalization لا يعمل على موترات تحتوي أكثر من ثلاث قنوات لونية، بينما يدعم Group Normalization أي عمق.",
+        "لأن Group Normalization يطبّع متجهات الأوزان الالتفافية مباشرة بدلاً من التنشيطات، مما يلغي الحاجة إلى دوال التنشيط.",
+        "لأن Group Normalization يجمع الإحصاءات عبر كامل مجموعة التدريب في كل خطوة مما يلغي التأثر بالدقة المكانية.",
+        "لأن Batch Normalization يتدهور مع الدفعات الصغيرة، بينما يطبّع Group Normalization مجموعات القنوات لكل عينة بمعزل عن الدفعة."
+      ],
+      "e": "ينهار أداء Batch Normalization عند هبوط حجم الدفعة إلى 1 أو 2 بسبب عدم استقرار إحصاءات الدفعة. وبوصفه حلاً وسطاً بين Layer وInstance Normalization، يقسم Group Normalization قنوات العينة الواحدة إلى مجموعات ويطبّعها دون اعتماد على حجم الدفعة.",
+      "h": "فكر في مدى موثوقية المتوسط والتباين المحسوبين من صورة واحدة أو صورتين فقط، وكيف يعالج تقسيم قنوات العينة الواحدة إلى مجموعات هذه المشكلة."
+    }
+  },
+  {
+    "id": "dlb-09",
+    "topic": "dlb",
+    "tier": 3,
+    "answer": 0,
+    "source": "CNN Normalizasyon Teknikleri Rehberi",
+    "tr": {
+      "q": "(N, C, H, W) boyutlarındaki 4 boyutlu bir CNN aktivasyon tensöründe Layer Normalization (Katman Normalizasyonu) ortalama ve varyansı hangi boyutlar üzerinden hesaplar ve neden Transformer mimarileri ile küçük yığınlı eğitimlerde yaygındır?",
+      "o": [
+        "Her tekil görüntü için C, H, W kanal ve uzamsal boyutları üzerinden hesaplanır; böylece yığın boyutu N'den tamamen bağımsızdır.",
+        "Her bir kanal C için yığındaki tüm görüntüler ile N, H, W eksenleri üzerinden hesaplanır; dolayısıyla büyük yığın boyutlarına dayanır.",
+        "Tek bir görüntünün tek bir kanalı içinde yalnızca H, W uzamsal boyutları üzerinden hesaplanır; kanallar arası istatistikleri tamamen izole eder.",
+        "Yalnızca tek bir h, w piksel konumunda komşu kanallar boyunca hesaplanır; aynı noktadaki kanallar arasında yerel rekabet oluşturur."
+      ],
+      "e": "Layer Normalization, yığın boyutu N'den tamamen bağımsız olarak tek bir örneğin tüm kanalları ve uzamsal boyutları (C, H, W) üzerinden ortalama ve varyans hesaplar. Bu özellik onu NLP'deki Transformer/RNN mimarilerinde standart ve küçük yığınlı CNN eğitimlerinde güvenilir kılar.",
+      "h": "Bir öğrencinin sınav başarısını sınıftaki diğer öğrencilere bakmadan, yalnızca kendi girdiği tüm derslerin ortalamasına göre değerlendiren analojiyi hatırlayın."
+    },
+    "en": {
+      "q": "On a 4D CNN activation tensor of shape (N, C, H, W), over which dimensions does Layer Normalization compute its mean and variance, and why is it widely adopted in Transformers and small-batch training?",
+      "o": [
+        "Across axes C, H, W for each individual sample, making it completely independent of the batch dimension N.",
+        "Across axes N, H, W separately for each channel C, relying on a sufficiently large mini-batch size N.",
+        "Across axes H, W for one channel of one sample at a time, isolating every feature map from all other channels.",
+        "Across neighboring channels along axis C at a single h, w pixel coordinate, enforcing local cross-channel competition."
+      ],
+      "e": "Layer Normalization computes statistics per single sample across all of its channels and spatial locations (C, H, W), completely ignoring the batch axis N. This batch-size independence makes it standard in Transformers and RNNs and reliable for CNNs with tiny batches.",
+      "h": "Recall the analogy of evaluating a single student across all of their own subjects without comparing them to any other student in the class."
+    },
+    "de": {
+      "q": "Über welche Dimensionen eines 4D-CNN-Aktivierungstensors (N, C, H, W) berechnet Layer Normalization Mittelwert und Varianz, und warum ist sie bei Transformern sowie kleinen Batches weit verbreitet?",
+      "o": [
+        "Über die Achsen C, H, W für jede einzelne Stichprobe, wodurch sie vollständig unabhängig von der Batch-Dimension N ist.",
+        "Über die Achsen N, H, W getrennt für jeden Kanal C, weshalb sie eine ausreichend große Mini-Batch-Größe N voraussetzt.",
+        "Über die Achsen H, W jeweils für einen einzelnen Kanal eines einzelnen Bildes, wodurch alle Kanäle voneinander isoliert bleiben.",
+        "Über benachbarte Kanäle entlang der Achse C an einer einzelnen Pixelposition mit den Koordinaten h und w, um lokalen Kanalwettbewerb zu erzeugen."
+      ],
+      "e": "Layer Normalization berechnet Mittelwert und Varianz für jedes einzelne Bild über alle Kanäle und Raumdimensionen (C, H, W), völlig unabhängig von N. Deshalb ist sie in Transformern und RNNs Standard und auch bei CNNs mit sehr kleinen Batches zuverlässig.",
+      "h": "Denken Sie an die Analogie, bei der ein einzelner Schüler anhand seines eigenen Schnitts über alle Fächer bewertet wird – ganz ohne Vergleich mit der Klasse."
+    },
+    "fr": {
+      "q": "Sur un tenseur d'activation CNN à 4 dimensions (N, C, H, W), sur quels axes la Layer Normalization calcule-t-elle la moyenne et la variance, et pourquoi est-elle standard dans les Transformers et les petits lots ?",
+      "o": [
+        "Sur les axes C, H et W pour chaque échantillon individuel, ce qui la rend totalement indépendante de la taille de lot N.",
+        "Sur les axes N, H et W séparément pour chaque canal C, ce qui nécessite un mini-lot N suffisamment grand.",
+        "Sur les axes H et W pour un seul canal d'un seul échantillon à la fois, en isolant chaque carte de caractéristiques.",
+        "Sur les canaux voisins le long de l'axe C en un seul pixel de coordonnées h et w, créant une compétition locale entre canaux."
+      ],
+      "e": "La Layer Normalization calcule les statistiques pour chaque exemple séparément sur tous ses canaux et positions spatiales (C, H, W), sans dépendre de l'axe N. Cette indépendance vis-à-vis du lot en fait la norme dans les Transformers et un atout pour les CNN à petits lots.",
+      "h": "Souvenez-vous de l'analogie où l'on évalue un élève uniquement par rapport à sa propre moyenne dans toutes ses matières, sans regarder le reste de la classe."
+    },
+    "es": {
+      "q": "En un tensor de activación CNN de 4 dimensiones (N, C, H, W), ¿sobre qué ejes calcula Layer Normalization la media y la varianza, y por qué es estándar en Transformers y entrenamientos con lotes pequeños?",
+      "o": [
+        "Sobre los ejes C, H y W para cada muestra individual, haciéndola completamente independiente del tamaño de lote N.",
+        "Sobre los ejes N, H y W por separado para cada canal C, dependiendo de un tamaño de mini-lote N suficientemente grande.",
+        "Sobre los ejes H y W para un solo canal de una sola muestra a la vez, aislando cada mapa de características de los demás canales.",
+        "Sobre canales vecinos a lo largo del eje C en una única coordenada espacial h y w, imponiendo competencia local entre canales."
+      ],
+      "e": "Layer Normalization calcula la media y la varianza de cada muestra individual a través de todos sus canales y dimensiones espaciales (C, H, W), sin depender del eje N. Por ello es estándar en Transformers y RNN, y muy útil en CNN con lotes pequeños.",
+      "h": "Recuerda la analogía de evaluar a un estudiante según su propio promedio en todas las asignaturas, sin compararlo con otros compañeros de clase."
+    },
+    "it": {
+      "q": "Su un tensore di attivazione CNN quadridimensionale (N, C, H, W), lungo quali dimensioni Layer Normalization calcola media e varianza e perché è diffusa nei Transformer e con batch piccoli?",
+      "o": [
+        "Lungo gli assi C, H e W per ogni singolo campione, risultando completamente indipendente dalla dimensione del batch N.",
+        "Lungo gli assi N, H e W separatamente per ogni canale C, richiedendo un mini-batch N sufficientemente ampio.",
+        "Lungo gli assi H e W per un singolo canale di un singolo campione alla volta, isolando ogni mappa dagli altri canali.",
+        "Lungo canali adiacenti sull'asse C in un singolo pixel di coordinate h e w, creando competizione locale tra canali."
+      ],
+      "e": "Layer Normalization calcola media e varianza per ciascuna immagine su tutti i suoi canali e posizioni spaziali (C, H, W), ignorando completamente l'asse del batch N. Questa indipendenza dal batch la rende lo standard nei Transformer e preziosa per CNN con batch ridotti.",
+      "h": "Richiama l'analogia dello studente valutato sulla media di tutte le proprie materie senza confrontarlo con gli altri compagni di classe."
+    },
+    "ru": {
+      "q": "По каким осям четырёхмерного тензора активаций CNN (N, C, H, W) метод Layer Normalization вычисляет среднее и дисперсию и почему он широко применяется в трансформерах и при малых батчах?",
+      "o": [
+        "По осям C, H и W для каждого отдельного примера, благодаря чему метод полностью независим от размера батча N.",
+        "По осям N, H и W отдельно для каждого канала C, поэтому требуется достаточно большой размер мини-батча N.",
+        "По осям H и W для одного канала одного примера за раз, полностью изолируя каналы друг от друга.",
+        "По соседним каналам вдоль оси C в одном пикселе с координатами h и w, создавая локальную конкуренцию каналов."
+      ],
+      "e": "Layer Normalization вычисляет среднее и дисперсию для каждого отдельного образца по всем его каналам и пространственным координатам (C, H, W), не завися от оси N. Поэтому она стала стандартом для трансформеров и RNN и надёжно работает в CNN при малых батчах.",
+      "h": "Вспомните аналогию со спортсменом-десятиборцем или учеником, чьи результаты по всем предметам сравнивают только с его собственным средним, не глядя на других."
+    },
+    "ar": {
+      "q": "على موتر تنشيط رباعي الأبعاد في CNN بشكله (N, C, H, W)، عبر أي أبعاد يحسب Layer Normalization المتوسط والتباين، ولماذا يشيع استخدامه في نماذج Transformer والتدريب بدفعات صغيرة؟",
+      "o": [
+        "عبر المحاور C وH وW لكل عينة منفردة، مما يجعله مستقلاً تماماً عن حجم الدفعة N.",
+        "عبر المحاور N وH وW بشكل منفصل لكل قناة C، مما يستلزم حجم دفعة N كبيراً بما يكفي.",
+        "عبر المحورين H وW لقناة واحدة في عينة واحدة كل مرة، مما يعزل كل خريطة خصائص عن بقية القنوات.",
+        "عبر القنوات المجاورة على طول المحور C عند بكسل واحد بإحداثيات h وw، مما يخلق تنافساً محلياً بين القنوات."
+      ],
+      "e": "يحسب Layer Normalization المتوسط والتباين لكل صورة منفردة عبر جميع قنواتها وأبعادها المكانية (C, H, W) بمعزل تام عن المحور N. وهذا الاستقلال عن حجم الدفعة يجعله معياراً في نماذج Transformer وRNN وموثوقاً في CNN عند صغر حجم الدفعة.",
+      "h": "تذكر تشبيه تقييم طالب واحد بناءً على متوسط درجاته في جميع مواده دون مقارنته بأي طالب آخر في الصف."
+    }
+  },
+  {
+    "id": "dlb-10",
+    "topic": "dlb",
+    "tier": 4,
+    "answer": 1,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "224×224×16 boyutundaki bir giriş tensörüne 3×3 boyutunda 64 adet evrişim filtresi (bias değerleri dahil) uygulanıyor. Ağırlık paylaşımı göz önüne alındığında bu evrişim katmanının toplam öğrenilebilir parametre sayısı tam olarak kaçtır?",
+      "o": [
+        "9.216",
+        "9.280",
+        "9.232",
+        "9.217"
+      ],
+      "e": "Ağırlık paylaşımı sayesinde 224×224 uzamsal boyutu parametre sayısını etkilemez ve toplam parametre K × (F × F × Cin + 1) formülüyle bulunur. Her filtrede 3×3×16 + 1 = 145 parametre vardır; 64 filtre için toplam 64 × 145 = 9.280 olur.",
+      "h": "Görüntünün 224×224 boyutunun formüle girmediğini hatırlayın; her bir filtrenin ağırlık sayısına kendi bias değerini (+1) ekleyip filtre sayısıyla çarpın."
+    },
+    "en": {
+      "q": "A convolutional layer receives a 224×224×16 input tensor and applies 64 filters of size 3×3 (biases included). Accounting for weight sharing, what is the exact total number of learnable parameters in this layer?",
+      "o": [
+        "9,216",
+        "9,280",
+        "9,232",
+        "9,217"
+      ],
+      "e": "Due to weight sharing, the 224×224 spatial size does not affect parameter count, which equals K × (F × F × Cin + 1). Each filter has 3×3×16 + 1 = 145 parameters, giving 64 × 145 = 9,280 learnable parameters in total.",
+      "h": "Spatial resolution does not enter the count under weight sharing: compute the weights plus one bias for a single filter, then multiply by the number of filters."
+    },
+    "de": {
+      "q": "Eine Faltungsschicht erhält einen 224×224×16-Eingabetensor und wendet 64 Filter der Größe 3×3 (inklusive Bias-Werten) an. Wie hoch ist unter Berücksichtigung der Gewichtsteilung die genaue Gesamtzahl lernbarer Parameter dieser Schicht?",
+      "o": [
+        "9.216",
+        "9.280",
+        "9.232",
+        "9.217"
+      ],
+      "e": "Durch Gewichtsteilung beeinflusst die Raumgröße 224×224 die Parameterzahl nicht; sie beträgt K × (F × F × Cin + 1). Jeder Filter besitzt 3×3×16 + 1 = 145 Parameter, sodass 64 × 145 = 9.280 lernbare Parameter entstehen.",
+      "h": "Die Bildgröße 224×224 fließt bei Gewichtsteilung nicht ein: Addieren Sie zu den Gewichten eines einzelnen Filters dessen eigenen Bias (+1) und multiplizieren Sie mit der Filterzahl."
+    },
+    "fr": {
+      "q": "Une couche convolutive reçoit un tenseur d'entrée 224×224×16 et applique 64 filtres de taille 3×3 (biais inclus). Compte tenu du partage de poids, quel est le nombre exact total de paramètres entraînables de cette couche ?",
+      "o": [
+        "9 216",
+        "9 280",
+        "9 232",
+        "9 217"
+      ],
+      "e": "Grâce au partage de poids, la résolution 224×224 n'intervient pas : le total vaut K × (F × F × Cin + 1). Chaque filtre compte 3×3×16 + 1 = 145 paramètres, soit 64 × 145 = 9 280 paramètres entraînables.",
+      "h": "La taille spatiale 224×224 n'entre pas dans le calcul : ajoutez 1 biais aux poids de chaque filtre avant de multiplier par le nombre de filtres."
+    },
+    "es": {
+      "q": "Una capa convolucional recibe un tensor de entrada de 224×224×16 y aplica 64 filtros de tamaño 3×3 (con sesgos incluidos). Teniendo en cuenta la compartición de pesos, ¿cuál es el número exacto total de parámetros entrenables de esta capa?",
+      "o": [
+        "9.216",
+        "9.280",
+        "9.232",
+        "9.217"
+      ],
+      "e": "Gracias a la compartición de pesos, las dimensiones 224×224 no influyen y el total se calcula como K × (F × F × Cin + 1). Cada filtro tiene 3×3×16 + 1 = 145 parámetros, por lo que 64 × 145 = 9.280 parámetros entrenables.",
+      "h": "Recuerda que la resolución 224×224 no afecta al total: suma un sesgo (+1) a los pesos de cada filtro individual y multiplica por la cantidad de filtros."
+    },
+    "it": {
+      "q": "Uno strato convoluzionale riceve un tensore di ingresso 224×224×16 e applica 64 filtri 3×3 (bias inclusi). Tenendo conto della condivisione dei pesi, qual è il numero esatto totale di parametri apprendibili in questo strato?",
+      "o": [
+        "9.216",
+        "9.280",
+        "9.232",
+        "9.217"
+      ],
+      "e": "Grazie alla condivisione dei pesi la dimensione spaziale 224×224 non incide e vale K × (F × F × Cin + 1). Ogni filtro ha 3×3×16 + 1 = 145 parametri, per un totale di 64 × 145 = 9.280 parametri apprendibili.",
+      "h": "La risoluzione 224×224 non entra nella formula: calcola i pesi più un bias (+1) per singolo filtro e poi moltiplica per il numero di filtri."
+    },
+    "ru": {
+      "q": "Свёрточный слой принимает входной тензор 224×224×16 и применяет 64 фильтра размером 3×3 (включая смещения). С учётом разделения весов каково точное общее число обучаемых параметров этого слоя?",
+      "o": [
+        "9 216",
+        "9 280",
+        "9 232",
+        "9 217"
+      ],
+      "e": "Благодаря разделению весов размер 224×224 не влияет на число параметров, равное K × (F × F × Cin + 1). Один фильтр содержит 3×3×16 + 1 = 145 параметров, а 64 фильтра — ровно 64 × 145 = 9 280 параметров.",
+      "h": "Пространственный размер 224×224 в формулу не входит: прибавьте одно смещение (+1) к весам каждого фильтра и умножьте на число фильтров."
+    },
+    "ar": {
+      "q": "تستقبل طبقة التفافية موتر إدخال بأبعاد 224×224×16 وتطبق 64 مرشحاً بحجم 3×3 (شاملةً قيم الانحياز). مع مراعاة مشاركة الأوزان، ما العدد الإجمالي الدقيق للمعاملات القابلة للتعلم في هذه الطبقة؟",
+      "o": [
+        "9,216",
+        "9,280",
+        "9,232",
+        "9,217"
+      ],
+      "e": "بفضل مشاركة الأوزان لا تؤثر الأبعاد المكانية 224×224 في عدد المعاملات، ويُحسب بالصيغة K × (F × F × Cin + 1). يضم كل مرشح 3×3×16 + 1 = 145 معاملاً، فيكون المجموع 64 × 145 = 9,280 معاملاً.",
+      "h": "لا تدخل الأبعاد المكانية 224×224 في الحساب؛ أضف انحيازاً واحداً (+1) إلى أوزان المرشح الواحد ثم اضرب الناتج في عدد المرشحات."
+    }
+  },
+  {
+    "id": "dlb-11",
+    "topic": "dlb",
+    "tier": 4,
+    "answer": 2,
+    "source": "CNN Normalizasyon Teknikleri Rehberi",
+    "tr": {
+      "q": "CNN tarihinde özellikle AlexNet ile öne çıkan Local Response Normalization (LRN) aktivasyon tensörü üzerinde nasıl çalışır ve hangi biyolojik mekanizmadan ilham almıştır?",
+      "o": [
+        "Her kanalı yığındaki tüm görüntüler ve uzamsal konumlar boyunca standartlaştırır; görsel ışık adaptasyonundan ilham almıştır.",
+        "Tek bir görüntünün tüm kanallarını ve uzamsal konumlarını yığından bağımsız olarak birlikte normalize eder; sinaptik budamadan ilham almıştır.",
+        "Aynı pikselde komşu kanalları rekabete sokup güçlü nöronla komşuları bastırır; gözdeki yanal inhibisyondan ilham alır.",
+        "Her evrişim ağırlık vektörünü filtrelemeden önce yön ve büyüklük bileşenlerine ayırarak ölçekler; Hebb tipi öğrenmeden ilham almıştır."
+      ],
+      "e": "LRN, aynı piksel konumundaki komşu kanallar arasında derinlik ekseni boyunca rekabet yaratır; aşırı yüksek aktivasyona sahip bir nöron komşu kanalları bastırır. Bu mekanizma, insan gözünde parlak bir nokta ile karanlık arka plan arasındaki kontrastı keskinleştiren yanal inhibisyondan (Lateral Inhibition) esinlenmiştir.",
+      "h": "Aynı pikselde bir kanalın çok parlak tepki verdiğinde yan kanalları söndürerek zıtlığı artıran göz fizyolojisi mekanizmasını hatırlayın."
+    },
+    "en": {
+      "q": "How does Local Response Normalization (LRN), historically prominent in AlexNet, operate on a CNN activation tensor, and what biological mechanism inspired it?",
+      "o": [
+        "It standardizes each channel across all images in the mini-batch and all spatial locations, inspired by visual light adaptation.",
+        "It normalizes all channels and spatial positions of a single image together independently of batch size, inspired by synaptic pruning.",
+        "It creates competition among adjacent channels at each pixel so strong neurons suppress neighbors, inspired by retinal lateral inhibition.",
+        "It decouples every convolutional weight vector into separate direction and magnitude components before filtering, inspired by Hebbian plasticity."
+      ],
+      "e": "LRN enforces cross-channel competition along the channel axis at the same spatial pixel position, causing a strongly activated neuron to suppress neighboring channels. It is biologically inspired by lateral inhibition in the human retina, which sharpens contrast between bright stimuli and dark surroundings.",
+      "h": "Think of the biological phenomenon in human vision where a strongly excited retinal cell suppresses adjacent cells to boost contrast."
+    },
+    "de": {
+      "q": "Wie arbeitet die historisch besonders durch AlexNet bekannte Local Response Normalization (LRN) auf einem CNN-Aktivierungstensor, und welcher biologische Mechanismus diente als Vorbild?",
+      "o": [
+        "Sie standardisiert jeden Kanal über alle Bilder im Mini-Batch und alle Raumpositionen, inspiriert von der visuellen Hell-Dunkel-Adaptation.",
+        "Sie normalisiert alle Kanäle und Raumpositionen eines einzelnen Bildes batch-unabhängig gemeinsam, inspiriert vom synaptischen Pruning.",
+        "Sie lässt Nachbarkanäle am selben Pixel konkurrieren, sodass starke Aktivierungen Nachbarn hemmen – nach lateraler Inhibition.",
+        "Sie zerlegt jeden Faltungsgewichtsvektor vor der Filterung in Richtung und Betrag, inspiriert von Hebb'scher Plastizität."
+      ],
+      "e": "LRN lässt benachbarte Kanäle an derselben räumlichen Position entlang der Tiefenachse konkurrieren, sodass stark aktive Neuronen angrenzende Kanäle unterdrücken. Das Prinzip ist von der lateralen Inhibition im menschlichen Auge inspiriert, die den Kontrast gezielt verstärkt.",
+      "h": "Erinnern Sie sich an den Mechanismus der menschlichen Netzhaut, bei dem stark erregte Sehzellen ihre direkten Nachbarzellen hemmen, um Kontraste hervorzuheben."
+    },
+    "fr": {
+      "q": "Comment la Local Response Normalization (LRN), rendue célèbre par AlexNet, opère-t-elle sur un tenseur d'activation CNN, et de quel mécanisme biologique s'inspire-t-elle ?",
+      "o": [
+        "Elle standardise chaque canal sur toutes les images du mini-lot et toutes les positions spatiales, en s'inspirant de l'adaptation lumineuse.",
+        "Elle normalise conjointement tous les canaux et positions d'une seule image sans dépendre du lot, en s'inspirant de l'élagage synaptique.",
+        "Elle met en compétition les canaux voisins d'un même pixel pour inhiber les voisins, inspirée de l'inhibition latérale rétinienne.",
+        "Elle décompose chaque vecteur de poids convolutif en direction et norme avant filtrage, en s'inspirant de la plasticité hebbienne."
+      ],
+      "e": "La LRN crée une compétition entre canaux adjacents au même emplacement spatial : un neurone fortement activé atténue les canaux voisins. Elle s'inspire directement de l'inhibition latérale dans la rétine humaine, qui accentue le contraste entre un point lumineux et son arrière-plan.",
+      "h": "Pensez au mécanisme de la vision humaine où une cellule rétinienne fortement stimulée atténue les cellules voisines pour renforcer le contraste."
+    },
+    "es": {
+      "q": "¿Cómo actúa la Local Response Normalization (LRN), históricamente destacada en AlexNet, sobre un tensor de activación CNN y en qué mecanismo biológico se inspira?",
+      "o": [
+        "Estandariza cada canal a través de todas las imágenes del mini-lote y todas las posiciones espaciales, inspirada en la adaptación a la luz.",
+        "Normaliza conjuntamente todos los canales y posiciones espaciales de una sola imagen independientemente del lote, inspirada en la poda sináptica.",
+        "Genera competencia entre canales vecinos del mismo píxel para que una activación fuerte suprima vecinos, por inhibición lateral.",
+        "Descompone cada vector de pesos convolucionales en dirección y magnitud antes del filtrado, inspirada en la plasticidad hebbiana."
+      ],
+      "e": "La LRN introduce competencia entre canales adyacentes en la misma coordenada espacial, haciendo que una neurona muy activada inhiba a los canales vecinos. Se inspira en la inhibición lateral del ojo humano, que realza el contraste entre un punto brillante y el fondo oscuro.",
+      "h": "Recuerda el fenómeno biológico de la retina humana mediante el cual una célula muy estimulada frena a sus vecinas para acentuar el contraste."
+    },
+    "it": {
+      "q": "Come opera la Local Response Normalization (LRN), storicamente nota grazie ad AlexNet, su un tensore di attivazione CNN e da quale meccanismo biologico trae ispirazione?",
+      "o": [
+        "Standardizza ciascun canale su tutte le immagini del mini-batch e tutte le posizioni spaziali, ispirata dall'adattamento visivo alla luce.",
+        "Normalizza insieme tutti i canali e le posizioni di una singola immagine indipendentemente dal batch, ispirata dal pruning sinaptico.",
+        "Crea competizione tra canali vicini dello stesso pixel affinché i neuroni forti sopprimano i vicini, ispirata all'inibizione laterale.",
+        "Scompone ogni vettore dei pesi convoluzionali in direzione e modulo prima del filtraggio, ispirata dalla plasticità hebbiana."
+      ],
+      "e": "La LRN mette in competizione i canali vicini nella stessa posizione spaziale, cosicché un neurone fortemente attivato smorza i canali circostanti. Si ispira all'inibizione laterale nella retina umana, che accentua il contrasto tra uno stimolo luminoso e lo sfondo scuro.",
+      "h": "Pensa al meccanismo della vista umana in cui una cellula retinica fortemente eccitata inibisce le cellule vicine per rendere più nitido il contrasto."
+    },
+    "ru": {
+      "q": "Как работает Local Response Normalization (LRN), получившая известность в AlexNet, на тензоре активаций CNN и каким биологическим механизмом она вдохновлена?",
+      "o": [
+        "Стандартизирует каждый канал по всем изображениям мини-батча и всем пространственным координатам, вдохновляясь световой адаптацией глаза.",
+        "Нормализует все каналы и пиксели одного изображения вместе независимо от батча, вдохновляясь синаптическим прунингом.",
+        "Создаёт конкуренцию соседних каналов в одном пикселе, где сильная активация подавляет соседей; вдохновлена латеральным торможением глаза.",
+        "Разделяет каждый вектор свёрточных весов на направление и модуль перед свёрткой, вдохновляясь пластичностью Хебба."
+      ],
+      "e": "LRN организует конкуренцию соседних каналов в одной пространственной позиции: нейрон с высокой активацией подавляет соседние каналы. Этот механизм вдохновлён латеральным торможением (lateral inhibition) в сетчатке глаза, усиливающим контраст между яркой точкой и тёмным фоном.",
+      "h": "Вспомните биологический механизм человеческого зрения, при котором ярко возбуждённая нервная клетка подавляет соседние клетки для усиления контраста."
+    },
+    "ar": {
+      "q": "كيف تعمل طريقة تطبيع الاستجابة المحلية (LRN)، التي اشتهرت تاريخياً في AlexNet، على موتر التنشيط في CNN، وما الآلية البيولوجية التي استُلهمت منها؟",
+      "o": [
+        "توحّد كل قناة عبر جميع صور الدفعة الصغيرة وكل المواقع المكانية، استلهاماً من التكيف البصري مع الإضاءة.",
+        "تطبّع جميع القنوات والمواقع المكانية لصورة واحدة معاً بمعزل عن الدفعة، استلهاماً من التقليم المشبكي.",
+        "تُنافس القنوات المجاورة بالبكسل نفسه لتثبّط القوية جيرانها، استلهاماً من التثبيط الجانبي في العين.",
+        "تفصل كل متجه أوزان التفافي إلى اتجاه ومقدار قبل التصفية، استلهاماً من اللدونة الهيبية."
+      ],
+      "e": "تُحدث LRN تنافساً بين القنوات المتجاورة عند البكسل نفسه على طول محور العمق، فيقوم العصبون ذو التنشيط المرتفع بتثبيط القنوات المجاورة. وتستلهم هذه الفكرة من التثبيط الجانبي (Lateral Inhibition) في العين البشرية لتعزيز التباين بين البقع الساطعة والخلفية الداكنة.",
+      "h": "تذكر الظاهرة البيولوجية في شبكية العين حيث تثبّط الخلية العصبية شديدة الاستثارة الخلايا المجاورة لها لتوضيح التباين."
+    }
+  },
+  {
+    "id": "dlb-12",
+    "topic": "dlb",
+    "tier": 4,
+    "answer": 0,
+    "source": "DR Detection - CoAtNet Hybrid Model",
+    "tr": {
+      "q": "Diyabetik Retinopati tespiti için kurulan hibrit CoAtNet model mimarisinde, ImageNet ile ön-eğitimli CoAtNet0 omurgasının özellikleri ile sınıfa özgü dört U-Net kodlayıcısının (encoder) özellikleri sınıflandırma başlığından önce nasıl birleştirilir?",
+      "o": [
+        "CoAtNet0 sondan bir önceki katmana kadar ve GlobalAveragePooling2D sonrası dört U-Net kodlayıcısı dondurulur; dört vektör Add ile toplanıp CoAtNet0 ile Concatenate edilir.",
+        "CoAtNet0'ın tüm katmanları uçtan uca ince ayar için açık bırakılırken, dört U-Net kodlayıcısı ham RGB piksellerinin ortalamasını alarak CoAtNet0'a girdi verir.",
+        "Dört U-Net kodlayıcısı doğrudan CoAtNet0'ın ilk evrişim bloklarının yerini alır ve birleştirilen haritalar Concatenate veya Dropout olmadan 4 sınıflı Softmax'e iletilir.",
+        "Yalnızca dondurulmuş CoAtNet0 özellik vektörü 32 nöronlu Dense sınıflandırma başlığına bağlanır; dört U-Net kodlayıcısı ise yalnızca test aşamasında ağırlıklı F1Score hesabı için çalıştırılır."
+      ],
+      "e": "Mimaride dondurulmuş CoAtNet0 omurgasının sondan bir önceki katman çıktısı (layers[-2]), darboğaz katmanından GlobalAveragePooling2D ile alınan ve dondurulan dört U-Net kodlayıcı vektörünün Add toplamıyla Concatenate edilerek Dense(32, ReLU) + Dropout(0.5) + Dense(4, Softmax) başlığına verilir.",
+      "h": "Kodda hem CoAtNet0 hem de dört U-Net kodlayıcısında trainable=False ayarlandığını ve ardından sırasıyla Add ile Concatenate katmanlarının kullanıldığını hatırlayın."
+    },
+    "en": {
+      "q": "In the Diabetic Retinopathy hybrid CoAtNet model architecture, how are features from the ImageNet-pretrained CoAtNet0 backbone fused with the four class-specific U-Net encoders before the classification head?",
+      "o": [
+        "CoAtNet0 penultimate features and four GlobalAveragePooling2D U-Net bottleneck encoders are frozen; the four vectors are summed with Add and joined via Concatenate.",
+        "All layers of CoAtNet0 are unfrozen for end-to-end fine-tuning, while the four U-Net encoders average raw RGB pixels before passing them as input to CoAtNet0.",
+        "The four U-Net encoders directly replace CoAtNet0's early convolutional blocks, and the resulting feature maps feed straight into a 4-class Softmax without concatenation or dropout.",
+        "Only the frozen CoAtNet0 feature vector feeds the 32-unit Dense classification head, while the four U-Net encoders run solely at test time to compute the weighted F1Score."
+      ],
+      "e": "Both the pretrained CoAtNet0 penultimate output (layers[-2]) and the four U-Net bottleneck encoders (each condensed via GlobalAveragePooling2D) are frozen with trainable=False. The four encoder latent vectors are summed using Add, concatenated with the CoAtNet0 vector, and passed to Dense(32, ReLU), Dropout(0.5), and Dense(4, Softmax).",
+      "h": "Recall that transfer learning freezes both the CoAtNet0 backbone and all four U-Net encoders, combining the four latent vectors element-wise before joining them with the backbone vector."
+    },
+    "de": {
+      "q": "Wie werden in der hybriden CoAtNet-Architektur zur Erkennung diabetischer Retinopathie die Merkmale des auf ImageNet vortrainierten CoAtNet0-Backbones vor dem Klassifikationskopf mit den vier klassenspezifischen U-Net-Encodern zusammengeführt?",
+      "o": [
+        "CoAtNet0 bis zur vorletzten Schicht und vier GlobalAveragePooling2D-U-Net-Encoder sind eingefroren; die vier Vektoren werden per Add summiert und per Concatenate vereint.",
+        "Alle Schichten von CoAtNet0 bleiben für End-to-End-Fine-Tuning trainierbar, während die vier U-Net-Encoder die rohen RGB-Pixel mitteln und als Eingabe an CoAtNet0 übergeben.",
+        "Die vier U-Net-Encoder ersetzen direkt die frühen Faltungsblöcke von CoAtNet0, und die resultierenden Merkmalskarten gehen ohne Concatenate oder Dropout direkt in ein 4-Klassen-Softmax.",
+        "Nur der eingefrorene CoAtNet0-Merkmalsvektor speist den Dense-Klassifikationskopf mit 32 Einheiten, während die vier U-Net-Encoder ausschließlich zur Testzeit den gewichteten F1Score berechnen."
+      ],
+      "e": "Sowohl die vorletzte Schicht (layers[-2]) des vortrainierten CoAtNet0 als auch die vier U-Net-Bottleneck-Encoder (jeweils mit GlobalAveragePooling2D) sind mit trainable=False eingefroren. Die vier Latent-Vektoren werden über Add summiert, per Concatenate mit dem CoAtNet0-Vektor verbunden und an Dense(32, ReLU), Dropout(0.5) und Dense(4, Softmax) geleitet.",
+      "h": "Denken Sie daran, dass beim Transfer-Learning sowohl CoAtNet0 als auch die vier U-Net-Encoder eingefroren werden und die vier latenten Vektoren zunächst summiert und dann angehängt werden."
+    },
+    "fr": {
+      "q": "Dans l'architecture hybride CoAtNet pour la détection de la rétinopathie diabétique, comment les caractéristiques du tronc CoAtNet0 pré-entraîné sur ImageNet sont-elles fusionnées avec les quatre encodeurs U-Net spécifiques aux classes avant la tête de classification ?",
+      "o": [
+        "CoAtNet0 jusqu'à son avant-dernière couche et quatre encodeurs U-Net après GlobalAveragePooling2D sont gelés ; les vecteurs sont sommés via Add puis joints via Concatenate.",
+        "Toutes les couches de CoAtNet0 sont dégelées pour un ajustement de bout en bout, tandis que les quatre encodeurs U-Net moyennent les pixels RVB bruts en entrée de CoAtNet0.",
+        "Les quatre encodeurs U-Net remplacent directement les premiers blocs convolutifs de CoAtNet0 et alimentent directement une couche Softmax à 4 classes sans concaténation ni dropout.",
+        "Seul le vecteur gelé de CoAtNet0 alimente la tête Dense à 32 unités, tandis que les quatre encodeurs U-Net servent uniquement à calculer le F1Score pondéré lors du test."
+      ],
+      "e": "L'avant-dernière couche (layers[-2]) de CoAtNet0 et les quatre encodeurs goulot d'étranglement U-Net (suivis de GlobalAveragePooling2D) sont gelés (trainable=False). Les quatre vecteurs latents sont additionnés par Add, concaténés au vecteur CoAtNet0, puis transmis à Dense(32, ReLU), Dropout(0.5) et Dense(4, Softmax).",
+      "h": "Rappelez-vous que le transfert d'apprentissage gèle CoAtNet0 et les quatre encodeurs U-Net, puis somme les quatre vecteurs latents avant de les concaténer au vecteur du backbone."
+    },
+    "es": {
+      "q": "En la arquitectura híbrida CoAtNet para detectar retinopatía diabética, ¿cómo se fusionan las características del backbone CoAtNet0 preentrenado en ImageNet con los cuatro codificadores U-Net específicos de clase antes de la cabeza de clasificación?",
+      "o": [
+        "CoAtNet0 hasta su penúltima capa y cuatro codificadores U-Net con GlobalAveragePooling2D se congelan; los cuatro vectores se suman con Add y se unen mediante Concatenate.",
+        "Todas las capas de CoAtNet0 se descongelan para ajuste fino completo, mientras que los cuatro codificadores U-Net promedian los píxeles RGB brutos antes de introducirlos en CoAtNet0.",
+        "Los cuatro codificadores U-Net sustituyen directamente los bloques convolucionales iniciales de CoAtNet0 y pasan sin concatenación ni dropout a una capa Softmax de 4 clases.",
+        "Solo el vector congelado de CoAtNet0 alimenta la capa Dense de 32 unidades, mientras que los cuatro codificadores U-Net se ejecutan únicamente en prueba para calcular el F1Score ponderado."
+      ],
+      "e": "Tanto la penúltima salida de CoAtNet0 (layers[-2]) como los cuatro codificadores U-Net (cada uno resumido con GlobalAveragePooling2D) se congelan con trainable=False. Los cuatro vectores latentes se suman mediante Add, se concatenan con el vector de CoAtNet0 y pasan por Dense(32, ReLU), Dropout(0.5) y Dense(4, Softmax).",
+      "h": "Recuerda que el aprendizaje por transferencia congela CoAtNet0 y los cuatro codificadores U-Net, sumando primero los cuatro vectores latentes antes de concatenarlos con la salida del backbone."
+    },
+    "it": {
+      "q": "Nell'architettura ibrida CoAtNet per il rilevamento della retinopatia diabetica, come vengono fuse le caratteristiche del backbone CoAtNet0 pre-addestrato su ImageNet con i quattro encoder U-Net specifici per classe prima della testa di classificazione?",
+      "o": [
+        "CoAtNet0 al penultimo strato e quattro encoder bottleneck U-Net con GlobalAveragePooling2D sono congelati; i quattro vettori sono sommati con Add e uniti via Concatenate.",
+        "Tutti gli strati di CoAtNet0 vengono sbloccati per il fine-tuning end-to-end, mentre i quattro encoder U-Net mediano i pixel RGB grezzi prima di inviarli a CoAtNet0.",
+        "I quattro encoder U-Net sostituiscono direttamente i primi blocchi convoluzionali di CoAtNet0 e confluiscono in un Softmax a 4 classi senza concatenazione né dropout.",
+        "Solo il vettore congelato di CoAtNet0 alimenta la testa Dense da 32 unità, mentre i quattro encoder U-Net vengono usati esclusivamente in fase di test per calcolare l'F1Score pesato."
+      ],
+      "e": "Sia il penultimo strato di CoAtNet0 (layers[-2]) sia i quattro encoder U-Net (ridotti tramite GlobalAveragePooling2D) vengono congelati con trainable=False. I quattro vettori latenti vengono sommati con Add, concatenati al vettore di CoAtNet0 e inviati a Dense(32, ReLU), Dropout(0.5) e Dense(4, Softmax).",
+      "h": "Ricorda che il transfer learning congela sia CoAtNet0 sia i quattro encoder U-Net, sommando i quattro vettori latenti prima di concatenarli con le feature del backbone."
+    },
+    "ru": {
+      "q": "Как в гибридной архитектуре CoAtNet для диагностики диабетической ретинопатии объединяются признаки предобученного на ImageNet базового блока CoAtNet0 и четырёх классоспецифичных энкодеров U-Net перед классификационной головой?",
+      "o": [
+        "Предпоследний слой CoAtNet0 и четыре энкодера U-Net после GlobalAveragePooling2D заморожены; четыре вектора суммируются через Add и объединяются с CoAtNet0 через Concatenate.",
+        "Все слои CoAtNet0 размораживаются для сквозного дообучения, тогда как четыре энкодера U-Net усредняют исходные RGB-пиксели перед подачей их на вход CoAtNet0.",
+        "Четыре энкодера U-Net напрямую заменяют начальные свёрточные блоки CoAtNet0 и подают карты признаков прямо в 4-классовый Softmax без конкатенации и Dropout.",
+        "На вход классификационной головы Dense из 32 нейронов поступает только замороженный вектор CoAtNet0, а четыре энкодера U-Net используются лишь на тесте для вычисления взвешенной F1Score."
+      ],
+      "e": "Предпоследний выход CoAtNet0 (layers[-2]) и четыре энкодера U-Net (каждый с GlobalAveragePooling2D на слое бутылочного горлышка) замораживаются через trainable=False. Четыре латентных вектора складываются слоем Add, конкатенируются с вектором CoAtNet0 и передаются в Dense(32, ReLU), Dropout(0.5) и Dense(4, Softmax).",
+      "h": "Вспомните, что при переносе обучения замораживаются и CoAtNet0, и все четыре энкодера U-Net, а четыре латентных вектора сначала складываются и затем конкатенируются с вектором базовой модели."
+    },
+    "ar": {
+      "q": "في معمارية CoAtNet الهجينة لاكتشاف اعتلال الشبكية السكري، كيف تُدمج خصائص العمود الفقري CoAtNet0 المُدرَّب مسبقاً على ImageNet مع المشفِّرات الأربعة الخاصة بالفئات من U-Net قبل رأس التصنيف؟",
+      "o": [
+        "يُجمَّد CoAtNet0 حتى طبقته قبل الأخيرة ومشفِّرات U-Net الأربعة بعد GlobalAveragePooling2D؛ ثم تُجمع الأربعة عبر Add وتُدمج عبر Concatenate.",
+        "تُفتح جميع طبقات CoAtNet0 للضبط الدقيق الشامل، بينما تقوم مشفِّرات U-Net الأربعة بحساب متوسط بكسلات RGB الخام قبل إدخالها إلى CoAtNet0.",
+        "تستبدل مشفِّرات U-Net الأربعة الكتل الالتفافية الأولى في CoAtNet0 مباشرةً وتُرسل النتائج إلى طبقة Softmax رباعية دون دمج Concatenate أو Dropout.",
+        "يُغذّي متجه CoAtNet0 المجمَّد وحده طبقة Dense ذات 32 وحدة، بينما تُشغَّل مشفِّرات U-Net الأربعة وقت الاختبار فقط لحساب مقياس F1Score الموزون."
+      ],
+      "e": "يُجمَّد مخرج الطبقة قبل الأخيرة لـ CoAtNet0 (layers[-2]) والمشفِّرات الأربعة من عنق زجاجة U-Net (بعد ضغط كل منها بـ GlobalAveragePooling2D) عبر trainable=False. ثم تُجمع المتجهات الكامنة الأربعة بـ Add وتُدمج مع متجه CoAtNet0 عبر Concatenate قبل Dense(32, ReLU) وDropout(0.5) وDense(4, Softmax).",
+      "h": "تذكر أن التعلم بالنقل هنا يجمّد CoAtNet0 ومشفِّرات U-Net الأربعة معاً، ويجمع المتجهات الكامنة الأربعة أولاً قبل دمجها مع متجه النموذج الأساسي."
+    }
+  },
+  {
+    "id": "dlb-13",
+    "topic": "dlb",
+    "tier": 5,
+    "answer": 3,
+    "source": "Evrişimli Sinir Ağlarına (CNN) Giriş",
+    "tr": {
+      "q": "Araya hiç Pooling koymadan, adım (stride) S = 1 olmak üzere peş peşe 5 adet 3×3 evrişim katmanı dizildiğini varsayalım. 5. katman çıkışındaki bir nöronun orijinal görüntüdeki etkili alıcı alanı (Receptive Field) kaç piksel olur ve bu katmanlar arasına ReLU gibi doğrusal olmayan bir aktivasyon koyulmazsa matematiksel olarak ne gerçekleşir?",
+      "o": [
+        "15×15 olur; ReLU koyulmaması doğrusal olmayan yapıyı korur çünkü 5 çekirdeğin art arda uygulanması 5. dereceden bir polinom üretir.",
+        "11×11 olur; ReLU koyulmaması yalnızca negatif bias değerlerini etkiler ve 5 ayrı katmanın doğrusal olmayan ifade gücünü korur.",
+        "9×9 olur; ReLU koyulmaması 5 katmanlık bloğun matematiksel olarak tek bir doğrusal dönüşüme indirgenmesine yol açar.",
+        "11×11 olur; ReLU koyulmaması 5 katmanlık bloğun matematiksel olarak tek bir doğrusal dönüşüme indirgenmesine yol açar."
+      ],
+      "e": "S = 1 için etkili alıcı alan RF = 1 + L(K − 1) formülüyle RF = 1 + 5(3 − 1) = 11 (11×11) bulunur. Evrişim tamamen doğrusal bir işlem olduğundan araya ReLU gibi doğrusal olmayan aktivasyon konmazsa peş peşe 5 evrişim katmanı matematiksel olarak tek bir doğrusal evrişime denk olur.",
+      "h": "S = 1 için RF = 1 + L(K − 1) formülünü uygulayın ve art arda gelen doğrusal işlemlerin bileşiminin matematiksel sonucunu düşünün."
+    },
+    "en": {
+      "q": "Suppose 5 consecutive 3×3 convolutional layers with stride S = 1 are stacked without any pooling layers. What is the effective receptive field of a neuron at the output of the 5th layer, and what happens mathematically if a non-linear activation like ReLU is omitted between them?",
+      "o": [
+        "15×15; omitting ReLU preserves full non-linearity because stacking 5 convolutional kernels produces a 5th-degree polynomial.",
+        "11×11; omitting ReLU only alters negative bias terms while preserving the non-linear representational power of 5 distinct layers.",
+        "9×9; omitting ReLU causes the entire 5-layer stack to collapse mathematically into a single linear transformation.",
+        "11×11; omitting ReLU causes the entire 5-layer stack to collapse mathematically into a single linear transformation."
+      ],
+      "e": "With stride S = 1, the effective receptive field follows RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11 (11×11). Because convolution is strictly linear, omitting non-linear activations such as ReLU between layers collapses all 5 stacked convolutions mathematically into a single linear operation.",
+      "h": "Evaluate RF = 1 + L(K − 1) for L = 5 and K = 3, then recall what mathematical property holds for a composition of purely linear functions."
+    },
+    "de": {
+      "q": "Angenommen, 5 aufeinanderfolgende 3×3-Faltungsschichten mit Stride S = 1 werden ohne Pooling gestapelt. Wie groß ist das effektive rezeptive Feld eines Neurons nach der 5. Schicht, und was geschieht mathematisch, wenn zwischen diesen Schichten keine nichtlineare Aktivierung wie ReLU steht?",
+      "o": [
+        "15×15; das Weglassen von ReLU erhält volle Nichtlinearität, da 5 aufeinanderfolgende Filter ein Polynom 5. Grades ergeben.",
+        "11×11; das Weglassen von ReLU beeinflusst nur negative Bias-Werte und bewahrt die nichtlineare Ausdruckskraft der 5 Schichten.",
+        "9×9; das Weglassen von ReLU lässt den gesamten 5-Schichten-Stapel mathematisch zu einer einzigen linearen Transformation kollabieren.",
+        "11×11; das Weglassen von ReLU lässt den gesamten 5-Schichten-Stapel mathematisch zu einer einzigen linearen Transformation kollabieren."
+      ],
+      "e": "Für S = 1 gilt RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11, also 11×11. Da Faltungen rein lineare Operationen sind, verschmilzt der gesamte 5-Schichten-Stapel ohne nichtlineare Aktivierung wie ReLU mathematisch zu einer einzigen linearen Abbildung.",
+      "h": "Berechnen Sie RF = 1 + L(K − 1) für L = 5 und K = 3 und überlegen Sie, was die Hintereinanderausführung rein linearer Abbildungen ergibt."
+    },
+    "fr": {
+      "q": "Supposons que l'on empile 5 couches convolutives 3×3 consécutives avec un pas S = 1, sans aucun pooling. Quel est le champ récepteur effectif d'un neurone en sortie de la 5e couche, et que se passe-t-il mathématiquement si aucune activation non linéaire comme ReLU n'est placée entre elles ?",
+      "o": [
+        "15×15 ; omettre ReLU conserve toute la non-linéarité car empiler 5 noyaux convolutifs forme un polynôme de degré 5.",
+        "11×11 ; omettre ReLU ne modifie que les biais négatifs tout en conservant le pouvoir d'expression non linéaire des 5 couches.",
+        "9×9 ; omettre ReLU réduit mathématiquement l'ensemble de l'empilement de 5 couches à une seule transformation linéaire.",
+        "11×11 ; omettre ReLU réduit mathématiquement l'ensemble de l'empilement de 5 couches à une seule transformation linéaire."
+      ],
+      "e": "Pour S = 1, le champ récepteur vaut RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11, soit 11×11. La convolution étant purement linéaire, l'absence d'activation non linéaire telle que ReLU fait s'effondrer mathématiquement les 5 couches en une unique opération linéaire.",
+      "h": "Calculez RF = 1 + L(K − 1) pour L = 5 et K = 3, puis rappelez-vous ce que produit la composition de plusieurs fonctions purement linéaires."
+    },
+    "es": {
+      "q": "Supongamos que se apilan 5 capas convolucionales 3×3 consecutivas con paso S = 1 y sin capas de pooling. ¿Cuál es el campo receptivo efectivo de una neurona a la salida de la 5.ª capa y qué ocurre matemáticamente si se omite una activación no lineal como ReLU entre ellas?",
+      "o": [
+        "15×15; omitir ReLU conserva la no linealidad porque encadenar 5 núcleos convolucionales genera un polinomio de grado 5.",
+        "11×11; omitir ReLU solo altera los sesgos negativos mientras mantiene intacta la capacidad no lineal de las 5 capas.",
+        "9×9; omitir ReLU hace que todo el bloque de 5 capas colapse matemáticamente en una única transformación lineal.",
+        "11×11; omitir ReLU hace que todo el bloque de 5 capas colapse matemáticamente en una única transformación lineal."
+      ],
+      "e": "Con S = 1, el campo receptivo efectivo es RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11 (11×11). Dado que la convolución es una operación lineal, prescindir de activaciones no lineales como ReLU provoca que las 5 capas equivalgan matemáticamente a una sola operación lineal.",
+      "h": "Aplica RF = 1 + L(K − 1) con L = 5 y K = 3, y recuerda qué resulta al componer varias transformaciones puramente lineales."
+    },
+    "it": {
+      "q": "Supponiamo di impilare 5 strati convoluzionali 3×3 consecutivi con stride S = 1 e senza pooling. Qual è il campo recettivo effettivo di un neurone in uscita dal 5° strato e cosa accade matematicamente se si omette un'attivazione non lineare come ReLU tra gli strati?",
+      "o": [
+        "15×15; omettere ReLU preserva la non linearità perché comporre 5 kernel convoluzionali genera un polinomio di 5° grado.",
+        "11×11; omettere ReLU influisce solo sui bias negativi mantenendo la capacità espressiva non lineare dei 5 strati.",
+        "9×9; omettere ReLU fa collassare matematicamente l'intero blocco di 5 strati in un'unica trasformazione lineare.",
+        "11×11; omettere ReLU fa collassare matematicamente l'intero blocco di 5 strati in un'unica trasformazione lineare."
+      ],
+      "e": "Con stride S = 1, il campo recettivo è RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11 (11×11). Poiché la convoluzione è un'operazione lineare, omettere attivazioni non lineari come ReLU riduce matematicamente i 5 strati consecutivi a una singola trasformazione lineare.",
+      "h": "Valuta RF = 1 + L(K − 1) con L = 5 e K = 3, poi ricorda a cosa equivale la composizione di trasformazioni puramente lineari."
+    },
+    "ru": {
+      "q": "Предположим, подряд поставлены 5 свёрточных слоёв 3×3 с шагом S = 1 без слоёв пулинга. Каким будет эффективное рецептивное поле нейрона на выходе 5-го слоя и что произойдёт математически, если не ставить между ними нелинейную активацию вроде ReLU?",
+      "o": [
+        "15×15; отсутствие ReLU сохраняет нелинейность, так как композиция 5 ядер свёртки даёт полином 5-й степени.",
+        "11×11; отсутствие ReLU влияет только на отрицательные смещения, сохраняя нелинейную выразительность 5 слоёв.",
+        "9×9; отсутствие ReLU математически сворачивает весь блок из 5 слоёв в одно линейное преобразование.",
+        "11×11; отсутствие ReLU математически сворачивает весь блок из 5 слоёв в одно линейное преобразование."
+      ],
+      "e": "При S = 1 эффективное рецептивное поле вычисляется по формуле RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11 (11×11). Поскольку свёртка линейна, без нелинейной активации вроде ReLU композиция 5 свёрточных слоёв математически вырождается в одно линейное преобразование.",
+      "h": "Подставьте L = 5 и K = 3 в формулу RF = 1 + L(K − 1) и вспомните, к чему сводится композиция нескольких чисто линейных операторов."
+    },
+    "ar": {
+      "q": "افترض تكديس 5 طبقات التفافية متتالية بحجم 3×3 وخطوة S = 1 دون أي طبقات تجميع (Pooling). ما حجم المجال الاستقبالي الفعال (Receptive Field) لعصبون في مخرج الطبقة الخامسة، وماذا يحدث رياضياً إذا حُذفت دالة تنشيط غير خطية مثل ReLU بين هذه الطبقات؟",
+      "o": [
+        "15×15؛ وحذف ReLU يحافظ على اللاخطية لأن تكديس 5 نوى التفافية يُنتج كثيرة حدود من الدرجة الخامسة.",
+        "11×11؛ وحذف ReLU يؤثر فقط على قيم الانحياز السالبة مع بقاء القدرة التمثيلية غير الخطية للطبقات الخمس.",
+        "9×9؛ وحذف ReLU يؤدي رياضياً إلى اختزال الكتلة المكونة من 5 طبقات إلى تحويل خطي واحد فقط.",
+        "11×11؛ وحذف ReLU يؤدي رياضياً إلى اختزال الكتلة المكونة من 5 طبقات إلى تحويل خطي واحد فقط."
+      ],
+      "e": "عند S = 1 يُحسب المجال الاستقبالي بالصيغة RF = 1 + L(K − 1) = 1 + 5(3 − 1) = 11 أي 11×11. وبما أن الالتفاف عملية خطية تماماً، فإن غياب دالة غير خطية مثل ReLU يختزل الطبقات الخمس المتتالية رياضياً في تحويل خطي مفرد.",
+      "h": "طبّق الصيغة RF = 1 + L(K − 1) للقيمتين L = 5 وK = 3، ثم تذكر ناتج تركيب عدة دوال خطية بحتة رياضياً."
+    }
+  },
+  {
+    "id": "dlb-14",
+    "topic": "dlb",
+    "tier": 5,
+    "answer": 1,
+    "source": "Derin Öğrenmede Normalizasyon",
+    "tr": {
+      "q": "Ağırlık Normalizasyonu (Weight Normalization), Batch, Layer, Instance ve Group Normalizasyon yöntemlerinden temel olarak nasıl ayrılır ve özellikle RNN gibi derin dizisel ağlarda optimizasyonu nasıl kolaylaştırır?",
+      "o": [
+        "Kanal bazlı normalizasyon yerine aktivasyonları N, H, W eksenleri boyunca standartlaştırır ve her epok sonunda tüm filtre normlarını sıfıra sabitler.",
+        "Ağdan geçen aktivasyonları normalize etmek yerine doğrudan ağırlık parametrelerini normalize ederek her ağırlık vektörünü yön ve büyüklük bileşenlerine ayırır.",
+        "Tekil örneklerle çalışmak yerine mini-yığın aktivasyonlarını kanal gruplarına böler ve komşu pikseller arasında yanal baskılama uygular.",
+        "Aktivasyonları veya ağırlık matrislerini ölçeklemek yerine yalnızca bias skalerlerini test seti ortalamalarına göre standartlaştırır."
+      ],
+      "e": "Batch, Layer, Instance ve Group Normalization ağdan geçen aktivasyonları ölçeklerken, Weight Normalization doğrudan ağırlık parametrelerini (w) yön ve büyüklük olarak ikiye ayırıp normalize eder. Bu ayrım optimizasyon yüzeyini iyileştirir ve RNN gibi derin dizisel ağlarda yüksek etkinlik sağlar.",
+      "h": "Sınav kağıtlarını sonradan düzeltmek yerine, kağıtları okuyan optik okuyucu makinenin kendisini kalibre etme analojisini hatırlayın."
+    },
+    "en": {
+      "q": "How does Weight Normalization fundamentally differ from Batch, Layer, Instance, and Group Normalization, and how does it reparameterize a layer to ease optimization (especially in deep sequential networks like RNNs)?",
+      "o": [
+        "Rather than normalizing per channel, it standardizes layer activations across axes N, H, W while resetting every filter norm to zero after each epoch.",
+        "Rather than normalizing layer activations, it normalizes the weight parameters directly by decoupling each weight vector into its direction and magnitude.",
+        "Rather than operating on single samples, it partitions mini-batch activations into channel groups and applies lateral suppression across adjacent pixels.",
+        "Rather than scaling hidden activations or weight matrices, it standardizes only the bias scalars using global test-set averages."
+      ],
+      "e": "While Batch, Layer, Instance, and Group Normalization normalize activations flowing through the network, Weight Normalization normalizes the weights (w) themselves by separating each weight vector into direction and magnitude. This reparameterization eases optimization and is particularly effective in deep sequential networks such as RNNs.",
+      "h": "Recall the analogy of calibrating the optical exam scanner itself rather than rescaling students' answer sheets after they pass through."
+    },
+    "de": {
+      "q": "Wodurch unterscheidet sich Weight Normalization grundlegend von Batch, Layer, Instance und Group Normalization, und wie erleichtert sie die Optimierung insbesondere in tiefen sequenziellen Netzen wie RNNs?",
+      "o": [
+        "Statt kanalweise zu normalisieren, standardisiert sie Schichtaktivierungen über die Achsen N, H, W und setzt jede Filternorm nach jeder Epoche auf null.",
+        "Statt die Aktivierungen zu normalisieren, normalisiert sie direkt die Gewichtsparameter, indem sie jeden Gewichtsvektor in Richtung und Betrag entkoppelt.",
+        "Statt einzelne Stichproben zu verarbeiten, teilt sie Mini-Batch-Aktivierungen in Kanalgruppen auf und wendet laterale Hemmung über Nachbarpixel an.",
+        "Statt Aktivierungen oder Gewichtsmatrizen zu skalieren, standardisiert sie ausschließlich die Bias-Skalare anhand globaler Testset-Mittelwerte."
+      ],
+      "e": "Während Batch, Layer, Instance und Group Normalization die durch das Netz fließenden Aktivierungen skalieren, normalisiert Weight Normalization direkt die Gewichte (w) durch Zerlegung in Richtung und Betrag. Diese Reparametrisierung erleichtert die Optimierung besonders in tiefen RNNs.",
+      "h": "Denken Sie an die Analogie, nicht die Prüfungsbögen nachträglich anzupassen, sondern das optische Lesegerät selbst vor dem Auslesen zu kalibrieren."
+    },
+    "fr": {
+      "q": "En quoi la Weight Normalization diffère-t-elle fondamentalement des normalisations Batch, Layer, Instance et Group, et comment facilite-t-elle l'optimisation notamment dans les réseaux séquentiels profonds comme les RNN ?",
+      "o": [
+        "Au lieu de normaliser par canal, elle standardise les activations sur les axes N, H et W tout en réinitialisant la norme de chaque filtre à zéro après chaque époque.",
+        "Au lieu de normaliser les activations, elle normalise directement les poids en découplant chaque vecteur de poids en sa direction et sa norme.",
+        "Au lieu d'opérer par exemple, elle regroupe les activations du mini-lot en groupes de canaux et applique une suppression latérale entre pixels voisins.",
+        "Au lieu de mettre à l'échelle les activations ou les matrices de poids, elle standardise uniquement les biais scalaires à l'aide des moyennes du jeu de test."
+      ],
+      "e": "Alors que Batch, Layer, Instance et Group Normalization agissent sur les activations traversant le réseau, la Weight Normalization normalise directement les poids (w) en séparant direction et norme. Cette reparamétrisation facilite l'optimisation et s'avère très efficace dans les RNN profonds.",
+      "h": "Souvenez-vous de l'analogie consistant à calibrer le lecteur optique lui-même plutôt que de corriger a posteriori les feuilles d'examen qui y passent."
+    },
+    "es": {
+      "q": "¿En qué se diferencia fundamentalmente Weight Normalization de Batch, Layer, Instance y Group Normalization, y cómo facilita la optimización especialmente en redes secuenciales profundas como las RNN?",
+      "o": [
+        "En lugar de normalizar por canal, estandariza las activaciones sobre los ejes N, H y W y reinicia a cero la norma de cada filtro tras cada época.",
+        "En lugar de normalizar las activaciones de las capas, normaliza directamente los parámetros de peso separando cada vector en su dirección y su magnitud.",
+        "En lugar de operar muestra a muestra, divide las activaciones del mini-lote en grupos de canales y aplica supresión lateral entre píxeles adyacentes.",
+        "En lugar de escalar activaciones o matrices de pesos, estandariza únicamente los sesgos escalares usando promedios globales del conjunto de prueba."
+      ],
+      "e": "Mientras Batch, Layer, Instance y Group Normalization escalan las activaciones que fluyen por la red, Weight Normalization normaliza directamente los pesos (w) desacoplando dirección y magnitud. Esta separación simplifica la optimización y resulta muy eficaz en redes recurrentes (RNN) profundas.",
+      "h": "Recuerda la analogía de calibrar el propio lector óptico de exámenes en lugar de corregir después las hojas de respuestas que pasan por él."
+    },
+    "it": {
+      "q": "In che cosa la Weight Normalization differisce fondamentalmente da Batch, Layer, Instance e Group Normalization e in che modo agevola l'ottimizzazione soprattutto in reti sequenziali profonde come le RNN?",
+      "o": [
+        "Invece di normalizzare per canale, standardizza le attivazioni lungo gli assi N, H e W azzerando la norma di ciascun filtro dopo ogni epoca.",
+        "Invece di normalizzare le attivazioni degli strati, normalizza direttamente i parametri dei pesi separando ogni vettore in direzione e modulo.",
+        "Invece di operare sui singoli campioni, suddivide le attivazioni del mini-batch in gruppi di canali applicando soppressione laterale tra pixel vicini.",
+        "Invece di riscalare attivazioni o matrici di pesi, standardizza soltanto gli scalari di bias usando le medie globali del test set."
+      ],
+      "e": "Mentre Batch, Layer, Instance e Group Normalization agiscono sulle attivazioni che attraversano la rete, la Weight Normalization normalizza direttamente i pesi (w) separandone direzione e modulo. Tale riparametrizzazione semplifica l'ottimizzazione ed è particolarmente efficace nelle RNN profonde.",
+      "h": "Richiama l'analogia del calibrare direttamente il lettore ottico d'esame invece di correggere a posteriori i fogli che vi passano attraverso."
+    },
+    "ru": {
+      "q": "Чем Weight Normalization принципиально отличается от Batch, Layer, Instance и Group Normalization и как она упрощает оптимизацию, особенно в глубоких рекуррентных сетях (RNN)?",
+      "o": [
+        "Вместо поканальной нормализации она стандартизирует активации по осям N, H и W и обнуляет норму каждого фильтра после каждой эпохи.",
+        "Вместо нормализации активаций она нормализует сами весовые параметры, разделяя каждый вектор весов на его направление и величину.",
+        "Вместо обработки отдельных примеров она делит активации мини-батча на группы каналов и применяет латеральное подавление между соседними пикселями.",
+        "Вместо масштабирования активаций или матриц весов она стандартизирует лишь скалярные смещения по глобальным средним тестовой выборки."
+      ],
+      "e": "В отличие от Batch, Layer, Instance и Group Normalization, нормирующих активации, Weight Normalization напрямую нормализует веса (w), разделяя вектор весов на направление и длину. Это упрощает задачу оптимизации и особенно эффективно в глубоких последовательных сетях, таких как RNN.",
+      "h": "Вспомните аналогию с калибровкой самого оптического сканера вместо последующей правки пропущенных через него экзаменационных бланков."
+    },
+    "ar": {
+      "q": "بم يختلف تطبيع الأوزان (Weight Normalization) جوهرياً عن Batch وLayer وInstance وGroup Normalization، وكيف يسهّل عملية التحسين خصوصاً في الشبكات التسلسلية العميقة مثل RNN؟",
+      "o": [
+        "بدلاً من التطبيع لكل قناة، يوحّد التنشيطات عبر المحاور N وH وW ويصفّر معيار كل مرشح بعد كل حقبة تدريب.",
+        "بدلاً من تطبيع التنشيطات المارة عبر الطبقات، يطبّع معاملات الأوزان مباشرةً بفصل كل متجه وزن إلى اتجاهه ومقداره.",
+        "بدلاً من العمل على عينات منفردة، يقسم تنشيطات الدفعة الصغيرة إلى مجموعات قنوات ويطبق تثبيطاً جانبياً بين البكسلات المتجاورة.",
+        "بدلاً من تحجيم التنشيطات أو مصفوفات الأوزان، يوحّد فقط قيم الانحياز باستخدام متوسطات مجموعة الاختبار."
+      ],
+      "e": "بينما تطبّع الطرق الأربع الأخرى التنشيطات المتدفقة في الشبكة، يطبّع Weight Normalization الأوزان (w) نفسها بفصل متجه الوزن إلى اتجاه ومقدار. يسهّل هذا الفصل عملية التحسين ويثبت فعالية عالية في الشبكات التسلسلية العميقة مثل RNN.",
+      "h": "تذكر تشبيه معايرة جهاز الماسح الضوئي نفسه بدلاً من تعديل أوراق الامتحان بعد مرورها عبر الجهاز."
+    }
+  },
+  {
+    "id": "dlb-15",
+    "topic": "dlb",
+    "tier": 5,
+    "answer": 2,
+    "source": "DR Detection - CoAtNet Hybrid Model",
+    "tr": {
+      "q": "Diyabetik Retinopati CoAtNet değerlendirme aşamasında, satırların gerçek sınıfları ve sütunların tahmin edilen sınıfları gösterdiği çok sınıflı karmaşıklık matrisinden (cm) belirli bir i sınıfı için TP = cm[i, i], FN = (i. satır toplamı − TP) ve FP = (i. sütun toplamı − TP) olarak elde ediliyor. Bu sınıfın TN değeri ve Özgüllük (Specificity) metriği nasıl hesaplanır?",
+      "o": [
+        "TN = i. satır toplamı + i. sütun toplamı − TP; Specificity, TP'nin TP + FN toplamına oranıdır",
+        "TN = toplam − TP − FP − FN; Specificity, TP'nin TP + FP toplamına oranıdır",
+        "TN = toplam − TP − FP − FN; Specificity, TN'nin TN + FP toplamına oranıdır",
+        "TN = toplam − TP; Specificity, TN'nin TN + FN toplamına oranıdır"
+      ],
+      "e": "Çok sınıflı karmaşıklık matrisinde i sınıfı dışındaki doğru negatifler TN = toplam − (TP + FP + FN) ile bulunur. Özgüllük (Specificity) ise i sınıfına ait olmayan örneklerin ne kadarının yanlışlıkla i olarak tahmin edilmediğini ölçen TN / (TN + FP) oranıdır; Sensitivity (TP / (TP + FN)) ve ağırlıklı F1 ile birlikte raporlanır.",
+      "h": "Özgüllüğün (Specificity), hedef sınıfa ait olmayan (gerçek negatif) vakaları doğru biçimde dışlama oranı olduğunu hatırlayın; payda gerçek negatiflerin toplamı olmalıdır."
+    },
+    "en": {
+      "q": "In the Diabetic Retinopathy CoAtNet evaluation notebook, per-class metrics are derived from the multi-class confusion matrix cm (rows = true class, columns = predicted class) with TP = cm[i, i], FN = row_i_sum − TP, and FP = col_i_sum − TP for class i. How are TN and Specificity computed for class i?",
+      "o": [
+        "TN = row_i_sum + col_i_sum − TP; Specificity is TP divided by the sum TP + FN",
+        "TN = total − TP − FP − FN; Specificity is TP divided by the sum TP + FP",
+        "TN = total − TP − FP − FN; Specificity is TN divided by the sum TN + FP",
+        "TN = total − TP; Specificity is TN divided by the sum TN + FN"
+      ],
+      "e": "In a one-vs-rest reading of the multi-class confusion matrix, true negatives are all remaining entries: TN = total − (TP + FP + FN). Specificity is computed as TN / (TN + FP), complementing Sensitivity (Recall) and per-class F1-Score in clinical DR evaluation.",
+      "h": "Recall that Specificity measures the proportion of actual non-class-i cases correctly rejected, so its denominator must equal all actual negatives for class i."
+    },
+    "de": {
+      "q": "Im Auswertungs-Notebook des CoAtNet-Modells für diabetische Retinopathie werden klassenspezifische Metriken aus der Mehrklassen-Konfusionsmatrix cm (Zeilen = wahre Klasse, Spalten = Vorhersage) mit TP = cm[i, i], FN = Zeilensumme_i − TP und FP = Spaltensumme_i − TP bestimmt. Wie werden TN und die Spezifität (Specificity) für Klasse i berechnet?",
+      "o": [
+        "TN = Zeilensumme_i + Spaltensumme_i − TP; Specificity ist TP geteilt durch die Summe TP + FN",
+        "TN = Gesamt − TP − FP − FN; Specificity ist TP geteilt durch die Summe TP + FP",
+        "TN = Gesamt − TP − FP − FN; Specificity ist TN geteilt durch die Summe TN + FP",
+        "TN = Gesamt − TP; Specificity ist TN geteilt durch die Summe TN + FN"
+      ],
+      "e": "In der One-vs-Rest-Auswertung der Konfusionsmatrix entsprechen die True Negatives allen übrigen Einträgen: TN = Gesamt − (TP + FP + FN). Die Spezifität ergibt sich als TN / (TN + FP) und ergänzt Sensitivität (Recall) sowie F1-Score pro Klasse.",
+      "h": "Erinnern Sie sich, dass die Spezifität den Anteil der tatsächlich nicht zu Klasse i gehörenden Fälle misst, die korrekt ausgeschlossen wurden – im Nenner stehen alle realen Negativfälle."
+    },
+    "fr": {
+      "q": "Dans le notebook d'évaluation CoAtNet pour la rétinopathie diabétique, les métriques par classe sont tirées de la matrice de confusion multiclasse cm (lignes = vraie classe, colonnes = classe prédite) avec TP = cm[i, i], FN = somme_ligne_i − TP et FP = somme_colonne_i − TP. Comment calcule-t-on TN et la Spécificité (Specificity) pour la classe i ?",
+      "o": [
+        "TN = somme_ligne_i + somme_colonne_i − TP ; Specificity vaut TP divisé par la somme TP + FN",
+        "TN = total − TP − FP − FN ; Specificity vaut TP divisé par la somme TP + FP",
+        "TN = total − TP − FP − FN ; Specificity vaut TN divisé par la somme TN + FP",
+        "TN = total − TP ; Specificity vaut TN divisé par la somme TN + FN"
+      ],
+      "e": "Dans une lecture un-contre-tous de la matrice de confusion, les vrais négatifs valent TN = total − (TP + FP + FN). La spécificité vaut TN / (TN + FP) et complète la sensibilité (rappel) ainsi que le score F1 dans l'évaluation clinique.",
+      "h": "Rappelez-vous que la spécificité mesure la proportion de cas réellement hors classe i correctement écartés : le dénominateur rassemble donc tous les négatifs réels."
+    },
+    "es": {
+      "q": "En el cuaderno de evaluación CoAtNet para retinopatía diabética, las métricas por clase se calculan desde la matriz de confusión multiclase cm (filas = clase real, columnas = clase predicha) con TP = cm[i, i], FN = suma_fila_i − TP y FP = suma_col_i − TP. ¿Cómo se obtienen TN y la Especificidad (Specificity) para la clase i?",
+      "o": [
+        "TN = suma_fila_i + suma_col_i − TP; Specificity es TP dividido entre la suma TP + FN",
+        "TN = total − TP − FP − FN; Specificity es TP dividido entre la suma TP + FP",
+        "TN = total − TP − FP − FN; Specificity es TN dividido entre la suma TN + FP",
+        "TN = total − TP; Specificity es TN dividido entre la suma TN + FN"
+      ],
+      "e": "Al descomponer la matriz de confusión multiclase en esquema uno-contra-todos, los verdaderos negativos son TN = total − (TP + FP + FN). La especificidad se calcula como TN / (TN + FP), complementando la sensibilidad (recall) y el F1-Score por clase.",
+      "h": "Recuerda que la especificidad mide qué proporción de los casos que realmente no pertenecen a la clase i se descartan correctamente, por lo que su denominador suma todos los negativos reales."
+    },
+    "it": {
+      "q": "Nel notebook di valutazione CoAtNet per la retinopatia diabetica, le metriche per classe derivano dalla matrice di confusione multiclasse cm (righe = classe reale, colonne = classe predetta) con TP = cm[i, i], FN = somma_riga_i − TP e FP = somma_col_i − TP. Come si calcolano TN e la Specificità (Specificity) per la classe i?",
+      "o": [
+        "TN = somma_riga_i + somma_col_i − TP; Specificity è TP diviso per la somma TP + FN",
+        "TN = totale − TP − FP − FN; Specificity è TP diviso per la somma TP + FP",
+        "TN = totale − TP − FP − FN; Specificity è TN diviso per la somma TN + FP",
+        "TN = totale − TP; Specificity è TN diviso per la somma TN + FN"
+      ],
+      "e": "In una lettura one-vs-rest della matrice di confusione multiclasse, i veri negativi sono TN = totale − (TP + FP + FN). La specificità è TN / (TN + FP) e affianca sensibilità (recall) e F1-Score per classe nella valutazione clinica.",
+      "h": "Ricorda che la specificità misura la quota di casi realmente estranei alla classe i esclusi correttamente: il denominatore deve includere tutti i negativi reali."
+    },
+    "ru": {
+      "q": "В ноутбуке оценки модели CoAtNet для диабетической ретинопатии метрики по каждому классу i вычисляются по многоклассовой матрице ошибок cm (строки — истинные классы, столбцы — предсказания), где TP = cm[i, i], FN = сумма_строки_i − TP и FP = сумма_столбца_i − TP. Как вычисляются TN и специфичность (Specificity) для класса i?",
+      "o": [
+        "TN = сумма_строки_i + сумма_столбца_i − TP; Specificity — отношение TP к сумме TP + FN",
+        "TN = всего − TP − FP − FN; Specificity — отношение TP к сумме TP + FP",
+        "TN = всего − TP − FP − FN; Specificity — отношение TN к сумме TN + FP",
+        "TN = всего − TP; Specificity — отношение TN к сумме TN + FN"
+      ],
+      "e": "При анализе «один против всех» по многоклассовой матрице ошибок истинно отрицательные примеры равны TN = всего − (TP + FP + FN). Специфичность вычисляется как TN / (TN + FP) и дополняет чувствительность (Recall) и поклассовую F1-меру.",
+      "h": "Вспомните, что специфичность измеряет долю реально не относящихся к классу i случаев, которые модель верно отвергла — значит, в знаменателе сумма всех истинных отрицательных примеров."
+    },
+    "ar": {
+      "q": "في دفتر تقييم نموذج CoAtNet لاعتلال الشبكية السكري، تُشتق مقاييس كل فئة i من مصفوفة الالتباس متعددة الفئات cm (الصفوف = الفئة الحقيقية، الأعمدة = الفئة المتوقعة) حيث TP = cm[i, i] وFN = مجموع_الصف_i − TP وFP = مجموع_العمود_i − TP. كيف يُحسب كلٌّ من TN والنوعية (Specificity) للفئة i؟",
+      "o": [
+        "TN = مجموع_الصف_i + مجموع_العمود_i − TP؛ وSpecificity هي نسبة TP إلى مجموع TP + FN",
+        "TN = الإجمالي − TP − FP − FN؛ وSpecificity هي نسبة TP إلى مجموع TP + FP",
+        "TN = الإجمالي − TP − FP − FN؛ وSpecificity هي نسبة TN إلى مجموع TN + FP",
+        "TN = الإجمالي − TP؛ وSpecificity هي نسبة TN إلى مجموع TN + FN"
+      ],
+      "e": "في تحليل واحد مقابل البقية لمصفوفة الالتباس، تساوي السلبيات الحقيقية بقية العناصر: TN = الإجمالي − (TP + FP + FN). وتُحسب النوعية بالصيغة TN / (TN + FP) لتكمل الحساسية (Recall) ومقياس F1 لكل فئة في التقييم الطبي.",
+      "h": "تذكر أن النوعية (Specificity) تقيس نسبة الحالات التي لا تنتمي فعلياً للفئة i وتم استبعادها بنجاح، لذا يضم مقامها مجموع الحالات السلبية الحقيقية."
+    }
+  }
+]

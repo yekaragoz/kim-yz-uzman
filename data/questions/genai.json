@@ -1,0 +1,952 @@
+[
+  {
+    "id": "genai-01",
+    "topic": "genai",
+    "tier": 1,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekâ Nedir?",
+    "tr": {
+      "q": "Üretken yapay zekâyı (Generative AI) geleneksel yapay zekâdan ayıran en temel özellik nedir?",
+      "o": [
+        "Yalnızca önceden tanımlanmış sabit kurallarla sayısal tabloları sınıflandırması",
+        "Girdilere göre metin, görsel veya kod gibi yeni ve özgün içerik üretebilmesi",
+        "Aynı girdi verildiğinde her seferinde birebir aynı sabit sonucu döndürebilmesi",
+        "Eğitim verisi kullanmadan yalnızca elle yazılmış karar kurallarıyla çalışması"
+      ],
+      "e": "Geleneksel yapay zekâ mevcut kalıpları tanır, sınıflandırır ve genellikle sabit sonuçlar üretir. Üretken yapay zekâ ise derin öğrenme ve sinir ağlarıyla eğitildiği verilerden yararlanarak girdilere göre yeni ve özgün içerikler oluşturur.",
+      "h": "İki yaklaşım arasındaki fark, mevcut veriyi yalnızca analiz etmek ile sıfırdan yeni içerik oluşturmak arasındaki ayrımda gizlidir."
+    },
+    "en": {
+      "q": "What is the most fundamental feature that distinguishes Generative AI from traditional AI?",
+      "o": [
+        "Classifying only structured numerical tables using fixed, predefined logic rules",
+        "Generating new, original content such as text, media, or code from user inputs",
+        "Always returning the exact same fixed output every time the same input appears",
+        "Operating without any training data by relying purely on hand-coded decision rules"
+      ],
+      "e": "Traditional AI recognizes existing patterns, classifies data, and typically produces fixed outcomes. Generative AI uses deep learning and neural networks trained on data to create new, original content based on inputs.",
+      "h": "Think about the difference between analyzing existing patterns versus creating something entirely new."
+    },
+    "de": {
+      "q": "Was ist das grundlegendste Merkmal, das Generative AI von herkömmlicher KI unterscheidet?",
+      "o": [
+        "Die reine Klassifizierung numerischer Tabellen anhand fester, vordefinierter Logikregeln",
+        "Das Erzeugen neuer, origineller Inhalte wie Text, Medien oder Code anhand von Eingaben",
+        "Die Ausgabe eines stets exakt identischen, festen Ergebnisses bei jeder gleichen Eingabe",
+        "Der Betrieb ganz ohne Trainingsdaten ausschließlich über manuell programmierte Entscheidungsregeln"
+      ],
+      "e": "Herkömmliche KI erkennt bestehende Muster, klassifiziert Daten und liefert meist feste Ergebnisse. Generative AI hingegen nutzt Deep Learning und neuronale Netze, um auf Basis von Eingaben neue Inhalte zu erschaffen.",
+      "h": "Der Schlüssel liegt im Unterschied zwischen dem bloßen Analysieren vorhandener Muster und dem Erschaffen neuer Inhalte."
+    },
+    "fr": {
+      "q": "Quelle est la caractéristique la plus fondamentale qui distingue la Generative AI de l'IA traditionnelle ?",
+      "o": [
+        "La classification exclusive de tableaux numériques selon des règles fixes prédéfinies",
+        "La création de contenus nouveaux comme du texte, des médias ou du code selon l'entrée",
+        "La production systématique d'une sortie strictement identique pour une même entrée",
+        "Le fonctionnement sans données d'entraînement grâce à de simples règles codées manuellement"
+      ],
+      "e": "L'IA traditionnelle reconnaît des motifs existants, classifie et produit généralement des résultats fixes. La Generative AI s'appuie sur le Deep Learning et les réseaux de neurones pour créer des contenus inédits à partir des entrées.",
+      "h": "Pensez à la différence entre analyser des modèles existants et créer du contenu original."
+    },
+    "es": {
+      "q": "¿Cuál es la característica más fundamental que distingue a la Generative AI de la IA tradicional?",
+      "o": [
+        "Clasificar únicamente tablas numéricas estructuradas mediante reglas fijas predefinidas",
+        "Generar contenido nuevo y original como texto, medios o código a partir de entradas",
+        "Devolver siempre exactamente la misma salida fija cada vez que recibe una misma entrada",
+        "Funcionar sin datos de entrenamiento basándose solo en reglas programadas manualmente"
+      ],
+      "e": "La IA tradicional reconoce patrones existentes, clasifica y suele ofrecer resultados fijos. En cambio, la Generative AI emplea Deep Learning y redes neuronales para crear contenido original según las entradas recibidas.",
+      "h": "Piensa en la diferencia entre analizar patrones conocidos y producir contenido completamente nuevo."
+    },
+    "it": {
+      "q": "Qual è la caratteristica più fondamentale che distingue la Generative AI dall'IA tradizionale?",
+      "o": [
+        "Classificare soltanto tabelle numeriche strutturate tramite regole fisse predefinite",
+        "Creare contenuti nuovi e originali come testo, media o codice a partire dagli input",
+        "Restituire sempre esattamente lo stesso risultato fisso ogni volta a parità di input",
+        "Operare senza dati di addestramento affidandosi unicamente a regole scritte manualmente"
+      ],
+      "e": "L'IA tradizionale riconosce schemi esistenti, classifica e produce di solito risultati fissi. La Generative AI sfrutta invece Deep Learning e reti neurali per generare nuovi contenuti originali in base agli input.",
+      "h": "Rifletti sulla differenza tra analizzare schemi già esistenti e generare contenuti originali."
+    },
+    "ru": {
+      "q": "Какова наиболее фундаментальная особенность, отличающая Generative AI от традиционного ИИ?",
+      "o": [
+        "Классификация исключительно числовых таблиц по заранее заданным жёстким правилам",
+        "Создание нового оригинального контента — текста, медиа или кода — по входным данным",
+        "Выдача абсолютно одинакового фиксированного результата при каждом повторном запросе",
+        "Работа без обучающих данных исключительно по вручную написанным правилам решений"
+      ],
+      "e": "Традиционный ИИ распознаёт существующие закономерности, классифицирует данные и обычно даёт фиксированные результаты. Generative AI использует Deep Learning и нейронные сети для создания нового оригинального контента на основе входных запросов.",
+      "h": "Обратите внимание на разницу между анализом уже существующих закономерностей и созданием нового контента."
+    },
+    "ar": {
+      "q": "ما السمة الأساسية التي تميز الذكاء الاصطناعي التوليدي (Generative AI) عن الذكاء الاصطناعي التقليدي؟",
+      "o": [
+        "تصنيف الجداول الرقمية المهيكلة فقط باستخدام قواعد ثابتة محددة مسبقاً",
+        "إنشاء محتوى جديد وأصلي مثل النصوص أو الوسائط أو الشيفرة بناءً على المدخلات",
+        "إرجاع المخرجات الثابتة نفسها دائماً في كل مرة تُقدَّم فيها المدخلات نفسها",
+        "العمل دون أي بيانات تدريب بالاعتماد فقط على قواعد قرار مكتوبة يدوياً مسبقاً"
+      ],
+      "e": "يتعرف الذكاء الاصطناعي التقليدي على الأنماط القائمة ويصنف البيانات وينتج غالباً نتائج ثابتة. أما Generative AI فيعتمد على Deep Learning والشبكات العصبية لإنشاء محتوى جديد وأصلي استناداً إلى المدخلات.",
+      "h": "فكّر في الفرق بين تحليل الأنماط الموجودة فقط وبين ابتكار محتوى جديد."
+    }
+  },
+  {
+    "id": "genai-02",
+    "topic": "genai",
+    "tier": 1,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zeka Uygulamaları",
+    "tr": {
+      "q": "OpenAI tarafından geliştirilen ve metin girdilerinden video oluşturmayı amaçlayan üretken yapay zekâ modeli hangisidir?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora, OpenAI tarafından geliştirilen metinden videoya (Text-to-video) modelidir. GitHub Copilot kod tamamlama, Perplexity AI referanslı web araması, Claude ise Anthropic'in büyük dil modeli ailesidir.",
+      "h": "Diğer üç seçenek kod tamamlama, web araması ve sohbet/dil modeli alanlarında öne çıkar; aradığınız araç video üretimine odaklanır."
+    },
+    "en": {
+      "q": "Which Generative AI model developed by OpenAI is designed to generate videos from text inputs?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora is a text-to-video model developed by OpenAI. By contrast, GitHub Copilot focuses on code completion, Perplexity AI is an NLP web search engine, and Claude is Anthropic's LLM family.",
+      "h": "The other three tools specialize in code completion, referenced web search, and Anthropic's language models rather than video generation."
+    },
+    "de": {
+      "q": "Welches von OpenAI entwickelte Generative-AI-Modell dient dazu, Videos aus Texteingaben zu erzeugen?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora ist das von OpenAI entwickelte Text-to-Video-Modell. GitHub Copilot unterstützt bei der Codevervollständigung, Perplexity AI ist eine KI-Websuchmaschine und Claude die LLM-Familie von Anthropic.",
+      "h": "Schließen Sie die Werkzeuge für Codevervollständigung, Websuche und Anthropics Sprachmodelle aus."
+    },
+    "fr": {
+      "q": "Quel modèle de Generative AI développé par OpenAI est conçu pour générer des vidéos à partir de texte ?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora est un modèle texte-vers-vidéo (Text-to-video) développé par OpenAI. GitHub Copilot sert à la complétion de code, Perplexity AI est un moteur de recherche web et Claude est la famille de LLM d'Anthropic.",
+      "h": "Écartez les outils dédiés au code, à la recherche sur le web et à la famille de modèles d'Anthropic."
+    },
+    "es": {
+      "q": "¿Qué modelo de Generative AI desarrollado por OpenAI está diseñado para generar videos a partir de texto?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora es el modelo de texto a video (Text-to-video) desarrollado por OpenAI. GitHub Copilot se centra en autocompletar código, Perplexity AI es un buscador web y Claude es la familia de LLM de Anthropic.",
+      "h": "Descarta las herramientas orientadas al código, la búsqueda web con referencias y los modelos de lenguaje de Anthropic."
+    },
+    "it": {
+      "q": "Quale modello di Generative AI sviluppato da OpenAI è progettato per creare video a partire da testo?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora è il modello text-to-video sviluppato da OpenAI. GitHub Copilot serve per il completamento del codice, Perplexity AI è un motore di ricerca web e Claude è la famiglia di LLM di Anthropic.",
+      "h": "Escludi gli strumenti dedicati al codice, alla ricerca sul web e alla famiglia di modelli di Anthropic."
+    },
+    "ru": {
+      "q": "Какая модель Generative AI, разработанная компанией OpenAI, предназначена для создания видео из текстового описания?",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora — это модель преобразования текста в видео (Text-to-video), созданная OpenAI. GitHub Copilot предназначен для автодополнения кода, Perplexity AI — это поисковая система с NLP, а Claude — семейство LLM от Anthropic.",
+      "h": "Исключите инструменты для написания кода, веб-поиска и семейство языковых моделей от Anthropic."
+    },
+    "ar": {
+      "q": "ما نموذج الذكاء الاصطناعي التوليدي الذي طورته OpenAI لإنشاء مقاطع فيديو من النصوص؟",
+      "o": [
+        "GitHub Copilot",
+        "Perplexity AI",
+        "Claude",
+        "Sora"
+      ],
+      "e": "Sora هو نموذج لتحويل النص إلى فيديو (Text-to-video) طورته OpenAI. أما GitHub Copilot فمخصص لإكمال الشيفرة البرمجية، وPerplexity AI محرك بحث ويب، وClaude عائلة نماذج لغوية من Anthropic.",
+      "h": "استبعد الأدوات المتخصصة في البرمجة والبحث على الويب وعائلة النماذج اللغوية من Anthropic."
+    }
+  },
+  {
+    "id": "genai-03",
+    "topic": "genai",
+    "tier": 2,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Nasıl Çalışır?",
+    "tr": {
+      "q": "GAN (Generative Adversarial Networks) mimarisinde iki yapay zekâ modeli birbirleriyle nasıl etkileşir?",
+      "o": [
+        "Biri içerik üretir, diğeri bunun gerçekliğini değerlendirir ve çıktılar gerçekçileşir",
+        "Bir model metni İngilizceye çevirirken diğeri sonucu ikili makine koduna sıkıştırır",
+        "Her iki model de yeni içerik üretmeden yalnızca önceden etiketli kategorileri oylar",
+        "Bir model eğitim verilerini silerken diğeri çıkarım sırasında sinir ağı katmanlarını kapatır"
+      ],
+      "e": "GAN mimarisinde iki sinir ağı birbirine karşı rekabet içinde çalışır: üretici yeni içerik oluşturur, değerlendirici ise bu içeriğin gerçek olup olmadığını ayırt etmeye çalışır. Bu rekabet zamanla çok daha gerçekçi ve kaliteli içerikler üretilmesini sağlar.",
+      "h": "Adındaki 'adversarial' (rekabetçi) kelimesi, bir modelin üretim yapıp diğerinin onu denetlemesine işaret eder."
+    },
+    "en": {
+      "q": "How do the two AI models interact in a GAN (Generative Adversarial Network) architecture?",
+      "o": [
+        "One model generates content while the other judges realism, steadily improving outputs",
+        "One model translates text into English while the other compresses files into binary code",
+        "Both models only vote on pre-labeled categories without ever generating any new content",
+        "One model erases training records while the other turns off neural network layers during inference"
+      ],
+      "e": "In a GAN, two models work against each other: one creates new content and the other judges whether that content is genuine. This back-and-forth competition pushes the generator to produce increasingly realistic and higher-quality outputs.",
+      "h": "The word 'adversarial' in GAN points to a contest between a creator and a critic."
+    },
+    "de": {
+      "q": "Wie interagieren die beiden KI-Modelle in einer GAN-Architektur (Generative Adversarial Network)?",
+      "o": [
+        "Ein Modell erzeugt Inhalte, das andere prüft deren Echtheit und steigert so die Realitätsnähe",
+        "Ein Modell übersetzt Texte ins Englische, während das andere die Datei in Binärcode komprimiert",
+        "Beide Modelle stimmen nur über vorab gekennzeichnete Kategorien ab, ohne neue Inhalte zu erzeugen",
+        "Ein Modell löscht Trainingsdaten, während das andere Schichten des neuronalen Netzes abschaltet"
+      ],
+      "e": "Bei einem GAN arbeiten zwei Modelle gegeneinander: Eines generiert neue Inhalte und das andere prüft, ob diese echt wirken. Durch diesen gegenseitigen Wettbewerb steigt die Realitätsnähe und Qualität der Ergebnisse.",
+      "h": "Das Wort 'Adversarial' deutet auf einen Wettbewerb zwischen Erzeuger und Prüfer hin."
+    },
+    "fr": {
+      "q": "Comment les deux modèles d'IA interagissent-ils dans une architecture GAN (Generative Adversarial Network) ?",
+      "o": [
+        "Un modèle génère du contenu tandis que l'autre juge son réalisme, améliorant ainsi la qualité",
+        "Un modèle traduit le texte en anglais tandis que l'autre compresse le fichier en code binaire",
+        "Les deux modèles votent uniquement sur des catégories pré-étiquetées sans créer de nouveau contenu",
+        "Un modèle supprime les données d'entraînement pendant que l'autre désactive les couches du réseau"
+      ],
+      "e": "Dans un GAN, deux modèles s'opposent : l'un produit du contenu et l'autre détermine s'il est authentique ou non. Cette confrontation améliore progressivement le réalisme et la qualité des contenus générés.",
+      "h": "Le terme « adversarial » évoque une compétition entre un générateur et un évaluateur."
+    },
+    "es": {
+      "q": "¿Cómo interactúan los dos modelos de IA en una arquitectura GAN (Generative Adversarial Network)?",
+      "o": [
+        "Un modelo genera contenido y el otro juzga si es real, logrando resultados cada vez más realistas",
+        "Un modelo traduce texto al inglés mientras el otro comprime el archivo final en código binario",
+        "Ambos modelos votan sobre categorías previamente etiquetadas sin generar ningún contenido nuevo",
+        "Un modelo elimina los datos de entrenamiento mientras el otro desactiva capas de la red neuronal"
+      ],
+      "e": "En una arquitectura GAN, dos modelos compiten entre sí: uno crea contenido y el otro evalúa si es auténtico. Este proceso recíproco permite generar contenidos más realistas y de mayor calidad.",
+      "h": "La palabra 'adversarial' hace referencia a una competencia entre un modelo que crea y otro que juzga."
+    },
+    "it": {
+      "q": "Come interagiscono i due modelli di IA in un'architettura GAN (Generative Adversarial Network)?",
+      "o": [
+        "Un modello genera contenuti e l'altro valuta se siano reali, rendendo gli output più realistici",
+        "Un modello traduce il testo in inglese mentre l'altro comprime il file finale in codice binario",
+        "Entrambi i modelli votano solo categorie già etichettate senza produrre alcun nuovo contenuto",
+        "Un modello cancella i dati di addestramento mentre l'altro disattiva i livelli della rete neurale"
+      ],
+      "e": "In una GAN due modelli lavorano uno contro l'altro: uno crea contenuti e l'altro valuta se siano autentici o meno. Questa competizione reciproca porta il sistema a produrre risultati sempre più realistici e curati.",
+      "h": "Il termine 'adversarial' richiama una sfida tra chi genera il contenuto e chi ne verifica l'autenticità."
+    },
+    "ru": {
+      "q": "Как взаимодействуют две модели ИИ в архитектуре GAN (Generative Adversarial Networks)?",
+      "o": [
+        "Одна модель создаёт контент, а другая оценивает его подлинность, повышая реалистичность",
+        "Одна модель переводит текст на английский язык, а другая сжимает итог в двоичный код",
+        "Обе модели голосуют за заранее размеченные категории, не создавая никакого нового контента",
+        "Одна модель удаляет обучающие записи, а другая отключает слои нейронной сети на выводе"
+      ],
+      "e": "В архитектуре GAN две модели соревнуются друг с другом: одна генерирует контент, а вторая пытается отличить его от настоящего. Это противостояние постепенно повышает реалистичность и качество создаваемых данных.",
+      "h": "Слово 'adversarial' (состязательные) указывает на соперничество между генератором и проверяющей моделью."
+    },
+    "ar": {
+      "q": "كيف يتفاعل نموذجا الذكاء الاصطناعي في معمارية GAN (الشبكات التوليدية التنافسية)؟",
+      "o": [
+        "ينشئ أحد النموذجين المحتوى ويقيّم الآخر واقعيته، مما يحسّن دقة المخرجات تدريجياً",
+        "يترجم أحد النموذجين النص إلى الإنجليزية بينما يضغط الآخر الملف الناتج إلى شيفرة ثنائية",
+        "يصوّت كلا النموذجين على فئات مصنفة مسبقاً فقط دون إنتاج أي محتوى جديد إطلاقاً",
+        "يحذف أحد النموذجين سجلات التدريب بينما يعطّل الآخر طبقات الشبكة العصبية أثناء الاستدلال"
+      ],
+      "e": "في معمارية GAN يعمل نموذجان ضد بعضهما البعض؛ أحدهما يولّد المحتوى والآخر يتحقق من مدى واقعيته. تؤدي هذه العملية التنافسية إلى تحسين جودة المخرجات وجعلها أكثر واقعية.",
+      "h": "كلمة 'Adversarial' (التنافسية) تشير إلى وجود نموذج ينتج المحتوى وآخر يختبر مدى واقعيته."
+    }
+  },
+  {
+    "id": "genai-04",
+    "topic": "genai",
+    "tier": 2,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - Prompt Mühendisliği Yöntemleri",
+    "tr": {
+      "q": "Büyük dil modeline istenen çıktıyı daha iyi kavraması için birkaç örnek vererek görev tanımlama yöntemine ne ad verilir?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Few-Shot Prompting yönteminde modele birkaç örnek sunularak istenen yapı, üslup veya görev daha net aktarılır. Zero-Shot hiç örnek vermezken, Chain-of-Thought modelin adım adım düşünmesini sağlar.",
+      "h": "İngilizcede 'az sayıda örnek' anlamını çağrıştıran prompt tekniğini arıyorsunuz."
+    },
+    "en": {
+      "q": "What is the prompting method called in which a few examples are given to help the LLM understand the task and desired output?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Few-Shot Prompting supplies a few examples alongside the instruction so the model learns the expected pattern and style. By contrast, Zero-Shot gives no examples and Chain-of-Thought guides step-by-step reasoning.",
+      "h": "Look for the technique whose name literally refers to providing a small number of examples."
+    },
+    "de": {
+      "q": "Wie heißt die Prompting-Methode, bei der dem LLM einige Beispiele gegeben werden, damit es Aufgabe und gewünschte Ausgabe besser versteht?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Beim Few-Shot Prompting erhält das Modell mehrere Beispiele, um das gewünschte Muster und den Stil besser zu erfassen. Zero-Shot liefert keine Beispiele, während Chain-of-Thought schrittweises Denken anregt.",
+      "h": "Der gesuchte englische Begriff drückt wörtlich aus, dass einige wenige Beispiele mitgegeben werden."
+    },
+    "fr": {
+      "q": "Comment appelle-t-on la méthode consistant à fournir quelques exemples au LLM pour l'aider à comprendre la tâche et le format attendu ?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Le Few-Shot Prompting fournit quelques exemples dans le prompt afin que le modèle saisisse mieux le style et la structure attendus. Le Zero-Shot ne donne aucun exemple et le Chain-of-Thought encourage un raisonnement étape par étape.",
+      "h": "Cherchez le nom de la technique qui signifie littéralement « avec quelques exemples »."
+    },
+    "es": {
+      "q": "¿Cómo se denomina el método en el que se proporcionan varios ejemplos al LLM para definir mejor la tarea y el resultado esperado?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "En Few-Shot Prompting se incluyen algunos ejemplos para que el modelo comprenda con mayor precisión el estilo y el patrón deseados. Zero-Shot no usa ejemplos y Chain-of-Thought promueve el razonamiento paso a paso.",
+      "h": "Busca la técnica cuyo nombre en inglés alude directamente a dar unos pocos ejemplos."
+    },
+    "it": {
+      "q": "Come si chiama il metodo in cui si forniscono alcuni esempi all'LLM per fargli comprendere meglio il compito e lo stile desiderato?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Nel Few-Shot Prompting si forniscono alcuni esempi per chiarire al modello la struttura e lo stile attesi. Zero-Shot non fornisce esempi, mentre Chain-of-Thought guida un ragionamento passo dopo passo.",
+      "h": "Cerca il termine inglese che indica esplicitamente la presenza di pochi esempi."
+    },
+    "ru": {
+      "q": "Как называется метод составления промптов, при котором LLM передают несколько примеров для лучшего понимания задачи и стиля ответа?",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "Few-Shot Prompting предполагает добавление нескольких примеров, по которым модель лучше улавливает нужный формат и стиль. Zero-Shot обходится без примеров, а Chain-of-Thought направляет модель к пошаговому рассуждению.",
+      "h": "Ищите термин, который буквально означает обучение по небольшому числу примеров."
+    },
+    "ar": {
+      "q": "ما اسم أسلوب صياغة الأوامر الذي يُقدَّم فيه للنموذج اللغوي بضعة أمثلة ليفهم المهمة والأسلوب المطلوبين بدقة أكبر؟",
+      "o": [
+        "Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Few-Shot Prompting",
+        "Diffusion"
+      ],
+      "e": "في أسلوب Few-Shot Prompting يُزوَّد النموذج ببضعة أمثلة لتوضيح النمط والأسلوب المطلوبين. أما Zero-Shot فلا يتضمن أمثلة، بينما يوجه Chain-of-Thought النموذج للتفكير خطوة بخطوة.",
+      "h": "ابحث عن المصطلح الذي يشير حرفياً إلى تقديم عدد قليل من الأمثلة."
+    }
+  },
+  {
+    "id": "genai-05",
+    "topic": "genai",
+    "tier": 3,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekâda Birkaç Tanım",
+    "tr": {
+      "q": "Dönüştürücü (Transformer) mimarisindeki kodlayıcı (encoder) ve kod çözücü (decoder) bileşenlerinin görevleri nelerdir?",
+      "o": [
+        "Kodlayıcı eğitim verisindeki telif ihlallerini temizler, kod çözücü ise kullanıcı parolalarını saklar",
+        "Kodlayıcı girdi serisini kodlayıp iletir, kod çözücü ise bu girdiyi anlamlandırarak hedef çıktıyı üretir",
+        "Kodlayıcı yalnızca rastgele görsel gürültü üretir, kod çözücü ise web üzerinde anahtar kelime araması yapar",
+        "Kodlayıcı sadece test aşamasında çalışır, kod çözücü ise sadece veri toplama aşamasında devreye girer"
+      ],
+      "e": "Transformer mimarisinde kodlayıcı (encoder), girdi serisini (input sequence) kodlayarak kod çözücüye (decoder) aktarır. Kod çözücü ise bu kodlanmış bilgiye nasıl anlam vereceğini belirleyerek hedef çıktıyı oluşturur.",
+      "h": "Bileşenlerin adlarını düşünün: biri gelen diziyi temsil hâline getirir, diğeri o temsilden hedef yanıtı oluşturur."
+    },
+    "en": {
+      "q": "In the Transformer architecture, what are the roles of the encoder and decoder components?",
+      "o": [
+        "The encoder removes copyright issues from datasets, and the decoder stores user credentials",
+        "The encoder encodes the input sequence, and the decoder interprets it to generate output",
+        "The encoder generates random visual noise, and the decoder performs keyword searches on the web",
+        "The encoder runs only during testing, while the decoder runs only during data collection"
+      ],
+      "e": "In a Transformer model, the encoder encodes the input sequence and forwards it to the decoder. The decoder then determines how to interpret that encoded representation and generates the target output.",
+      "h": "Focus on what the names imply: one turns the incoming sequence into an encoded representation, and the other turns it into the output."
+    },
+    "de": {
+      "q": "Welche Aufgaben haben Encoder und Decoder in der Transformer-Architektur?",
+      "o": [
+        "Der Encoder entfernt Urheberrechtsverletzungen aus Datensätzen, und der Decoder speichert Benutzerpasswörter",
+        "Der Encoder kodiert die Eingabesequenz, und der Decoder interpretiert sie zur Zielausgabe",
+        "Der Encoder erzeugt zufälliges Bildrauschen, und der Decoder führt Stichwortsuchen im Web durch",
+        "Der Encoder läuft nur während des Testens, während der Decoder nur bei der Datenerfassung aktiv ist"
+      ],
+      "e": "In der Transformer-Architektur kodiert der Encoder die Eingabesequenz (Input Sequence) und übergibt sie an den Decoder. Der Decoder erschließt die Bedeutung dieser Repräsentation und generiert die gewünschte Zielausgabe.",
+      "h": "Die Begriffe verraten die Arbeitsteilung: Erst wird die Eingabe kodiert, dann daraus die Zielausgabe gebildet."
+    },
+    "fr": {
+      "q": "Dans l'architecture Transformer, quels sont les rôles respectifs de l'encodeur (encoder) et du décodeur (decoder) ?",
+      "o": [
+        "L'encodeur supprime les atteintes au droit d'auteur des données et le décodeur stocke les mots de passe",
+        "L'encodeur encode la séquence d'entrée et le décodeur l'interprète pour créer la sortie",
+        "L'encodeur génère uniquement du bruit visuel aléatoire et le décodeur recherche des mots-clés sur le web",
+        "L'encodeur ne fonctionne que pendant les tests, tandis que le décodeur n'agit que lors de la collecte de données"
+      ],
+      "e": "Dans un Transformer, l'encodeur transforme la séquence d'entrée en représentation codée et la transmet au décodeur. Le décodeur interprète ensuite cette représentation pour générer la sortie cible.",
+      "h": "Les noms décrivent directement la chaîne de traitement : coder l'entrée, puis la décoder en sortie."
+    },
+    "es": {
+      "q": "En la arquitectura Transformer, ¿cuáles son las funciones del codificador (encoder) y del decodificador (decoder)?",
+      "o": [
+        "El encoder elimina infracciones de derechos de autor y el decoder almacena contraseñas de usuarios",
+        "El encoder codifica la secuencia de entrada y el decoder la interpreta para dar la salida",
+        "El encoder genera ruido visual aleatorio y el decoder realiza búsquedas de palabras clave en la web",
+        "El encoder solo opera durante las pruebas, mientras que el decoder solo actúa al recopilar datos"
+      ],
+      "e": "En un modelo Transformer, el encoder codifica la secuencia de entrada y la envía al decoder. El decoder interpreta esa representación para producir la salida objetivo.",
+      "h": "Fíjate en sus nombres: un componente codifica la entrada y el otro la interpreta para generar el resultado."
+    },
+    "it": {
+      "q": "Nell'architettura Transformer, quali sono i ruoli dell'encoder e del decoder?",
+      "o": [
+        "L'encoder rimuove le violazioni del copyright dai dataset e il decoder memorizza le password degli utenti",
+        "L'encoder codifica la sequenza di input e il decoder la interpreta per produrre l'output",
+        "L'encoder genera rumore visivo casuale e il decoder esegue ricerche per parole chiave sul web",
+        "L'encoder lavora solo in fase di test, mentre il decoder agisce solo durante la raccolta dei dati"
+      ],
+      "e": "Nel modello Transformer l'encoder codifica la sequenza in ingresso e la trasmette al decoder. Il decoder stabilisce come dare significato a tale input e genera l'output desiderato.",
+      "h": "I nomi stessi spiegano il flusso: prima si codifica la sequenza in ingresso, poi la si traduce nell'output."
+    },
+    "ru": {
+      "q": "Каковы функции кодировщика (encoder) и декодировщика (decoder) в архитектуре Transformer?",
+      "o": [
+        "Encoder удаляет нарушения авторских прав из данных, а decoder хранит пароли пользователей",
+        "Encoder кодирует входную последовательность, а decoder осмысливает её для итогового вывода",
+        "Encoder создаёт случайный визуальный шум, а decoder выполняет поиск по ключевым словам в сети",
+        "Encoder работает только при тестировании, а decoder — только на этапе сбора данных"
+      ],
+      "e": "В архитектуре Transformer кодировщик (encoder) кодирует входную последовательность и передаёт её декодировщику (decoder). Декодировщик интерпретирует это представление и генерирует целевой результат.",
+      "h": "Сами названия подсказывают последовательность: сначала входные данные кодируются, затем на их основе формируется ответ."
+    },
+    "ar": {
+      "q": "ما دور كل من المُرمِّز (encoder) ومُفكِّك الترميز (decoder) في معمارية Transformer؟",
+      "o": [
+        "يزيل encoder انتهاكات حقوق النشر من البيانات، ويحفظ decoder كلمات مرور المستخدمين",
+        "يرمّز encoder تسلسل المدخلات ويمرره إلى decoder، الذي يفسّره وينتج المخرجات المستهدفة",
+        "يولّد encoder ضوضاء بصرية عشوائية فقط، ويجري decoder بحثاً بالكلمات المفتاحية على الويب",
+        "يعمل encoder أثناء الاختبار فقط، بينما يعمل decoder أثناء جمع البيانات فقط"
+      ],
+      "e": "في معمارية Transformer يقوم encoder بترميز تسلسل المدخلات وتمريره إلى decoder. بعد ذلك يحدد decoder كيفية فهم هذا التمثيل لتوليد المخرجات المستهدفة.",
+      "h": "اسم كل مكوّن يوضح وظيفته: الأول يرمّز المدخلات والثاني يفسّرها لإنتاج النتيجة."
+    }
+  },
+  {
+    "id": "genai-06",
+    "topic": "genai",
+    "tier": 3,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Prompt Türleri",
+    "tr": {
+      "q": "Bir sistem promptunun (özel talimatlar) sıradan bir kullanıcı promptuna kıyasla temel işlevi nedir?",
+      "o": [
+        "Yalnızca tek bir görsel üretiminde renk paletini ve kadrajı tarif etmek",
+        "Bir temel modelin veri setiyle eğitilme ihtiyacını tamamen ortadan kaldırmak",
+        "Yalnızca tek bir mesaj için geçerli olup sonraki soruda kendiliğinden silinmek",
+        "Konuşma boyunca geçerli olacak genel kuralları, rolü ve üslubu belirlemek"
+      ],
+      "e": "Kullanıcı promptu o anki isteği tanımlarken, sistem promptu (özel talimatlar) tüm konuşma boyunca geçerli genel kuralları, rolü ve yanıt üslubunu belirler. Örneğin cevapların dilini veya biçimini baştan sabitleyebilir.",
+      "h": "Anlık bir görev istemek yerine tüm sohbet oturumunun çerçevesini çizen seçeneği arayın."
+    },
+    "en": {
+      "q": "What is the primary role of a system prompt (custom instructions) compared to a standard user prompt?",
+      "o": [
+        "Describing the color palette and framing for a single generated image",
+        "Eliminating the need to train a foundation model on any dataset",
+        "Applying to only one message before resetting automatically on the next turn",
+        "Setting the general rules, role, and tone that apply across the conversation"
+      ],
+      "e": "While a user prompt specifies the immediate request, a system prompt (custom instructions) establishes the general rules, role, and style that govern the whole conversation. This helps keep tone and formatting consistent across turns.",
+      "h": "Look for the option that sets persistent session-wide boundaries rather than a one-time request."
+    },
+    "de": {
+      "q": "Was ist die Hauptaufgabe eines System-Prompts (benutzerdefinierte Anweisungen) im Vergleich zu einem normalen Benutzer-Prompt?",
+      "o": [
+        "Er beschreibt lediglich die Farbpalette und Komposition für ein einzelnes generiertes Bild",
+        "Er macht das Training eines Foundation Models mit Datensätzen vollständig überflüssig",
+        "Er gilt nur für eine einzige Nachricht und wird im nächsten Schritt automatisch gelöscht",
+        "Er legt allgemeine Regeln, Rolle und Tonfall für das gesamte Gespräch fest"
+      ],
+      "e": "Während ein Benutzer-Prompt die konkrete aktuelle Anfrage formuliert, bestimmt der System-Prompt die übergeordneten Regeln, die Rolle und den Stil für die gesamte Konversation.",
+      "h": "Gesucht ist die Funktion, die dauerhaft den Rahmen für den gesamten Gesprächsverlauf vorgibt."
+    },
+    "fr": {
+      "q": "Quel est le rôle principal d'un prompt système (instructions personnalisées) par rapport à un prompt utilisateur classique ?",
+      "o": [
+        "Décrire uniquement la palette de couleurs et le cadrage d'une seule image générée",
+        "Supprimer totalement le besoin d'entraîner un modèle de fondation sur des données",
+        "Ne s'appliquer qu'à un seul message avant de se réinitialiser automatiquement",
+        "Définir les règles générales, le rôle et le ton pour toute la conversation"
+      ],
+      "e": "Tandis que le prompt utilisateur exprime la demande du moment, le prompt système fixe les règles générales, le rôle et le style applicables durant toute la discussion.",
+      "h": "Cherchez ce qui encadre l'ensemble de la conversation plutôt qu'une requête ponctuelle."
+    },
+    "es": {
+      "q": "¿Cuál es la función principal de un prompt del sistema (instrucciones personalizadas) frente a un prompt de usuario normal?",
+      "o": [
+        "Describir únicamente la paleta de colores y composición de una sola imagen generada",
+        "Eliminar por completo la necesidad de entrenar un modelo fundacional con datos",
+        "Aplicarse solo a un mensaje y borrarse automáticamente en el turno siguiente",
+        "Establecer las reglas generales, el rol y el estilo para toda la conversación"
+      ],
+      "e": "Mientras el prompt de usuario define la solicitud puntual del momento, el prompt del sistema establece las reglas generales, el rol y el tono que se mantienen vigentes en toda la conversación.",
+      "h": "Busca la opción que define el marco permanente para todo el diálogo y no solo una petición puntual."
+    },
+    "it": {
+      "q": "Qual è il ruolo principale di un prompt di sistema (istruzioni personalizzate) rispetto a un normale prompt utente?",
+      "o": [
+        "Descrivere solo la palette di colori e l'inquadratura di una singola immagine",
+        "Eliminare del tutto la necessità di addestrare un foundation model sui dati",
+        "Valere per un solo messaggio e azzerarsi automaticamente alla domanda successiva",
+        "Definire regole generali, ruolo e tono validi per tutta la conversazione"
+      ],
+      "e": "Mentre il prompt utente esprime la richiesta immediata, il prompt di sistema stabilisce le regole generali, il ruolo e lo stile che restano attivi lungo tutta la conversazione.",
+      "h": "Cerca l'opzione che imposta le linee guida persistenti per l'intero dialogo."
+    },
+    "ru": {
+      "q": "Какова основная функция системного промпта (пользовательских инструкций) по сравнению с обычным пользовательским промптом?",
+      "o": [
+        "Описывать цветовую палитру и композицию только одного генерируемого изображения",
+        "Полностью устранять необходимость обучения базовой модели на данных",
+        "Действовать лишь для одного сообщения и автоматически сбрасываться на следующем шаге",
+        "Задавать общие правила, роль и стиль ответов на протяжении всего диалога"
+      ],
+      "e": "Пользовательский промпт формулирует текущий запрос, а системный промпт (специальные инструкции) определяет общие правила, роль и стиль ответов на протяжении всей беседы.",
+      "h": "Выберите вариант, который задаёт постоянные рамки поведения модели на весь диалог."
+    },
+    "ar": {
+      "q": "ما الوظيفة الأساسية لأمر النظام (System Prompt / التعليمات الخاصة) مقارنةً بأمر المستخدم العادي؟",
+      "o": [
+        "وصف لوحة الألوان والتكوين لصورة واحدة مُولَّدة فقط",
+        "إلغاء الحاجة تماماً إلى تدريب النموذج الأساسي على أي بيانات",
+        "التطبيق على رسالة واحدة فقط ثم الإلغاء تلقائياً في الرسالة التالية",
+        "تحديد القواعد العامة والدور والأسلوب السارية طوال المحادثة"
+      ],
+      "e": "بينما يحدد أمر المستخدم الطلب الحالي، يضع أمر النظام (التعليمات الخاصة) القواعد العامة والدور والأسلوب الذي يحكم المحادثة بأكملها للحفاظ على الاتساق.",
+      "h": "ابحث عن الخيار الذي يضبط الإطار العام المستمر طوال الجلسة وليس لطلب واحد فقط."
+    }
+  },
+  {
+    "id": "genai-07",
+    "topic": "genai",
+    "tier": 4,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekâda Birkaç Tanım",
+    "tr": {
+      "q": "Üretken yapay zekâ modellerinde görülen 'halüsinasyon' (hallucination) sorununun başlıca nedenleri hangi seçenekte doğru verilmiştir?",
+      "o": [
+        "Kirli veya gürültülü veri seti, yetersiz eğitim verisi ya da net bağlam eksikliği",
+        "Chain-of-Thought prompting kullanılması, çıktı formatı belirlenmesi veya net kriterler yazılması",
+        "Modelin İngilizce komut alması, temel modelin ince ayar yapılması veya takip sorusu sorulması",
+        "Çıktıya kelime sınırı konulması, varsayımların sorulması veya insan doğrulaması eklenmesi"
+      ],
+      "e": "Halüsinasyon; modelin anlamsız, hatalı veya tamamen uydurma bilgileri gerçekmiş gibi ikna edici biçimde üretmesidir. Kirli/gürültülü veri setleri, yetersiz eğitim verisi ve net bağlam eksikliği bunun başlıca nedenlerindendir.",
+      "h": "Eğitim verisinin kalitesi, miktarı ve bağlam açıklığındaki eksikliklere odaklanan seçeneği seçin."
+    },
+    "en": {
+      "q": "Which option accurately identifies the primary causes of 'hallucination' in Generative AI models?",
+      "o": [
+        "Dirty or noisy datasets, insufficient training data, or a lack of clear context",
+        "Using Chain-of-Thought prompting, defining an output format, or specifying clear criteria",
+        "Writing prompts in English, fine-tuning a foundation model, or asking follow-up questions",
+        "Setting a word limit, asking the model to state its assumptions, or applying human review"
+      ],
+      "e": "Hallucination occurs when a model generates nonsensical, inaccurate, or fabricated outputs in a convincing tone. Its main causes include dirty or noisy training data, insufficient training volume, and unclear context.",
+      "h": "Look for weaknesses related to data quality, training data sufficiency, and missing context rather than good prompting practices."
+    },
+    "de": {
+      "q": "Welche Option nennt die Hauptursachen für „Halluzinationen“ (Hallucination) bei Generative-AI-Modellen korrekt?",
+      "o": [
+        "Fehlerhafte oder verrauschte Daten, zu wenig Trainingsdaten oder fehlender Kontext",
+        "Einsatz von Chain-of-Thought Prompting, Festlegen eines Ausgabeformats oder klarer Kriterien",
+        "Englische Prompts, Feinabstimmung eines Foundation Models oder gezielte Folgefragen",
+        "Begrenzung der Wortzahl, Abfragen von Annahmen oder menschliche Überprüfung der Ergebnisse"
+      ],
+      "e": "Bei Halluzinationen erzeugt ein Modell fehlerhafte, sinnlose oder frei erfundene Aussagen in überzeugendem Ton. Häufige Ursachen sind verrauschte Trainingsdaten, zu geringe Datenmengen und unklarer Kontext.",
+      "h": "Konzentrieren Sie sich auf Mängel bei Datenqualität, Datenmenge und Kontext – nicht auf bewährte Prompt-Techniken."
+    },
+    "fr": {
+      "q": "Quelle proposition identifie correctement les principales causes d'« hallucination » dans les modèles de Generative AI ?",
+      "o": [
+        "Des données sales ou bruitées, un volume insuffisant ou un manque de contexte clair",
+        "L'utilisation du Chain-of-Thought prompting, la définition d'un format de sortie ou de critères précis",
+        "La rédaction de prompts en anglais, le réglage fin d'un modèle de fondation ou les questions de suivi",
+        "L'imposition d'une limite de mots, la demande d'hypothèses ou la vérification humaine"
+      ],
+      "e": "L'hallucination désigne la génération d'informations fausses, incohérentes ou inventées sur un ton convaincant. Elle provient notamment de données d'entraînement bruitées, d'un manque de données ou d'un contexte imprécis.",
+      "h": "Repérez les problèmes liés à la qualité des données, à leur quantité et à l'absence de contexte clair."
+    },
+    "es": {
+      "q": "¿Qué opción identifica correctamente las principales causas de la «alucinación» (hallucination) en los modelos de Generative AI?",
+      "o": [
+        "Datos sucios o con ruido, volumen insuficiente de entrenamiento o falta de contexto",
+        "Uso de Chain-of-Thought prompting, definición de un formato de salida o criterios claros",
+        "Uso de prompts en inglés, ajuste fino de un modelo fundacional o preguntas de seguimiento",
+        "Establecer un límite de palabras, pedir los supuestos del modelo o aplicar revisión humana"
+      ],
+      "e": "La alucinación ocurre cuando el modelo genera información errónea o inventada con apariencia convincente. Entre sus causas principales figuran los datos con ruido, la escasez de datos de entrenamiento y la falta de contexto claro.",
+      "h": "Busca los defectos en los datos y en el contexto, en lugar de las buenas prácticas de diseño de prompts."
+    },
+    "it": {
+      "q": "Quale opzione elenca correttamente le principali cause delle «allucinazioni» (hallucination) nei modelli di Generative AI?",
+      "o": [
+        "Dataset sporchi o rumorosi, dati di addestramento scarsi o mancanza di contesto",
+        "Uso del Chain-of-Thought prompting, definizione del formato di output o di criteri precisi",
+        "Prompt in inglese, fine-tuning di un foundation model o domande di approfondimento",
+        "Impostazione di un limite di parole, richiesta delle ipotesi usate o revisione umana"
+      ],
+      "e": "L'allucinazione si verifica quando il modello produce contenuti errati, privi di senso o inventati in modo convincente. Le cause principali includono dataset rumorosi, pochi dati di addestramento e contesto poco chiaro.",
+      "h": "Concentrati sulle carenze nella qualità e quantità dei dati e nella chiarezza del contesto."
+    },
+    "ru": {
+      "q": "В каком варианте верно указаны основные причины «галлюцинаций» (hallucination) у моделей Generative AI?",
+      "o": [
+        "Грязные или зашумлённые данные, малый объём обучения или нехватка чёткого контекста",
+        "Применение Chain-of-Thought prompting, задание формата вывода или указание чётких критериев",
+        "Использование промптов на английском, дообучение базовой модели или уточняющие вопросы",
+        "Ограничение длины ответа, запрос допущений модели или проверка человеком"
+      ],
+      "e": "Галлюцинации — это выдача моделью бессмысленной, ошибочной или выдуманной информации в убедительной форме. Их основные причины — зашумлённые данные, нехватка обучающей выборки и отсутствие ясного контекста.",
+      "h": "Ищите недостатки качества и объёма данных, а также нехватку контекста, а не приёмы улучшения промптов."
+    },
+    "ar": {
+      "q": "أي خيار يحدد بدقة الأسباب الرئيسية لظاهرة «الهلوسة» (Hallucination) في نماذج الذكاء الاصطناعي التوليدي؟",
+      "o": [
+        "البيانات الملوثة أو المليئة بالضوضاء، أو نقص التدريب، أو غياب سياق واضح",
+        "استخدام Chain-of-Thought prompting أو تحديد صيغة المخرجات أو وضع معايير واضحة",
+        "كتابة الأوامر بالإنجليزية أو ضبط نموذج أساسي أو طرح أسئلة متابعة",
+        "تحديد عدد الكلمات أو طلب توضيح الافتراضات أو المراجعة البشرية"
+      ],
+      "e": "تحدث الهلوسة عندما ينتج النموذج معلومات خاطئة أو مختلقة بأسلوب مقنع. ومن أبرز أسبابها التدريب على بيانات تحتوي على ضوضاء، أو عدم كفاية البيانات، أو الافتقار إلى سياق واضح.",
+      "h": "ركّز على مشكلات جودة البيانات وكميتها ووضوح السياق بدلاً من ممارسات صياغة الأوامر الجيدة."
+    }
+  },
+  {
+    "id": "genai-08",
+    "topic": "genai",
+    "tier": 4,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - İyi Bir Prompt Neden Fark Yaratır?",
+    "tr": {
+      "q": "Etkili prompt yazım ilkelerine göre, bir promptun mümkün olduğunca uzun olması neden otomatik olarak daha iyi sonuç garanti etmez?",
+      "o": [
+        "Büyük dil modelleri teknik olarak tek bir cümleden uzun promptları hiç işleyemez",
+        "Bağlam veya çıktı formatı eklemek modeli her zaman Zero-Shot moduna kilitler",
+        "Gereksiz ayrıntılar odağı dağıtabilir ve çelişkili talimatlar oluşturabilir",
+        "Uzun promptlar Transformer mimarisindeki kod çözücü bileşenini devre dışı bırakır"
+      ],
+      "e": "İyi bir prompt mümkün olan en uzun prompt değildir; amaç modeli gereksiz bilgiye boğmak yerine görev için gerekli bağlamı, kriterleri ve çıktı formatını net sunmaktır. Gereksiz ayrıntı dikkat dağıtabilir ve çelişkili yönergeler oluşturabilir.",
+      "h": "Eksik bilgi kadar fazla ve ilgisiz bilginin de model üzerinde yaratabileceği yan etkiyi düşünün."
+    },
+    "en": {
+      "q": "According to effective prompt design principles, why does making a prompt as long as possible NOT automatically guarantee a better answer?",
+      "o": [
+        "Large language models cannot technically process prompts longer than one sentence",
+        "Adding context or output formatting always forces the model into Zero-Shot mode",
+        "Irrelevant details can distract the model and create conflicting instructions",
+        "Longer prompts disable the decoder component inside the Transformer architecture"
+      ],
+      "e": "A good prompt provides the necessary task, context, criteria, and format without flooding the model with noise. Excess irrelevant detail can pull focus toward unimportant points and create contradictory instructions.",
+      "h": "Consider how irrelevant extra text can confuse focus and create contradictions, just as missing context does."
+    },
+    "de": {
+      "q": "Warum garantiert ein möglichst langer Prompt laut den Prinzipien des effektiven Promptings nicht automatisch ein besseres Ergebnis?",
+      "o": [
+        "Große Sprachmodelle können technisch keine Prompts verarbeiten, die länger als ein Satz sind",
+        "Das Hinzufügen von Kontext oder Ausgabeformat erzwingt immer den Zero-Shot-Modus",
+        "Unnötige Details lenken vom Wesentlichen ab und erzeugen widersprüchliche Vorgaben",
+        "Längere Prompts schalten die Decoder-Komponente der Transformer-Architektur ab"
+      ],
+      "e": "Ein guter Prompt liefert genau den nötigen Kontext, statt das Modell mit Informationen zu überfluten. Überflüssige Details können von der Hauptaufgabe ablenken und zu widersprüchlichen Vorgaben führen.",
+      "h": "Überlegen Sie, wie sich überflüssige Informationen auf Fokus und Widerspruchsfreiheit auswirken."
+    },
+    "fr": {
+      "q": "Selon les principes d'un prompt efficace, pourquoi rédiger le prompt le plus long possible ne garantit-il pas une meilleure réponse ?",
+      "o": [
+        "Les LLM sont techniquement incapables de traiter un prompt de plus d'une phrase",
+        "L'ajout de contexte ou de format de sortie bloque toujours le modèle en mode Zero-Shot",
+        "Les détails superflus détournent le focus et créent des consignes contradictoires",
+        "Les prompts longs désactivent complètement le décodeur de l'architecture Transformer"
+      ],
+      "e": "Un bon prompt donne le contexte pertinent sans noyer le modèle sous des informations inutiles. Trop de détails superflus dispersent l'attention et risquent d'introduire des instructions contradictoires.",
+      "h": "Réfléchissez aux effets négatifs des informations superflues sur la concentration et la cohérence des consignes."
+    },
+    "es": {
+      "q": "Según los principios de diseño eficaz de prompts, ¿por qué escribir el prompt más largo posible NO garantiza mejores resultados?",
+      "o": [
+        "Los LLM no pueden procesar técnicamente prompts de más de una sola oración larga",
+        "Añadir contexto o formato de salida obliga siempre al modelo a usar modo Zero-Shot",
+        "Los detalles innecesarios desvían el foco y generan instrucciones contradictorias",
+        "Los prompts largos desactivan el componente decoder de la arquitectura Transformer"
+      ],
+      "e": "Un buen prompt ofrece el contexto necesario para la tarea sin saturar al modelo con información superflua. El exceso de detalles irrelevantes dispersa la atención y puede introducir contradicciones.",
+      "h": "Piensa en cómo el exceso de información irrelevante afecta el enfoque y la coherencia de las instrucciones."
+    },
+    "it": {
+      "q": "Secondo i principi di un prompt efficace, perché scrivere il prompt più lungo possibile NON garantisce un risultato migliore?",
+      "o": [
+        "Gli LLM non riescono tecnicamente a elaborare prompt più lunghi di una sola frase",
+        "Aggiungere contesto o formato di output forza sempre il modello in modalità Zero-Shot",
+        "I dettagli superflui distraggono il modello e creano istruzioni contraddittorie",
+        "I prompt lunghi disattivano del tutto il decoder dell'architettura Transformer"
+      ],
+      "e": "Un buon prompt fornisce il contesto necessario senza sommergere il modello di dati irrilevanti. Dettagli inutili possono spostare l'attenzione su punti marginali e creare istruzioni in conflitto tra loro.",
+      "h": "Pensa a come le informazioni superflue possano disperdere l'attenzione e generare contraddizioni."
+    },
+    "ru": {
+      "q": "Почему, согласно принципам эффективного составления промптов, максимально длинный промпт НЕ гарантирует лучший результат?",
+      "o": [
+        "Большие языковые модели технически не способны обрабатывать промпты длиннее одного предложения",
+        "Добавление контекста или формата вывода всегда переводит модель в режим Zero-Shot",
+        "Лишние детали отвлекают модель от цели и создают противоречивые инструкции",
+        "Длинные промпты полностью отключают компонент decoder в архитектуре Transformer"
+      ],
+      "e": "Хороший промпт даёт необходимый контекст, а не перегружает модель лишней информацией. Избыточные несущественные детали рассеивают внимание модели и способны порождать противоречащие друг другу требования.",
+      "h": "Подумайте, как избыточная и не относящаяся к делу информация влияет на фокус и согласованность инструкций."
+    },
+    "ar": {
+      "q": "وفقاً لمبادئ صياغة الأوامر الفعّالة، لماذا لا يضمن جعل الأمر (Prompt) أطول ما يمكن الحصول على نتيجة أفضل تلقائياً؟",
+      "o": [
+        "لأن النماذج اللغوية الكبيرة تعجز تقنياً عن معالجة أوامر أطول من جملة واحدة",
+        "لأن إضافة السياق أو صيغة المخرجات تُجبر النموذج دائماً على وضع Zero-Shot",
+        "لأن التفاصيل الزائدة تشتت تركيز النموذج وتولّد تعليمات متعارضة معاً",
+        "لأن الأوامر الطويلة تعطل مكوّن decoder بالكامل داخل معمارية Transformer"
+      ],
+      "e": "الأمر الجيد يقدّم السياق اللازم للمهمة دون إغراق النموذج بمعلومات زائدة. فالتفاصيل غير الضرورية تشتت الانتباه وقد تؤدي إلى توجيهات متناقضة.",
+      "h": "فكّر في أثر المعلومات الزائدة غير المهمة على تركيز النموذج واتساق التعليمات."
+    }
+  },
+  {
+    "id": "genai-09",
+    "topic": "genai",
+    "tier": 5,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Prompt Yazma ve Prompt Mühendisliği Farkı",
+    "tr": {
+      "q": "Günlük işlerde 'etkili prompt yazımı' ile 'prompt mühendisliği' arasındaki temel fark nedir?",
+      "o": [
+        "Etkili prompt yazımı günlük işlerde görevi ve bağlamı netleştirir; prompt mühendisliği ise yapay zekâ sistemlerinde promptları sistematik tasarlar, test eder ve geliştirir",
+        "Etkili prompt yazımı yalnızca DALL-E gibi görsel modellerde kullanılırken, prompt mühendisliği yalnızca metinden üç boyutlu nesne üreten sistemlerde kullanılır",
+        "Etkili prompt yazımı her zaman birden fazla Few-Shot örneği gerektirirken, prompt mühendisliği yalnızca örneksiz Zero-Shot talimatlarına izin verir",
+        "Etkili prompt yazımı büyük dil modellerindeki rastlantısallığı tamamen sıfırlarken, prompt mühendisliği yaratıcılığı artırmak için halüsinasyonu bilerek yükseltir"
+      ],
+      "e": "Etkili prompt yazımı günlük kullanımda yapay zekâdan daha iyi çıktı almak için görevi ve bağlamı doğru anlatma becerisidir. Prompt mühendisliği ise AI tabanlı ürün ve sistemlerde promptların sistematik biçimde tasarlanması, test edilmesi, değerlendirilmesi ve iyileştirilmesini kapsayan daha geniş bir disiplindir.",
+      "h": "Biri bireysel günlük etkileşim becerisi, diğeri ise ürün ve sistem ölçeğinde sistematik test ve değerlendirme sürecidir."
+    },
+    "en": {
+      "q": "What is the key difference between effective everyday 'prompt writing' and 'prompt engineering'?",
+      "o": [
+        "Prompt writing clarifies daily tasks and context, whereas prompt engineering systematically designs, tests, and evaluates prompts for AI systems",
+        "Effective prompt writing applies only to image generators like DALL-E, whereas prompt engineering applies strictly to text-to-3D rendering models",
+        "Effective prompt writing always requires several Few-Shot examples, whereas prompt engineering strictly allows only example-free Zero-Shot prompts",
+        "Effective prompt writing eliminates all randomness from language models, whereas prompt engineering deliberately raises hallucination for creativity"
+      ],
+      "e": "Effective prompt writing focuses on clearly communicating goals, context, and constraints during daily tasks. Prompt engineering is a broader discipline involving systematic design, testing, evaluation, and iteration of prompts inside AI-powered products and systems.",
+      "h": "Contrast day-to-day clarity in personal workflows with systematic testing and lifecycle optimization inside AI products."
+    },
+    "de": {
+      "q": "Worin besteht der wesentliche Unterschied zwischen effektivem „Prompt-Schreiben“ im Alltag und „Prompt Engineering“?",
+      "o": [
+        "Prompt-Schreiben klärt tägliche Aufgaben und Kontext, während Prompt Engineering Prompts in KI-Systemen systematisch entwirft, testet und optimiert",
+        "Effektives Prompt-Schreiben gilt nur für Bildmodelle wie DALL-E, während Prompt Engineering ausschließlich für Text-to-3D-Systeme eingesetzt wird",
+        "Effektives Prompt-Schreiben verlangt stets mehrere Few-Shot-Beispiele, während Prompt Engineering ausschließlich beispielose Zero-Shot-Prompts erlaubt",
+        "Effektives Prompt-Schreiben entfernt jeden Zufall aus Sprachmodellen, während Prompt Engineering Halluzinationen gezielt für mehr Kreativität erhöht"
+      ],
+      "e": "Effektives Prompt-Schreiben bedeutet, im Arbeitsalltag Aufgabe, Kontext und Anforderungen präzise zu formulieren. Prompt Engineering geht darüber hinaus und umfasst das systematische Design, Testen, Evaluieren und Optimieren von Prompts in KI-Systemen.",
+      "h": "Unterscheiden Sie zwischen klarer Formulierung im Alltag und systematischer Entwicklung sowie Prüfung in KI-Produkten."
+    },
+    "fr": {
+      "q": "Quelle est la différence fondamentale entre la « rédaction efficace de prompts » au quotidien et le « prompt engineering » ?",
+      "o": [
+        "La rédaction de prompts clarifie les tâches quotidiennes, tandis que le prompt engineering conçoit, teste et évalue systématiquement les prompts des systèmes IA",
+        "La rédaction efficace de prompts ne sert qu'aux modèles d'image comme DALL-E, alors que le prompt engineering ne vise que les modèles texte-vers-3D",
+        "La rédaction efficace de prompts exige toujours plusieurs exemples Few-Shot, tandis que le prompt engineering n'autorise que le mode Zero-Shot sans exemple",
+        "La rédaction efficace de prompts supprime tout aléa dans les modèles de langage, tandis que le prompt engineering augmente exprès les hallucinations"
+      ],
+      "e": "La rédaction efficace de prompts consiste à formuler clairement la tâche et le contexte dans le travail quotidien. Le prompt engineering constitue un domaine plus vaste dédié à la conception, au test, à l'évaluation et à l'optimisation systématiques des prompts dans des systèmes d'IA.",
+      "h": "Comparez l'usage quotidien visant des demandes claires avec l'ingénierie systématique et les tests dans des produits d'IA."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental entre «escribir prompts eficaces» en el trabajo diario y la «ingeniería de prompts» (prompt engineering)?",
+      "o": [
+        "Escribir prompts aclara tareas diarias y contexto, mientras que el prompt engineering diseña, prueba y evalúa sistemáticamente prompts para sistemas de IA",
+        "Escribir prompts eficaces solo se usa en generadores de imagen como DALL-E, mientras que el prompt engineering se limita a modelos de texto a 3D",
+        "Escribir prompts eficaces exige siempre varios ejemplos Few-Shot, mientras que el prompt engineering solo admite instrucciones Zero-Shot sin ejemplos",
+        "Escribir prompts eficaces elimina por completo el azar en los modelos de lenguaje, mientras que el prompt engineering eleva a propósito la alucinación"
+      ],
+      "e": "La escritura eficaz de prompts consiste en comunicar bien la tarea y el contexto en labores cotidianas. El prompt engineering es una disciplina más amplia centrada en diseñar, probar, evaluar y perfeccionar prompts de forma sistemática dentro de productos y sistemas de IA.",
+      "h": "Distingue entre redactar instrucciones claras para uso cotidiano y diseñar, probar y evaluar prompts sistemáticamente en sistemas de IA."
+    },
+    "it": {
+      "q": "Qual è la differenza chiave tra la «scrittura efficace di prompt» nel lavoro quotidiano e il «prompt engineering»?",
+      "o": [
+        "Scrivere prompt chiarisce compiti e contesto quotidiani, mentre il prompt engineering progetta, testa e valuta sistematicamente i prompt nei sistemi di IA",
+        "La scrittura efficace di prompt si usa solo per generatori di immagini come DALL-E, mentre il prompt engineering vale solo per modelli text-to-3D",
+        "La scrittura efficace di prompt richiede sempre diversi esempi Few-Shot, mentre il prompt engineering consente soltanto istruzioni Zero-Shot senza esempi",
+        "La scrittura efficace di prompt azzera ogni casualità nei modelli linguistici, mentre il prompt engineering aumenta di proposito le allucinazioni"
+      ],
+      "e": "Scrivere prompt efficaci significa formulare bene compito, contesto e attese nell'uso giornaliero. Il prompt engineering è invece un ambito più ampio dedicato a progettare, testare, valutare e ottimizzare sistematicamente i prompt in prodotti e sistemi basati su IA.",
+      "h": "Confronta la chiarezza nell'uso lavorativo quotidiano con la progettazione e verifica sistematica nei prodotti di IA."
+    },
+    "ru": {
+      "q": "В чём основное различие между «эффективным написанием промптов» в повседневной работе и «промпт-инжинирингом» (prompt engineering)?",
+      "o": [
+        "Написание промптов уточняет повседневные задачи, а prompt engineering системно проектирует, тестирует и оценивает промпты для ИИ-систем",
+        "Эффективное написание промптов применяется только в генераторах изображений вроде DALL-E, а prompt engineering — только в моделях Text-to-3D",
+        "Эффективное написание промптов всегда требует нескольких примеров Few-Shot, тогда как prompt engineering допускает лишь запросы Zero-Shot",
+        "Эффективное написание промптов полностью убирает случайность в языковых моделях, а prompt engineering намеренно усиливает галлюцинации"
+      ],
+      "e": "Эффективное написание промптов помогает ясно сформулировать задачу и контекст в ежедневной работе. Промпт-инжиниринг — более широкая область, охватывающая системную разработку, тестирование, оценку и развитие промптов в ИИ-продуктах.",
+      "h": "Сопоставьте ясную формулировку повседневных запросов с системным проектированием и тестированием промптов в ИИ-системах."
+    },
+    "ar": {
+      "q": "ما الفرق الجوهري بين «كتابة الأوامر الفعّالة» في العمل اليومي و«هندسة الأوامر» (Prompt Engineering)؟",
+      "o": [
+        "توضح كتابة الأوامر المهام اليومية والسياق، بينما تصمم هندسة الأوامر وتختبر وتقيّم الأوامر منهجياً لأنظمة الذكاء الاصطناعي",
+        "تُستخدم كتابة الأوامر الفعّالة لنماذج توليد الصور مثل DALL-E فقط، بينما تقتصر هندسة الأوامر على نماذج النص إلى ثلاثي الأبعاد",
+        "تتطلب كتابة الأوامر الفعّالة دائماً عدة أمثلة Few-Shot، بينما لا تسمح هندسة الأوامر إلا بتعليمات Zero-Shot دون أمثلة",
+        "تلغي كتابة الأوامر الفعّالة كل العشوائية في النماذج اللغوية الكبيرة، بينما تزيد هندسة الأوامر الهلوسة عمداً لتعزيز الإبداع"
+      ],
+      "e": "تعني كتابة الأوامر الفعّالة صياغة المهمة والسياق بدقة في المهام اليومية. أما هندسة الأوامر فهي مجال أوسع يعنى بالتصميم والاختبار والتقييم والتحسين المنهجي للأوامر داخل منتجات وأنظمة الذكاء الاصطناعي.",
+      "h": "قارن بين وضوح الصياغة في الاستخدام اليومي وبين التصميم والاختبار المنهجي على مستوى المنتجات والأنظمة."
+    }
+  },
+  {
+    "id": "genai-10",
+    "topic": "genai",
+    "tier": 5,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Sık Sorulan Sorular",
+    "tr": {
+      "q": "Büyük dil modellerinde (LLM) aynı prompt neden her denemede farklı cevaplar üretebilir ve bu durumda tutarlılık nasıl artırılabilir?",
+      "o": [
+        "Modeller her mesajdan sonra eğitim ağırlıklarını kalıcı olarak sıfırlar; tutarlılık yalnızca tüm bağlamı silerek artırılır",
+        "Modeller sonraki kelimeyi olasılıksal ve rastlantısal seçer; format, kriter ve örnek vermek tutarlılığı artırır",
+        "Modeller her soruda geleneksel kural tabanlı mod ile GAN modu arasında geçiş yapar; tutarlılık tek promptta birçok farklı iş isteyerek artırılır",
+        "Modeller sistem promptu yoksa kullanıcı mesajını yok sayar; tutarlılık yalnızca komutları makine diline çevirerek sağlanır"
+      ],
+      "e": "Büyük dil modelleri yanıt oluştururken bir sonraki kelimeyi olasılıksal olarak ve belli bir rastlantısallık payıyla seçer; bu nedenle aynı prompt farklı ifade veya yapılar üretebilir. Çıktı formatı, net kriterler ve örnek bir cevap sunmak varyasyonu azaltır.",
+      "h": "Dil modellerinin sonraki kelimeyi olasılığa dayalı seçtiğini ve yapısal sınırların çıktıyı stabilize ettiğini hatırlayın."
+    },
+    "en": {
+      "q": "Why can the exact same prompt produce different responses across runs in an LLM, and how can output consistency be improved?",
+      "o": [
+        "Models permanently reset their pre-trained weights after each message; consistency increases by deleting all context",
+        "Models select next words probabilistically with randomness; setting format, criteria, and an example narrows variation",
+        "Models alternate between rule-based mode and GAN mode on each run; consistency improves by combining unrelated tasks in one prompt",
+        "Models ignore user prompts whenever no system prompt is given; consistency is achieved only by translating prompts into machine code"
+      ],
+      "e": "LLMs generate text by selecting the next word based on probabilities with a degree of randomness, so repeated runs of the same prompt can vary in wording or structure. Specifying output format, clear criteria, and an example response narrows that variation.",
+      "h": "Think about probabilistic next-word selection and how clear format rules and examples constrain variability."
+    },
+    "de": {
+      "q": "Warum kann exakt derselbe Prompt bei einem LLM unterschiedliche Antworten erzeugen, und wie lässt sich die Konsistenz erhöhen?",
+      "o": [
+        "Modelle setzen nach jeder Nachricht ihre trainierten Gewichte zurück; Konsistenz entsteht durch vollständiges Entfernen des Kontexts",
+        "Modelle wählen Wörter probabilistisch mit Zufall; Ausgabeformat, Kriterien und ein Beispiel senken Abweichungen",
+        "Modelle wechseln bei jeder Anfrage zwischen regelbasiertem Modus und GAN-Modus; Konsistenz entsteht durch Bündeln vieler fremder Aufgaben",
+        "Modelle ignorieren Benutzer-Prompts ohne System-Prompt; Konsistenz entsteht nur durch Übersetzung in Maschinencode"
+      ],
+      "e": "Große Sprachmodelle wählen das nächste Wort anhand von Wahrscheinlichkeiten und einem gewissen Maß an Zufälligkeit, weshalb Antworten variieren können. Vorgaben zu Ausgabeformat, Kriterien und ein Beispiel verringern diese Streuung.",
+      "h": "Denken Sie an die wahrscheinlichkeitsbasierte Wortwahl und daran, wie Formatvorgaben und Beispiele die Streuung begrenzen."
+    },
+    "fr": {
+      "q": "Pourquoi un même prompt peut-il produire des réponses différentes d'un essai à l'autre dans un LLM, et comment renforcer la cohérence ?",
+      "o": [
+        "Les modèles réinitialisent leurs poids d'entraînement après chaque message ; on améliore la cohérence en supprimant tout contexte",
+        "Les modèles choisissent le mot suivant de façon probabiliste ; préciser format, critères et exemple réduit l'écart",
+        "Les modèles alternent entre mode à règles fixes et mode GAN ; la cohérence augmente en regroupant plusieurs tâches sans lien",
+        "Les modèles ignorent le prompt utilisateur sans prompt système ; seule la traduction en code machine garantit la cohérence"
+      ],
+      "e": "Les LLM sélectionnent chaque mot suivant selon des probabilités avec une part d'aléatoire, ce qui explique des formulations variables pour un même prompt. Définir le format attendu, les critères et un exemple de réponse limite ces variations.",
+      "h": "Rappelez-vous que la génération repose sur des probabilités et que des contraintes de format et un exemple stabilisent la sortie."
+    },
+    "es": {
+      "q": "¿Por qué exactamente el mismo prompt puede producir respuestas distintas en un LLM y cómo puede aumentarse la consistencia?",
+      "o": [
+        "Los modelos borran sus pesos entrenados tras cada mensaje; la consistencia aumenta eliminando todo el contexto",
+        "Los modelos eligen palabras al azar según probabilidades; fijar formato, criterios y un ejemplo reduce la variación",
+        "Los modelos alternan entre modo basado en reglas y modo GAN; la consistencia mejora al mezclar muchas tareas distintas en un solo prompt",
+        "Los modelos ignoran al usuario si falta un prompt del sistema; solo traducir el prompt a código máquina logra consistencia"
+      ],
+      "e": "Al generar texto, los LLM seleccionan la siguiente palabra por probabilidad con cierto margen de aleatoriedad, provocando diferencias entre intentos. Especificar el formato de salida, criterios claros y una respuesta de ejemplo reduce esa variabilidad.",
+      "h": "Recuerda la naturaleza probabilística de la predicción de palabras y cómo el formato y los ejemplos acotan las respuestas."
+    },
+    "it": {
+      "q": "Perché lo stesso identico prompt può generare risposte diverse in un LLM e come si può aumentare la coerenza?",
+      "o": [
+        "I modelli azzerano i pesi di addestramento dopo ogni messaggio; la coerenza aumenta eliminando tutto il contesto",
+        "I modelli scelgono le parole in modo probabilistico; definire formato, criteri e un esempio riduce le variazioni",
+        "I modelli alternano modalità a regole fisse e modalità GAN; la coerenza migliora unendo molti compiti diversi nello stesso prompt",
+        "I modelli ignorano il prompt utente senza un prompt di sistema; la coerenza si ottiene solo traducendo i comandi in codice macchina"
+      ],
+      "e": "Gli LLM selezionano la parola successiva in base alle probabilità con una certa casualità, generando formulazioni diverse a ogni tentativo. Indicare formato di output, criteri precisi e un esempio di risposta aiuta a ridurre questa variabilità.",
+      "h": "Considera la scelta probabilistica delle parole e l'effetto stabilizzante di formato, criteri ed esempi."
+    },
+    "ru": {
+      "q": "Почему один и тот же промпт может давать разные ответы в LLM и как повысить стабильность результата?",
+      "o": [
+        "Модели сбрасывают веса обучения после каждого сообщения; стабильность повышается удалением всего контекста",
+        "Модели выбирают слова вероятностно с долей случайности; формат, критерии и пример ответа уменьшают разброс",
+        "Модели чередуют режим жёстких правил и режим GAN; стабильность растёт при объединении множества разных задач в одном промпте",
+        "Модели игнорируют запрос пользователя без системного промпта; стабильность достигается только переводом команд в машинный код"
+      ],
+      "e": "При генерации ответа LLM выбирают следующее слово на основе вероятностей с элементом случайности, поэтому формулировки и структура могут меняться. Чёткий формат вывода, критерии и пример ответа существенно снижают этот разброс.",
+      "h": "Вспомните о вероятностном выборе следующего слова и о том, как строгий формат и пример ограничивают вариативность."
+    },
+    "ar": {
+      "q": "لماذا قد يعطي الأمر (Prompt) نفسه إجابات مختلفة في كل محاولة داخل النماذج اللغوية الكبيرة (LLM)، وكيف يمكن زيادة الاتساق؟",
+      "o": [
+        "تعيد النماذج تصفير أوزان تدريبها بعد كل رسالة، ويزداد الاتساق بحذف السياق بالكامل",
+        "تختار النماذج الكلمة التالية احتمالياً بعشوائية، ويقل التفاوت بتحديد الصيغة والمعايير ومثال إجابة",
+        "تتنقل النماذج بين الوضع القائم على القواعد ووضع GAN، ويزداد الاتساق بدمج عدة مهام غير مترابطة في أمر واحد",
+        "تتجاهل النماذج أمر المستخدم عند غياب أمر النظام، ولا يتحقق الاتساق إلا بترجمة الأوامر إلى لغة الآلة"
+      ],
+      "e": "تختار النماذج اللغوية الكبيرة الكلمة التالية وفق احتمالات تتضمن قدراً من العشوائية، مما يجعل الصياغة أو البنية تختلف بين المحاولات. ويساعد تحديد صيغة المخرجات والمعايير الواضحة وتضمين مثال في تقليل هذا التفاوت.",
+      "h": "تذكّر الطبيعة الاحتمالية لاختيار الكلمة التالية ودور تحديد الصيغة والمعايير والأمثلة في تثبيت النتائج."
+    }
+  }
+]
