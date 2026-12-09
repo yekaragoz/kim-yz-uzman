@@ -948,5 +948,1430 @@
       "e": "العتاد المدمج هو المكونات المثبتة أصلًا على اللوحة الأم مثل الصوت أو الشبكة أو الرسوميات دون الحاجة لبطاقة منفصلة. وتتيح إدارة الأجهزة عرض المكونات المتصلة واكتشاف الأخطاء وتثبيت برامج التشغيل (Drivers) أو تحديثها.",
       "h": "تذكّر أن «المدمج» يعني أنه جزء من اللوحة الأم، وأن إدارة الأجهزة تتولى متابعة الحالة وتحديث التعريفات."
     }
+  },
+  {
+    "id": "bil-11",
+    "topic": "bil",
+    "tier": 1,
+    "answer": 1,
+    "source": "1 - Bilgisayar",
+    "tr": {
+      "q": "Bilgisayarlarda kullanılan temel bellek ve depolama ölçü birimlerinin küçükten büyüğe doğru sıralaması hangisidir?",
+      "o": [
+        "Bayt, Bit, Megabayt, Kilobayt, Terabayt, Gigabayt",
+        "Bit, Bayt, Kilobayt, Megabayt, Gigabayt, Terabayt",
+        "Bit, Kilobayt, Bayt, Gigabayt, Megabayt, Terabayt",
+        "Kilobayt, Bit, Bayt, Megabayt, Terabayt, Gigabayt"
+      ],
+      "e": "En küçük veri birimi 0 veya 1 değerini alan Bit'tir ve 8 Bit bir araya gelerek 1 Bayt oluşturur. Ardından kapasite sırasıyla Kilobayt (KB), Megabayt (MB), Gigabayt (GB) ve Terabayt (TB) şeklinde büyür.",
+      "h": "Tek bir 0 ya da 1 bilgisini temsil eden en küçük birimle başlayıp sırayla Kilo, Mega, Giga ve Tera ön eklerini takip edin."
+    },
+    "en": {
+      "q": "Which sequence lists the standard computer memory and storage units in correct ascending order from smallest to largest?",
+      "o": [
+        "Byte, Bit, Megabyte, Kilobyte, Terabyte, Gigabyte",
+        "Bit, Byte, Kilobyte, Megabyte, Gigabyte, Terabyte",
+        "Bit, Kilobyte, Byte, Gigabyte, Megabyte, Terabyte",
+        "Kilobyte, Bit, Byte, Megabyte, Terabyte, Gigabyte"
+      ],
+      "e": "The smallest unit of data is a Bit, representing 0 or 1, and 8 Bits form 1 Byte. Storage capacity then scales upward through Kilobyte (KB), Megabyte (MB), Gigabyte (GB), and Terabyte (TB).",
+      "h": "Start with the single binary digit unit, then follow the familiar Kilo, Mega, Giga, and Tera prefixes in order."
+    },
+    "de": {
+      "q": "Welche Reihenfolge ordnet die grundlegenden Speicher- und Dateneinheiten eines Computers korrekt von der kleinsten zur größten?",
+      "o": [
+        "Byte, Bit, Megabyte, Kilobyte, Terabyte, Gigabyte",
+        "Bit, Byte, Kilobyte, Megabyte, Gigabyte, Terabyte",
+        "Bit, Kilobyte, Byte, Gigabyte, Megabyte, Terabyte",
+        "Kilobyte, Bit, Byte, Megabyte, Terabyte, Gigabyte"
+      ],
+      "e": "Die kleinste Dateneinheit ist das Bit mit dem Wert 0 oder 1, wobei 8 Bit ein Byte ergeben. Danach steigen die Einheiten über Kilobyte (KB), Megabyte (MB) und Gigabyte (GB) bis zum Terabyte (TB).",
+      "h": "Beginnen Sie mit der kleinsten Binäreinheit und folgen Sie dann den Vorsätzen Kilo, Mega, Giga und Tera."
+    },
+    "fr": {
+      "q": "Quel ordre classe correctement les unités de mesure de mémoire et de stockage informatique de la plus petite à la plus grande ?",
+      "o": [
+        "Octet, Bit, Mégaoctet, Kilooctet, Téraoctet, Gigaoctet",
+        "Bit, Octet, Kilooctet, Mégaoctet, Gigaoctet, Téraoctet",
+        "Bit, Kilooctet, Octet, Gigaoctet, Mégaoctet, Téraoctet",
+        "Kilooctet, Bit, Octet, Mégaoctet, Téraoctet, Gigaoctet"
+      ],
+      "e": "La plus petite unité d'information est le bit, qui vaut 0 ou 1, et 8 bits forment 1 octet. Les capacités augmentent ensuite dans l'ordre kilooctet (Ko), mégaoctet (Mo), gigaoctet (Go) puis téraoctet (To).",
+      "h": "Commencez par l'unité binaire élémentaire puis suivez les préfixes Kilo, Méga, Giga et Téra."
+    },
+    "es": {
+      "q": "¿Qué secuencia ordena correctamente las unidades básicas de memoria y almacenamiento informático de menor a mayor?",
+      "o": [
+        "Byte, Bit, Megabyte, Kilobyte, Terabyte, Gigabyte",
+        "Bit, Byte, Kilobyte, Megabyte, Gigabyte, Terabyte",
+        "Bit, Kilobyte, Byte, Gigabyte, Megabyte, Terabyte",
+        "Kilobyte, Bit, Byte, Megabyte, Terabyte, Gigabyte"
+      ],
+      "e": "La unidad mínima de información es el bit, que representa 0 o 1, y 8 bits forman 1 byte. A partir de ahí la capacidad crece en orden de Kilobyte (KB), Megabyte (MB), Gigabyte (GB) y Terabyte (TB).",
+      "h": "Empieza por la unidad mínima binaria y sigue en orden los prefijos Kilo, Mega, Giga y Tera."
+    },
+    "it": {
+      "q": "Quale sequenza elenca correttamente le unità fondamentali di memoria e archiviazione informatica dalla più piccola alla più grande?",
+      "o": [
+        "Byte, Bit, Megabyte, Kilobyte, Terabyte, Gigabyte",
+        "Bit, Byte, Kilobyte, Megabyte, Gigabyte, Terabyte",
+        "Bit, Kilobyte, Byte, Gigabyte, Megabyte, Terabyte",
+        "Kilobyte, Bit, Byte, Megabyte, Terabyte, Gigabyte"
+      ],
+      "e": "L'unità minima di dato è il bit, che assume valore 0 o 1, e 8 bit formano 1 byte. Le capacità crescono poi nell'ordine Kilobyte (KB), Megabyte (MB), Gigabyte (GB) e Terabyte (TB).",
+      "h": "Parti dalla singola cifra binaria e segui nell'ordine i prefissi Kilo, Mega, Giga e Tera."
+    },
+    "ru": {
+      "q": "Какая последовательность правильно располагает основные единицы измерения компьютерной памяти и хранилища от меньшей к большей?",
+      "o": [
+        "Байт, Бит, Мегабайт, Килобайт, Терабайт, Гигабайт",
+        "Бит, Байт, Килобайт, Мегабайт, Гигабайт, Терабайт",
+        "Бит, Килобайт, Байт, Гигабайт, Мегабайт, Терабайт",
+        "Килобайт, Бит, Байт, Мегабайт, Терабайт, Гигабайт"
+      ],
+      "e": "Наименьшая единица информации — бит (0 или 1), а 8 битов образуют 1 байт. Далее объём возрастает в порядке килобайт (КБ), мегабайт (МБ), гигабайт (ГБ) и терабайт (ТБ).",
+      "h": "Начните с минимальной двоичной единицы, а затем идите по приставкам кило-, мега-, гига- и тера-."
+    },
+    "ar": {
+      "q": "أي ترتيب يعرض وحدات قياس الذاكرة والتخزين الأساسية في الحاسوب بشكل صحيح من الأصغر إلى الأكبر؟",
+      "o": [
+        "بايت، بت، ميغابايت، كيلوبايت، تيرابايت، غيغابايت",
+        "بت، بايت، كيلوبايت، ميغابايت، غيغابايت، تيرابايت",
+        "بت، كيلوبايت، بايت، غيغابايت، ميغابايت، تيرابايت",
+        "كيلوبايت، بت، بايت، ميغابايت، تيرابايت، غيغابايت"
+      ],
+      "e": "أصغر وحدة بيانات هي البت الذي يأخذ القيمة 0 أو 1، وكل 8 بت تكوّن 1 بايت. بعد ذلك تتدرج السعات تصاعديًا إلى كيلوبايت (KB) وميغابايت (MB) وغيغابايت (GB) وتيرابايت (TB).",
+      "h": "ابدأ بأصغر وحدة ثنائية ثم اتبع البادئات كيلو وميغا وغيغا وتيرا بالترتيب."
+    }
+  },
+  {
+    "id": "bil-12",
+    "topic": "bil",
+    "tier": 1,
+    "answer": 2,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "Kağıt üzerindeki bir resmi, yazıyı veya şekli dijital formata dönüştürerek bilgisayara aktaran ve yazıcının tam tersi görevi yapan harici giriş donanımı hangisidir?",
+      "o": [
+        "Kulaklık",
+        "Hoparlör",
+        "Tarayıcı",
+        "Monitör"
+      ],
+      "e": "Tarayıcı (scanner), basılı belgelerdeki metin, resim ve şekilleri dijital veriye dönüştürerek bilgisayara aktarır; bu yönüyle dijital veriyi kağıda aktaran yazıcının tam tersi bir giriş birimidir.",
+      "h": "Bilgisayardan kağıda değil, kağıttan bilgisayara görüntü aktaran donanımı seçin."
+    },
+    "en": {
+      "q": "Which external input device converts images, text, or drawings on paper into digital format for the computer, performing the exact opposite task of a printer?",
+      "o": [
+        "Headset",
+        "Speaker",
+        "Scanner",
+        "Monitor"
+      ],
+      "e": "A scanner digitizes printed text, images, and shapes so they can be stored and edited on a computer. It operates as an input device performing the reverse role of a printer.",
+      "h": "Choose the peripheral that transfers content from physical paper into the computer rather than printing it out."
+    },
+    "de": {
+      "q": "Welches externe Eingabegerät wandelt Bilder, Texte oder Zeichnungen auf Papier in digitale Daten für den Computer um und erfüllt damit das genaue Gegenteil eines Druckers?",
+      "o": [
+        "Headset",
+        "Beamer",
+        "Scanner",
+        "Monitor"
+      ],
+      "e": "Ein Scanner digitalisiert gedruckte Texte, Bilder und Grafiken und überträgt sie in den Computer. Als Eingabegerät übernimmt er genau die entgegengesetzte Funktion eines Druckers.",
+      "h": "Wählen Sie das Gerät, das Inhalte vom Papier in den Computer einliest statt sie auszudrucken."
+    },
+    "fr": {
+      "q": "Quel périphérique d'entrée externe convertit une image, un texte ou un dessin sur papier en format numérique pour l'ordinateur, remplissant le rôle exactement inverse de l'imprimante ?",
+      "o": [
+        "Casque",
+        "Enceinte",
+        "Scanner",
+        "Moniteur"
+      ],
+      "e": "Le scanner numérise les textes, photos et schémas imprimés sur papier afin de les transférer dans l'ordinateur ; il joue ainsi le rôle inverse de l'imprimante.",
+      "h": "Choisissez l'appareil qui fait passer un document du papier vers l'ordinateur plutôt que l'inverse."
+    },
+    "es": {
+      "q": "¿Qué dispositivo externo de entrada convierte imágenes, textos o dibujos en papel a formato digital para introducirlos en la computadora, haciendo la función opuesta a una impresora?",
+      "o": [
+        "Diadema",
+        "Altavoz",
+        "Escáner",
+        "Monitor"
+      ],
+      "e": "El escáner digitaliza textos, fotografías y gráficos desde el papel para guardarlos en la computadora, realizando así la tarea inversa a la de una impresora.",
+      "h": "Elige el periférico que pasa un documento físico del papel al interior de la computadora."
+    },
+    "it": {
+      "q": "Quale periferica di input esterna converte immagini, testi o disegni su carta in formato digitale per il computer, svolgendo la funzione opposta a una stampante?",
+      "o": [
+        "Cuffie",
+        "Casse",
+        "Scanner",
+        "Monitor"
+      ],
+      "e": "Lo scanner digitalizza testi, immagini e grafici presenti su carta trasferendoli al computer; come dispositivo di input svolge esattamente il compito inverso rispetto alla stampante.",
+      "h": "Scegli il dispositivo che porta un documento dalla carta al computer anziché stamparlo."
+    },
+    "ru": {
+      "q": "Какое внешнее устройство ввода преобразует изображения, текст или рисунки на бумаге в цифровой формат для компьютера, выполняя функцию, противоположную принтеру?",
+      "o": [
+        "Наушник",
+        "Колонка",
+        "Сканер",
+        "Монитор"
+      ],
+      "e": "Сканер оцифровывает бумажные тексты, фотографии и рисунки и передаёт их в компьютер, выполняя задачу, противоположную принтеру, который выводит данные на бумагу.",
+      "h": "Выберите устройство, которое переносит изображение с бумаги в компьютер, а не наоборот."
+    },
+    "ar": {
+      "q": "أي جهاز إدخال خارجي يحوّل الصور أو النصوص أو الرسومات الموجودة على الورق إلى صيغة رقمية داخل الحاسوب، مؤديًا وظيفة معاكسة تمامًا للطابعة؟",
+      "o": [
+        "سماعة الرأس",
+        "مكبر الصوت",
+        "الماسح الضوئي",
+        "شاشة العرض"
+      ],
+      "e": "يقوم الماسح الضوئي بتحويل النصوص والصور الورقية إلى بيانات رقمية وإدخالها إلى الحاسوب، وهو بذلك يؤدي المهمة المعاكسة تمامًا للطابعة التي تُخرج البيانات على الورق.",
+      "h": "اختر الجهاز الذي ينقل المحتوى من الورق إلى داخل الحاسوب بدلًا من طباعته."
+    }
+  },
+  {
+    "id": "bil-13",
+    "topic": "bil",
+    "tier": 1,
+    "answer": 3,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Yazılımdan gelen talimatları yorumlayıp yürüten, matematiksel ve mantıksal işlemleri yapan ve bilgisayarın 'beyni' olarak kabul edilen temel bileşen hangisidir?",
+      "o": [
+        "Sabit disk",
+        "Güç kaynağı",
+        "Ağ kartı",
+        "İşlemci"
+      ],
+      "e": "İşlemci (CPU), yazılımdan gelen komutları alır, yorumlar ve yürütür; tüm aritmetiksel ve mantıksal hesaplamaları gerçekleştirerek program akışını yönettiği için bilgisayarın beyni sayılır.",
+      "h": "İngilizce kısaltması CPU olan ve tüm hesaplama işlemlerinin merkezinde yer alan donanımı düşünün."
+    },
+    "en": {
+      "q": "Which core component is regarded as the 'brain' of a computer because it interprets and executes software instructions and performs all arithmetic and logical operations?",
+      "o": [
+        "Hard drive",
+        "Power supply",
+        "Network card",
+        "Processor"
+      ],
+      "e": "The Processor (CPU - Central Processing Unit) fetches, decodes, and executes instructions from software, carries out mathematical and logical operations, and coordinates program flow across the system.",
+      "h": "Think of the component abbreviated as CPU that stands at the center of every calculation."
+    },
+    "de": {
+      "q": "Welche zentrale Komponente gilt als das 'Gehirn' des Computers, weil sie Programmbefehle ausführt und sämtliche mathematischen sowie logischen Operationen übernimmt?",
+      "o": [
+        "Festplatte",
+        "Netzteil",
+        "Netzwerkkarte",
+        "Prozessor"
+      ],
+      "e": "Der Prozessor (CPU) interpretiert und führt Softwarebefehle aus, erledigt arithmetische und logische Berechnungen und steuert den Programmablauf im gesamten System.",
+      "h": "Denken Sie an das Bauteil mit der Abkürzung CPU, das alle Rechenoperationen ausführt."
+    },
+    "fr": {
+      "q": "Quel composant fondamental est considéré comme le « cerveau » de l'ordinateur parce qu'il interprète et exécute les instructions logicielles ainsi que les opérations arithmétiques et logiques ?",
+      "o": [
+        "Disque dur",
+        "Alimentation",
+        "Carte réseau",
+        "Processeur"
+      ],
+      "e": "Le processeur (CPU) reçoit, décode et exécute les commandes des logiciels, réalise les calculs mathématiques et logiques et dirige l'ordre d'exécution du programme.",
+      "h": "Pensez au composant désigné par le sigle CPU qui se trouve au cœur de tous les calculs."
+    },
+    "es": {
+      "q": "¿Qué componente fundamental se considera el «cerebro» de la computadora porque interpreta y ejecuta las instrucciones del software y realiza las operaciones aritméticas y lógicas?",
+      "o": [
+        "Disco duro",
+        "Fuente ATX",
+        "Placa de red",
+        "Procesador"
+      ],
+      "e": "El procesador (CPU) interpreta y ejecuta las instrucciones de los programas, efectúa cálculos matemáticos y lógicos y controla el flujo de trabajo del sistema.",
+      "h": "Piensa en el componente conocido por las siglas CPU que coordina y calcula todas las operaciones."
+    },
+    "it": {
+      "q": "Quale componente fondamentale è considerato il «cervello» del computer perché interpreta ed esegue le istruzioni software svolgendo tutte le operazioni aritmetiche e logiche?",
+      "o": [
+        "Disco fisso",
+        "Alimentatore",
+        "Scheda rete",
+        "Processore"
+      ],
+      "e": "Il processore (CPU) riceve ed esegue le istruzioni dei programmi, compie operazioni matematiche e logiche e governa il flusso di esecuzione del computer.",
+      "h": "Pensa al componente indicato con la sigla CPU che gestisce tutti i calcoli del sistema."
+    },
+    "ru": {
+      "q": "Какой основной компонент считается «мозгом» компьютера, поскольку он интерпретирует и выполняет команды программ, а также производит арифметические и логические операции?",
+      "o": [
+        "Жёсткий диск",
+        "Блок питания",
+        "Сетевая плата",
+        "Процессор"
+      ],
+      "e": "Центральный процессор (CPU) получает, расшифровывает и выполняет инструкции программ, осуществляет математические и логические вычисления и управляет ходом выполнения задач.",
+      "h": "Вспомните компонент с аббревиатурой CPU, отвечающий за все вычисления в компьютере."
+    },
+    "ar": {
+      "q": "أي مكون أساسي يُعدّ «عقل» الحاسوب لأنه يفسّر تعليمات البرمجيات وينفّذها ويجري جميع العمليات الحسابية والمنطقية؟",
+      "o": [
+        "القرص الصلب",
+        "مزود الطاقة",
+        "بطاقة الشبكة",
+        "وحدة المعالجة"
+      ],
+      "e": "تتولى وحدة المعالجة المركزية (CPU) استقبال الأوامر من البرمجيات وتفسيرها وتنفيذها، كما تجري العمليات الحسابية والمنطقية وتدير تسلسل عمل البرامج في النظام.",
+      "h": "فكّر في المكون المعروف بالاختصار CPU والذي يشكّل مركز جميع العمليات الحسابية."
+    }
+  },
+  {
+    "id": "bil-14",
+    "topic": "bil",
+    "tier": 2,
+    "answer": 0,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Katı Hal Sürücüsü (SSD) ile mekanik Sabit Disk Sürücüsü (HDD) arasındaki temel teknoloji, hız ve dayanıklılık farkı nedir?",
+      "o": [
+        "SSD flash bellekle hareketli parçasız hızlı ve darbelere dayanıklıdır; HDD dönen manyetik plakalarla daha yavaş ve darbelere hassastır.",
+        "SSD verileri yalnızca elektrik varken geçici olarak tutar ve kapatınca siler; HDD ise yalnızca açılıştaki salt okunur yazılımları saklar.",
+        "SSD verileri lazer ışınıyla çıkarılabilir optik disklere yazar ve okur; HDD ise tüm kullanıcı dosyalarını uzak bulut sunucularda depolar.",
+        "SSD çok sayıda mekanik parça içerdiği için daha fazla ısınır ve yavaş kalır; HDD ise hareketli parçasız yapısıyla çok daha yüksek hız sunar."
+      ],
+      "e": "SSD, flash bellek teknolojisi kullanır ve mekanik parça içermediği için çok daha hızlı veri okur/yazar, daha az ısınır ve darbelere dayanıklıdır. HDD ise dönen manyetik diskler kullandığından daha düşük maliyetle büyük kapasite sunar ancak daha yavaştır ve düşmelere karşı hassastır.",
+      "h": "Hangi depolama türünün dönen manyetik plakalar, hangisinin ise hareketsiz flash bellek yongaları kullandığını karşılaştırın."
+    },
+    "en": {
+      "q": "What is the main difference in technology, speed, and durability between a Solid State Drive (SSD) and a mechanical Hard Disk Drive (HDD)?",
+      "o": [
+        "SSDs use flash memory with no moving parts for speed and shock resistance, while HDDs use spinning magnetic platters that are slower and fragile.",
+        "SSDs hold active data only temporarily and erase everything on shutdown, while HDDs store strictly read-only startup firmware without user files.",
+        "SSDs write data using optical laser beams on removable plastic discs, while HDDs keep every user file strictly on distant internet cloud servers.",
+        "SSDs pack more moving mechanical parts that overheat and slow access, while HDDs contain zero moving components and achieve much higher speeds."
+      ],
+      "e": "SSDs store data on flash memory with no moving mechanical components, making them faster, cooler, and much more durable against impacts. HDDs rely on spinning magnetic platters, offering high capacity at lower cost but slower speeds and vulnerability to physical shock.",
+      "h": "Compare which storage drive relies on spinning magnetic platters and which relies on solid-state flash memory."
+    },
+    "de": {
+      "q": "Worin besteht der wesentliche Unterschied in Technik, Geschwindigkeit und Robustheit zwischen einer SSD und einer mechanischen Festplatte (HDD)?",
+      "o": [
+        "SSDs nutzen Flash-Speicher ohne bewegliche Teile für hohes Tempo und Stoßfestigkeit, während HDDs mit rotierenden Magnetplatten langsamer und empfindlicher sind.",
+        "SSDs speichern Daten nur flüchtig bis zum Ausschalten des Rechners, während HDDs ausschließlich unveränderliche Start-Firmware ohne Nutzerdateien enthalten.",
+        "SSDs schreiben Daten per Laserstrahl auf wechselbare optische Scheiben, während HDDs sämtliche Benutzerdateien ausschließlich auf fernen Cloud-Servern sichern.",
+        "SSDs enthalten viele bewegliche Mechanikteile und werden spürbar wärmer, während HDDs ganz ohne bewegliche Bauteile deutlich höhere Lesegeschwindigkeiten liefern."
+      ],
+      "e": "SSDs speichern Daten mittels Flash-Speicher ganz ohne mechanische Teile, was hohe Lese-/Schreibgeschwindigkeiten, geringere Wärme und hohe Stoßfestigkeit ermöglicht. HDDs arbeiten mit rotierenden Magnetplatten, sind günstiger pro Gigabyte, aber langsamer und anfällig für Stürze.",
+      "h": "Vergleichen Sie, welches Laufwerk mit rotierenden Magnetscheiben und welches mit unbeweglichem Flash-Speicher arbeitet."
+    },
+    "fr": {
+      "q": "Quelle est la principale différence de technologie, de vitesse et de robustesse entre un SSD et un disque dur mécanique (HDD) ?",
+      "o": [
+        "Le SSD utilise la mémoire flash sans pièce mobile pour offrir rapidité et résistance, tandis que le HDD emploie des plateaux magnétiques plus lents et fragiles.",
+        "Le SSD conserve les données uniquement de façon temporaire jusqu'à l'extinction, tandis que le HDD stocke seulement le firmware de démarrage en lecture seule.",
+        "Le SSD grave les données par faisceau laser sur des disques optiques amovibles, tandis que le HDD enregistre tous les fichiers uniquement sur des serveurs cloud.",
+        "Le SSD comporte davantage de pièces mécaniques mobiles qui chauffent fortement, tandis que le HDD sans pièce mobile atteint des vitesses de lecture bien supérieures."
+      ],
+      "e": "Le SSD repose sur de la mémoire flash dépourvue de pièces mécaniques, offrant des accès rapides, moins de chaleur et une meilleure résistance aux chocs. Le HDD utilise des plateaux magnétiques en rotation, plus économiques pour de grandes capacités mais plus lents et sensibles aux chutes.",
+      "h": "Comparez le support doté de plateaux magnétiques rotatifs et celui basé sur de la mémoire flash sans pièces mobiles."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia principal en tecnología, velocidad y resistencia entre una unidad de estado sólido (SSD) y un disco duro mecánico (HDD)?",
+      "o": [
+        "El SSD usa memoria flash sin piezas móviles para mayor rapidez y resistencia, mientras que el HDD usa platos magnéticos giratorios más lentos y frágiles.",
+        "El SSD guarda datos solo de manera temporal y los borra al apagar el equipo, mientras que el HDD almacena únicamente firmware de arranque de solo lectura.",
+        "El SSD graba información con haces láser en discos ópticos extraíbles, mientras que el HDD almacena todos los archivos del usuario en servidores de la nube.",
+        "El SSD reúne más piezas mecánicas móviles que elevan su temperatura interna, mientras que el HDD carece de piezas móviles y alcanza velocidades muy superiores."
+      ],
+      "e": "Los SSD emplean memoria flash sin piezas mecánicas, por lo que leen y escriben mucho más rápido, consumen menos energía y soportan mejor los golpes. Los HDD utilizan platos magnéticos giratorios, más económicos para gran capacidad pero más lentos y delicados ante caídas.",
+      "h": "Compara qué unidad utiliza platos magnéticos giratorios y cuál emplea memoria flash sin partes móviles."
+    },
+    "it": {
+      "q": "Qual è la differenza principale per tecnologia, velocità e resistenza tra un'unità a stato solido (SSD) e un disco rigido meccanico (HDD)?",
+      "o": [
+        "L'SSD impiega memoria flash senza parti mobili per velocità e robustezza, mentre l'HDD usa piatti magnetici rotanti più lenti e sensibili agli urti.",
+        "L'SSD mantiene i dati solo in modo temporaneo cancellandoli allo spegnimento, mentre l'HDD memorizza soltanto il firmware di avvio di sola lettura.",
+        "L'SSD incide i dati tramite raggio laser su dischi ottici rimovibili, mentre l'HDD archivia tutti i file dell'utente unicamente su server cloud remoti.",
+        "L'SSD include numerosi organi meccanici in movimento che generano più calore, mentre l'HDD privo di parti mobili raggiunge velocità molto più elevate."
+      ],
+      "e": "Gli SSD sfruttano la memoria flash priva di parti meccaniche, risultando più rapidi, meno caldi e più resistenti agli urti. Gli HDD si basano su dischi magnetici rotanti, offrendo ampia capacità a costo inferiore ma velocità minori e sensibilità alle cadute.",
+      "h": "Confronta quale supporto impiega piatti magnetici in rotazione e quale utilizza memoria flash priva di parti mobili."
+    },
+    "ru": {
+      "q": "В чём состоит главное различие по технологии, скорости и надёжности между твердотельным накопителем (SSD) и механическим жёстким диском (HDD)?",
+      "o": [
+        "SSD использует флеш-память без подвижных частей для скорости и прочности, а HDD опирается на вращающиеся магнитные пластины и уязвим к ударам.",
+        "SSD сохраняет данные лишь временно и полностью очищается при выключении ПК, а HDD хранит исключительно неизменяемую системную прошивку запуска.",
+        "SSD записывает информацию лазерным лучом на съёмные оптические диски, а HDD хранит все файлы пользователя только на удалённых облачных серверах.",
+        "SSD содержит множество подвижных механических узлов и сильно нагревается, а HDD вовсе не имеет движущихся деталей и работает значительно быстрее."
+      ],
+      "e": "SSD использует флеш-память без механических элементов, обеспечивая высокую скорость чтения и записи, меньший нагрев и устойчивость к ударам. HDD использует вращающиеся магнитные диски, что даёт большой объём по низкой цене, но меньшую скорость и уязвимость к падениям.",
+      "h": "Сравните, какой накопитель работает за счёт вращающихся магнитных пластин, а какой — на неподвижной флеш-памяти."
+    },
+    "ar": {
+      "q": "ما الفرق الأساسي في التقنية والسرعة والمتانة بين قرص الحالة الصلبة (SSD) والقرص الصلب الميكانيكي (HDD)؟",
+      "o": [
+        "يعتمد SSD على ذاكرة فلاش بلا أجزاء متحركة لسرعة ومتانة أعلى، بينما يعتمد HDD على أقراص مغناطيسية دوارة أبطأ وحساسة للسقوط.",
+        "يحفظ SSD البيانات مؤقتًا فقط ويمحوها فور إطفاء الحاسوب، بينما يقتصر HDD على تخزين برمجيات الإقلاع الثابتة للقراءة فقط.",
+        "يكتب SSD البيانات بشعاع ليزر على أقراص ضوئية قابلة للإزالة، بينما يحفظ HDD ملفات المستخدم كافة على خوادم سحابية بعيدة فقط.",
+        "يضم SSD أجزاء ميكانيكية متحركة أكثر ترفع حرارته وتبطئ عمله، بينما يخلو HDD من الأجزاء المتحركة ويحقق سرعات أعلى بكثير."
+      ],
+      "e": "يستخدم SSD تقنية الذاكرة الوميضية (Flash) بلا أجزاء ميكانيكية متحركة، فيتميز بسرعة قراءة وكتابة عالية وحرارة أقل ومتانة أكبر ضد الصدمات. أما HDD فيعتمد على أقراص مغناطيسية دوارة توفر سعة كبيرة بتكلفة أقل لكنها أبطأ وحساسة للسقوط.",
+      "h": "قارن بين القرص الذي يعتمد على أقراص مغناطيسية دوارة والقرص الذي يعتمد على ذاكرة فلاش بلا أجزاء متحركة."
+    }
+  },
+  {
+    "id": "bil-15",
+    "topic": "bil",
+    "tier": 2,
+    "answer": 2,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "Bir masaüstü bilgisayara harici olarak bağlanan Kesintisiz Güç Kaynağının (UPS) temel işlevi nedir?",
+      "o": [
+        "Monitörün piksel çözünürlüğünü yükselterek saniyedeki kare yenileme hızını ve kontrastı artırmak.",
+        "Kasa içindeki sıcak havayı dışarı atarak işlemci ile ekran kartını doğrudan mekanik olarak soğutmak.",
+        "Elektrik kesintisinde ek güç vererek donanımı korumak ve açık çalışmaların kaydedilmesini sağlamak.",
+        "Bilgisayarı kablolu veya kablosuz yerel ağlara bağlayarak yüksek hızlı internet erişimi sağlamak."
+      ],
+      "e": "Kesintisiz Güç Kaynağı (UPS), ani elektrik kesintilerinde devreye girerek bilgisayara geçici ek güç sağlar; böylece donanım ani kapanma riskine karşı korunur ve kullanıcı açık çalışmalarını güvenle kaydedebilir.",
+      "h": "Adındaki 'kesintisiz' ifadesinin elektrik kesintisi anında bilgisayara nasıl bir koruma sunduğunu düşünün."
+    },
+    "en": {
+      "q": "What is the primary purpose of connecting an external Uninterruptible Power Supply (UPS) to a desktop computer?",
+      "o": [
+        "To raise the monitor's pixel resolution while boosting frame refresh rates and screen contrast levels.",
+        "To pull heated air directly out of the case and actively cool the processor and graphics hardware.",
+        "To provide backup power during outages so hardware stays safe and open work can be saved cleanly.",
+        "To connect the computer to wired or wireless local networks and provide high-speed internet access."
+      ],
+      "e": "An Uninterruptible Power Supply (UPS) provides immediate backup electricity if the main power fails, protecting components from abrupt shutdown damage and giving the user time to save files properly.",
+      "h": "Think about what the word 'uninterruptible' protects you against when wall electricity suddenly cuts out."
+    },
+    "de": {
+      "q": "Welchen Hauptzweck erfüllt eine extern an einen Desktop-Computer angeschlossene unterbrechungsfreie Stromversorgung (USV/UPS)?",
+      "o": [
+        "Sie erhöht die Pixelauflösung des Monitors und steigert zugleich die Bildwiederholrate sowie den Bildschirmkontrast.",
+        "Sie saugt warme Luft direkt aus dem Gehäuse ab und kühlt Prozessor sowie Grafikkarte aktiv im Dauerbetrieb.",
+        "Sie liefert bei Stromausfall Überbrückungsstrom, schützt die Hardware und ermöglicht das Speichern offener Arbeit.",
+        "Sie verbindet den Computer mit kabelgebundenen oder drahtlosen Netzwerken und stellt schnelles Internet bereit."
+      ],
+      "e": "Eine unterbrechungsfreie Stromversorgung (USV) versorgt den Computer bei einem Stromausfall vorübergehend weiter mit Energie. So wird die Hardware vor plötzlichem Abschalten geschützt und laufende Arbeit kann gesichert werden.",
+      "h": "Überlegen Sie, wovor das Wort 'unterbrechungsfrei' Ihren Computer bei einem plötzlichen Stromausfall schützt."
+    },
+    "fr": {
+      "q": "Quelle est la fonction principale d'un onduleur ou alimentation sans interruption (UPS) branché en externe à un ordinateur de bureau ?",
+      "o": [
+        "Augmenter la résolution d'affichage du moniteur tout en améliorant la fréquence de rafraîchissement et le contraste.",
+        "Extraire activement l'air chaud du boîtier afin de refroidir directement le processeur et la carte graphique.",
+        "Fournir une énergie de secours lors d'une coupure électrique pour protéger le matériel et sauvegarder le travail.",
+        "Relier l'ordinateur aux réseaux locaux filaires ou sans fil afin d'assurer un accès rapide à Internet."
+      ],
+      "e": "L'onduleur (UPS) prend le relais lors d'une panne de courant en délivrant une énergie de secours temporaire, ce qui évite d'endommager les composants et laisse le temps de sauvegarder ses fichiers.",
+      "h": "Pensez à la protection qu'apporte une alimentation sans interruption lorsque l'électricité se coupe brusquement."
+    },
+    "es": {
+      "q": "¿Cuál es la función principal de conectar un Sistema de Alimentación Ininterrumpida (SAI / UPS) externo a una computadora de escritorio?",
+      "o": [
+        "Aumentar la resolución de píxeles del monitor y elevar tanto la tasa de refresco como el contraste visual.",
+        "Expulsar el aire caliente del interior de la carcasa para refrigerar directamente el procesador y la gráfica.",
+        "Suministrar energía de respaldo ante cortes de luz para proteger el equipo y guardar el trabajo abierto.",
+        "Conectar la computadora a redes locales cableadas o inalámbricas para ofrecer acceso rápido a internet."
+      ],
+      "e": "Un SAI o UPS proporciona energía eléctrica adicional inmediata ante un corte de luz, evitando daños por apagado repentino y dando tiempo al usuario para guardar sus documentos.",
+      "h": "Piensa en qué protege una fuente 'ininterrumpida' cuando se corta de golpe el suministro eléctrico."
+    },
+    "it": {
+      "q": "Qual è la funzione principale di un gruppo di continuità (UPS) collegato esternamente a un computer desktop?",
+      "o": [
+        "Aumentare la risoluzione in pixel del monitor migliorando al contempo la frequenza di aggiornamento e il contrasto.",
+        "Estrarre l'aria calda dall'interno del case per raffreddare direttamente il processore e la scheda grafica.",
+        "Fornire energia di riserva durante i blackout per evitare danni all'hardware e salvare i file aperti.",
+        "Collegare il computer alle reti locali cablate o wireless offrendo una connessione rapida a Internet."
+      ],
+      "e": "Un gruppo di continuità (UPS) fornisce alimentazione temporanea immediata quando manca la corrente elettrica, proteggendo i componenti da spegnimenti improvvisi e permettendo di salvare i file in sicurezza.",
+      "h": "Pensa al ruolo della continuità elettrica quando la rete di casa o ufficio si interrompe all'improvviso."
+    },
+    "ru": {
+      "q": "Какова основная функция внешнего источника бесперебойного питания (ИБП / UPS), подключённого к настольному компьютеру?",
+      "o": [
+        "Повышение пиксельного разрешения экрана вместе с увеличением частоты обновления кадров и контрастности.",
+        "Активный отвод горячего воздуха из системного блока для прямого охлаждения процессора и видеокарты.",
+        "Подача резервного питания при отключении света для защиты железа и безопасного сохранения работы.",
+        "Подключение компьютера к проводным или беспроводным локальным сетям для быстрого доступа в интернет."
+      ],
+      "e": "Источник бесперебойного питания (ИБП) при отключении электросети обеспечивает компьютер временным резервным питанием, защищая узлы от повреждений и позволяя сохранить незавершённую работу.",
+      "h": "Подумайте, от какой проблемы защищает слово «бесперебойный» при внезапном отключении электричества."
+    },
+    "ar": {
+      "q": "ما الوظيفة الأساسية لمزوّد الطاقة غير المنقطع (UPS) المتصل خارجيًا بحاسوب مكتبي؟",
+      "o": [
+        "رفع دقة البكسلات في الشاشة مع زيادة معدل التحديث ومستوى التباين البصري.",
+        "طرد الهواء الساخن من داخل الصندوق لتبريد المعالج وبطاقة الرسوميات مباشرة.",
+        "توفير طاقة احتياطية عند انقطاع الكهرباء لحماية العتاد وحفظ الأعمال المفتوحة.",
+        "ربط الحاسوب بالشبكات المحلية السلكية أو اللاسلكية لتوفير اتصال سريع بالإنترنت."
+      ],
+      "e": "يوفر مزود الطاقة غير المنقطع (UPS) طاقة كهربائية إضافية فور انقطاع التيار، مما يحمي مكونات الحاسوب من التلف الناتج عن الإطفاء المفاجئ ويمنح المستخدم وقتًا لحفظ ملفاته بأمان.",
+      "h": "فكّر فيما يعنيه مصطلح «غير منقطع» لحظة انقطاع التيار الكهربائي فجأة."
+    }
+  },
+  {
+    "id": "bil-16",
+    "topic": "bil",
+    "tier": 2,
+    "answer": 3,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "İğneler ve mürekkep şeritleri kullanarak baskı yapan ve günümüzde genellikle fatura ile fiş basımında tercih edilen eski tip yazıcı türü hangisidir?",
+      "o": [
+        "Tonerli lazer yazıcı",
+        "Mürekkep püskürtmeli yazıcı",
+        "Optik disk yazıcı",
+        "Nokta vuruşlu yazıcı"
+      ],
+      "e": "Nokta vuruşlu yazıcılar iğneler ve mürekkep şeritleriyle baskı yapar; özellikle çok nüshalı fatura ve fiş basımında kullanılır. Lazer yazıcılar tonerle hızlı metin basarken, mürekkep püskürtmeli yazıcılar mürekkep damlacıkları kullanır.",
+      "h": "Mürekkep şeridine küçük iğnelerle vurarak kağıt üzerinde noktalar oluşturan mekanizmayı adıyla eşleştirin."
+    },
+    "en": {
+      "q": "Which older type of printer uses pins and ink ribbons to strike the page and is still commonly used for printing invoices and receipts?",
+      "o": [
+        "Toner laser printer",
+        "Color inkjet printer",
+        "Optical disc burner",
+        "Dot-matrix printer"
+      ],
+      "e": "Dot-matrix printers form characters by pressing tiny pins against an ink ribbon onto paper, making them suitable for invoices and multi-copy receipts. By contrast, laser printers use toner for fast text and inkjet printers spray liquid ink droplets.",
+      "h": "Match the mechanism that strikes an ink ribbon with pins to create patterns of tiny dots."
+    },
+    "de": {
+      "q": "Welcher ältere Druckertyp druckt mithilfe von Nadeln und Farbbändern und wird häufig noch für Rechnungen und Belege eingesetzt?",
+      "o": [
+        "Toner-Laserdrucker",
+        "Tintenstrahldrucker",
+        "Optischer Brenner",
+        "Matrix-Nadeldrucker"
+      ],
+      "e": "Nadeldrucker (Matrixdrucker) erzeugen Zeichen durch Nadeln, die auf ein Farbband schlagen, und eignen sich gut für Rechnungen und Durchschlagsbelege. Laserdrucker nutzen dagegen Toner und Tintenstrahldrucker sprühen Tintentröpfchen.",
+      "h": "Verknüpfen Sie das Druckprinzip mit feinen Nadeln und einem Farbband mit dem passenden Druckernamen."
+    },
+    "fr": {
+      "q": "Quel ancien type d'imprimante utilise des aiguilles et un ruban encreur pour imprimer et sert encore couramment aux factures et reçus ?",
+      "o": [
+        "Imprimante laser toner",
+        "Imprimante à jet d'encre",
+        "Graveur de disque optique",
+        "Imprimante matricielle"
+      ],
+      "e": "L'imprimante matricielle (à aiguilles) imprime en frappant un ruban encreur avec de fines aiguilles, ce qui la rend pratique pour les factures et bordereaux. À l'inverse, l'imprimante laser utilise du toner et le jet d'encre projette des gouttelettes d'encre.",
+      "h": "Associez la frappe d'aiguilles formant une matrice de points sur un ruban encreur au bon modèle."
+    },
+    "es": {
+      "q": "¿Qué tipo antiguo de impresora utiliza agujas y cintas entintadas para imprimir y suele emplearse todavía en facturas y recibos?",
+      "o": [
+        "Impresora láser de tóner",
+        "Impresora de inyección tinta",
+        "Grabadora de discos ópticos",
+        "Impresora matricial de puntos"
+      ],
+      "e": "La impresora matricial de puntos imprime golpeando una cinta de tinta con agujas, por lo que sigue usándose en facturas y recibos. En cambio, la láser emplea tóner para textos rápidos y la de inyección pulveriza gotas de tinta.",
+      "h": "Relaciona el mecanismo de agujas que golpean una cinta para formar puntos con su nombre."
+    },
+    "it": {
+      "q": "Quale vecchio tipo di stampante utilizza aghi e nastri inchiostrati per stampare ed è tuttora diffuso per fatture e ricevute?",
+      "o": [
+        "Stampante laser a toner",
+        "Stampante a getto d'inchiostro",
+        "Masterizzatore ottico",
+        "Stampante a matrice di aghi"
+      ],
+      "e": "La stampante ad aghi (o a matrice di punti) batte piccoli aghi su un nastro inchiostrato ed è usata soprattutto per fatture e moduli continui. La laser usa invece il toner per testi rapidi e quella a getto spruzza goccioline d'inchiostro.",
+      "h": "Collega la tecnologia basata su aghi e nastro inchiostrato al nome corretto della stampante."
+    },
+    "ru": {
+      "q": "Какой устаревший тип принтера печатает с помощью иголок и красящей ленты и обычно применяется для печати счетов и чеков?",
+      "o": [
+        "Лазерный принтер",
+        "Струйный принтер",
+        "Оптический привод",
+        "Матричный принтер"
+      ],
+      "e": "Матричный (игольчатый) принтер формирует символы ударами иголок через красящую ленту и до сих пор используется для квитанций и накладных. Лазерный принтер применяет тонер, а струйный — капли жидких чернил.",
+      "h": "Вспомните принтер, в котором головка с иголками пробивает точечную матрицу через красящую ленту."
+    },
+    "ar": {
+      "q": "أي نوع قديم من الطابعات يستخدم إبرًا وأشرطة حبر للطباعة ولا يزال يُستخدم غالبًا في طباعة الفواتير والإيصالات؟",
+      "o": [
+        "الطابعة الليزرية",
+        "طابعة نفث الحبر",
+        "ناسخ الأقراص الضوئية",
+        "الطابعة النقطية الإبرية"
+      ],
+      "e": "تعتمد الطابعة النقطية على طرق إبر دقيقة فوق شريط حبر لتكوين النصوص، لذلك تُستخدم للفواتير والإيصالات. أما الطابعة الليزرية فتستخدم مسحوق التونر لطباعة سريعة، بينما ترش طابعة نفث الحبر قطرات الحبر السائل.",
+      "h": "اربط بين آلية الإبر التي تطرق شريط الحبر لتكوين نقاط صغيرة واسم الطابعة."
+    }
+  },
+  {
+    "id": "bil-17",
+    "topic": "bil",
+    "tier": 3,
+    "answer": 0,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Monitör teknik özelliklerinde Yenileme Hızı (Hz) ile Tepki Süresi (ms) arasındaki doğru ayrım nedir?",
+      "o": [
+        "Yenileme hızı saniyedeki kare sayısını Hertz olarak gösterir; tepki süresi ise bir pikselin renk değiştirme süresini milisaniye ile ölçer.",
+        "Yenileme hızı ekranın köşeden köşeye boyutunu inç olarak verir; tepki süresi ise monitördeki toplam yatay ve dikey piksel sayısını belirtir.",
+        "Yenileme hızı yalnızca eski analog video kablolarında çalışır; tepki süresi ise monitördeki dahili hoparlörlerin ses gücünü Watt ile gösterir.",
+        "Yenileme hızı bir pikselin renk değiştirme süresini milisaniye ölçer; tepki süresi ise açılışta işletim sisteminin yüklenme süresini verir."
+      ],
+      "e": "Yenileme hızı monitörün saniyede kaç kare görüntülediğini Hertz (Hz) birimiyle (ör. 60 Hz, 144 Hz, 240 Hz) gösterir. Tepki süresi ise bir pikselin bir renkten diğerine geçiş süresidir; milisaniye (ms) ile ölçülür ve düşük olması hızlı sahnelerde bulanıklığı azaltır.",
+      "h": "Hertz biriminin saniyedeki tekrar sayısını, milisaniyenin ise tek bir pikselin renk geçiş süresini ifade ettiğini hatırlayın."
+    },
+    "en": {
+      "q": "In monitor specifications, what accurately distinguishes Refresh Rate (Hz) from Response Time (ms)?",
+      "o": [
+        "Refresh rate counts frames displayed per second in Hertz, while response time measures how fast a pixel changes color in milliseconds.",
+        "Refresh rate lists the diagonal physical screen size in inches, while response time counts the total horizontal and vertical pixel rows.",
+        "Refresh rate applies solely to legacy analog video cables, while response time rates the monitor's built-in speaker output power in Watts.",
+        "Refresh rate measures a pixel's color-transition delay in milliseconds, while response time measures how long the operating system boots."
+      ],
+      "e": "Refresh rate, measured in Hertz (Hz) such as 60 Hz, 144 Hz, or 240 Hz, tells how many frames a monitor draws each second. Response time, measured in milliseconds (ms), is how quickly a pixel shifts from one color to another, with lower values reducing motion blur.",
+      "h": "Remember that Hertz measures cycles per second while milliseconds measure a brief transition duration for each pixel."
+    },
+    "de": {
+      "q": "Was unterscheidet bei den technischen Daten eines Monitors die Bildwiederholrate (Hz) korrekt von der Reaktionszeit (ms)?",
+      "o": [
+        "Die Bildwiederholrate nennt die Bilder pro Sekunde in Hertz, während die Reaktionszeit den Farbwechsel eines Pixels in Millisekunden misst.",
+        "Die Bildwiederholrate beschreibt die Bildschirmdiagonale in Zoll, während die Reaktionszeit die gesamten horizontalen und vertikalen Pixel zählt.",
+        "Die Bildwiederholrate gilt nur bei alten analogen Videokabeln, während die Reaktionszeit die Leistung integrierter Lautsprecher in Watt angibt.",
+        "Die Bildwiederholrate misst die Farbwechselzeit eines Pixels in Millisekunden, während die Reaktionszeit die Startdauer des Betriebssystems angibt."
+      ],
+      "e": "Die Bildwiederholrate in Hertz (Hz), etwa 60 Hz, 144 Hz oder 240 Hz, beschreibt die Anzahl der dargestellten Bilder pro Sekunde. Die Reaktionszeit in Millisekunden (ms) gibt an, wie schnell ein Pixel die Farbe wechselt; niedrigere Werte verringern Bewegungsunschärfe.",
+      "h": "Denken Sie daran, dass Hertz Vorgänge pro Sekunde angibt und Millisekunden die Dauer eines einzelnen Farbwechsels messen."
+    },
+    "fr": {
+      "q": "Dans les caractéristiques d'un moniteur, quelle distinction entre fréquence de rafraîchissement (Hz) et temps de réponse (ms) est exacte ?",
+      "o": [
+        "La fréquence indique en hertz le nombre d'images affichées par seconde, tandis que le temps de réponse mesure en millisecondes le changement de couleur d'un pixel.",
+        "La fréquence indique la diagonale physique de l'écran en pouces, tandis que le temps de réponse recense le nombre total de pixels horizontaux et verticaux affichés.",
+        "La fréquence s'applique uniquement aux anciens câbles vidéo analogiques, tandis que le temps de réponse exprime en watts la puissance des haut-parleurs intégrés.",
+        "La fréquence mesure en millisecondes la vitesse de changement d'un pixel, tandis que le temps de réponse indique la durée complète de démarrage du système."
+      ],
+      "e": "La fréquence de rafraîchissement (en Hz : 60 Hz, 144 Hz, 240 Hz) correspond au nombre d'images affichées chaque seconde. Le temps de réponse (en ms) indique la vitesse à laquelle un pixel change de couleur ; plus il est faible, moins les scènes rapides sont floues.",
+      "h": "Rappelez-vous que le hertz mesure une cadence par seconde tandis que la milliseconde mesure la durée de transition d'un pixel."
+    },
+    "es": {
+      "q": "En las especificaciones de un monitor, ¿qué distingue correctamente la frecuencia de actualización (Hz) del tiempo de respuesta (ms)?",
+      "o": [
+        "La frecuencia de actualización indica los fotogramas por segundo en hercios, mientras que el tiempo de respuesta mide en milisegundos el cambio de color de un píxel.",
+        "La frecuencia de actualización señala el tamaño diagonal del monitor en pulgadas, mientras que el tiempo de respuesta suma el total de píxeles horizontales y verticales.",
+        "La frecuencia de actualización rige solo en cables analógicos antiguos, mientras que el tiempo de respuesta indica en vatios la potencia de los altavoces integrados.",
+        "La frecuencia de actualización mide el cambio de color de cada píxel en milisegundos, mientras que el tiempo de respuesta indica cuánto tarda en arrancar el sistema."
+      ],
+      "e": "La frecuencia de actualización se mide en hercios (Hz), como 60 Hz, 144 Hz o 240 Hz, y refleja las imágenes mostradas por segundo. El tiempo de respuesta se mide en milisegundos (ms) e indica la rapidez con que un píxel cambia de color para reducir el desenfoque en movimiento.",
+      "h": "Recuerda que los hercios miden ciclos por segundo y los milisegundos la rapidez de transición de cada píxel."
+    },
+    "it": {
+      "q": "Nelle specifiche di un monitor, che cosa distingue correttamente la frequenza di aggiornamento (Hz) dal tempo di risposta (ms)?",
+      "o": [
+        "La frequenza di aggiornamento indica in hertz i fotogrammi al secondo, mentre il tempo di risposta misura in millisecondi il cambio di colore di un pixel.",
+        "La frequenza di aggiornamento esprime la diagonale dello schermo in pollici, mentre il tempo di risposta indica il numero totale di pixel orizzontali e verticali.",
+        "La frequenza di aggiornamento vale solo per i vecchi cavi analogici, mentre il tempo di risposta esprime in watt la potenza degli altoparlanti integrati nello schermo.",
+        "La frequenza di aggiornamento misura in millisecondi il cambio cromatico di un pixel, mentre il tempo di risposta indica la durata di avvio del sistema operativo."
+      ],
+      "e": "La frequenza di aggiornamento in hertz (Hz), ad esempio 60 Hz, 144 Hz o 240 Hz, rappresenta il numero di fotogrammi al secondo. Il tempo di risposta in millisecondi (ms) indica quanto rapidamente un pixel cambia colore, riducendo le scie nelle scene veloci.",
+      "h": "Ricorda che l'hertz misura cicli al secondo, mentre il millisecondo misura la durata della transizione cromatica di un pixel."
+    },
+    "ru": {
+      "q": "В чём заключается правильное различие между частотой обновления (Гц) и временем отклика (мс) в характеристиках монитора?",
+      "o": [
+        "Частота обновления показывает число кадров в секунду в герцах, а время отклика измеряет в миллисекундах скорость смены цвета пикселя.",
+        "Частота обновления задаёт физическую диагональ экрана в дюймах, а время отклика указывает общее число пикселей по ширине и высоте.",
+        "Частота обновления действует только для старых аналоговых кабелей, а время отклика обозначает мощность встроенных динамиков в ваттах.",
+        "Частота обновления измеряет переключение цвета пикселя в миллисекундах, а время отклика показывает время запуска операционной системы."
+      ],
+      "e": "Частота обновления в герцах (например, 60 Гц, 144 Гц или 240 Гц) определяет, сколько кадров в секунду выводит экран. Время отклика в миллисекундах (мс) показывает, как быстро пиксель меняет цвет; чем оно ниже, тем меньше размытие в динамичных сценах.",
+      "h": "Вспомните, что герцы измеряют число обновлений в секунду, а миллисекунды — длительность переключения одного пикселя."
+    },
+    "ar": {
+      "q": "في مواصفات شاشات الحاسوب، ما التمييز الصحيح بين معدل التحديث (Hz) وزمن الاستجابة (ms)؟",
+      "o": [
+        "يعبّر معدل التحديث بالهرتز عن الإطارات المعروضة في الثانية، بينما يقيس زمن الاستجابة بالملي ثانية سرعة تغيّر لون البكسل.",
+        "يحدّد معدل التحديث طول الشاشة القُطري بالبوصة، بينما يعرض زمن الاستجابة إجمالي عدد البكسلات الأفقية والعمودية في اللوحة.",
+        "ينطبق معدل التحديث على الكابلات التماثلية القديمة فقط، بينما يحدد زمن الاستجابة قدرة السماعات المدمجة في الشاشة بالواط.",
+        "يقيس معدل التحديث سرعة تبدّل لون البكسل بالملي ثانية، بينما يقيس زمن الاستجابة المدة اللازمة لإقلاع نظام التشغيل بالكامل."
+      ],
+      "e": "يشير معدل التحديث بوحدة الهرتز (مثل 60 أو 144 أو 240 هرتز) إلى عدد الإطارات التي تعرضها الشاشة كل ثانية. أما زمن الاستجابة بوحدة الملي ثانية فيقيس سرعة انتقال البكسل من لون إلى آخر، وكلما انخفض قلّ الضبابية في المشاهد السريعة.",
+      "h": "تذكّر أن الهرتز يقيس التكرار في الثانية، بينما تقيس الملي ثانية المدة الزمنية لتغيّر لون البكسل."
+    }
+  },
+  {
+    "id": "bil-18",
+    "topic": "bil",
+    "tier": 3,
+    "answer": 1,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bilgisayar farelerindeki DPI ölçümü ile optik ve lazer sensörler hakkında hangi ifade doğrudur?",
+      "o": [
+        "DPI farenin kablosuz pil ömrünü saat cinsinden gösterir; lazer sensör ise yalnızca koyu renkli ve tamamen mat kumaş yüzeylerde çalışır.",
+        "DPI bir inçlik harekette algılanan nokta sayısını ölçer; lazer sensör ise LED optik sensörden farklı olarak cam yüzeylerde de çalışır.",
+        "Düşük DPI hızlı tepki gerektiren oyunlarda büyük avantaj sağlar; optik sensör ise yüzey hareketini dönen manyetik disklerle algılar.",
+        "DPI yalnızca kablolu farelerde desteklenen veri aktarım hızıdır; lazer sensör ise fare üzerinden doğrudan ekran görüntüsü alan tuştur."
+      ],
+      "e": "DPI, farenin bir inçlik hareket sırasında kaç noktayı algılayabildiğini gösteren hassasiyet ölçüsüdür; yüksek DPI hızlı hareketlerde, düşük DPI hassas çizimlerde avantajlıdır. Optik fareler LED ışığıyla mat yüzeylerde iyi çalışırken, lazer fareler daha hassastır ve cam gibi parlak yüzeylerde bile çalışabilir.",
+      "h": "DPI'ın hassasiyet ölçütü olduğunu ve lazer ışığının parlak cam yüzeylerde LED ışığına göre nasıl avantaj sağladığını düşünün."
+    },
+    "en": {
+      "q": "Which statement accurately describes DPI and the difference between optical and laser sensors in computer mice?",
+      "o": [
+        "DPI measures wireless battery life in hours, while laser sensors track accurately only on dark and matte fabric surfaces.",
+        "DPI counts points detected per inch of movement, while laser sensors track even on glass unlike standard LED optical mice.",
+        "Low DPI provides an advantage for rapid gaming reactions, while optical sensors detect motion using spinning magnetic discs.",
+        "DPI is a cable transfer rate exclusive to wired mice, while a laser sensor is a dedicated button for saving screenshots."
+      ],
+      "e": "DPI (Dots Per Inch) expresses mouse sensitivity by counting how many points are detected per inch moved; low DPI aids precision work while high DPI aids rapid response. Optical mice use LED light and prefer smooth matte surfaces, whereas laser mice offer greater precision and work even on glass.",
+      "h": "Think of DPI as tracking sensitivity per inch and recall which sensor handles reflective surfaces such as glass."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt die DPI-Angabe sowie den Unterschied zwischen optischen und Laser-Sensoren bei Computermäusen zutreffend?",
+      "o": [
+        "DPI misst die kabellose Akkulaufzeit in Stunden, während Lasersensoren ausschließlich auf dunklen matten Stoffflächen arbeiten.",
+        "DPI misst erfasste Punkte pro Zoll Bewegung, während Lasersensoren anders als LED-optische Mäuse sogar auf Glas funktionieren.",
+        "Niedrige DPI-Werte sind ideal für schnelle Spielreaktionen, während optische Sensoren Bewegungen über Magnetplatten erfassen.",
+        "DPI ist eine Datenrate ausschließlich für Kabelmäuse, während ein Lasersensor eine Sondertaste für Bildschirmfotos darstellt."
+      ],
+      "e": "DPI steht für erfasste Punkte pro Zoll Bewegung und beschreibt die Mausempfindlichkeit: Niedrige Werte unterstützen präzise Arbeiten, hohe Werte schnelle Reaktionen. Optische Mäuse nutzen LED-Licht für matte Flächen, während Lasermäuse präziser sind und sogar auf Glas funktionieren.",
+      "h": "Verbinden Sie DPI mit der Bewegungsempfindlichkeit pro Zoll und überlegen Sie, welcher Sensor sogar auf Glas abtastet."
+    },
+    "fr": {
+      "q": "Quelle affirmation décrit correctement la mesure DPI ainsi que la différence entre capteurs optiques et capteurs laser sur une souris ?",
+      "o": [
+        "Le DPI mesure l'autonomie sans fil de la batterie en heures, tandis qu'un capteur laser ne fonctionne que sur un tissu mat et foncé.",
+        "Le DPI mesure les points détectés par pouce déplacé, tandis qu'un capteur laser fonctionne même sur le verre contrairement aux LED.",
+        "Un faible DPI convient aux réactions rapides en jeu, tandis que le capteur optique suit les mouvements via des disques magnétiques.",
+        "Le DPI indique un débit réservé aux souris filaires, tandis que le capteur laser est un bouton spécial dédié aux captures d'écran."
+      ],
+      "e": "Le DPI (points par pouce) mesure la sensibilité de la souris : un DPI bas facilite la précision et un DPI élevé les mouvements rapides. Les souris optiques à LED fonctionnent bien sur les surfaces mates, tandis que les capteurs laser offrent une plus grande précision et opèrent même sur le verre.",
+      "h": "Associez le DPI à la sensibilité par pouce et rappelez-vous quel capteur gère les surfaces brillantes comme le verre."
+    },
+    "es": {
+      "q": "¿Qué afirmación describe con exactitud el valor DPI y la diferencia entre sensores ópticos y láser en un ratón?",
+      "o": [
+        "El DPI mide la autonomía inalámbrica en horas, mientras que el sensor láser funciona únicamente sobre telas oscuras y mates.",
+        "El DPI mide los puntos detectados por pulgada movida, mientras que el sensor láser funciona incluso sobre vidrio a diferencia del LED.",
+        "Un DPI bajo resulta ventajoso para reacciones muy rápidas, mientras que el sensor óptico capta el movimiento con discos magnéticos.",
+        "El DPI es una velocidad exclusiva de los ratones con cable, mientras que el sensor láser es un botón dedicado a capturas de pantalla."
+      ],
+      "e": "El DPI mide cuántos puntos detecta el ratón por cada pulgada recorrida: un DPI bajo favorece trabajos de precisión y uno alto reacciones rápidas. Los sensores ópticos usan luz LED para superficies mates, mientras que los láser ofrecen mayor precisión y funcionan incluso sobre vidrio.",
+      "h": "Relaciona el DPI con la sensibilidad por pulgada y recuerda qué sensor responde mejor en superficies brillantes como el cristal."
+    },
+    "it": {
+      "q": "Quale affermazione descrive correttamente il valore DPI e la differenza tra sensori ottici e laser nei mouse?",
+      "o": [
+        "Il DPI misura la durata della batteria wireless in ore, mentre il sensore laser lavora soltanto su tessuti scuri e opachi.",
+        "Il DPI misura i punti rilevati per pollice spostato, mentre il sensore laser funziona anche sul vetro rispetto ai sensori LED.",
+        "Un DPI basso aiuta nelle reazioni rapide dei giochi, mentre il sensore ottico rileva il movimento tramite dischi magnetici rotanti.",
+        "Il DPI è una velocità propria solo dei mouse cablati, mentre il sensore laser è un tasto speciale per salvare gli screenshot."
+      ],
+      "e": "Il DPI esprime la sensibilità del mouse indicando quanti punti rileva in un pollice di movimento: basso DPI per lavori precisi, alto DPI per reazioni rapide. Il sensore ottico usa luce LED su superfici opache, mentre il sensore laser è più preciso e funziona persino sul vetro.",
+      "h": "Associa il DPI alla sensibilità per pollice e ricorda quale sensore riesce a leggere superfici riflettenti come il vetro."
+    },
+    "ru": {
+      "q": "Какое утверждение верно описывает показатель DPI и отличие оптических сенсоров мыши от лазерных?",
+      "o": [
+        "DPI измеряет время работы батареи в часах, а лазерный сенсор способен работать только на тёмных матовых тканевых поверхностях.",
+        "DPI показывает число точек на дюйм движения, а лазерный сенсор в отличие от светодиодного оптического работает даже на стекле.",
+        "Низкий DPI даёт преимущество для быстрой реакции в играх, а оптический сенсор считывает движение с помощью магнитных дисков.",
+        "DPI — это скорость передачи только у проводных мышей, а лазерный сенсор является отдельной кнопкой для создания скриншотов."
+      ],
+      "e": "DPI показывает чувствительность мыши — сколько точек она распознаёт на дюйм пути: низкий DPI удобен для точной работы, высокий — для быстрых движений. Оптический сенсор со светодиодом лучше работает на матовых поверхностях, а лазерный отличается большей точностью и работает даже на стекле.",
+      "h": "Вспомните, что DPI отражает чувствительность на дюйм, а лазерный луч точнее работает на глянцевых поверхностях вроде стекла."
+    },
+    "ar": {
+      "q": "أي عبارة تصف بدقة مقياس DPI والفرق بين المستشعر البصري ومستشعر الليزر في فارة الحاسوب؟",
+      "o": [
+        "يقيس DPI عمر البطارية اللاسلكية بالساعات، ولا يعمل مستشعر الليزر إلا على الأسطح القماشية الداكنة غير اللامعة.",
+        "يحدّد DPI عدد النقاط المرصودة لكل بوصة حركة، ويعمل مستشعر الليزر حتى على الزجاج خلافًا لمستشعر LED البصري.",
+        "يفيد انخفاض DPI في الاستجابة السريعة بالألعاب، بينما يرصد المستشعر البصري الحركة عبر أقراص مغناطيسية دوارة.",
+        "يمثل DPI سرعة نقل البيانات في الفارات السلكية فقط، بينما يمثل مستشعر الليزر زرًا مخصصًا لالتقاط صورة الشاشة."
+      ],
+      "e": "يعبّر DPI عن حساسية الفارة أي عدد النقاط التي ترصدها خلال حركة بمقدار بوصة واحدة؛ فالقيم المنخفضة تفيد الدقة والعالية تفيد سرعة الاستجابة. ويعمل المستشعر البصري بضوء LED جيدًا على الأسطح المطفأة، بينما يوفر مستشعر الليزر دقة أعلى ويعمل حتى على الزجاج.",
+      "h": "تذكّر أن DPI يقيس حساسية التتبع لكل بوصة وأن الليزر يتفوق على السطوح اللامعة مثل الزجاج."
+    }
+  },
+  {
+    "id": "bil-19",
+    "topic": "bil",
+    "tier": 3,
+    "answer": 3,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Monitör ve bilgisayar bağlantı noktaları karşılaştırıldığında hangi açıklama tamamen doğrudur?",
+      "o": [
+        "VGA dijital ses ile videoyu taşır; DisplayPort yalnız eski tüplü ekran içindir; HDMI kasa içi diski bağlar; USB-C yalnız yerel ağ sunar.",
+        "DisplayPort düşük çözünürlüklü analog sinyal verir; HDMI yalnız ses kaydeder; VGA yüksek güç taşır; USB-C yalnız mekanik diskleri okur.",
+        "HDMI yalnız analog görüntü iletir; VGA en yüksek yenileme hızını sağlayan yeni porttur; DisplayPort ses kartıdır; USB-C kablosuz ağ verir.",
+        "HDMI yüksek çözünürlüklü video ve ses taşır; DisplayPort daha yüksek hız sunar; VGA eski analog standarttır; USB-C video ve güç aktarır."
+      ],
+      "e": "HDMI yüksek çözünürlüklü görüntü ve sesi aynı kablodan aktarır. DisplayPort çok yüksek çözünürlük ve yenileme hızlarını destekler. VGA eski bir analog video standardıdır; yeni nesil USB-C ise tek kablo üzerinden hem görüntü hem güç aktarımı yapabilir.",
+      "h": "Hangi eski standardın analog sinyal taşıdığını, HDMI'ın ses+görüntü sunduğunu ve USB-C'nin video ile güç aktarabilmesini hatırlayın."
+    },
+    "en": {
+      "q": "When comparing monitor and computer connection ports, which statement is completely accurate?",
+      "o": [
+        "VGA carries digital video and audio; DisplayPort serves only old CRT screens; HDMI connects internal drives; USB-C provides wired LAN only.",
+        "DisplayPort sends low-resolution analog video; HDMI records audio only; VGA delivers high wattage; USB-C reads only mechanical hard drives.",
+        "HDMI transmits analog video only; VGA is the newest port for top refresh rates; DisplayPort is an audio card; USB-C provides Wi-Fi only.",
+        "HDMI carries high-res video and audio; DisplayPort supports higher rates; VGA is a legacy analog standard; USB-C carries video and power."
+      ],
+      "e": "HDMI carries high-definition video and audio in one cable, while DisplayPort excels at very high resolutions and refresh rates. VGA is a legacy analog video interface, and modern USB-C can transmit both display video and electrical power.",
+      "h": "Identify the legacy analog port, the port combining HD video with audio, and the modern standard capable of video plus power."
+    },
+    "de": {
+      "q": "Welche Aussage beim Vergleich von Monitor- und Computeranschlüssen ist vollständig korrekt?",
+      "o": [
+        "VGA überträgt digitales Video mit Ton; DisplayPort dient alten Röhren; HDMI verbindet Laufwerke; USB-C liefert ausschließlich Ethernet.",
+        "DisplayPort sendet analoges Niedrigvideo; HDMI nimmt nur Ton auf; VGA liefert hohe Leistung; USB-C liest nur mechanische Festplatten.",
+        "HDMI sendet nur analoges Bild; VGA ist der modernste Port für höchste Bildraten; DisplayPort ist eine Soundkarte; USB-C bietet WLAN.",
+        "HDMI überträgt HD-Video und Ton; DisplayPort bietet noch höhere Raten; VGA ist ein alter Analogstandard; USB-C liefert Video und Strom."
+      ],
+      "e": "HDMI überträgt hochauflösendes Bild und Ton über ein Kabel, während DisplayPort besonders hohe Auflösungen und Bildwiederholraten unterstützt. VGA ist ein älterer analoger Videostandard, und modernes USB-C kann sowohl Bildsignale als auch Strom liefern.",
+      "h": "Ordnen Sie den älteren Analogstandard, die Kombination aus Bild und Ton sowie den modernen Video-und-Strom-Anschluss richtig zu."
+    },
+    "fr": {
+      "q": "En comparant les ports de connexion d'un écran et d'un ordinateur, quelle affirmation est entièrement exacte ?",
+      "o": [
+        "Le VGA transporte vidéo numérique et son ; le DisplayPort vise les vieux CRT ; le HDMI relie les disques ; l'USB-C sert uniquement à l'Ethernet.",
+        "Le DisplayPort envoie une vidéo analogique basse ; le HDMI capte le son ; le VGA fournit du courant ; l'USB-C lit les disques mécaniques.",
+        "Le HDMI transmet seulement de l'analogique ; le VGA offre les plus hautes fréquences ; le DisplayPort est audio ; l'USB-C fournit le Wi-Fi.",
+        "Le HDMI transmet vidéo HD et son ; le DisplayPort offre des fréquences supérieures ; le VGA est analogique ; l'USB-C porte vidéo et courant."
+      ],
+      "e": "Le HDMI véhicule l'image haute définition et le son sur un seul câble, tandis que le DisplayPort permet des résolutions et fréquences de rafraîchissement très élevées. Le VGA est une norme analogique ancienne, et l'USB-C moderne peut acheminer à la fois la vidéo et l'alimentation électrique.",
+      "h": "Repérez l'ancien connecteur analogique, le câble associant vidéo HD et audio, ainsi que la norme récente qui transporte vidéo et énergie."
+    },
+    "es": {
+      "q": "Al comparar los puertos de conexión de monitores y computadoras, ¿qué afirmación es completamente correcta?",
+      "o": [
+        "VGA lleva vídeo digital y audio; DisplayPort sirve solo para CRT antiguos; HDMI conecta discos internos; USB-C ofrece solo red Ethernet.",
+        "DisplayPort envía vídeo analógico bajo; HDMI solo graba audio; VGA entrega alta potencia; USB-C lee únicamente discos duros mecánicos.",
+        "HDMI emite solo imagen analógica; VGA es el puerto nuevo de mayor tasa; DisplayPort es tarjeta de sonido; USB-C brinda señal Wi-Fi.",
+        "HDMI transmite vídeo HD y audio; DisplayPort logra mayores tasas; VGA es un estándar analógico antiguo; USB-C lleva vídeo y energía."
+      ],
+      "e": "HDMI transporta vídeo en alta definición y sonido por un mismo cable, mientras que DisplayPort admite resoluciones y tasas de refresco aún mayores. VGA es una interfaz analógica antigua y el moderno USB-C puede llevar vídeo y suministro eléctrico a la vez.",
+      "h": "Identifica el antiguo puerto analógico, el que combina vídeo HD y audio, y el estándar moderno capaz de llevar vídeo y energía."
+    },
+    "it": {
+      "q": "Confrontando le porte di collegamento tra computer e monitor, quale affermazione è interamente corretta?",
+      "o": [
+        "VGA porta video digitale e audio; DisplayPort serve ai vecchi CRT; HDMI collega i dischi interni; USB-C fornisce solo rete Ethernet.",
+        "DisplayPort invia video analogico basso; HDMI registra solo voce; VGA eroga alta potenza; USB-C legge soltanto dischi meccanici.",
+        "HDMI invia solo segnale analogico; VGA è lo standard moderno più rapido; DisplayPort è una scheda audio; USB-C offre solo Wi-Fi.",
+        "HDMI trasmette video HD e audio; DisplayPort offre frequenze più alte; VGA è un vecchio standard analogico; USB-C porta video ed energia."
+      ],
+      "e": "HDMI trasporta video ad alta definizione e audio su un unico cavo, mentre DisplayPort supporta risoluzioni e frequenze di aggiornamento molto elevate. VGA è un vecchio standard analogico, e il moderno USB-C può veicolare contemporaneamente segnale video e alimentazione.",
+      "h": "Riconosci il vecchio standard analogico, la porta che unisce video HD e audio e lo standard recente capace di trasmettere video ed energia."
+    },
+    "ru": {
+      "q": "Какое утверждение при сравнении разъёмов подключения монитора и компьютера является полностью верным?",
+      "o": [
+        "VGA передаёт цифровое видео и звук; DisplayPort нужен старым ЭЛТ; HDMI подключает диски; USB-C служит только для Ethernet.",
+        "DisplayPort передаёт аналоговый сигнал; HDMI лишь пишет звук; VGA подаёт высокую мощность; USB-C читает только жёсткие диски.",
+        "HDMI выводит лишь аналоговое видео; VGA даёт высшую частоту кадров; DisplayPort — звуковая плата; USB-C даёт только Wi-Fi.",
+        "HDMI передаёт HD-видео и звук; DisplayPort даёт выше частоту; VGA — старый аналоговый порт; USB-C передаёт видео и питание."
+      ],
+      "e": "HDMI объединяет видео высокого разрешения и звук в одном кабеле, а DisplayPort обеспечивает ещё более высокие разрешения и частоты обновления. VGA — устаревший аналоговый интерфейс, тогда как современный USB-C может одновременно передавать видеосигнал и электропитание.",
+      "h": "Определите старый аналоговый разъём, кабель для видео со звуком и новый стандарт, объединяющий передачу изображения и питания."
+    },
+    "ar": {
+      "q": "عند مقارنة منافذ توصيل الشاشات والحواسيب، أي عبارة مما يلي صحيحة تمامًا؟",
+      "o": [
+        "ينقل VGA الفيديو الرقمي والصوت؛ ويخدم DisplayPort شاشات CRT القديمة؛ ويربط HDMI الأقراص الداخلية؛ ويخص USB-C الشبكة السلكية.",
+        "يرسل DisplayPort فيديو تماثليًا ضعيفًا؛ ويسجل HDMI الصوت فقط؛ وينقل VGA طاقة عالية؛ ويقرأ USB-C الأقراص الميكانيكية فقط.",
+        "ينقل HDMI صورة تماثلية فقط؛ ويقدم VGA أعلى معدل تحديث حديث؛ ويُعد DisplayPort بطاقة صوت؛ ويوفر USB-C شبكة واي فاي فقط.",
+        "ينقل HDMI الفيديو عالي الدقة والصوت؛ ويدعم DisplayPort معدلات أعلى؛ ويُعد VGA تماثليًا قديمًا؛ وينقل USB-C الفيديو والطاقة."
+      ],
+      "e": "ينقل HDMI الصورة عالية الدقة والصوت عبر كابل واحد، بينما يدعم DisplayPort دقات ومعدلات تحديث أعلى. ويُعد VGA معيارًا تماثليًا قديمًا، أما منفذ USB-C الحديث فيستطيع نقل إشارة الفيديو والطاقة الكهربائية معًا.",
+      "h": "ميّز المنفذ التماثلي القديم، والمنفذ الذي يجمع الصوت والفيديو عالي الدقة، والمعيار الحديث الذي ينقل الفيديو والطاقة."
+    }
+  },
+  {
+    "id": "bil-20",
+    "topic": "bil",
+    "tier": 4,
+    "answer": 0,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bağımsız (paylaşımsız) ekran kartlarının yoğun grafik uygulamalarının yanı sıra yapay zeka eğitimi ve bilimsel hesaplamalarda da kritik rol oynamasının temel nedeni nedir?",
+      "o": [
+        "Kendi GPU çekirdeği ile hızlı VRAM belleğini kullanır ve güçlü paralel işlem mimarisiyle çok sayıda hesaplamayı eşzamanlı yürütür.",
+        "Anakart üzerindeki merkezi işlemci ile sistem RAM belleğini devre dışı bırakarak tüm işletim sistemini kendi belleğinde çalıştırır.",
+        "Entegre grafik birimlerine göre çok daha az elektrik tüketir ve büyük veri setlerini dönen manyetik plakalar üzerinde kalıcı depolar.",
+        "Yalnızca metin belgeleri ile ofis tablolarını tek kanaldan sıralı biçimde işleyerek verileri ağ üzerinden doğrudan lazer yazıcıya aktarır."
+      ],
+      "e": "Bağımsız ekran kartları kendi GPU işlemcisine ve 4 GB ile 24 GB arasında değişebilen yüksek hızlı VRAM belleğine sahiptir. GPU'ların paralel işlem mimarisi, 3D grafiklerin yanında yapay zeka eğitimi, makine öğrenmesi ve büyük veri hesaplamalarını hızla yürütmelerini sağlar.",
+      "h": "Bağımsız ekran kartlarının kendi özel video belleği ile aynı anda binlerce işlemi yürüten paralel mimarisini düşünün."
+    },
+    "en": {
+      "q": "Why do dedicated (discrete) graphics cards play a critical role not only in demanding graphics workloads but also in AI training and scientific computing?",
+      "o": [
+        "They combine a dedicated GPU with fast VRAM and use strong parallel processing to run massive numbers of calculations simultaneously.",
+        "They completely disable the motherboard CPU and system RAM so the entire operating system executes directly on the graphics card alone.",
+        "They draw far less electrical power than integrated graphics while storing large datasets permanently on spinning magnetic disk platters.",
+        "They process text documents and office spreadsheets strictly one instruction at a time before sending pages straight to laser printers."
+      ],
+      "e": "Dedicated graphics cards pair their own GPU with high-speed Video RAM (typically 4 GB to 24 GB) for rapid access to large datasets. Their massively parallel processing design makes them essential for 3D rendering, AI model training, machine learning, and scientific workloads.",
+      "h": "Focus on dedicated video memory and the ability to perform huge numbers of mathematical operations in parallel."
+    },
+    "de": {
+      "q": "Warum spielen dedizierte (eigenständige) Grafikkarten neben anspruchsvoller Grafikverarbeitung auch beim KI-Training und bei wissenschaftlichen Berechnungen eine Schlüsselrolle?",
+      "o": [
+        "Sie verbinden eine eigene GPU mit schnellem VRAM und führen durch starke Parallelverarbeitung riesige Rechenmengen gleichzeitig aus.",
+        "Sie schalten CPU und Arbeitsspeicher auf dem Mainboard völlig ab, sodass das gesamte Betriebssystem allein auf der Grafikkarte läuft.",
+        "Sie verbrauchen deutlich weniger Strom als integrierte Grafikeinheiten und sichern große Datensätze dauerhaft auf Magnetscheiben.",
+        "Sie bearbeiten Textdokumente und Tabellen streng Schritt für Schritt nacheinander und leiten sie direkt an einen Laserdrucker weiter."
+      ],
+      "e": "Dedizierte Grafikkarten verfügen über eine eigene GPU sowie eigenen schnellen Videospeicher (VRAM, oft 4 GB bis 24 GB). Durch ihre hohe Parallelverarbeitungsleistung eignen sie sich ideal für 3D-Grafik, KI-Training, maschinelles Lernen und Big-Data-Analysen.",
+      "h": "Achten Sie auf eigenen Videospeicher und die Fähigkeit zur massiven parallelen Berechnung."
+    },
+    "fr": {
+      "q": "Pourquoi les cartes graphiques dédiées jouent-elles un rôle essentiel non seulement en graphisme intensif, mais aussi dans l'entraînement de l'IA et le calcul scientifique ?",
+      "o": [
+        "Elles associent leur propre GPU à une VRAM rapide et exécutent simultanément de vastes calculs grâce à un fort traitement parallèle.",
+        "Elles désactivent totalement le processeur et la RAM de la carte mère afin d'exécuter seules tout le système d'exploitation installé.",
+        "Elles consomment bien moins d'électricité que les circuits intégrés tout en stockant durablement les données sur plateaux magnétiques.",
+        "Elles traitent les textes et feuilles de calcul strictement de façon séquentielle avant de les envoyer directement à une imprimante."
+      ],
+      "e": "Une carte graphique dédiée combine son propre GPU avec une mémoire vidéo rapide (VRAM, généralement de 4 à 24 Go). L'architecture de traitement parallèle des GPU les rend indispensables pour la 3D, l'entraînement d'IA, l'apprentissage automatique et le calcul scientifique.",
+      "h": "Concentrez-vous sur la mémoire vidéo dédiée et sur la capacité de traitement parallèle massif."
+    },
+    "es": {
+      "q": "¿Por qué las tarjetas gráficas dedicadas cumplen un papel clave no solo en gráficos exigentes, sino también en el entrenamiento de IA y el cálculo científico?",
+      "o": [
+        "Combinan su propia GPU con memoria VRAM rápida y ejecutan enormes volúmenes de cálculos simultáneos mediante procesamiento paralelo.",
+        "Desactivan por completo la CPU y la RAM de la placa base para ejecutar directamente todo el sistema operativo por cuenta propia.",
+        "Consumen mucha menos energía que los gráficos integrados y guardan grandes conjuntos de datos de forma permanente en platos magnéticos.",
+        "Procesan documentos de texto y hojas de cálculo estrictamente uno tras otro antes de enviarlos directamente hacia impresoras láser."
+      ],
+      "e": "Las tarjetas gráficas dedicadas integran su propia GPU y memoria Video RAM rápida (normalmente entre 4 GB y 24 GB). Su capacidad de procesamiento paralelo resulta fundamental para modelado 3D, entrenamiento de inteligencia artificial, aprendizaje automático y cálculo científico.",
+      "h": "Piensa en su memoria de vídeo propia y en su capacidad para resolver multitud de cálculos en paralelo."
+    },
+    "it": {
+      "q": "Perché le schede grafiche dedicate svolgono un ruolo cruciale oltre che nella grafica avanzata anche nell'addestramento dell'IA e nel calcolo scientifico?",
+      "o": [
+        "Uniscono una GPU dedicata a una veloce memoria VRAM ed eseguono moltissimi calcoli simultanei grazie al calcolo parallelo avanzato.",
+        "Disattivano completamente la CPU e la RAM sulla scheda madre per eseguire da sole l'intero sistema operativo direttamente a bordo.",
+        "Consumano molta meno energia elettrica della grafica integrata e salvano i grandi archivi in modo permanente su piatti magnetici.",
+        "Elaborano testi e fogli di calcolo rigorosamente un'istruzione alla volta prima di inviare i documenti direttamente a una stampante."
+      ],
+      "e": "Le schede grafiche dedicate integrano una GPU autonoma e memoria Video RAM ad alta velocità (in genere da 4 GB a 24 GB). La loro architettura di elaborazione parallela le rende ideali per 3D, addestramento di intelligenza artificiale, machine learning e ricerca scientifica.",
+      "h": "Concentrati sulla memoria video dedicata e sulla capacità di eseguire moltissimi calcoli in parallelo."
+    },
+    "ru": {
+      "q": "Почему дискретные (независимые) видеокарты играют ключевую роль не только в сложной графике, но и в обучении ИИ и научных вычислениях?",
+      "o": [
+        "Они сочетают собственный GPU с быстрой видеопамятью VRAM и выполняют огромные массивы вычислений одновременно в параллельном режиме.",
+        "Они полностью отключают центральный процессор и системную RAM на плате, самостоятельно запуская всю операционную систему целиком.",
+        "Они потребляют значительно меньше энергии, чем встроенная графика, и постоянно хранят крупные наборы данных на магнитных пластинах.",
+        "Они обрабатывают текстовые документы и электронные таблицы строго по одной команде подряд перед прямой отправкой на лазерный принтер."
+      ],
+      "e": "Дискретная видеокарта имеет собственный графический процессор (GPU) и скоростную видеопамять VRAM (обычно 4–24 ГБ). Высокая способность GPU к параллельным вычислениям делает их незаменимыми для 3D-графики, обучения ИИ, машинного обучения и научных расчётов.",
+      "h": "Обратите внимание на собственную видеопамять и способность выполнять множество вычислений параллельно."
+    },
+    "ar": {
+      "q": "لماذا تؤدي بطاقات الرسوميات المنفصلة دورًا محوريًا في تدريب الذكاء الاصطناعي والحوسبة العلمية إلى جانب تطبيقات الرسوميات الكثيفة؟",
+      "o": [
+        "لأنها تدمج وحدة GPU خاصة وذاكرة VRAM سريعة وتنفّذ أعدادًا هائلة من الحسابات المتزامنة بالمعالجة المتوازية.",
+        "لأنها تعطّل المعالج المركزي وذاكرة RAM على اللوحة الأم تمامًا لتشغيل نظام التشغيل بالكامل داخلها بمفردها.",
+        "لأنها تستهلك طاقة كهربائية أقل بكثير من الرسوميات المدمجة وتخزّن البيانات الضخمة دائمًا على أقراص مغناطيسية.",
+        "لأنها تعالج المستندات النصية والجداول الحسابية تسلسليًا أمرًا تلو الآخر قبل إرسالها مباشرة نحو الطابعة الليزرية."
+      ],
+      "e": "تحتوي بطاقات الرسوميات المنفصلة على معالج GPU خاص وذاكرة VRAM سريعة تتراوح عادة بين 4 و24 غيغابايت، وتجعلها قدرتها على المعالجة المتوازية أساسية لتدريب الذكاء الاصطناعي وتعلم الآلة والرسوميات ثلاثية الأبعاد.",
+      "h": "ركّز على الذاكرة الرسومية المخصصة وقدرة وحدة معالجة الرسوميات على تنفيذ الحسابات بالتوازي."
+    }
+  },
+  {
+    "id": "bil-21",
+    "topic": "bil",
+    "tier": 4,
+    "answer": 1,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Monitör panel ve aydınlatma teknolojilerinde IPS paneller ile QLED panellerin temel özellikleri hangi seçenekte doğru verilmiştir?",
+      "o": [
+        "IPS paneller yalnızca düşük çözünürlüklü 1280x720 HD görüntüleri destekler; QLED paneller ise arka aydınlatmada eski tip floresan lambalar kullanır.",
+        "IPS paneller geniş görüş açısı ve yüksek renk doğruluğu sunar; QLED paneller ise LED aydınlatmayı Quantum Dot ile birleştirip canlı kontrast üretir.",
+        "IPS paneller her pikselin kendi ışığını yaydığı arka aydınlatmasız ekranlardır; QLED paneller ise yalnızca siyah-beyaz metin göstermek için üretilir.",
+        "IPS paneller sadece analog VGA sinyaliyle çalışabilen eski ekranlardır; QLED paneller ise monitör boyutunu milisaniye ölçen projeksiyon türleridir."
+      ],
+      "e": "IPS (In-Plane Switching) paneller geniş görüş açısı ve renk doğruluğu sayesinde grafik tasarımcılarca tercih edilir ve genellikle LED arka aydınlatma kullanır. QLED ise LED arka aydınlatmayı Quantum Dot filtresiyle birleştirerek daha parlak, zengin renkler ve güçlü kontrast üretir.",
+      "h": "Tasarımcıların renk doğruluğu ve geniş açı için seçtiği panel ile Quantum Dot tabakasını kullanan teknolojiyi eşleştirin."
+    },
+    "en": {
+      "q": "In monitor panel and lighting technologies, which option accurately characterizes IPS panels and QLED panels?",
+      "o": [
+        "IPS panels support only low-resolution 1280x720 HD video signals, while QLED panels rely on legacy fluorescent backlight tubes for lighting.",
+        "IPS panels offer wide viewing angles and accurate colors, while QLED panels pair LED backlighting with Quantum Dots for bright rich contrast.",
+        "IPS panels are self-emissive screens without any backlight layer, while QLED panels are engineered exclusively for monochrome text output.",
+        "IPS panels operate solely over analog VGA video connections, while QLED panels are a specialized projector class rated in milliseconds."
+      ],
+      "e": "IPS (In-Plane Switching) panels offer wide viewing angles and accurate color reproduction, often paired with efficient LED backlighting, making them popular among graphic designers. QLED pairs LED backlighting with Quantum Dot filtering to produce brighter, richer colors and stronger contrast.",
+      "h": "Match the panel favored by designers for viewing angles and color accuracy with the technology that adds Quantum Dots to LED backlighting."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt die wesentlichen Merkmale von IPS-Panels und QLED-Panels bei Monitoren richtig?",
+      "o": [
+        "IPS-Panels unterstützen ausschließlich 1280x720-HD-Auflösung, während QLED-Panels veraltete Leuchtstoffröhren zur Beleuchtung verwenden.",
+        "IPS-Panels bieten weite Blickwinkel und hohe Farbtreue, während QLED-Panels LED-Licht mit Quantum Dots für satten Kontrast kombinieren.",
+        "IPS-Panels besitzen selbstleuchtende Pixel ohne Hintergrundlicht, während QLED-Panels ausschließlich für Schwarz-Weiß-Texte gebaut werden.",
+        "IPS-Panels arbeiten ausschließlich über analoge VGA-Kabel, während QLED-Panels eine spezielle Projektorart mit Millisekunden-Maß sind."
+      ],
+      "e": "IPS-Panels (In-Plane Switching) zeichnen sich durch weite Blickwinkel und hohe Farbtreue aus und werden mit LED-Hintergrundbeleuchtung besonders von Grafikdesignern bevorzugt. QLED kombiniert LED-Beleuchtung mit Quantum Dots für besonders helle, satte Farben und besseren Kontrast.",
+      "h": "Ordnen Sie die farbtreue Weitwinkel-Technik dem einen Panel und die Quantum-Dot-Filterung mit LED-Licht dem anderen zu."
+    },
+    "fr": {
+      "q": "Parmi les technologies d'affichage des moniteurs, quelle option décrit correctement les dalles IPS et les dalles QLED ?",
+      "o": [
+        "Les dalles IPS acceptent seulement la définition HD 1280x720, tandis que les dalles QLED utilisent d'anciens tubes fluorescents en éclairage.",
+        "Les dalles IPS offrent de larges angles et des couleurs fidèles, tandis que le QLED unit rétroéclairage LED et Quantum Dot pour le contraste.",
+        "Les dalles IPS possèdent des pixels auto-émissifs sans rétroéclairage, tandis que les dalles QLED servent uniquement aux textes monochromes.",
+        "Les dalles IPS fonctionnent exclusivement avec un câble analogique VGA, tandis que les dalles QLED sont un projecteur mesuré en millisecondes."
+      ],
+      "e": "Les dalles IPS (In-Plane Switching) assurent de larges angles de vue et une excellente justesse colorimétrique, appréciées des graphistes. Le QLED associe un rétroéclairage LED à des filtres Quantum Dot pour obtenir des couleurs plus riches, plus lumineuses et un contraste accru.",
+      "h": "Associez la dalle prisée des graphistes pour ses angles et couleurs fidèles à celle qui combine rétroéclairage LED et Quantum Dots."
+    },
+    "es": {
+      "q": "En las tecnologías de paneles e iluminación de monitores, ¿qué opción caracteriza correctamente a los paneles IPS y a los paneles QLED?",
+      "o": [
+        "Los paneles IPS admiten únicamente resolución HD de 1280x720, mientras que los paneles QLED emplean tubos fluorescentes antiguos de fondo.",
+        "Los paneles IPS brindan amplios ángulos y gran fidelidad de color, mientras que QLED une LED con Quantum Dot para mayor brillo y contraste.",
+        "Los paneles IPS carecen de retroiluminación porque cada píxel brilla solo, mientras que QLED se fabrica solo para texto en blanco y negro.",
+        "Los paneles IPS operan exclusivamente con señal VGA analógica, mientras que QLED corresponde a un tipo de proyector medido en milisegundos."
+      ],
+      "e": "Los paneles IPS (In-Plane Switching) proporcionan amplios ángulos de visión y fiel reproducción de colores con retroiluminación LED, por lo que son elegidos por diseñadores gráficos. QLED suma la tecnología Quantum Dot a la retroiluminación LED para ofrecer mayor brillo, riqueza de color y contraste.",
+      "h": "Relaciona el panel valorado por diseñadores por su ángulo y fidelidad cromática con la tecnología que añade Quantum Dots al LED."
+    },
+    "it": {
+      "q": "Nelle tecnologie di pannello e illuminazione dei monitor, quale opzione descrive correttamente i pannelli IPS e i pannelli QLED?",
+      "o": [
+        "I pannelli IPS supportano soltanto la risoluzione HD 1280x720, mentre i pannelli QLED impiegano vecchi tubi fluorescenti per illuminarsi.",
+        "I pannelli IPS offrono ampi angoli di visione e colori fedeli, mentre i QLED uniscono retroilluminazione LED e Quantum Dot per alto contrasto.",
+        "I pannelli IPS sono schermi auto-emissivi privi di retroilluminazione, mentre i QLED vengono costruiti solo per testi in bianco e nero.",
+        "I pannelli IPS funzionano esclusivamente tramite cavo VGA analogico, mentre i QLED sono una categoria di proiettori misurati in millisecondi."
+      ],
+      "e": "I pannelli IPS (In-Plane Switching) offrono ampi angoli di visione e precisione cromatica con retroilluminazione LED, ideali per grafici e professionisti. La tecnologia QLED affianca i Quantum Dot alla retroilluminazione LED per filtrare la luce con precisione e ottenere colori più intensi e contrasto superiore.",
+      "h": "Abbina il pannello scelto dai grafici per angoli di visione e colori accurati alla tecnologia che unisce LED e Quantum Dot."
+    },
+    "ru": {
+      "q": "Какой вариант точно описывает ключевые особенности матриц IPS и QLED в современных мониторах?",
+      "o": [
+        "Матрицы IPS поддерживают исключительно разрешение HD 1280x720, а матрицы QLED применяют устаревшие люминесцентные лампы подсветки.",
+        "Матрицы IPS дают широкие углы обзора и точную цветопередачу, а QLED сочетает LED-подсветку с Quantum Dot для яркости и контраста.",
+        "Матрицы IPS не имеют общей подсветки, так как пиксели светятся сами, а матрицы QLED создаются только для чёрно-белого текста.",
+        "Матрицы IPS работают исключительно по аналоговому разъёму VGA, а матрицы QLED представляют собой особый проектор с замером в мс."
+      ],
+      "e": "Панели IPS (In-Plane Switching) со светодиодной подсветкой славятся широкими углами обзора и точной цветопередачей, поэтому их выбирают дизайнеры. QLED объединяет LED-подсветку с квантовыми точками (Quantum Dot), обеспечивая повышенную яркость, насыщенные цвета и лучший контраст.",
+      "h": "Сопоставьте технологию с широкими углами и точной цветопередачей с панелью, дополняющей LED-подсветку квантовыми точками."
+    },
+    "ar": {
+      "q": "في تقنيات لوحات الشاشات وإضاءتها، أي خيار يصف بدقة خصائص لوحات IPS ولوحات QLED؟",
+      "o": [
+        "تدعم لوحات IPS دقة HD المنخفضة 1280x720 فقط، بينما تعتمد لوحات QLED على مصابيح الفلورسنت القديمة للإضاءة الخلفية.",
+        "توفّر لوحات IPS زوايا رؤية واسعة ودقة ألوان عالية، بينما تدمج QLED إضاءة LED بالنقاط الكمومية لسطوع وتباين أعلى.",
+        "تُعد لوحات IPS شاشات ذاتية الإضاءة دون إضاءة خلفية، بينما صُممت لوحات QLED لعرض النصوص بالأبيض والأسود فقط.",
+        "لا تعمل لوحات IPS إلا عبر منفذ VGA التماثلي القديم، بينما تمثل لوحات QLED نوعًا من أجهزة العرض يُقاس بالملي ثانية."
+      ],
+      "e": "تتميّز لوحات IPS بزوايا مشاهدة واسعة ودقة لونية عالية مع إضاءة خلفية LED، لذا يفضلها مصممو الرسوميات. أما تقنية QLED فتدمج الإضاءة الخلفية LED مع النقاط الكمومية (Quantum Dot) لترشيح الضوء بدقة وتقديم ألوان أغنى وسطوع وتباين أعلى.",
+      "h": "اربط بين اللوحة التي يفضلها المصممون لدقة الألوان وزوايا الرؤية وبين التقنية التي تضيف النقاط الكمومية إلى إضاءة LED."
+    }
+  },
+  {
+    "id": "bil-22",
+    "topic": "bil",
+    "tier": 4,
+    "answer": 2,
+    "source": "1 - Bilgisayar",
+    "tr": {
+      "q": "Yazılım türleri ve modern işletim sistemleri açısından aşağıdaki ifadelerden hangisi tamamen doğrudur?",
+      "o": [
+        "Kelime işlemci ve tablolama programları sistem yazılımıdır ve donanımı doğrudan yönetir; Android ise yalnızca sunucular için kapalı kaynaklı bir Windows aracıdır.",
+        "Uygulama yazılımları işletim sistemi olmadan tek başına çalışarak belleği kontrol eder; Android ise yalnızca masaüstü bilgisayarlara özel ücretli bir uygulamadır.",
+        "Uygulama yazılımları işletim sistemi üzerinden çalışarak kullanıcı görevlerini yürütür; Android ise Google destekli, Linux tabanlı açık kaynaklı bir mobil sistemdir.",
+        "Sistem yazılımları yalnızca resim ve müzik düzenlemek için kullanılan kullanıcı programlarıdır; Android ise klavyeden komut yazmayı zorunlu kılan fiziksel donanımdır."
+      ],
+      "e": "Yazılımlar sistem ve uygulama yazılımları olarak ikiye ayrılır; uygulama yazılımları işletim sistemi üzerinden çalışır ve kullanıcı arayüzüyle yazı, resim, tablo gibi görevleri yerine getirir. Android ise Google, Open Handset Alliance ve özgür yazılım topluluğu tarafından geliştirilen, Linux tabanlı ve açık kaynak kodlu bir mobil işletim sistemidir.",
+      "h": "Uygulama yazılımlarının işletim sistemi üzerinde çalıştığını ve Android'in Linux çekirdeğine dayalı açık kaynaklı bir mobil sistem olduğunu hatırlayın."
+    },
+    "en": {
+      "q": "Regarding software categories and modern operating systems, which statement is completely accurate?",
+      "o": [
+        "Word processors and spreadsheets are system software controlling hardware directly, while Android is a closed-source Microsoft tool made only for servers.",
+        "Application software runs independently without any operating system to manage memory, while Android is a paid desktop-only office application suite.",
+        "Application software runs through the operating system to handle user tasks, while Android is an open-source, Linux-based mobile OS backed by Google.",
+        "System software consists solely of photo and music editors for end users, while Android is a physical hardware chip forcing typed keyboard commands."
+      ],
+      "e": "Application software becomes runnable through the operating system and provides user interfaces for tasks such as writing, spreadsheets, and media. Android is an open-source mobile operating system built on Linux and developed by Google, the Open Handset Alliance, and the open-source community.",
+      "h": "Recall that application programs depend on the OS and that Android is an open-source mobile OS built on a Linux foundation."
+    },
+    "de": {
+      "q": "Welche Aussage zu Softwarekategorien und modernen Betriebssystemen ist vollständig korrekt?",
+      "o": [
+        "Text- und Tabellenprogramme sind Systemsoftware zur direkten Hardwaresteuerung, während Android ein proprietäres Microsoft-Serverprogramm darstellt.",
+        "Anwendungssoftware läuft völlig ohne Betriebssystem und verwaltet den Speicher selbst, während Android eine kostenpflichtige reine Desktop-App ist.",
+        "Anwendungssoftware läuft über das Betriebssystem für Benutzeraufgaben, während Android ein quelloffenes, Linux-basiertes Mobil-OS von Google ist.",
+        "Systemsoftware umfasst nur Bild- und Musikprogramme für Endanwender, während Android eine physische Hardwareeinheit mit reinem Tastaturzwang ist."
+      ],
+      "e": "Anwendungssoftware wird mithilfe des Betriebssystems ausgeführt und stellt Benutzeroberflächen für Aufgaben wie Text, Grafik oder Musik bereit. Android ist ein auf Linux basierendes, quelloffenes mobiles Betriebssystem, das von Google, der Open Handset Alliance und der Open-Source-Gemeinschaft entwickelt wird.",
+      "h": "Denken Sie daran, dass Anwendungen auf dem Betriebssystem aufsetzen und Android ein quelloffenes Linux-basiertes Mobilbetriebssystem ist."
+    },
+    "fr": {
+      "q": "Concernant les catégories de logiciels et les systèmes d'exploitation modernes, quelle affirmation est entièrement exacte ?",
+      "o": [
+        "Les traitements de texte sont des logiciels système pilotant directement le matériel, tandis qu'Android est un outil serveur propriétaire de Microsoft.",
+        "Les logiciels applicatifs fonctionnent seuls sans système d'exploitation pour gérer la mémoire, tandis qu'Android est une suite bureautique payante.",
+        "Les logiciels applicatifs fonctionnent via le système d'exploitation pour l'utilisateur, tandis qu'Android est un OS mobile open source basé sur Linux.",
+        "Les logiciels système servent uniquement à retoucher images et musiques, tandis qu'Android est un composant matériel imposant des commandes au clavier."
+      ],
+      "e": "Les logiciels applicatifs s'exécutent par l'intermédiaire du système d'exploitation et offrent une interface dédiée aux tâches quotidiennes (texte, image, musique). Android est un système d'exploitation mobile open source fondé sur Linux, développé par Google, l'Open Handset Alliance et la communauté libre.",
+      "h": "Rappelez-vous que les applications dépendent du système d'exploitation et qu'Android est un système mobile libre basé sur Linux."
+    },
+    "es": {
+      "q": "Respecto a las categorías de software y los sistemas operativos modernos, ¿qué afirmación es completamente correcta?",
+      "o": [
+        "Los procesadores de texto son software de sistema que controlan el hardware directamente, mientras que Android es una herramienta cerrada de Microsoft.",
+        "El software de aplicación funciona sin ningún sistema operativo para gestionar memoria, mientras que Android es una aplicación de escritorio de pago.",
+        "El software de aplicación opera mediante el sistema operativo para tareas del usuario, mientras que Android es un SO móvil libre basado en Linux.",
+        "El software de sistema solo sirve para editar fotos y música de usuario, mientras que Android es un componente físico que exige órdenes por teclado."
+      ],
+      "e": "El software de aplicación se ejecuta gracias al sistema operativo y ofrece una interfaz para las tareas del usuario (texto, diseño, audio). Android es un sistema operativo móvil de código abierto basado en Linux, desarrollado por Google, la Open Handset Alliance y la comunidad de software libre.",
+      "h": "Recuerda que las aplicaciones dependen del sistema operativo y que Android es un sistema móvil libre basado en Linux."
+    },
+    "it": {
+      "q": "In merito alle categorie di software e ai moderni sistemi operativi, quale affermazione è interamente corretta?",
+      "o": [
+        "I programmi di scrittura sono software di sistema che gestiscono direttamente l'hardware, mentre Android è uno strumento server chiuso di Microsoft.",
+        "Il software applicativo gira da solo senza alcun sistema operativo gestendo la memoria, mentre Android è una suite d'ufficio desktop a pagamento.",
+        "Il software applicativo opera tramite il sistema operativo per i compiti utente, mentre Android è un sistema mobile open source basato su Linux.",
+        "Il software di sistema consiste solo in editor musicali e grafici per l'utente, mentre Android è un componente fisico che impone comandi da tastiera."
+      ],
+      "e": "I programmi applicativi operano attraverso il sistema operativo e mettono a disposizione interfacce per attività come testi, immagini e musica. Android è un sistema operativo mobile open source basato su Linux, sviluppato da Google, Open Handset Alliance e dalla comunità open source.",
+      "h": "Ricorda che le applicazioni girano sul sistema operativo e che Android è un sistema mobile open source basato su Linux."
+    },
+    "ru": {
+      "q": "Какое утверждение о видах программного обеспечения и современных операционных системах является полностью верным?",
+      "o": [
+        "Текстовые редакторы относятся к системному ПО и управляют железом напрямую, а Android является закрытой серверной программой компании Microsoft.",
+        "Прикладные программы работают самостоятельно без операционной системы и памяти, а Android является платным офисным пакетом только для ПК.",
+        "Прикладные программы работают через операционную систему для задач пользователя, а Android является открытой мобильной ОС на базе Linux.",
+        "Системное ПО включает только редакторы музыки и фотографий для пользователей, а Android представляет собой физическое устройство ввода команд."
+      ],
+      "e": "Прикладное ПО запускается посредством операционной системы и предоставляет интерфейс для работы с текстом, графикой и звуком. Android — мобильная операционная система с открытым исходным кодом на основе Linux, созданная Google, Open Handset Alliance и сообществом свободного ПО.",
+      "h": "Вспомните, что прикладные программы работают поверх ОС, а Android — открытая мобильная ОС на ядре Linux."
+    },
+    "ar": {
+      "q": "فيما يتعلق بتصنيفات البرمجيات وأنظمة التشغيل الحديثة، أي عبارة مما يلي صحيحة تمامًا؟",
+      "o": [
+        "تُعد برامج النصوص برمجيات نظام تتحكم في العتاد مباشرة، بينما يُعد Android أداة خوادم مغلقة المصدر طورتها Microsoft فقط.",
+        "تعمل البرمجيات التطبيقية بمفردها دون نظام تشغيل لإدارة الذاكرة، بينما يُعد Android حزمة مكتبية مدفوعة للحواسيب المكتبية فقط.",
+        "تعمل البرمجيات التطبيقية عبر نظام التشغيل لمهام المستخدم، بينما يُعد Android نظام تشغيل محمولًا مفتوح المصدر مبنيًا على Linux.",
+        "تقتصر برمجيات النظام على تحرير الصور والموسيقى للمستخدمين، بينما يُعد Android قطعة عتاد مادية تفرض كتابة الأوامر بلوحة المفاتيح."
+      ],
+      "e": "تعمل البرمجيات التطبيقية من خلال نظام التشغيل وتوفر واجهة لمهام المستخدم مثل الكتابة والرسوم والموسيقى. أما Android فهو نظام تشغيل محمول مفتوح المصدر مبني على نواة Linux وتطوره Google وOpen Handset Alliance ومجتمع البرمجيات الحرة.",
+      "h": "تذكّر أن التطبيقات تعتمد على نظام التشغيل، وأن Android نظام محمول مفتوح المصدر يستند إلى Linux."
+    }
+  },
+  {
+    "id": "bil-23",
+    "topic": "bil",
+    "tier": 5,
+    "answer": 1,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Güncel işlemci ve ekran kartı ekosisteminde üretici, ürün serisi ve teknoloji eşleştirmelerinden hangisi tamamen doğrudur?",
+      "o": [
+        "Sunucular için Intel Core i3 ve AMD Ryzen; ışın izleme ile FSR için NVIDIA GeForce RTX; akıllı telefonlar için AMD EPYC; bağımsız kart için Intel Iris Xe.",
+        "Sunucular için Intel Xeon ve AMD EPYC; ışın izleme ile DLSS için NVIDIA GeForce RTX; FSR alternatifi için AMD Radeon RX; entegre grafik için Intel Iris Xe.",
+        "Sunucular için Qualcomm Snapdragon ve MediaTek Helio; üst düzey oyun kartları için Intel Iris Xe; MacBook cihazları için Intel Xeon; AMD kartlar için DLSS.",
+        "Masaüstü sunucular için MediaTek Dimensity ve Apple M1; ışın izleme ve DLSS için AMD Radeon RX; ekonomik telefonlar için AMD EPYC; sunucu için Intel Arc."
+      ],
+      "e": "Sunucu tarafında Intel Xeon ve AMD EPYC serileri öne çıkar. Ekran kartlarında NVIDIA GeForce RTX ışın izleme ve DLSS sunarken, AMD Radeon RX buna alternatif olarak FSR teknolojisini sağlar; Intel Iris Xe entegre grafik birimi, Intel Arc ise bağımsız ekran kartı serisidir.",
+      "h": "Sunucu serileri olan Xeon ile EPYC'i, NVIDIA'nın DLSS ile AMD'nin FSR teknolojisini ve Intel Iris Xe'nin entegre yapısını doğrulayın."
+    },
+    "en": {
+      "q": "In the modern processor and graphics card ecosystem, which pairing of manufacturers, product families, and technologies is completely accurate?",
+      "o": [
+        "Intel Core i3 and AMD Ryzen for servers; NVIDIA GeForce RTX for ray tracing and FSR; AMD EPYC for smartphones; Intel Iris Xe for discrete cards.",
+        "Intel Xeon and AMD EPYC for servers; NVIDIA GeForce RTX for ray tracing and DLSS; AMD Radeon RX for FSR alternative; Intel Iris Xe integrated.",
+        "Qualcomm Snapdragon and MediaTek Helio for servers; Intel Iris Xe for flagship discrete gaming cards; Intel Xeon for MacBook; DLSS for AMD GPUs.",
+        "MediaTek Dimensity and Apple M1 for enterprise servers; AMD Radeon RX for DLSS; AMD EPYC for budget smartphones; Intel Arc for integrated CPUs."
+      ],
+      "e": "Intel Xeon and AMD EPYC target servers, while Intel Core and AMD Ryzen target consumers. On the GPU side, NVIDIA GeForce RTX offers ray tracing and DLSS, AMD Radeon RX offers FidelityFX Super Resolution (FSR) as an alternative, Intel Iris Xe provides integrated laptop graphics, and Intel Arc is Intel's discrete GPU line.",
+      "h": "Verify the server CPU lines (Xeon and EPYC), match DLSS to NVIDIA and FSR to AMD, and recall that Iris Xe is integrated."
+    },
+    "de": {
+      "q": "Welche Zuordnung von Herstellern, Produktserien und Technologien im aktuellen Prozessor- und Grafikkartenmarkt ist vollständig korrekt?",
+      "o": [
+        "Intel Core i3 und AMD Ryzen für Server; NVIDIA GeForce RTX für Raytracing und FSR; AMD EPYC für Smartphones; Intel Iris Xe für dedizierte Karten.",
+        "Intel Xeon und AMD EPYC für Server; NVIDIA GeForce RTX für Raytracing und DLSS; AMD Radeon RX für FSR-Alternative; Intel Iris Xe integriert.",
+        "Qualcomm Snapdragon und MediaTek Helio für Server; Intel Iris Xe für dedizierte High-End-Karten; Intel Xeon für MacBooks; DLSS für AMD-GPUs.",
+        "MediaTek Dimensity und Apple M1 für Unternehmensserver; AMD Radeon RX für DLSS; AMD EPYC für günstige Smartphones; Intel Arc als Mobil-CPU."
+      ],
+      "e": "Für Server stehen Intel Xeon und AMD EPYC, während Intel Core und AMD Ryzen für Endkunden gedacht sind. Bei Grafikkarten bietet NVIDIA GeForce RTX Raytracing und DLSS, AMD Radeon RX liefert FSR als Alternative, Intel Iris Xe ist eine integrierte Grafikeinheit und Intel Arc eine dedizierte Serie.",
+      "h": "Prüfen Sie die Server-Serien Xeon und EPYC, ordnen Sie DLSS zu NVIDIA und FSR zu AMD zu und beachten Sie, dass Iris Xe integriert ist."
+    },
+    "fr": {
+      "q": "Dans l'écosystème actuel des processeurs et cartes graphiques, quelle association de fabricants, gammes et technologies est entièrement exacte ?",
+      "o": [
+        "Intel Core i3 et AMD Ryzen pour serveurs ; NVIDIA GeForce RTX pour ray tracing et FSR ; AMD EPYC pour smartphones ; Intel Iris Xe en carte dédiée.",
+        "Intel Xeon et AMD EPYC pour serveurs ; NVIDIA GeForce RTX pour ray tracing et DLSS ; AMD Radeon RX pour FSR ; Intel Iris Xe en circuit intégré.",
+        "Qualcomm Snapdragon et MediaTek Helio pour serveurs ; Intel Iris Xe pour cartes de jeu haut de gamme ; Intel Xeon pour MacBook ; DLSS pour AMD.",
+        "MediaTek Dimensity et Apple M1 pour serveurs d'entreprise ; AMD Radeon RX pour DLSS ; AMD EPYC pour smartphones abordables ; Intel Arc en CPU."
+      ],
+      "e": "Les gammes Intel Xeon et AMD EPYC visent les serveurs, tandis qu'Intel Core et AMD Ryzen ciblent le grand public. Côté GPU, NVIDIA GeForce RTX propose le ray tracing et le DLSS, AMD Radeon RX propose le FSR comme alternative, Intel Iris Xe est un circuit graphique intégré et Intel Arc une gamme dédiée.",
+      "h": "Vérifiez les séries serveurs Xeon et EPYC, reliez DLSS à NVIDIA et FSR à AMD, puis rappelez-vous qu'Iris Xe est intégré."
+    },
+    "es": {
+      "q": "En el ecosistema actual de procesadores y tarjetas gráficas, ¿qué combinación de fabricantes, series y tecnologías es completamente correcta?",
+      "o": [
+        "Intel Core i3 y AMD Ryzen para servidores; NVIDIA GeForce RTX para trazado de rayos y FSR; AMD EPYC para teléfonos; Intel Iris Xe dedicada.",
+        "Intel Xeon y AMD EPYC para servidores; NVIDIA GeForce RTX para trazado de rayos y DLSS; AMD Radeon RX para FSR; Intel Iris Xe integrada.",
+        "Qualcomm Snapdragon y MediaTek Helio para servidores; Intel Iris Xe para tarjetas gaming tope de gama; Intel Xeon en MacBook; DLSS en AMD.",
+        "MediaTek Dimensity y Apple M1 para servidores empresariales; AMD Radeon RX para DLSS; AMD EPYC en móviles básicos; Intel Arc como CPU móvil."
+      ],
+      "e": "Intel Xeon y AMD EPYC se orientan a servidores, frente a Intel Core y AMD Ryzen para usuarios particulares. En gráficos, NVIDIA GeForce RTX integra trazado de rayos y DLSS, AMD Radeon RX ofrece FSR como alternativa, Intel Iris Xe es una solución gráfica integrada e Intel Arc es su serie dedicada.",
+      "h": "Comprueba las líneas de servidor Xeon y EPYC, asocia DLSS con NVIDIA y FSR con AMD, y recuerda que Iris Xe es integrada."
+    },
+    "it": {
+      "q": "Nell'ecosistema moderno di processori e schede grafiche, quale abbinamento tra produttori, famiglie di prodotti e tecnologie è interamente corretto?",
+      "o": [
+        "Intel Core i3 e AMD Ryzen per server; NVIDIA GeForce RTX per ray tracing e FSR; AMD EPYC per smartphone; Intel Iris Xe per schede dedicate.",
+        "Intel Xeon e AMD EPYC per server; NVIDIA GeForce RTX per ray tracing e DLSS; AMD Radeon RX per FSR; Intel Iris Xe per grafica integrata.",
+        "Qualcomm Snapdragon e MediaTek Helio per server; Intel Iris Xe per schede gaming di fascia alta; Intel Xeon per MacBook; DLSS per GPU AMD.",
+        "MediaTek Dimensity e Apple M1 per server aziendali; AMD Radeon RX per DLSS; AMD EPYC per smartphone economici; Intel Arc come CPU mobile."
+      ],
+      "e": "Intel Xeon e AMD EPYC sono progettati per i server, mentre Intel Core e AMD Ryzen si rivolgono al mercato consumer. Sul fronte GPU, NVIDIA GeForce RTX offre ray tracing e DLSS, AMD Radeon RX propone FSR come alternativa, Intel Iris Xe è una GPU integrata e Intel Arc è la linea dedicata.",
+      "h": "Verifica le serie server Xeon ed EPYC, associa DLSS a NVIDIA e FSR ad AMD, e ricorda che Iris Xe è integrata."
+    },
+    "ru": {
+      "q": "Какое соответствие производителей, линеек и технологий в современной экосистеме процессоров и видеокарт является полностью верным?",
+      "o": [
+        "Intel Core i3 и AMD Ryzen — для серверов; NVIDIA GeForce RTX — для трассировки и FSR; AMD EPYC — для смартфонов; Intel Iris Xe — дискретная.",
+        "Intel Xeon и AMD EPYC — для серверов; NVIDIA GeForce RTX — для трассировки и DLSS; AMD Radeon RX — для FSR; Intel Iris Xe — встроенная.",
+        "Qualcomm Snapdragon и MediaTek Helio — для серверов; Intel Iris Xe — мощные игровые карты; Intel Xeon — для MacBook; DLSS — для видеокарт AMD.",
+        "MediaTek Dimensity и Apple M1 — для крупных серверов; AMD Radeon RX — для DLSS; AMD EPYC — для бюджетных телефонов; Intel Arc — мобильный CPU."
+      ],
+      "e": "Для серверов предназначены линейки Intel Xeon и AMD EPYC, тогда как Intel Core и AMD Ryzen ориентированы на обычных пользователей. В сегменте GPU серия NVIDIA GeForce RTX предлагает трассировку лучей и DLSS, AMD Radeon RX — альтернативную технологию FSR, Intel Iris Xe является встроенной графикой, а Intel Arc — дискретной линейкой.",
+      "h": "Проверьте серверные серии Xeon и EPYC, сопоставьте DLSS с NVIDIA, а FSR с AMD, и учтите, что Iris Xe — встроенная графика."
+    },
+    "ar": {
+      "q": "في منظومة المعالجات وبطاقات الرسوميات الحديثة، أي اقتران بين الشركات وسلاسل المنتجات والتقنيات صحيح تمامًا؟",
+      "o": [
+        "Intel Core i3 وAMD Ryzen للخوادم؛ وNVIDIA GeForce RTX لتتبع الأشعة وFSR؛ وAMD EPYC للهواتف؛ وIntel Iris Xe بطاقة منفصلة.",
+        "Intel Xeon وAMD EPYC للخوادم؛ وNVIDIA GeForce RTX لتتبع الأشعة وDLSS؛ وAMD Radeon RX لتقنية FSR؛ وIntel Iris Xe رسوميات مدمجة.",
+        "Qualcomm Snapdragon وMediaTek Helio للخوادم؛ وIntel Iris Xe لبطاقات الألعاب الفائقة؛ وIntel Xeon لأجهزة MacBook؛ وDLSS لبطاقات AMD.",
+        "MediaTek Dimensity وApple M1 لخوادم المؤسسات؛ وAMD Radeon RX لتقنية DLSS؛ وAMD EPYC للهواتف الاقتصادية؛ وIntel Arc معالجًا محمولًا."
+      ],
+      "e": "تستهدف سلسلتا Intel Xeon وAMD EPYC الخوادم، بينما تخدم Intel Core وAMD Ryzen المستخدمين الأفراد. وفي بطاقات الرسوميات تقدم NVIDIA GeForce RTX تتبع الأشعة وDLSS، وتقدم AMD Radeon RX تقنية FSR كبديل لها، فيما تمثل Intel Iris Xe رسوميات مدمجة وIntel Arc سلسلة بطاقات منفصلة.",
+      "h": "تحقّق من سلسلتي الخوادم Xeon وEPYC، واربط DLSS بـ NVIDIA وFSR بـ AMD، وتذكّر أن Iris Xe مدمجة."
+    }
+  },
+  {
+    "id": "bil-24",
+    "topic": "bil",
+    "tier": 5,
+    "answer": 2,
+    "source": "2 - Donanım",
+    "tr": {
+      "q": "Bir anakartta donanım uyumluluğu, güç bağlantıları ve açılış süreci birlikte değerlendirildiğinde hangi teknik açıklama tamamen doğrudur?",
+      "o": [
+        "İşlemciler marka farkı olmadan her CPU soketine takılır; RAM modülleri SATA portuna bağlanır; 8-pin kablo monitöre görüntü taşır; BIOS ve UEFI verileri geçici RAM bellekte tutulur.",
+        "DIMM yuvaları mekanik sabit diskleri bağlar; 24-pin ATX kablosu yalnızca harici USB portlarını besler; CPU soketi ekran kartı içindir; UEFI işletim sistemi açıldıktan hemen sonra silinir.",
+        "CPU soketi işlemciyle uyumlu olmalıdır; RAM modülleri DIMM yuvalarına takılır; 24-pin ATX ana gücü ve 8-pin işlemci gücünü verir; ROM üzerindeki BIOS veya UEFI donanımı tanıyıp sistemi başlatır.",
+        "24-pin ATX bağlantısı yalnızca işlemciye özel güç iletir; 8-pin soket harici ses kartını çalıştırır; DIMM yuvaları güç kablolarını toplar; BIOS veya UEFI ise kasa fanlarını döndüren bir anahtardır."
+      ],
+      "e": "Anakart üzerindeki CPU soketi seçilen Intel veya AMD işlemciyle uyumlu olmalıdır. RAM modülleri DIMM yuvalarına takılır; 24-pin ATX ana anakart gücünü, 8-pin soket ise işlemci gücünü sağlar. Kalıcı ROM bellekte depolanan BIOS veya daha modern UEFI yazılımı açılışta donanımı tanıyıp işletim sistemini başlatır.",
+      "h": "İşlemci soketi uyumluluğunu, RAM için DIMM yuvalarını, 24-pin/8-pin güç görevlerini ve ROM'daki BIOS/UEFI açılış rolünü tek tek kontrol edin."
+    },
+    "en": {
+      "q": "When considering motherboard hardware compatibility, power delivery, and the boot sequence together, which technical statement is completely accurate?",
+      "o": [
+        "Any processor fits any CPU socket regardless of brand; RAM sticks plug into SATA slots; the 8-pin lead carries monitor video; BIOS or UEFI runs from volatile RAM.",
+        "DIMM slots connect mechanical hard drives; the 24-pin ATX plug powers only external USB ports; the CPU socket mounts GPUs; UEFI automatically erases itself after boot.",
+        "The CPU socket must match the processor; RAM installs in DIMM slots; 24-pin ATX delivers main power and 8-pin powers the CPU; ROM BIOS or UEFI checks parts and boots the OS.",
+        "The 24-pin ATX connector feeds strictly the CPU; the 8-pin socket drives the external sound card; DIMM slots hold power cables; BIOS or UEFI is a physical fan switch."
+      ],
+      "e": "Different Intel and AMD processors require compatible CPU sockets. RAM sticks plug into DIMM slots, while power reaches the board via the main 24-pin ATX connector and the dedicated 8-pin CPU power connector. Stored in permanent ROM, BIOS or modern UEFI verifies hardware at startup and boots the operating system.",
+      "h": "Verify all four elements: CPU socket matching, DIMM slots for RAM, 24-pin main vs 8-pin CPU power, and ROM-based BIOS/UEFI startup."
+    },
+    "de": {
+      "q": "Welche technische Aussage über Hardwarekompatibilität, Stromanschlüsse und Startvorgang eines Mainboards ist vollständig korrekt?",
+      "o": [
+        "Jeder Prozessor passt markenunabhängig in jeden CPU-Sockel; RAM sitzt in SATA-Ports; der 8-Pin-Stecker führt Monitorvideo; BIOS und UEFI liegen im flüchtigen RAM.",
+        "DIMM-Slots binden mechanische Festplatten an; der 24-Pin-ATX-Stecker versorgt nur USB-Ports; der CPU-Sockel hält Grafikkarten; UEFI löscht sich gleich nach dem Start.",
+        "Der CPU-Sockel muss zur CPU passen; RAM gehört in DIMM-Slots; 24-Pin-ATX liefert Hauptstrom und 8-Pin CPU-Strom; BIOS oder UEFI im ROM prüft Hardware und startet das OS.",
+        "Der 24-Pin-ATX-Anschluss speist ausschließlich die CPU; der 8-Pin-Stecker betreibt die Soundkarte; DIMM-Slots ordnen Stromkabel; BIOS oder UEFI ist ein Lüfterschalter."
+      ],
+      "e": "Intel- und AMD-Prozessoren erfordern jeweils passende CPU-Sockel. RAM-Module gehören in DIMM-Steckplätze; der 24-Pin-ATX-Anschluss liefert die Hauptstromversorgung und der 8-Pin-Anschluss die Prozessorversorgung. Das im dauerhaften ROM gespeicherte BIOS bzw. moderne UEFI prüft beim Einschalten die Hardware und startet das Betriebssystem.",
+      "h": "Prüfen Sie alle vier Punkte: Sockelkompatibilität, DIMM für RAM, 24-Pin-Hauptstrom gegenüber 8-Pin-CPU-Strom sowie BIOS/UEFI im ROM."
+    },
+    "fr": {
+      "q": "En considérant ensemble la compatibilité matérielle, l'alimentation et le démarrage sur une carte mère, quelle affirmation technique est entièrement exacte ?",
+      "o": [
+        "Tout processeur entre dans n'importe quel socket CPU ; la RAM se branche sur SATA ; le câble 8 broches porte la vidéo ; BIOS et UEFI résident dans la RAM volatile.",
+        "Les slots DIMM relient les disques durs mécaniques ; la prise ATX 24 broches n'alimente que les ports USB ; le socket CPU porte le GPU ; l'UEFI s'efface au démarrage.",
+        "Le socket doit convenir au CPU ; la RAM va dans les slots DIMM ; l'ATX 24 broches fournit le courant principal, le 8 broches le CPU ; BIOS ou UEFI en ROM lance l'OS.",
+        "La prise ATX 24 broches alimente exclusivement le CPU ; le connecteur 8 broches pilote la carte son ; les slots DIMM tiennent les câbles ; BIOS ou UEFI active les fans."
+      ],
+      "e": "Le socket de la carte mère doit correspondre au processeur Intel ou AMD choisi. La RAM s'insère dans les connecteurs DIMM ; l'alimentation principale passe par le connecteur ATX 24 broches et celle du processeur par le connecteur 8 broches. Stocké en ROM permanente, le BIOS ou l'UEFI contrôle le matériel à l'allumage et démarre le système d'exploitation.",
+      "h": "Vérifiez les quatre points : compatibilité du socket CPU, slots DIMM pour la RAM, alimentation 24 broches/8 broches et rôle du BIOS/UEFI en ROM."
+    },
+    "es": {
+      "q": "Al analizar en conjunto la compatibilidad de hardware, la alimentación eléctrica y el arranque en una placa base, ¿qué afirmación técnica es completamente correcta?",
+      "o": [
+        "Cualquier CPU encaja en cualquier zócalo sin importar la marca; la RAM usa puertos SATA; el cable de 8 pines lleva vídeo; BIOS y UEFI se guardan en la RAM volátil.",
+        "Las ranuras DIMM conectan discos duros mecánicos; el conector ATX de 24 pines solo alimenta puertos USB; el zócalo CPU aloja la GPU; UEFI se borra justo al arrancar.",
+        "El zócalo debe coincidir con la CPU; la RAM va en ranuras DIMM; ATX de 24 pines da energía principal y 8 pines a la CPU; BIOS o UEFI en ROM revisa el equipo e inicia el SO.",
+        "El conector ATX de 24 pines alimenta solo a la CPU; el de 8 pines acciona la tarjeta de sonido; las ranuras DIMM sujetan cables; BIOS o UEFI es un interruptor de ventilador."
+      ],
+      "e": "Los procesadores Intel y AMD requieren zócalos compatibles en la placa base. La RAM va en las ranuras DIMM; el conector ATX de 24 pines entrega la energía principal y el conector de 8 pines alimenta al procesador. Guardado en memoria ROM permanente, el BIOS o el moderno UEFI verifica el hardware al encender e inicia el sistema operativo.",
+      "h": "Comprueba los cuatro puntos: compatibilidad de zócalo CPU, ranuras DIMM para RAM, conectores ATX de 24 pines y CPU de 8 pines, y BIOS/UEFI en ROM."
+    },
+    "it": {
+      "q": "Considerando insieme compatibilità hardware, alimentazione e sequenza di avvio su una scheda madre, quale affermazione tecnica è interamente corretta?",
+      "o": [
+        "Ogni processore entra in qualsiasi socket senza distinzione; la RAM si collega alle porte SATA; il cavo a 8 pin porta video; BIOS e UEFI risiedono nella RAM volatile.",
+        "Gli slot DIMM collegano dischi fissi meccanici; il cavo ATX a 24 pin alimenta solo le porte USB; il socket CPU ospita la GPU; UEFI si cancella subito dopo l'avvio.",
+        "Il socket deve essere compatibile con la CPU; la RAM va negli slot DIMM; l'ATX a 24 pin dà energia principale e l'8 pin alla CPU; BIOS o UEFI su ROM controlla e avvia il SO.",
+        "Il connettore ATX a 24 pin alimenta solo la CPU; il cavo a 8 pin gestisce la scheda audio; gli slot DIMM raccolgono i fili; BIOS o UEFI è un interruttore per ventole."
+      ],
+      "e": "I processori Intel e AMD richiedono socket dedicati e compatibili. I moduli RAM si inseriscono negli slot DIMM, il cavo ATX a 24 pin fornisce l'alimentazione principale della scheda madre e il connettore a 8 pin alimenta la CPU. Memorizzato nella ROM permanente, il BIOS o il moderno UEFI controlla i componenti all'accensione e avvia il sistema operativo.",
+      "h": "Verifica tutti e quattro gli aspetti: compatibilità del socket, slot DIMM per la RAM, alimentazione 24 pin e 8 pin, e ruolo di BIOS/UEFI su ROM."
+    },
+    "ru": {
+      "q": "Какое техническое утверждение о совместимости компонентов, питании и процессе запуска на материнской плате является полностью верным?",
+      "o": [
+        "Любой процессор подходит к любому сокету независимо от бренда; RAM вставляется в порты SATA; кабель 8-pin передаёт видео; BIOS и UEFI хранятся в обычной RAM.",
+        "Слоты DIMM подключают механические жёсткие диски; разъём ATX 24-pin питает лишь внешние USB; сокет CPU нужен для видеокарты; UEFI стирается сразу после запуска.",
+        "Сокет должен подходить к CPU; RAM ставится в слоты DIMM; 24-pin ATX подаёт основное питание, а 8-pin — на CPU; BIOS или UEFI в ROM проверяет узлы и запускает ОС.",
+        "Разъём ATX 24-pin питает исключительно процессор; разъём 8-pin обслуживает звуковую карту; слоты DIMM держат кабели; BIOS или UEFI служит переключателем вентиляторов."
+      ],
+      "e": "Процессоры Intel и AMD требуют совместимых сокетов на материнской плате. Оперативная память устанавливается в слоты DIMM; основное питание поступает через 24-контактный разъём ATX, а питание процессора — через 8-контактный разъём CPU. Хранящиеся в постоянной памяти ROM системы BIOS или современный UEFI проверяют оборудование при старте и загружают операционную систему.",
+      "h": "Проверьте все четыре детали: совместимость сокета CPU, слоты DIMM для RAM, роли 24-pin ATX и 8-pin CPU, а также BIOS/UEFI в ROM."
+    },
+    "ar": {
+      "q": "عند النظر معًا في توافق العتاد وتوصيلات الطاقة وتسلسل الإقلاع على اللوحة الأم، أي عبارة تقنية مما يلي صحيحة تمامًا؟",
+      "o": [
+        "يركب أي معالج في أي مقبس دون شرط؛ وتُثبت RAM في منافذ SATA؛ وينقل كابل 8 أسنان الفيديو للشاشة؛ ويُخزّن BIOS وUEFI في ذاكرة RAM المؤقتة.",
+        "تصل شقوق DIMM الأقراص الصلبة الميكانيكية؛ ويغذّي مقبس ATX ذو 24 سنًا منافذ USB فقط؛ ويحمل مقبس CPU بطاقة الرسوميات؛ ويُمحى UEFI فور التشغيل.",
+        "يتوافق مقبس CPU مع المعالج؛ وتُركّب RAM في شقوق DIMM؛ ويغذّي 24 سنًا اللوحة و8 أسنان المعالج؛ ويتحقق BIOS أو UEFI في ROM من العتاد ويطلق النظام.",
+        "يغذّي مقبس ATX ذو 24 سنًا المعالج فقط؛ ويشغّل مقبس 8 أسنان بطاقة الصوت؛ وتجمع شقوق DIMM أسلاك الطاقة؛ ويعمل BIOS أو UEFI كمفتاح لمراوح الصندوق."
+      ],
+      "e": "يتطلب كل معالج من Intel أو AMD مقبسًا متوافقًا على اللوحة الأم. وتُثبت وحدات RAM في شقوق DIMM، بينما يصل التيار الرئيسي عبر مقبس ATX ذي 24 سنًا وتصل طاقة المعالج عبر مقبس 8 أسنان. وعند الإقلاع يتحقق نظام BIOS أو UEFI المخزّن في ذاكرة ROM الدائمة من سلامة العتاد ويطلق نظام التشغيل.",
+      "h": "تحقّق من العناصر الأربعة: توافق مقبس المعالج، وشقوق DIMM للذاكرة، ووظيفة مقبسي 24 و8 أسنان، ودور BIOS أو UEFI في ذاكرة ROM."
+    }
+  },
+  {
+    "id": "bil-25",
+    "topic": "bil",
+    "tier": 5,
+    "answer": 3,
+    "source": "3 - Harici ve Dahili Donanımlar",
+    "tr": {
+      "q": "Bilgisayar kasası içindeki yardımcı dahili donanım bileşenlerinin işlevleri hakkında hangi açıklama tamamen doğrudur?",
+      "o": [
+        "Ses kartı yalnız dijital çıkış verip analog sesi ve girişi işlemez; ağ kartı bilgisayarı ağa bağlar; soğutucu fanlar hava akımı sağlar; CD ve DVD diskleri optik sürücü olmadan doğrudan okunur.",
+        "Ses kartı ses giriş ve çıkışını yönetir; ağ kartı yalnızca kablosuz ağlara bağlanabilir; soğutucu fanlar hava akımını keserek ısıyı hapseder; optik sürücü verileri dönen manyetik plakalara yazar.",
+        "Ses kartı analog ve dijital ses işler; ağ kartı bilgisayarları bir ağa bağlar; soğutucu fanlar kasa sıcaklığını düşürür; ancak CD, DVD ve Blu-ray diskler flash bellek olduğundan sürücü gerektirmez.",
+        "Ses kartı analog ve dijital ses giriş-çıkışını işler; ağ kartı bilgisayarı ağa bağlar; soğutucu fanlar ısıyı düşürüp hava akımı sağlar; CD, DVD ve Blu-ray diskleri okumak için optik sürücü gerekir."
+      ],
+      "e": "Ses kartı hem analog hem de dijital ses giriş-çıkış sinyallerini işler. Ağ kartı bilgisayarın bir ağa ya da başka bir bilgisayara bağlanmasını sağlar ve modern anakartlarda çoğunlukla tümleşiktir. Soğutucu fanlar kasa içi hava akımı oluşturarak parçaları soğutur; CD, DVD ve Blu-ray gibi optik diskleri okumak için ise bilgisayarda uygun optik sürücü bulunmalıdır.",
+      "h": "Ses kartının analog/dijital giriş-çıkış işlediğini, fanların hava akımı sağladığını ve optik disklerin okuyucu sürücü gerektirdiğini birlikte doğrulayın."
+    },
+    "en": {
+      "q": "Which statement is completely accurate regarding the functions of supporting internal hardware components inside a computer case?",
+      "o": [
+        "The sound card handles only digital audio output without analog or input signals; the NIC connects to networks; fans move air; CD and DVD discs read without an optical drive.",
+        "The sound card manages audio input and output; the NIC works strictly over wireless links; cooling fans seal off airflow to trap heat; optical drives write onto magnetic platters.",
+        "The sound card processes analog and digital audio; the NIC connects PCs to networks; cooling fans lower case heat; yet CD, DVD, and Blu-ray discs use flash memory without a drive.",
+        "The sound card handles analog and digital audio I/O; the NIC connects PCs to a network; cooling fans cut heat and move air; reading CD, DVD, and Blu-ray needs an optical drive."
+      ],
+      "e": "A sound card handles both analog and digital audio input and output, while a network interface card (often integrated on modern motherboards) connects the computer to networks or other PCs. Cooling fans lower temperatures by maintaining internal airflow, and optical media such as CD, DVD, and Blu-ray discs require an appropriate optical drive to be read.",
+      "h": "Check every clause carefully: analog and digital audio I/O, network connectivity, internal cooling airflow, and optical drive requirement for CD/DVD/Blu-ray."
+    },
+    "de": {
+      "q": "Welche Aussage über die Aufgaben unterstützender interner Hardwarekomponenten im Computergehäuse ist vollständig korrekt?",
+      "o": [
+        "Die Soundkarte liefert nur digitalen Ton ohne Analogsignale oder Eingang; die Netzwerkkarte verbindet Netze; Lüfter fördern Luft; CDs und DVDs lesen sich ohne Laufwerk.",
+        "Die Soundkarte steuert Tonein- und -ausgabe; die Netzwerkkarte funkt ausschließlich drahtlos; Lüfter sperren den Luftstrom ab; optische Laufwerke beschreiben Magnetscheiben.",
+        "Die Soundkarte verarbeitet analoges und digitales Audio; die Netzwerkkarte verbindet PCs im Netz; Lüfter senken Hitze; doch CD, DVD und Blu-ray nutzen Flash-Speicher ohne Laufwerk.",
+        "Die Soundkarte verarbeitet analoges und digitales Audio-I/O; die Netzwerkkarte verbindet ins Netz; Lüfter kühlen per Luftstrom; für CD, DVD und Blu-ray ist ein Laufwerk nötig."
+      ],
+      "e": "Eine Soundkarte verarbeitet sowohl analoge als auch digitale Audiosignale für Ein- und Ausgabe, während eine meist integrierte Netzwerkkarte die Verbindung zu Netzwerken herstellt. Gehäuselüfter halten den Luftstrom aufrecht und kühlen die Bauteile; für CDs, DVDs und Blu-ray-Discs ist ein geeignetes optisches Laufwerk erforderlich.",
+      "h": "Prüfen Sie alle vier Aussagen im Detail: analoges und digitales Audio, Netzwerkverbindung, Luftstrom zur Kühlung sowie das optische Laufwerk."
+    },
+    "fr": {
+      "q": "Quelle affirmation est entièrement exacte concernant les rôles des composants internes auxiliaires à l'intérieur du boîtier d'un ordinateur ?",
+      "o": [
+        "La carte son émet seulement un signal numérique sans analogique ni entrée ; la carte réseau relie au réseau ; les ventilateurs brassent l'air ; les CD se lisent sans lecteur.",
+        "La carte son gère entrée et sortie audio ; la carte réseau opère uniquement sans fil ; les ventilateurs bloquent l'air pour retenir la chaleur ; le lecteur grave sur plateaux.",
+        "La carte son traite audio analogique et numérique ; la carte réseau relie les PC ; les ventilateurs refroidissent ; mais CD, DVD et Blu-ray utilisent la mémoire flash sans lecteur.",
+        "La carte son traite entrée et sortie audio analogique et numérique ; la carte réseau relie au réseau ; les ventilateurs refroidissent l'air ; CD, DVD et Blu-ray exigent un lecteur."
+      ],
+      "e": "La carte son traite les signaux audio analogiques et numériques en entrée comme en sortie, tandis que la carte réseau — souvent intégrée à la carte mère — relie l'ordinateur à un réseau. Les ventilateurs maintiennent le flux d'air pour refroidir les composants, et la lecture des disques CD, DVD et Blu-ray nécessite un lecteur optique compatible.",
+      "h": "Vérifiez chaque détail : audio analogique et numérique en entrée/sortie, connexion réseau, flux d'air des ventilateurs et lecteur optique indispensable."
+    },
+    "es": {
+      "q": "¿Qué afirmación es completamente correcta sobre las funciones de los componentes internos auxiliares dentro de la carcasa de la computadora?",
+      "o": [
+        "La tarjeta de sonido da solo salida digital sin audio analógico ni entrada; la tarjeta de red enlaza redes; los ventiladores mueven aire; CD y DVD se leen sin unidad óptica.",
+        "La tarjeta de sonido maneja entrada y salida de audio; la tarjeta de red solo funciona sin cables; los ventiladores bloquean el aire interno; la unidad óptica graba en platos.",
+        "La tarjeta de sonido procesa audio analógico y digital; la tarjeta de red conecta equipos; los ventiladores enfrían; pero CD, DVD y Blu-ray son flash y no requieren lector.",
+        "La tarjeta de sonido trata entrada y salida de audio analógico y digital; la tarjeta de red conecta a redes; los ventiladores enfrían el aire; CD, DVD y Blu-ray piden unidad óptica."
+      ],
+      "e": "La tarjeta de sonido gestiona señales de entrada y salida de audio tanto analógicas como digitales, mientras que la tarjeta de red —habitualmente integrada en placas modernas— conecta el equipo a una red. Los ventiladores enfrían las piezas generando circulación de aire en la carcasa y los discos CD, DVD o Blu-ray requieren una unidad óptica compatible para leerse.",
+      "h": "Revisa cada parte con precisión: audio analógico y digital de entrada y salida, conexión de red, flujo de aire de refrigeración y necesidad de unidad óptica."
+    },
+    "it": {
+      "q": "Quale affermazione è interamente corretta riguardo alle funzioni dei componenti hardware interni di supporto all'interno del case del computer?",
+      "o": [
+        "La scheda audio dà solo uscita digitale senza segnali analogici o ingresso; la scheda di rete collega reti; le ventole muovono aria; CD e DVD si leggono senza lettore ottico.",
+        "La scheda audio gestisce ingresso e uscita audio; la scheda di rete opera solo via Wi-Fi; le ventole bloccano il flusso d'aria interno; l'unità ottica scrive su piatti magnetici.",
+        "La scheda audio elabora audio analogico e digitale; la scheda di rete connette i PC; le ventole raffreddano; ma CD, DVD e Blu-ray usano memoria flash senza bisogno di lettore.",
+        "La scheda audio gestisce ingresso e uscita audio analogico e digitale; la scheda di rete collega in rete; le ventole raffreddano con aria; CD, DVD e Blu-ray richiedono un lettore."
+      ],
+      "e": "La scheda audio gestisce segnali audio in ingresso e in uscita sia analogici sia digitali, mentre la scheda di rete — spesso integrata sulle schede madri moderne — permette il collegamento a reti o altri computer. Le ventole raffreddano i componenti assicurando il ricambio d'aria nel case, e per leggere CD, DVD e Blu-ray serve un lettore ottico compatibile.",
+      "h": "Controlla ogni elemento: audio analogico e digitale in ingresso/uscita, connessione di rete, flusso d'aria delle ventole e necessità del lettore ottico."
+    },
+    "ru": {
+      "q": "Какое утверждение о функциях вспомогательных внутренних компонентов внутри системного блока является полностью верным?",
+      "o": [
+        "Звуковая карта даёт лишь цифровой выход без аналога и входа; сетевая карта связывает сети; вентиляторы гонят воздух; диски CD и DVD читаются без оптического привода.",
+        "Звуковая карта управляет вводом и выводом звука; сетевая карта работает лишь по Wi-Fi; вентиляторы блокируют поток воздуха внутри; привод пишет на магнитные диски.",
+        "Звуковая карта обрабатывает аналоговый и цифровой звук; сетевая карта связывает ПК; вентиляторы охлаждают; но CD, DVD и Blu-ray на флеш-памяти не требуют привода.",
+        "Звуковая карта ведёт аналоговый и цифровой ввод-вывод звука; сетевая карта подключает к сети; вентиляторы охлаждают потоком воздуха; для CD, DVD и Blu-ray нужен привод."
+      ],
+      "e": "Звуковая карта обрабатывает как аналоговые, так и цифровые аудиосигналы на вход и выход, а сетевая карта — обычно встроенная в современные платы — обеспечивает подключение к сетям. Вентиляторы отводят тепло и поддерживают воздушный поток внутри корпуса, а чтение оптических дисков CD, DVD и Blu-ray требует соответствующего оптического привода.",
+      "h": "Проверьте все четыре детали: аналоговый и цифровой ввод/вывод звука, сетевое подключение, воздушный поток охлаждения и необходимость оптического привода."
+    },
+    "ar": {
+      "q": "أي عبارة مما يلي صحيحة تمامًا حول وظائف المكونات المادية الداخلية المساندة داخل صندوق الحاسوب؟",
+      "o": [
+        "تخرج بطاقة الصوت رقميًا فقط بلا إشارة تماثلية أو إدخال؛ وتربط بطاقة الشبكة بالشبكات؛ وتحرك المراوح الهواء؛ وتُقرأ أقراص CD وDVD دون محرك ضوئي.",
+        "تدير بطاقة الصوت الإدخال والإخراج الصوتي؛ وتعمل بطاقة الشبكة لاسلكيًا فقط؛ وتمنع المراوح تدفق الهواء لحبس الحرارة؛ ويكتب المحرك الضوئي على أقراص مغناطيسية.",
+        "تعالج بطاقة الصوت الصوت التماثلي والرقمي؛ وتربط بطاقة الشبكة الحواسيب؛ وتخفض المراوح الحرارة؛ لكن أقراص CD وDVD وBlu-ray فلاش لا تحتاج محركًا ضوئيًا.",
+        "تعالج بطاقة الصوت إدخال وإخراج الصوت التماثلي والرقمي؛ وتربط بطاقة الشبكة بالشبكة؛ وتخفض المراوح الحرارة بتدفق الهواء؛ وتتطلب CD وDVD وBlu-ray محركًا ضوئيًا."
+      ],
+      "e": "تعالج بطاقة الصوت إشارات الصوت التماثلية والرقمية إدخالًا وإخراجًا، بينما تتيح بطاقة الشبكة المدمجة عادة في اللوحات الحديثة ربط الحاسوب بالشبكات أو بأجهزة أخرى. وتعمل مراوح التبريد على خفض الحرارة وتوفير تدفق الهواء داخل الصندوق، أما قراءة أقراص CD وDVD وBlu-ray فتتطلب محرك أقراص ضوئيًا مناسبًا.",
+      "h": "تحقّق من كل جزء بدقة: الصوت التماثلي والرقمي إدخالًا وإخراجًا، والربط الشبكي، وتدفق هواء التبريد، والحاجة لمحرك أقراص ضوئي."
+    }
   }
 ]

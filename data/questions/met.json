@@ -948,5 +948,1430 @@
       "e": "تُشتت جزيئات الأكسجين والنيتروجين الموجات الأقصر بشدة أكبر؛ فيتشتت البنفسجي أكثر من الأزرق ثم الأخضر. غير أن العين البشرية أكثر حساسية للون الأزرق منها للون البنفسجي، ولذلك ندرك السماء النهارية الصافية باللون الأزرق.",
       "h": "لا تكتفِ بفيزياء التشتت الجوي فحسب، بل فكّر أيضاً في مدى استجابة البصر البشري لألوان الطيف المرئي المختلفة."
     }
+  },
+  {
+    "id": "met-11",
+    "topic": "met",
+    "tier": 1,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Atmosferik Parametreler ve Ölçüm Aletleri",
+    "tr": {
+      "q": "Yer seviyesindeki rüzgar hızını ölçmek için hangi meteorolojik alet kullanılır?",
+      "o": [
+        "Barometre",
+        "Anemometre",
+        "Higrometre",
+        "Termometre"
+      ],
+      "e": "Yer seviyesindeki rüzgar hızı anemometre ile ölçülür; günümüzde bu ölçümler çoğunlukla otomatik meteoroloji istasyonlarındaki sensörlerle yapılır. Barometre hava basıncını, higrometre nemi, termometre ise sıcaklığı ölçer.",
+      "h": "Basınç, nem ve sıcaklık ölçen temel aletleri eleyerek hava akış hızını kaydeden cihaza odaklanın."
+    },
+    "en": {
+      "q": "Which meteorological instrument is used to measure surface wind speed?",
+      "o": [
+        "Barometer",
+        "Anemometer",
+        "Hygrometer",
+        "Thermometer"
+      ],
+      "e": "Surface wind speed is measured with an anemometer, often integrated into automated weather stations today. By contrast, a barometer measures air pressure, a hygrometer measures humidity, and a thermometer measures temperature.",
+      "h": "Eliminate the instruments dedicated to pressure, moisture, and temperature to find the device that tracks airflow speed."
+    },
+    "de": {
+      "q": "Welches meteorologische Messgerät wird verwendet, um die Windgeschwindigkeit in Bodennähe zu messen?",
+      "o": [
+        "Barometer",
+        "Anemometer",
+        "Hygrometer",
+        "Thermometer"
+      ],
+      "e": "Die bodennahe Windgeschwindigkeit wird mit einem Anemometer gemessen, heute meist über Sensoren automatischer Wetterstationen. Ein Barometer misst den Luftdruck, ein Hygrometer die Luftfeuchte und ein Thermometer die Temperatur.",
+      "h": "Schließen Sie die Geräte für Druck, Feuchte und Temperatur aus, um das Messgerät für die Luftströmung zu bestimmen."
+    },
+    "fr": {
+      "q": "Quel instrument météorologique est utilisé pour mesurer la vitesse du vent en surface ?",
+      "o": [
+        "Baromètre",
+        "Anémomètre",
+        "Hygromètre",
+        "Thermomètre"
+      ],
+      "e": "La vitesse du vent au sol se mesure à l'aide d'un anémomètre, aujourd'hui souvent intégré aux stations météorologiques automatiques. Le baromètre mesure la pression, l'hygromètre l'humidité et le thermomètre la température.",
+      "h": "Écartez les instruments dédiés à la pression, à l'humidité et à la température pour repérer celui qui mesure le vent."
+    },
+    "es": {
+      "q": "¿Qué instrumento meteorológico se utiliza para medir la velocidad del viento en superficie?",
+      "o": [
+        "Barómetro",
+        "Anemómetro",
+        "Higrómetro",
+        "Termómetro"
+      ],
+      "e": "La velocidad del viento en superficie se mide con un anemómetro, habitualmente integrado en estaciones meteorológicas automáticas. El barómetro mide la presión atmosférica, el higrómetro la humedad y el termómetro la temperatura.",
+      "h": "Descarta los instrumentos que miden presión, humedad y temperatura para identificar el que registra la rapidez del aire."
+    },
+    "it": {
+      "q": "Quale strumento meteorologico viene utilizzato per misurare la velocità del vento al suolo?",
+      "o": [
+        "Barometro",
+        "Anemometro",
+        "Igrometro",
+        "Termometro"
+      ],
+      "e": "La velocità del vento al suolo si misura con l'anemometro, oggi spesso collegato a stazioni meteorologiche automatiche. Il barometro misura la pressione atmosferica, l'igrometro l'umidità e il termometro la temperatura.",
+      "h": "Escludi gli strumenti dedicati a pressione, umidità e temperatura per individuare quello che rileva il moto dell'aria."
+    },
+    "ru": {
+      "q": "Какой метеорологический прибор используется для измерения скорости приземного ветра?",
+      "o": [
+        "Барометр",
+        "Анемометр",
+        "Гигрометр",
+        "Термометр"
+      ],
+      "e": "Скорость ветра у поверхности земли измеряют анемометром, который сегодня обычно входит в состав автоматических метеостанций. Барометр служит для измерения давления, гигрометр — влажности, а термометр — температуры.",
+      "h": "Исключите приборы для измерения давления, влажности и температуры, чтобы выбрать устройство для скорости воздушного потока."
+    },
+    "ar": {
+      "q": "أي جهاز للأرصاد الجوية يُستخدم لقياس سرعة الرياح بالقرب من سطح الأرض؟",
+      "o": [
+        "البارومتر",
+        "الأنيمومتر",
+        "الهيغرومتر",
+        "الترمومتر"
+      ],
+      "e": "تُقاس سرعة الرياح السطحية بواسطة الأنيمومتر، وغالباً ما يُدمج اليوم ضمن محطات الرصد الآلية. أما البارومتر فيقيس الضغط الجوي، والهيغرومتر يقيس الرطوبة، والترمومتر يقيس درجة الحرارة.",
+      "h": "استبعد الأجهزة المخصصة لقياس الضغط والرطوبة ودرجة الحرارة لتحديد الجهاز الذي يقيس سرعة تدفق الهواء."
+    }
+  },
+  {
+    "id": "met-12",
+    "topic": "met",
+    "tier": 1,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Atmosferin Katmanları",
+    "tr": {
+      "q": "Yaklaşık 50 ile 80 km yükseklik arasında uzanan, üst sınırında atmosferin en soğuk noktasına ulaşılan ve uzaydan gelen meteorların yanarak yok olduğu katman hangisidir?",
+      "o": [
+        "Stratosfer",
+        "İyonosfer",
+        "Eksozfer",
+        "Mezosfer"
+      ],
+      "e": "Stratosferin üzerinde yer alan mezosferde ısı kaynağı bulunmadığı için sıcaklık yükseklikle düşer ve üst sınır olan mezopozda -80 °C ile -100 °C civarına inerek atmosferin en soğuk bölgesini oluşturur. Ayrıca uzaydan gelen meteorlar bu katmanda yanarak yeryüzünü korur.",
+      "h": "Stratosferin hemen üzerinde yer alan, ısı kaynağı içermeyen ve meteorları yakan orta katmanı düşünün."
+    },
+    "en": {
+      "q": "Which atmospheric layer extends roughly from 50 to 80 km, contains the coldest boundary in the atmosphere, and causes incoming meteors to burn up?",
+      "o": [
+        "Stratosphere",
+        "Ionosphere",
+        "Exosphere",
+        "Mesosphere"
+      ],
+      "e": "Located above the stratosphere, the mesosphere lacks an internal heat source, so temperatures fall with height to around -80°C to -100°C at the mesopause—the coldest point in the atmosphere. Incoming meteors burn up in this layer, shielding Earth's surface.",
+      "h": "Focus on the middle layer sitting directly above the stratosphere, below the electrically charged upper regions."
+    },
+    "de": {
+      "q": "Welche Atmosphärenschicht erstreckt sich etwa von 50 bis 80 km Höhe, weist die kälteste Grenzschicht auf und lässt einfallende Meteore verglühen?",
+      "o": [
+        "Stratosphäre",
+        "Ionosphäre",
+        "Exosphäre",
+        "Mesosphäre"
+      ],
+      "e": "In der oberhalb der Stratosphäre liegenden Mesosphäre fehlt eine Wärmequelle, weshalb die Temperatur bis zur Mesopause auf etwa -80 °C bis -100 °C sinkt und dort ihr Minimum erreicht. Zudem verglühen Meteore aus dem Weltraum in dieser Schicht.",
+      "h": "Denken Sie an die mittlere Schicht direkt über der Stratosphäre, in der keine Erwärmung durch Ozon mehr stattfindet."
+    },
+    "fr": {
+      "q": "Quelle couche de l'atmosphère s'étend d'environ 50 à 80 km d'altitude, atteint les températures les plus froides et provoque la combustion des météores ?",
+      "o": [
+        "La stratosphère",
+        "L'ionosphère",
+        "L'exosphère",
+        "La mésosphère"
+      ],
+      "e": "Située au-dessus de la stratosphère, la mésosphère ne possède pas de source de chaleur : la température y décroît jusqu'à environ -80 °C à -100 °C à la mésopause, point le plus froid de l'atmosphère. Les météores s'y consument avant d'atteindre le sol.",
+      "h": "Cherchez la couche intermédiaire placée juste au-dessus de la stratosphère, sous les couches les plus externes."
+    },
+    "es": {
+      "q": "¿Qué capa de la atmósfera se extiende entre unos 50 y 80 km, alberga la frontera más fría del planeta y hace arder a los meteoros que entran desde el espacio?",
+      "o": [
+        "Estratosfera",
+        "Ionosfera",
+        "Exosfera",
+        "Mesosfera"
+      ],
+      "e": "Situada sobre la estratosfera, la mesosfera carece de fuente interna de calor, por lo que la temperatura desciende hasta unos -80 °C o -100 °C en la mesopausa, el punto más frío de la atmósfera. Además, los meteoros se desintegran al atravesarla.",
+      "h": "Piensa en la capa intermedia situada justo por encima de la estratosfera y por debajo de la región ionizada."
+    },
+    "it": {
+      "q": "Quale strato dell'atmosfera si estende tra circa 50 e 80 km di quota, raggiunge il confine più freddo dell'atmosfera e fa bruciare le meteore in ingresso?",
+      "o": [
+        "Stratosfera",
+        "Ionosfera",
+        "Esosfera",
+        "Mesosfera"
+      ],
+      "e": "Posta sopra la stratosfera, la mesosfera è priva di fonti di calore, quindi la temperatura cala con la quota fino a circa -80 °C o -100 °C alla mesopausa, la zona più fredda dell'atmosfera. In questo strato le meteore bruciano proteggendo la superficie terrestre.",
+      "h": "Individua lo strato intermedio collocato subito sopra la stratosfera, sotto le regioni più alte dell'atmosfera."
+    },
+    "ru": {
+      "q": "Какой слой атмосферы простирается примерно от 50 до 80 км, содержит самую холодную границу атмосферы и сжигает входящие из космоса метеоры?",
+      "o": [
+        "Стратосфера",
+        "Ионосфера",
+        "Экзосфера",
+        "Мезосфера"
+      ],
+      "e": "В мезосфере, расположенной над стратосферой, нет источников нагрева, поэтому температура с высотой падает до -80 °C...-100 °C на мезопаузе — самом холодном участке атмосферы. Метеоры сгорают именно в этом слое, защищая поверхность Земли.",
+      "h": "Вспомните средний слой, лежащий непосредственно над стратосферой и ниже ионизированных верхних областей."
+    },
+    "ar": {
+      "q": "ما الطبقة الجوية التي تمتد تقريباً بين 50 و80 كم، وتضم أبرد حدّ في الغلاف الجوي، وتحترق فيها الشهب والنيازك القادمة من الفضاء؟",
+      "o": [
+        "الستراتوسفير",
+        "الأيونوسفير",
+        "الإكسوسفير",
+        "الميزوسفير"
+      ],
+      "e": "تقع طبقة الميزوسفير فوق الستراتوسفير وتفتقر إلى مصدر حراري، فتنخفض حرارتها مع الارتفاع حتى نحو -80 إلى -100 درجة مئوية عند الميزوبوز، وهي أبرد نقطة في الغلاف الجوي. كما تحترق الشهب فيها لتحمي سطح الأرض.",
+      "h": "فكّر في الطبقة الوسطى التي تعلو الستراتوسفير مباشرة وتسبق الطبقات العليا المؤيّنة."
+    }
+  },
+  {
+    "id": "met-13",
+    "topic": "met",
+    "tier": 1,
+    "answer": 2,
+    "source": "Temel Meteoroloji - ICAO Standart Atmosferi",
+    "tr": {
+      "q": "ICAO Uluslararası Standart Atmosferine (ISA) göre ortalama deniz seviyesindeki standart sıcaklık ve atmosfer basıncı değerleri nedir?",
+      "o": [
+        "10 °C ve 1005,50 hPa",
+        "20 °C ve 1024,75 hPa",
+        "15 °C ve 1013,25 hPa",
+        "25 °C ve 1008,40 hPa"
+      ],
+      "e": "ICAO Standart Atmosferi tamamen kuru kabul edilir ve ortalama deniz seviyesinde sıcaklık 15 °C, basınç 1013,25 hPa (29,92 inHg) ve yoğunluk 1,225 kg/m³ olarak tanımlanır. Bu sabitler altimetre kalibrasyonu ve uçak performans hesaplarında referans alınır.",
+      "h": "Havacılıkta altimetre standart ayarı olarak kullanılan basınç değeri ile ılıman deniz seviyesi sıcaklığını hatırlayın."
+    },
+    "en": {
+      "q": "According to the ICAO International Standard Atmosphere (ISA), what are the standard mean sea-level temperature and atmospheric pressure?",
+      "o": [
+        "10°C and 1005.50 hPa",
+        "20°C and 1024.75 hPa",
+        "15°C and 1013.25 hPa",
+        "25°C and 1008.40 hPa"
+      ],
+      "e": "The ICAO Standard Atmosphere assumes dry air with mean sea-level reference values of 15°C temperature, 1013.25 hPa (29.92 inHg) pressure, and 1.225 kg/m³ density. These constants form the baseline for altimeter calibration and aircraft performance design.",
+      "h": "Recall the standard barometric setting used for aviation flight levels alongside the mild ISA sea-level temperature."
+    },
+    "de": {
+      "q": "Welche Standardwerte gelten in der ICAO-Standardatmosphäre (ISA) für Temperatur und Luftdruck auf mittlerer Meereshöhe?",
+      "o": [
+        "10 °C und 1005,50 hPa",
+        "20 °C und 1024,75 hPa",
+        "15 °C und 1013,25 hPa",
+        "25 °C und 1008,40 hPa"
+      ],
+      "e": "Die ICAO-Standardatmosphäre geht von trockener Luft aus und legt auf mittlerer Meereshöhe 15 °C Temperatur, 1013,25 hPa (29,92 inHg) Luftdruck und 1,225 kg/m³ Dichte fest. Sie dient als Bezugsbasis für Höhenmesserkalibrierung und Leistungsberechnungen.",
+      "h": "Erinnern Sie sich an den Standarddruck für Flugflächen und die gemäßigte ISA-Referenztemperatur auf Meereshöhe."
+    },
+    "fr": {
+      "q": "Dans l'Atmosphère Standard Internationale de l'OACI (ISA), quelles sont les valeurs standard de température et de pression au niveau moyen de la mer ?",
+      "o": [
+        "10 °C et 1005,50 hPa",
+        "20 °C et 1024,75 hPa",
+        "15 °C et 1013,25 hPa",
+        "25 °C et 1008,40 hPa"
+      ],
+      "e": "L'atmosphère standard OACI suppose un air sec caractérisé au niveau moyen de la mer par 15 °C, 1013,25 hPa (29,92 inHg) et une masse volumique de 1,225 kg/m³. Ces valeurs servent de référence au calibrage des altimètres et aux calculs de performance.",
+      "h": "Pensez au calage barométrique standard utilisé en croisière ainsi qu'à la température tempérée de référence au niveau de la mer."
+    },
+    "es": {
+      "q": "Según la Atmósfera Estándar Internacional de la OACI (ISA), ¿cuáles son los valores estándar de temperatura y presión al nivel medio del mar?",
+      "o": [
+        "10 °C y 1005,50 hPa",
+        "20 °C y 1024,75 hPa",
+        "15 °C y 1013,25 hPa",
+        "25 °C y 1008,40 hPa"
+      ],
+      "e": "La Atmósfera Estándar de la OACI asume aire seco con valores al nivel medio del mar de 15 °C, 1013,25 hPa (29,92 inHg) y 1,225 kg/m³ de densidad. Estas constantes son la base para calibrar altímetros y calcular el rendimiento de las aeronaves.",
+      "h": "Recuerda el ajuste barométrico estándar empleado en los niveles de vuelo y la temperatura moderada de referencia a nivel del mar."
+    },
+    "it": {
+      "q": "Secondo l'Atmosfera Standard Internazionale ICAO (ISA), quali sono i valori standard di temperatura e pressione al livello medio del mare?",
+      "o": [
+        "10 °C e 1005,50 hPa",
+        "20 °C e 1024,75 hPa",
+        "15 °C e 1013,25 hPa",
+        "25 °C e 1008,40 hPa"
+      ],
+      "e": "L'Atmosfera Standard ICAO considera aria secca con valori al livello medio del mare di 15 °C, 1013,25 hPa (29,92 inHg) e densità pari a 1,225 kg/m³. Queste costanti servono per tarare gli altimetri e confrontare le prestazioni dei velivoli.",
+      "h": "Richiama alla mente la pressione barometrica standard dei livelli di volo insieme alla temperatura mite di riferimento sul mare."
+    },
+    "ru": {
+      "q": "Каковы стандартные значения температуры и атмосферного давления на среднем уровне моря в Международной стандартной атмосфере ИКАО (ISA)?",
+      "o": [
+        "10 °C и 1005,50 гПа",
+        "20 °C и 1024,75 гПа",
+        "15 °C и 1013,25 гПа",
+        "25 °C и 1008,40 гПа"
+      ],
+      "e": "Стандартная атмосфера ИКАО предполагает сухой воздух со значениями на уровне моря 15 °C, 1013,25 гПа (29,92 дюйма рт. ст.) и плотностью 1,225 кг/м³. Эти константы применяются для калибровки высотомеров и расчёта лётных характеристик.",
+      "h": "Вспомните стандартное барометрическое давление для эшелонов полёта и умеренную расчётную температуру на уровне моря."
+    },
+    "ar": {
+      "q": "وفق الغلاف الجوي القياسي الدولي لمنظمة الإيكاو (ISA)، ما قيمتا درجة الحرارة والضغط الجوي القياسيتان عند متوسط مستوى سطح البحر؟",
+      "o": [
+        "10°م و1005.50 هكتوباسكال",
+        "20°م و1024.75 هكتوباسكال",
+        "15°م و1013.25 هكتوباسكال",
+        "25°م و1008.40 هكتوباسكال"
+      ],
+      "e": "يفترض الغلاف الجوي القياسي للإيكاو هواءً جافاً عند مستوى سطح البحر بحرارة 15°م وضغط 1013.25 هكتوباسكال وكثافة 1.225 كغ/م³. وتُعتمد هذه القيم لمعايرة مقاييس الارتفاع وحسابات أداء الطائرات.",
+      "h": "تذكّر قيمة الضغط القياسي المضبوطة لمستويات الطيران مع درجة الحرارة المعتدلة المعتمدة عند سطح البحر."
+    }
+  },
+  {
+    "id": "met-14",
+    "topic": "met",
+    "tier": 2,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Stratosfer ve Ozon Tabakası",
+    "tr": {
+      "q": "Troposferin aksine, stratosfer tabakasında sıcaklığın yükseklikle birlikte artmasının temel nedeni nedir?",
+      "o": [
+        "Stratosferdeki ozon moleküllerinin güneşten gelen morötesi radyasyonu soğurması",
+        "Yoğun bulut tabakalarının yeryüzünden yükselen kızılötesi ısıyı bu katmanda tutması",
+        "Uzaydan giren göktaşlarının bu katmanda sürtünmeyle yanarak havayı ısıtması",
+        "Şiddetli dikey konveksiyon akımlarının yüzeydeki sıcak havayı yukarı taşıması"
+      ],
+      "e": "Atmosferdeki ozonun büyük çoğunluğu stratosferde yer alır; O3 molekülleri güneşten gelen zararlı UV-B ışınlarının neredeyse tamamını soğurduğu için bu tabakada sıcaklık yaklaşık 50 km yüksekliğe kadar artar. Bu yapı aynı zamanda stratosferi troposfere kıyasla daha kararlı kılar.",
+      "h": "Stratosferde yoğunlaşan ve güneşin zararlı yüksek enerjili ışınlarını süzerek ısıya dönüştüren eser gazı düşünün."
+    },
+    "en": {
+      "q": "Unlike in the troposphere, why does air temperature increase with altitude throughout the stratosphere?",
+      "o": [
+        "Stratospheric ozone molecules absorb solar ultraviolet radiation and warm the layer",
+        "Thick water-vapor clouds trap outgoing infrared heat radiated from Earth's surface",
+        "Incoming space meteors burn up through friction here and release thermal energy",
+        "Strong vertical convection currents carry warm surface air upward continuously"
+      ],
+      "e": "Most atmospheric ozone resides in the stratosphere, where O3 molecules absorb nearly all harmful solar UV-B radiation, causing temperature to rise with height up to about 50 km at the stratopause. This thermal profile also keeps stratospheric airflow calmer than in the troposphere.",
+      "h": "Think about the trace gas concentrated in the stratosphere that filters high-energy solar radiation."
+    },
+    "de": {
+      "q": "Warum steigt die Lufttemperatur in der Stratosphäre im Gegensatz zur Troposphäre mit zunehmender Höhe an?",
+      "o": [
+        "Weil stratosphärische Ozonmoleküle solare UV-Strahlung absorbieren und Luft erwärmen",
+        "Weil dichte Wasserdampfwolken die von der Erde abgestrahlte Infrarotwärme festhalten",
+        "Weil einfallende Meteore dort durch Luftreibung verglühen und starke Wärme abgeben",
+        "Weil kräftige vertikale Konvektionsströme ständig warme Bodenluft nach oben führen"
+      ],
+      "e": "Der Großteil des atmosphärischen Ozons befindet sich in der Stratosphäre; dort absorbieren O3-Moleküle fast die gesamte schädliche UV-B-Strahlung der Sonne, sodass die Temperatur bis zur Stratopause in etwa 50 km Höhe ansteigt.",
+      "h": "Denken Sie an das Spurengas in der Stratosphäre, das energiereiche Sonnenstrahlung aufnimmt."
+    },
+    "fr": {
+      "q": "Contrairement à la troposphère, pourquoi la température de l'air augmente-t-elle avec l'altitude dans la stratosphère ?",
+      "o": [
+        "Parce que les molécules d'ozone stratosphérique absorbent le rayonnement ultraviolet solaire",
+        "Parce que d'épais nuages de vapeur d'eau piègent la chaleur infrarouge émise par la Terre",
+        "Parce que les météores venus de l'espace s'y consument par friction en libérant de la chaleur",
+        "Parce que de forts courants convectifs verticaux transportent sans cesse l'air chaud du sol"
+      ],
+      "e": "La majeure partie de l'ozone atmosphérique se trouve dans la stratosphère : les molécules d'O3 y absorbent la quasi-totalité des rayons UV-B solaires, ce qui fait croître la température jusqu'à la stratopause vers 50 km d'altitude.",
+      "h": "Pensez au gaz trace concentré dans la stratosphère qui filtre le rayonnement solaire énergétique."
+    },
+    "es": {
+      "q": "A diferencia de la troposfera, ¿por qué aumenta la temperatura del aire con la altitud en la estratosfera?",
+      "o": [
+        "Porque las moléculas de ozono estratosférico absorben la radiación ultravioleta solar",
+        "Porque densas nubes de vapor de agua retienen el calor infrarrojo emitido por el suelo",
+        "Porque los meteoros del espacio se incendian por fricción aquí y calientan el aire",
+        "Porque intensas corrientes convectivas ascienden de continuo aire cálido desde el suelo"
+      ],
+      "e": "La mayor parte del ozono atmosférico se concentra en la estratosfera, donde las moléculas de O3 absorben casi toda la radiación UV-B solar y elevan la temperatura con la altura hasta la estratopausa, cerca de los 50 km.",
+      "h": "Piensa en el gas traza que abunda en la estratosfera y absorbe radiación solar de alta energía."
+    },
+    "it": {
+      "q": "A differenza della troposfera, perché la temperatura dell'aria aumenta con la quota nella stratosfera?",
+      "o": [
+        "Perché le molecole di ozono stratosferico assorbono la radiazione ultravioletta solare",
+        "Perché spesse nubi di vapore acqueo trattengono il calore infrarosso emesso dal suolo",
+        "Perché le meteore dallo spazio bruciano per attrito qui liberando calore nell'aria",
+        "Perché forti correnti convettive trasportano continuamente aria calda dalla superficie"
+      ],
+      "e": "Gran parte dell'ozono atmosferico risiede nella stratosfera: le molecole di O3 assorbono quasi tutta la radiazione solare UV-B, determinando un aumento termico con l'altitudine fino alla stratopausa intorno ai 50 km.",
+      "h": "Pensa al gas in traccia concentrato nella stratosfera che filtra le radiazioni solari più energetiche."
+    },
+    "ru": {
+      "q": "Почему в стратосфере, в отличие от тропосферы, температура воздуха повышается с увеличением высоты?",
+      "o": [
+        "Молекулы стратосферного озона поглощают солнечное ультрафиолетовое излучение",
+        "Плотные облака водяного пара удерживают здесь инфракрасное тепло от поверхности",
+        "Входящие из космоса метеоры сгорают от трения в этом слое и нагревают воздух",
+        "Мощные вертикальные конвективные потоки постоянно приносят тёплый воздух снизу"
+      ],
+      "e": "Основная масса атмосферного озона сосредоточена в стратосфере: молекулы O3 поглощают почти всё опасное излучение UV-B, из-за чего температура растёт с высотой примерно до 50 км, где проходит стратопауза.",
+      "h": "Вспомните малый газ, сосредоточенный в стратосфере и поглощающий высокоэнергетическое излучение Солнца."
+    },
+    "ar": {
+      "q": "على عكس طبقة التروبوسفير، لماذا ترتفع درجة حرارة الهواء مع زيادة الارتفاع في طبقة الستراتوسفير؟",
+      "o": [
+        "لأن جزيئات الأوزون الستراتوسفيري تمتص الأشعة فوق البنفسجية الشمسية فتسخن الطبقة",
+        "لأن السحب الكثيفة من بخار الماء تحبس الحرارة تحت الحمراء المنبعثة من سطح الأرض",
+        "لأن الشهب القادمة من الفضاء تحترق بالاحتكاك في هذه الطبقة وتطلق طاقة حرارية",
+        "لأن تيارات الحمل الرأسية القوية تحمل الهواء الساخن باستمرار من سطح الأرض"
+      ],
+      "e": "تتركّز معظم كمية الأوزون الجوي في الستراتوسفير، حيث تمتص جزيئات الأوزون معظم أشعة UV-B الضارة القادمة من الشمس، مما يؤدي إلى ارتفاع الحرارة مع الارتفاع حتى حدود الستراتوبوز عند نحو 50 كم.",
+      "h": "فكّر في الغاز النادر المتركّز في الستراتوسفير والذي يمتص الإشعاع الشمسي عالي الطاقة."
+    }
+  },
+  {
+    "id": "met-15",
+    "topic": "met",
+    "tier": 2,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Yüzey Sıcaklıklarını Etkileyen Faktörler",
+    "tr": {
+      "q": "Açık ve bulutsuz bir havaya kıyasla yoğun bulut örtüsü gündüz ve gece yüzey sıcaklıklarını genellikle nasıl etkiler?",
+      "o": [
+        "Gündüz sıcaklıklarını artırır ve gece sıcaklıklarını artırır",
+        "Gündüz sıcaklıklarını düşürür ve gece sıcaklıklarını artırır",
+        "Gündüz sıcaklıklarını artırır ve gece sıcaklıklarını düşürür",
+        "Gündüz sıcaklıklarını düşürür ve gece sıcaklıklarını düşürür"
+      ],
+      "e": "Bulutlar gündüzleri yeryüzüne ulaşan kısa dalga boylu güneş ışınımını yansıtarak azaltır ve yüzey sıcaklığının açık günlere göre daha düşük kalmasına yol açar. Gece ise yeryüzünü bir battaniye gibi örterek uzun dalga boylu ısının uzaya kaçmasını engeller ve gece sıcaklıklarını artırır.",
+      "h": "Bulutların gündüz güneş ışığını perdeleyen, gece ise yeryüzünün ısı kaybını sınırlayan çift yönlü rolünü ayrı ayrı değerlendirin."
+    },
+    "en": {
+      "q": "Compared with clear skies, how does dense cloud cover generally affect daytime and nighttime surface air temperatures?",
+      "o": [
+        "Higher daytime temperatures and higher nighttime temperatures",
+        "Lower daytime temperatures and higher nighttime temperatures",
+        "Higher daytime temperatures and lower nighttime temperatures",
+        "Lower daytime temperatures and lower nighttime temperatures"
+      ],
+      "e": "During the day, clouds reflect incoming shortwave solar radiation back toward space, keeping surface temperatures lower than under clear skies. At night, clouds act like a blanket by absorbing and re-emitting outgoing longwave radiation, keeping nighttime temperatures higher.",
+      "h": "Evaluate the two effects separately: shading incoming sunlight by day and limiting radiant heat loss to space by night."
+    },
+    "de": {
+      "q": "Wie wirkt sich eine dichte Wolkendecke im Vergleich zu klarem Himmel typischerweise auf die bodennahen Tages- und Nachttemperaturen aus?",
+      "o": [
+        "Höhere Tagestemperaturen und höhere Nachttemperaturen",
+        "Tiefere Tagestemperaturen und höhere Nachttemperaturen",
+        "Höhere Tagestemperaturen und tiefere Nachttemperaturen",
+        "Tiefere Tagestemperaturen und tiefere Nachttemperaturen"
+      ],
+      "e": "Tagsüber reflektieren Wolken einen Teil der kurzwelligen Sonnenstrahlung, sodass es am Boden kühler bleibt als bei klarem Himmel. Nachts wirken sie wie eine Decke, halten die langwellige Wärmeabstrahlung der Erde zurück und sorgen für mildere Nächte.",
+      "h": "Trennen Sie die abschirmende Wirkung gegen Sonnenlicht am Tag von der wärmedämmenden Wirkung in der Nacht."
+    },
+    "fr": {
+      "q": "Par rapport à un ciel dégagé, comment une couverture nuageuse dense modifie-t-elle généralement les températures de surface le jour et la nuit ?",
+      "o": [
+        "Températures diurnes plus élevées et températures nocturnes plus élevées",
+        "Températures diurnes plus basses et températures nocturnes plus élevées",
+        "Températures diurnes plus élevées et températures nocturnes plus basses",
+        "Températures diurnes plus basses et températures nocturnes plus basses"
+      ],
+      "e": "Le jour, les nuages réfléchissent une partie du rayonnement solaire incident, ce qui maintient des températures plus basses que par ciel clair. La nuit, ils jouent le rôle d'une couverture qui limite la fuite de chaleur terrestre vers l'espace, rendant la nuit plus douce.",
+      "h": "Distinguons deux mécanismes : l'écran face au Soleil le jour et la limitation des pertes thermiques terrestres la nuit."
+    },
+    "es": {
+      "q": "En comparación con un cielo despejado, ¿cómo suele afectar una nubosidad densa a las temperaturas superficiales durante el día y la noche?",
+      "o": [
+        "Temperaturas diurnas más altas y temperaturas nocturnas más altas",
+        "Temperaturas diurnas más bajas y temperaturas nocturnas más altas",
+        "Temperaturas diurnas más altas y temperaturas nocturnas más bajas",
+        "Temperaturas diurnas más bajas y temperaturas nocturnas más bajas"
+      ],
+      "e": "De día, las nubes reflejan parte de la radiación solar incidente y reducen el calentamiento en superficie frente a un día despejado. De noche, actúan como una manta que frena la pérdida de calor terrestre hacia el espacio y mantiene temperaturas nocturnas más elevadas.",
+      "h": "Analiza por separado el efecto de sombra frente al Sol durante el día y la retención del calor irradiado por el suelo durante la noche."
+    },
+    "it": {
+      "q": "Rispetto a un cielo sereno, come influisce in genere una copertura nuvolosa densa sulle temperature al suolo di giorno e di notte?",
+      "o": [
+        "Temperature diurne più alte e temperature notturne più alte",
+        "Temperature diurne più basse e temperature notturne più alte",
+        "Temperature diurne più alte e temperature notturne più basse",
+        "Temperature diurne più basse e temperature notturne più basse"
+      ],
+      "e": "Di giorno le nubi riflettono parte della radiazione solare riducendo il riscaldamento al suolo rispetto alle giornate serene. Di notte invece fungono da coperta trattenendo la radiazione termica emessa dalla Terra e mantenendo temperature notturne più alte.",
+      "h": "Valuta separatamente lo schermo alla luce solare di giorno e il contenimento della dispersione di calore verso lo spazio di notte."
+    },
+    "ru": {
+      "q": "Как плотная облачность обычно влияет на приземную температуру воздуха днём и ночью по сравнению с ясным небом?",
+      "o": [
+        "Более высокие дневные температуры и более высокие ночные температуры",
+        "Более низкие дневные температуры и более высокие ночные температуры",
+        "Более высокие дневные температуры и более низкие ночные температуры",
+        "Более низкие дневные температуры и более низкие ночные температуры"
+      ],
+      "e": "Днём облака отражают часть приходящей солнечной радиации, поэтому у земли прохладнее, чем в ясную погоду. Ночью облачный покров действует как одеяло, задерживая длинноволновое излучение Земли и не давая воздуху сильно остыть.",
+      "h": "Рассмотрите отдельно ослабление солнечного света днём и удержание теплового излучения Земли ночью."
+    },
+    "ar": {
+      "q": "مقارنةً بالسماء الصافية، كيف يؤثر الغطاء السحابي الكثيف عادةً في درجات حرارة الهواء السطحية نهاراً وليلاً؟",
+      "o": [
+        "درجات حرارة أعلى نهاراً ودرجات حرارة أعلى ليلاً",
+        "درجات حرارة أقل نهاراً ودرجات حرارة أعلى ليلاً",
+        "درجات حرارة أعلى نهاراً ودرجات حرارة أقل ليلاً",
+        "درجات حرارة أقل نهاراً ودرجات حرارة أقل ليلاً"
+      ],
+      "e": "تعكس السحب نهاراً جزءاً من الإشعاع الشمسي فتجعل السطح أبرد مقارنة باليوم الصافي. أما ليلاً فتعمل كغطاء يمنع هروب الحرارة الأرضية نحو الفضاء، مما يجعل درجات الحرارة الليلية أعلى مما تكون عليه في الليالي الصافية.",
+      "h": "قيّم الدورين بشكل منفصل: حجب جزء من أشعة الشمس نهاراً، وتقليل فقدان حرارة الأرض ليلاً."
+    }
+  },
+  {
+    "id": "met-16",
+    "topic": "met",
+    "tier": 2,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Lokal Rüzgar Sistemleri",
+    "tr": {
+      "q": "Zayıf basınç gradyanına sahip açık bir gecede, ışınımla soğuyarak yoğunlaşan havanın dağ yamaçlarından vadi tabanına doğru kaymasıyla hangi rüzgar oluşur?",
+      "o": [
+        "Anabatik vadi meltemi",
+        "Kıyısal kara meltemi",
+        "Mevsimlik muson rüzgarı",
+        "Katabatik dağ meltemi"
+      ],
+      "e": "Açık gecelerde tepe ve yamaçlarda ışınım kaybıyla soğuyan hava çevresine göre daha yoğun hale gelerek yamaç boyunca aşağı akar ve katabatik rüzgar (dağ meltemi) oluşturur. Güneşin doğuşuyla ısınan yamaçlarda yukarı doğru esen ters akış ise anabatik rüzgar (vadi meltemi) olarak adlandırılır.",
+      "h": "Gece dağ yamaçlarından aşağı doğru kayan yoğun soğuk hava akışının özel adını vadi melteminden ayırın."
+    },
+    "en": {
+      "q": "On a clear night with a weak pressure gradient, cooled dense air slides down mountain slopes toward the valley floor. What is this wind called?",
+      "o": [
+        "Anabatic valley breeze",
+        "Nocturnal land breeze",
+        "Seasonal monsoon breeze",
+        "Katabatic mountain wind"
+      ],
+      "e": "On clear nights, radiative cooling chills air along ridges and slopes, making it denser than air lower down so it drains downslope as a katabatic wind (mountain breeze). By contrast, daytime warming along slopes drives an upslope anabatic wind (valley breeze).",
+      "h": "Distinguish the nocturnal downslope flow of dense cool air from the daytime upslope valley flow."
+    },
+    "de": {
+      "q": "Welcher Wind entsteht in einer klaren Nacht mit schwachem Druckgradienten, wenn durch Ausstrahlung abgekühlte, dichte Luft Berghänge hinab ins Tal fließt?",
+      "o": [
+        "Anabatischer Talwind",
+        "Küstennaher Landwind",
+        "Saisonaler Monsunwind",
+        "Katabatischer Bergwind"
+      ],
+      "e": "In klaren Nächten kühlt die Luft an Gipfeln und Hängen durch Strahlungsverlust ab, wird dichter und strömt hangabwärts ins Tal; dieser Ablauf heißt katabatischer Wind oder Bergwind. Tagsüber strömt erwärmte Luft dagegen als anabatischer Talwind hangaufwärts.",
+      "h": "Trennen Sie die nächtliche hangabwärts gerichtete Kaltluftströmung vom tagsüber hangaufwärts wehenden Talwind."
+    },
+    "fr": {
+      "q": "Par nuit claire à faible gradient de pression, comment appelle-t-on le vent formé lorsque l'air refroidi et plus dense glisse le long des pentes vers le fond de la vallée ?",
+      "o": [
+        "Brise de vallée anabatique",
+        "Brise de terre du littoral",
+        "Vent de mousson saisonnier",
+        "Vent de montagne catabatique"
+      ],
+      "e": "Par nuit claire, le refroidissement radiatif rend l'air des sommets et versants plus dense, ce qui le fait s'écouler vers le bas des pentes en formant un vent catabatique (brise de montagne). Le jour, le réchauffement des pentes crée à l'inverse un vent anabatique (brise de vallée).",
+      "h": "Distinguez l'écoulement nocturne descendant d'air froid sur les pentes du courant diurne ascendant venu de la vallée."
+    },
+    "es": {
+      "q": "En una noche despejada con gradiente de presión débil, ¿cómo se denomina el viento que surge cuando el aire enfriado y denso desciende por las laderas hacia el valle?",
+      "o": [
+        "Viento anabático del valle",
+        "Brisa de tierra en la costa",
+        "Viento monzónico estacional",
+        "Viento catabático de montaña"
+      ],
+      "e": "En noches despejadas, la pérdida radiativa enfría el aire en cumbres y laderas; al hacerse más denso desciende por la pendiente formando un viento catabático o brisa de montaña. De día, el calentamiento de las laderas origina el flujo ascendente opuesto, llamado anabático.",
+      "h": "Diferencia el descenso nocturno de aire frío por la ladera del ascenso diurno desde el valle."
+    },
+    "it": {
+      "q": "In una notte serena con debole gradiente barico, come si chiama il vento formato dall'aria raffreddata e più densa che scivola lungo i pendii verso il fondovalle?",
+      "o": [
+        "Vento anabatico di valle",
+        "Brezza di terra costiera",
+        "Vento monsonico stagionale",
+        "Vento catabatico di monte"
+      ],
+      "e": "Nelle notti serene il raffreddamento per irraggiamento rende più densa l'aria sui pendii, facendola scorrere verso il basso come vento catabatico o brezza di monte. Di giorno il riscaldamento dei versanti genera invece il moto ascendente detto vento anabatico.",
+      "h": "Distingui il flusso notturno discendente lungo i pendii dal movimento diurno ascendente dalla valle."
+    },
+    "ru": {
+      "q": "Как называется ветер, возникающий ясной ночью при слабом градиенте давления, когда остывший плотный воздух стекает по горным склонам в долину?",
+      "o": [
+        "Анабатический долинный ветер",
+        "Прибрежный береговой бриз",
+        "Сезонный муссонный ветер",
+        "Катабатический горный ветер"
+      ],
+      "e": "Ясными ночами воздух на вершинах и склонах остывает из-за радиационного выхолаживания, становится плотнее и стекает вниз по склону, образуя катабатический ветер (горный бриз). Днём нагретый воздух поднимается вверх по склонам как анабатический ветер.",
+      "h": "Отделите ночное стекание холодного воздуха вниз по склону от дневного подъёма воздуха из долины."
+    },
+    "ar": {
+      "q": "في ليلة صافية ذات تدرّج ضغط ضعيف، ماذا يُسمّى الهواء البارد الكثيف الذي ينحدر على طول سفوح الجبال نحو قاع الوادي؟",
+      "o": [
+        "نسيم الوادي الأناباتيكي",
+        "نسيم البر الليلي الساحلي",
+        "الرياح الموسمية القارية",
+        "نسيم الجبل الكاتاباتيكي"
+      ],
+      "e": "في الليالي الصافية يبرد الهواء على القمم والسفوح بفقدان الإشعاع فتزداد كثافته وينزلق هابطاً نحو الوادي مكوّناً الرياح الكاتاباتيكية أو نسيم الجبل. أما نهاراً فيحدث العكس بصعود الهواء الدافئ على السفوح وهو نسيم الوادي الأناباتيكي.",
+      "h": "ميّز بين تدفّق الهواء البارد الهابط ليلاً على السفوح الجبلية وبين التيار الصاعد نهاراً من الوادي."
+    }
+  },
+  {
+    "id": "met-17",
+    "topic": "met",
+    "tier": 3,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Görüşü Engelleyen Hadiseler",
+    "tr": {
+      "q": "Dünya Meteoroloji Organizasyonu (WMO) ölçütlerine göre bir hava olayının sis sayılması için görüş mesafesi sınırı ve yerden yükselmiş sisin stratüs bulutu sayıldığı taban yüksekliği nedir?",
+      "o": [
+        "Görüş 500 metreden az, taban yüksekliği 100 feet ve üzeri",
+        "Görüş 2000 metreden az, taban yüksekliği 600 feet ve üzeri",
+        "Görüş 1000 metreden az, taban yüksekliği 300 feet ve üzeri",
+        "Görüş 1500 metreden az, taban yüksekliği 500 feet ve üzeri"
+      ],
+      "e": "WMO ölçütlerine göre yatay görüş mesafesinin 1000 metrenin altına düştüğü yoğuşma hadisesi sis olarak tanımlanır; görüş 1000 metreden fazlaysa pus söz konusudur. Ayrıca taban yüksekliği yerden 300 feet veya daha yukarıda olan sis tabakası stratüs bulutu olarak adlandırılır.",
+      "h": "Sisi pustan ayıran standart metrik görüş sınırını ve alçak bulut tabanı için verilen feet eşiğini birlikte düşünün."
+    },
+    "en": {
+      "q": "Under World Meteorological Organization criteria, what horizontal visibility threshold defines fog, and at what base height above ground is a lifted fog layer classified as a stratus cloud?",
+      "o": [
+        "Visibility below 500 meters and base at 100 feet or higher",
+        "Visibility below 2000 meters and base at 600 feet or higher",
+        "Visibility below 1000 meters and base at 300 feet or higher",
+        "Visibility below 1500 meters and base at 500 feet or higher"
+      ],
+      "e": "According to WMO criteria, fog involves condensation reducing horizontal visibility below 1,000 meters, whereas visibility above 1,000 meters corresponds to haze or mist. When a fog layer has its base 300 feet or higher above ground, it is classified as a stratus cloud.",
+      "h": "Combine the standard metric visibility cutoff separating fog from haze with the low-ceiling feet threshold for stratus."
+    },
+    "de": {
+      "q": "Welcher Sichtweiten-Grenzwert definiert nach WMO-Kriterien Nebel, und ab welcher Untergrenze über Grund gilt abgehobener Nebel als Stratuswolke?",
+      "o": [
+        "Sichtweite unter 500 Metern und Basis ab 100 Fuß",
+        "Sichtweite unter 2000 Metern und Basis ab 600 Fuß",
+        "Sichtweite unter 1000 Metern und Basis ab 300 Fuß",
+        "Sichtweite unter 1500 Metern und Basis ab 500 Fuß"
+      ],
+      "e": "Nach WMO-Kriterien spricht man von Nebel, wenn die horizontale Sichtweite unter 1.000 Metern liegt; bei über 1.000 Metern handelt es sich um Dunst. Liegt die Wolkenuntergrenze 300 Fuß oder höher über Grund, wird die Schicht als Stratuswolke bezeichnet.",
+      "h": "Verknüpfen Sie den internationalen 1-Kilometer-Grenzwert für Nebel mit der niedrigen Fuß-Schwelle für Stratus."
+    },
+    "fr": {
+      "q": "Selon les critères de l'Organisation météorologique mondiale (OMM), quel seuil de visibilité définit le brouillard et à quelle hauteur de base est-il classé comme stratus ?",
+      "o": [
+        "Visibilité sous 500 mètres et base à 100 pieds ou plus",
+        "Visibilité sous 2000 mètres et base à 600 pieds ou plus",
+        "Visibilité sous 1000 mètres et base à 300 pieds ou plus",
+        "Visibilité sous 1500 mètres et base à 500 pieds ou plus"
+      ],
+      "e": "Selon l'OMM, on parle de brouillard lorsque la visibilité horizontale descend sous 1 000 mètres, tandis qu'au-delà de 1 000 mètres il s'agit de brume. Lorsque la base de la couche atteint 300 pieds ou davantage au-dessus du sol, elle est classée comme nuage stratus.",
+      "h": "Associez le seuil métrique standard distinguant le brouillard de la brume à la hauteur en pieds propre au stratus."
+    },
+    "es": {
+      "q": "Según los criterios de la Organización Meteorológica Mundial (OMM), ¿qué umbral de visibilidad horizontal define la niebla y a partir de qué altura de base se clasifica como estrato?",
+      "o": [
+        "Visibilidad inferior a 500 metros y base desde 100 pies",
+        "Visibilidad inferior a 2000 metros y base desde 600 pies",
+        "Visibilidad inferior a 1000 metros y base desde 300 pies",
+        "Visibilidad inferior a 1500 metros y base desde 500 pies"
+      ],
+      "e": "Según la OMM, la niebla corresponde a una visibilidad horizontal menor de 1.000 metros, mientras que por encima de 1.000 metros se clasifica como bruma o neblina. Si la base de la capa se sitúa a 300 pies o más sobre el terreno, se considera nube estrato.",
+      "h": "Combina el límite métrico internacional que separa niebla y bruma con el umbral bajo en pies del estrato."
+    },
+    "it": {
+      "q": "Secondo i criteri dell'Organizzazione Meteorologica Mondiale (OMM), quale soglia di visibilità orizzontale definisce la nebbia e da quale quota di base viene classificata come strato?",
+      "o": [
+        "Visibilità sotto 500 metri e base da 100 piedi in su",
+        "Visibilità sotto 2000 metri e base da 600 piedi in su",
+        "Visibilità sotto 1000 metri e base da 300 piedi in su",
+        "Visibilità sotto 1500 metri e base da 500 piedi in su"
+      ],
+      "e": "Secondo l'OMM si parla di nebbia quando la visibilità orizzontale scende sotto i 1.000 metri, mentre oltre i 1.000 metri si ha foschia. Se la base dello strato raggiunge almeno 300 piedi dal suolo, viene classificato come nube strato.",
+      "h": "Unisci la soglia metrica standard tra nebbia e foschia alla quota minima in piedi che caratterizza lo strato."
+    },
+    "ru": {
+      "q": "По критериям Всемирной метеорологической организации (ВМО), какой предел видимости определяет туман и с какой высоты нижней границы он считается слоистым облаком Stratus?",
+      "o": [
+        "Видимость менее 500 метров и база от 100 футов",
+        "Видимость менее 2000 метров и база от 600 футов",
+        "Видимость менее 1000 метров и база от 300 футов",
+        "Видимость менее 1500 метров и база от 500 футов"
+      ],
+      "e": "По критериям ВМО туманом считается ухудшение горизонтальной видимости ниже 1000 метров, тогда как при видимости более 1000 метров отмечают дымку. Если нижняя граница слоя находится на высоте 300 футов и выше над землёй, его классифицируют как облако Stratus.",
+      "h": "Сопоставьте международную метрическую границу между туманом и дымкой с порогом высоты базы в футах для облаков Stratus."
+    },
+    "ar": {
+      "q": "وفق معايير المنظمة العالمية للأرصاد الجوية (WMO)، ما حدّ مدى الرؤية الأفقي الذي يُعرّف الضباب، وعند أي ارتفاع قاعدة فوق الأرض يُصنّف سحابة طبقية؟",
+      "o": [
+        "مدى رؤية أقل من 500 متر وارتفاع قاعدة 100 قدم فأكثر",
+        "مدى رؤية أقل من 2000 متر وارتفاع قاعدة 600 قدم فأكثر",
+        "مدى رؤية أقل من 1000 متر وارتفاع قاعدة 300 قدم فأكثر",
+        "مدى رؤية أقل من 1500 متر وارتفاع قاعدة 500 قدم فأكثر"
+      ],
+      "e": "بحسب معايير المنظمة العالمية للأرصاد الجوية يُصنّف الحدث ضباباً عندما يقل مدى الرؤية الأفقي عن 1000 متر، بينما يُعدّ شابورة إذا تجاوز 1000 متر. وإذا ارتفعت قاعدة الطبقة إلى 300 قدم أو أكثر عن السطح فتُعدّ سحابة طبقية.",
+      "h": "اربط الحد المتري القياسي الفاصل بين الضباب والشابورة بعتبة الارتفاع المنخفض بالقدم للسحب الطبقية."
+    }
+  },
+  {
+    "id": "met-18",
+    "topic": "met",
+    "tier": 3,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Alçak Seviye ve Dikey Gelişimli Bulutlar",
+    "tr": {
+      "q": "Nimbostratüs bulutunun oluşturduğu yağış özellikleri, kümülonimbüs bulutunun oluşturduğu yağışlardan nasıl ayrılır?",
+      "o": [
+        "Nimbostratüs kısa süreli dolu ve şimşek üretirken kümülonimbüs yalnızca hafif çisenti bırakır",
+        "Nimbostratüs dolusuz sürekli hafif-orta yağış bırakırken kümülonimbüs sağanak ve dolu üretir",
+        "Nimbostratüs yere ulaşmadan buharlaşan virga üretirken kümülonimbüs yalnızca kar yağdırır",
+        "Nimbostratüs şiddetli dikey akımlarla sağanak üretirken kümülonimbüs hafif sürekli yağış verir"
+      ],
+      "e": "Koyu gri ve geniş tabakalı nimbostratüs bulutları genellikle hafiften orta şiddete kadar süren devamlı yağmur veya kar bırakır; bu bulutlarda sağanak, aşırı yağış veya dolu oluşmaz. Dikey gelişimli kümülonimbüs bulutları ise kuvvetli dikine akımlar eşliğinde sağanak yağmur, dolu ve şimşek üretir.",
+      "h": "Tabaka yapılı yağış bulutu ile tüm troposferi kaplayabilen şiddetli konvektif fırtına bulutunun yağış karakterini karşılaştırın."
+    },
+    "en": {
+      "q": "How do the precipitation characteristics of a nimbostratus cloud differ from those of a cumulonimbus cloud?",
+      "o": [
+        "Nimbostratus produces brief hail and lightning, whereas cumulonimbus brings only light drizzle",
+        "Nimbostratus brings steady moderate rain without hail, whereas cumulonimbus yields showers and hail",
+        "Nimbostratus produces dry virga evaporating aloft, whereas cumulonimbus yields only gentle snow",
+        "Nimbostratus drives convective downpours with strong updrafts, whereas cumulonimbus gives steady drizzle"
+      ],
+      "e": "Dark gray, layered nimbostratus clouds typically produce continuous light-to-moderate rain or snow without heavy showers or hail. In contrast, towering cumulonimbus clouds contain intense vertical drafts that generate heavy downpours, hail, and lightning.",
+      "h": "Contrast the steady precipitation of a layered rain cloud against the convective storms of a vertically towering thunderhead."
+    },
+    "de": {
+      "q": "Wodurch unterscheidet sich der Niederschlag einer Nimbostratuswolke typischerweise von dem einer Cumulonimbuswolke?",
+      "o": [
+        "Nimbostratus erzeugt kurzen Hagel und Blitze, während Cumulonimbus nur leichten Sprühregen bringt",
+        "Nimbostratus bringt anhaltenden leichten bis mäßigen Regen ohne Hagel, Cumulonimbus Schauer und Hagel",
+        "Nimbostratus bildet nur verdunstende Fallstreifen, während Cumulonimbus ausschließlich leichten Schnee gibt",
+        "Nimbostratus erzeugt mit starken Aufwinden Starkregen, während Cumulonimbus gleichmäßigen Dauerregen bringt"
+      ],
+      "e": "Dunkelgraue, geschichtete Nimbostratuswolken liefern meist anhaltenden leichten bis mäßigen Regen oder Schnee ohne Schauer oder Hagel. Mächtige Cumulonimbuswolken besitzen dagegen heftige Vertikalströmungen und erzeugen Starkregenschauer, Hagel und Gewitter.",
+      "h": "Vergleichen Sie den gleichmäßigen Niederschlag einer Schichtwolke mit den heftigen Schauern einer hochreichenden Gewitterwolke."
+    },
+    "fr": {
+      "q": "En quoi les précipitations d'un nimbostratus se distinguent-elles généralement de celles d'un cumulonimbus ?",
+      "o": [
+        "Le nimbostratus produit grêle brève et éclairs, tandis que le cumulonimbus donne une fine bruine",
+        "Le nimbostratus donne une pluie continue légère à modérée sans grêle, le cumulonimbus averses et grêle",
+        "Le nimbostratus produit uniquement des virgas évaporées, tandis que le cumulonimbus ne donne que neige",
+        "Le nimbostratus génère de violentes averses convectives, tandis que le cumulonimbus produit une pluie faible"
+      ],
+      "e": "Les nimbostratus gris foncé en couche épaisse donnent des précipitations continues faibles à modérées, sans averses violentes ni grêle. Les cumulonimbus à fort développement vertical engendrent au contraire de puissants courants verticaux, des averses intenses, de la grêle et des éclairs.",
+      "h": "Comparez les précipitations régulières d'un nuage stratiforme pluvieux à celles d'un puissant nuage d'orage convectif."
+    },
+    "es": {
+      "q": "¿En qué se diferencian normalmente las precipitaciones de un nimboestrato de las de un cumulonimbo?",
+      "o": [
+        "El nimboestrato produce granizo breve y rayos, mientras el cumulonimbo deja solo llovizna débil",
+        "El nimboestrato deja lluvia continua débil a moderada sin granizo, y el cumulonimbo chubascos y granizo",
+        "El nimboestrato genera solo virga que se evapora, mientras el cumulonimbo produce únicamente nieve",
+        "El nimboestrato provoca chubascos convectivos intensos, mientras el cumulonimbo da lluvia continua suave"
+      ],
+      "e": "Los nimboestratos grises y estratificados producen precipitaciones continuas de intensidad débil a moderada, sin chubascos intensos ni granizo. Por el contrario, los cumulonimbos de gran desarrollo vertical generan fuertes corrientes ascendentes, aguaceros, granizo y descargas eléctricas.",
+      "h": "Contrasta la lluvia continua de una nube estratificada con los aguaceros convectivos de una nube de tormenta."
+    },
+    "it": {
+      "q": "In che modo le precipitazioni di un nembostrato si differenziano solitamente da quelle di un cumulonembo?",
+      "o": [
+        "Il nembostrato produce breve grandine e fulmini, mentre il cumulonembo porta solo debole pioviggine",
+        "Il nembostrato porta pioggia continua debole o moderata senza grandine, il cumulonembo rovesci e grandine",
+        "Il nembostrato genera solo virga che evapora in quota, mentre il cumulonembo produce soltanto neve",
+        "Il nembostrato crea intensi rovesci convettivi, mentre il cumulonembo dà precipitazioni continue leggere"
+      ],
+      "e": "I nembostrati grigio scuro a sviluppo stratificato producono precipitazioni continue da deboli a moderate, senza rovesci violenti né grandine. I cumulonembi a forte sviluppo verticale generano invece intense correnti ascensionali, forti rovesci, grandine e fulmini.",
+      "h": "Metti a confronto la pioggia regolare di una nube stratificata con i rovesci violenti di una grande nube temporalesca."
+    },
+    "ru": {
+      "q": "Чем характер осадков из слоисто-дождевых облаков Nimbostratus обычно отличается от осадков из кучево-дождевых облаков Cumulonimbus?",
+      "o": [
+        "Nimbostratus дают кратковременный град и молнии, а Cumulonimbus приносят лишь слабую морось",
+        "Nimbostratus дают обложные слабые или умеренные осадки без града, а Cumulonimbus — ливни и град",
+        "Nimbostratus образуют лишь испаряющуюся виргу, а Cumulonimbus вызывают только тихий снегопад",
+        "Nimbostratus вызывают мощные конвективные ливни, а Cumulonimbus приносят ровный моросящий дождь"
+      ],
+      "e": "Тёмно-серые слоисто-дождевые облака Nimbostratus обычно дают продолжительные слабые или умеренные осадки без ливней и града. Напротив, мощные кучево-дождевые облака Cumulonimbus отличаются сильными вертикальными потоками и вызывают ливни, град и грозы.",
+      "h": "Сравните ровные обложные осадки слоистого облака с конвективными ливнями мощного грозового облака."
+    },
+    "ar": {
+      "q": "كيف تختلف خصائص الهطول الناتج عن سحب المزن الطبقي عن الهطول الناتج عن سحب المزن الركامي؟",
+      "o": [
+        "يُنتج المزن الطبقي بَرَداً عابراً وبرقاً بينما يقتصر المزن الركامي على رذاذ خفيف متقطع",
+        "يُنتج المزن الطبقي مطراً مستمراً بلا بَرَد بينما يُنتج المزن الركامي زخات غزيرة وبَرَداً",
+        "يُنتج المزن الطبقي هطولاً يتبخر قبل الأرض بينما يقتصر المزن الركامي على تساقط ثلج خفيف",
+        "يُنتج المزن الطبقي زخات حملية عنيفة بينما يُنتج المزن الركامي مطراً مستمراً خفيفاً وهادئاً"
+      ],
+      "e": "تُنتج سحب المزن الطبقي الرمادية الداكنة هطولاً مستمراً يتراوح بين الخفيف والمتوسط دون زخات عنيفة أو بَرَد. أما سحب المزن الركامي الشاهقة فتصاحبها تيارات رأسية قوية وتُنتج أمطاراً غزيرة وبَرَداً وبرقاً ورعداً.",
+      "h": "قارن بين الهطول المنتظم المستمر للسحب الطبقية الممطرة وبين العواصف الحملية العنيفة للسحب الركامية الشاهقة."
+    }
+  },
+  {
+    "id": "met-19",
+    "topic": "met",
+    "tier": 3,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Yağış Türleri ve Düşey Sıcaklık Dağılımı",
+    "tr": {
+      "q": "Bulut tabanından yer seviyesine kadar atmosferdeki hangi düşey sıcaklık dağılımı genellikle yere donan yağış düşmesine yol açar?",
+      "o": [
+        "Bulut tabanından yer yüzeyine kadar tüm katmanda sıcaklığın 0 °C altında olması",
+        "Bulut tabanından yer yüzeyine kadar tüm katmanda sıcaklığın 0 °C üzerinde olması",
+        "Bulut tabanında 0 °C altında olup yere doğru inildikçe tamamen 0 °C üzerine çıkması",
+        "Üstte 0 °C üzerinde seyredip yalnızca yere yakın sığ katmanda 0 °C altına inmesi"
+      ],
+      "e": "Yağışın türü atmosferin düşey sıcaklık profiline bağlıdır. Bulut tabanından aşağıya doğru atmosferin büyük bölümünde sıcaklık donma noktasının üzerindeyken yalnızca yere çok yakın sığ katmanda 0 °C'nin altına iniyorsa, sıvı halde düşen damlalar soğuk yüzeye çarpınca donarak donan yağış oluşturur.",
+      "h": "Yağışın gökyüzünde sıvı damla olarak inip tam yer seviyesindeki soğuk katmanda donmaya hazır hale geldiği sıcaklık dizilimini seçin."
+    },
+    "en": {
+      "q": "Which vertical atmospheric temperature profile between cloud base and ground typically causes freezing precipitation to reach the surface?",
+      "o": [
+        "Below 0°C continuously from the cloud base all the way down to the ground",
+        "Above 0°C continuously from the cloud base all the way down to the ground",
+        "Below 0°C near the cloud base, then steadily above 0°C down to the ground",
+        "Above 0°C through most of the column, but below 0°C right near the ground"
+      ],
+      "e": "Precipitation type depends on the vertical temperature profile. When most of the layer beneath the cloud base stays above freezing but a shallow surface layer drops below 0°C, liquid droplets fall into freezing air right near the ground and freeze on contact as freezing precipitation.",
+      "h": "Look for the profile that keeps drops liquid through most of their fall before chilling them in a thin subfreezing layer at the bottom."
+    },
+    "de": {
+      "q": "Welches vertikale Temperaturprofil zwischen Wolkenuntergrenze und Erdboden führt typischerweise zu gefrierendem Niederschlag?",
+      "o": [
+        "Durchgehend unter 0 °C von der Wolkenuntergrenze bis direkt zum Erdboden",
+        "Durchgehend über 0 °C von der Wolkenuntergrenze bis direkt zum Erdboden",
+        "Unter 0 °C nahe der Wolkenbasis und danach dauerhaft über 0 °C bis zum Boden",
+        "Überwiegend über 0 °C in der Luftschicht, aber knapp über dem Boden unter 0 °C"
+      ],
+      "e": "Die Niederschlagsart wird vom vertikalen Temperaturverlauf bestimmt. Liegt die Temperatur unterhalb der Wolkenbasis größtenteils über dem Gefrierpunkt und sinkt erst unmittelbar in Bodennähe unter 0 °C, trifft flüssiger Regen auf eiskalte Luft und gefriert sofort als gefrierender Niederschlag.",
+      "h": "Suchen Sie das Profil, bei dem die Tropfen fast bis unten flüssig bleiben und erst direkt am Boden auf Frost treffen."
+    },
+    "fr": {
+      "q": "Quel profil vertical de température entre la base des nuages et le sol provoque généralement des précipitations verglaçantes en surface ?",
+      "o": [
+        "Température inférieure à 0 °C en continu de la base du nuage jusqu'au sol",
+        "Température supérieure à 0 °C en continu de la base du nuage jusqu'au sol",
+        "Température sous 0 °C près de la base, puis au-dessus de 0 °C jusqu'au sol",
+        "Température au-dessus de 0 °C sur la majeure partie, mais sous 0 °C près du sol"
+      ],
+      "e": "Le type de précipitation dépend de la répartition verticale des températures. Lorsque la majeure partie de la couche sous le nuage reste au-dessus de 0 °C mais qu'une fine couche près du sol passe sous 0 °C, la pluie tombe liquide et gèle au contact en précipitation verglaçante.",
+      "h": "Repérez le profil qui maintient les gouttes liquides durant presque toute leur chute avant une mince couche glaciale au sol."
+    },
+    "es": {
+      "q": "¿Qué perfil vertical de temperatura entre la base de la nube y el suelo suele provocar precipitaciones engelantes en superficie?",
+      "o": [
+        "Por debajo de 0 °C de forma continua desde la base de la nube hasta el suelo",
+        "Por encima de 0 °C de forma continua desde la base de la nube hasta el suelo",
+        "Por debajo de 0 °C cerca de la nube y luego siempre sobre 0 °C hasta el suelo",
+        "Por encima de 0 °C en casi toda la columna, pero bajo 0 °C justo junto al suelo"
+      ],
+      "e": "El tipo de precipitación depende del perfil térmico vertical. Cuando gran parte de la atmósfera bajo la nube permanece sobre 0 °C pero una delgada capa cercana al suelo está bajo cero, las gotas caen líquidas y se congelan al impactar, originando lluvia engelante.",
+      "h": "Busca el perfil que mantiene el agua líquida casi todo el descenso y solo la expone al frío bajo cero junto al terreno."
+    },
+    "it": {
+      "q": "Quale profilo verticale di temperatura tra la base della nube e il suolo genera tipicamente precipitazioni congelanti in superficie?",
+      "o": [
+        "Sotto 0 °C in modo continuo dalla base della nube fino al livello del suolo",
+        "Sopra 0 °C in modo continuo dalla base della nube fino al livello del suolo",
+        "Sotto 0 °C vicino alla base della nube e poi sempre sopra 0 °C fino al suolo",
+        "Sopra 0 °C per quasi tutta la colonna, ma sotto 0 °C nello strato vicino al suolo"
+      ],
+      "e": "Il tipo di precipitazione dipende dalla distribuzione verticale della temperatura. Se la maggior parte dello strato sotto la nube è sopra lo zero ma uno strato sottile vicino al suolo scende sotto 0 °C, le gocce cadono liquide e gelano all'impatto formando pioggia congelante.",
+      "h": "Individua il profilo che lascia le gocce liquide per quasi tutta la discesa prima di un sottile strato gelido rasoterra."
+    },
+    "ru": {
+      "q": "Какое вертикальное распределение температуры от нижней границы облаков до земли обычно приводит к выпадению замерзающих осадков?",
+      "o": [
+        "Температура ниже 0 °C непрерывно от нижней границы облака до самой земли",
+        "Температура выше 0 °C непрерывно от нижней границы облака до самой земли",
+        "Температура ниже 0 °C у базы облака и затем устойчиво выше 0 °C до земли",
+        "Температура выше 0 °C в большей части слоя, но ниже 0 °C у самой поверхности"
+      ],
+      "e": "Вид осадков определяется вертикальным профилем температуры. Если большая часть атмосферы под облаком теплее 0 °C, а тонкий приземный слой холоднее 0 °C, капли падают в жидком виде и мгновенно замерзают при соприкосновении с холодными поверхностями.",
+      "h": "Найдите профиль, при котором осадки почти весь путь падают в виде капель и попадают в мороз лишь у самой земли."
+    },
+    "ar": {
+      "q": "ما التوزيع الرأسي لدرجة الحرارة بين قاعدة السحابة وسطح الأرض الذي يؤدي عادةً إلى سقوط هطول متجمّد؟",
+      "o": [
+        "حرارة دون الصفر المئوي بشكل متواصل من قاعدة السحابة حتى سطح الأرض",
+        "حرارة فوق الصفر المئوي بشكل متواصل من قاعدة السحابة حتى سطح الأرض",
+        "حرارة دون الصفر قرب قاعدة السحابة ثم ترتفع فوق الصفر حتى سطح الأرض",
+        "حرارة فوق الصفر في معظم العمود الجوي لكنها تهبط دون الصفر قرب السطح"
+      ],
+      "e": "يحدّد التوزيع الرأسي للحرارة نوع الهطول؛ فإذا بقيت الحرارة فوق الصفر المئوي في معظم الطبقة أسفل السحابة ثم انخفضت دون الصفر في طبقة رقيقة ملاصقة للسطح، تسقط القطرات سائلة وتتجمّد فور ملامستها الأسطح الباردة كأمطار متجمّدة.",
+      "h": "ابحث عن التوزيع الذي يُبقي القطرات سائلة طوال معظم هبوطها قبل أن تمر بطبقة باردة دون الصفر ملاصقة للأرض."
+    }
+  },
+  {
+    "id": "met-20",
+    "topic": "met",
+    "tier": 4,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Hava Yoğunluğu ve Uçuş Performansı",
+    "tr": {
+      "q": "Yüksek hava sıcaklığı, düşük atmosfer basıncı ve yüksek meydan rakımı bir araya geldiğinde bir uçağın kalkış performansı nasıl etkilenir?",
+      "o": [
+        "Hava yoğunluğu azalır; kaldırma gücü ile motor gücü düşer ve daha uzun kalkış pisti gerekir",
+        "Hava yoğunluğu artar; kaldırma gücü ile motor itkisi yükselir ve daha kısa kalkış pisti yeter",
+        "Hava yoğunluğu azalır; sürtünme düştüğü için kalkış mesafesi kısalır ve tırmanış hızı artar",
+        "Hava yoğunluğu sabit kalır; yüksek sıcaklık ile düşük basınç birbirinin etkisini tamamen dengeler"
+      ],
+      "e": "Yüksek sıcaklık, düşük basınç ve yüksek rakım hava yoğunluğunu azaltır. Yoğunluğun düşmesi hem kanatların ürettiği kaldırma gücünü hem de motora giren oksijen miktarı azaldığı için motor gücünü düşürür; bu nedenle uçak yeterli kalkış hızına ulaşabilmek için daha uzun pist mesafesine ihtiyaç duyar.",
+      "h": "Sıcaklık artışı ile basınç düşüşünün hava yoğunluğunu aynı yönde nasıl değiştirdiğini ve bunun kanat ile motorlara etkisini düşünün."
+    },
+    "en": {
+      "q": "How do high air temperature, low atmospheric pressure, and high airport elevation together affect an aircraft's takeoff performance?",
+      "o": [
+        "Air density drops, reducing lift and engine power so a longer takeoff runway distance is required",
+        "Air density rises, increasing lift and engine thrust so a shorter takeoff runway distance is enough",
+        "Air density drops, reducing drag enough to shorten the takeoff roll and raise climb performance",
+        "Air density stays unchanged because high temperature and low pressure cancel each other out"
+      ],
+      "e": "High temperature, low pressure, and high elevation all reduce air density. Thinner air decreases both aerodynamic lift and engine power output, forcing the aircraft to accelerate to a higher ground speed and requiring a longer runway distance for takeoff.",
+      "h": "Consider how higher temperatures and lower pressures shift air density in the same direction, and what thinner air does to wings and engines."
+    },
+    "de": {
+      "q": "Wie wirken sich hohe Lufttemperatur, niedriger Luftdruck und große Flugplatzhöhe gemeinsam auf die Startleistung eines Flugzeugs aus?",
+      "o": [
+        "Die Luftdichte sinkt, Auftrieb und Motorleistung nehmen ab und es wird eine längere Startbahn nötig",
+        "Die Luftdichte steigt, Auftrieb und Schub nehmen zu und es genügt eine deutlich kürzere Startbahn",
+        "Die Luftdichte sinkt, der Luftwiderstand fällt stark ab und die Startstrecke verkürzt sich spürbar",
+        "Die Luftdichte bleibt unverändert, weil hohe Temperatur und tiefer Druck einander genau ausgleichen"
+      ],
+      "e": "Hohe Temperaturen, tiefer Luftdruck und große Platzhöhe verringern gemeinsam die Luftdichte. Geringere Dichte senkt sowohl den aerodynamischen Auftrieb als auch die Triebwerksleistung, sodass Flugzeuge eine längere Startstrecke benötigen.",
+      "h": "Überlegen Sie, in welche Richtung Wärme und tiefer Druck gemeinsam die Luftdichte verändern und was dünnere Luft für Tragflächen und Triebwerke bedeutet."
+    },
+    "fr": {
+      "q": "Comment une température élevée, une basse pression atmosphérique et une forte altitude d'aérodrome affectent-elles ensemble le décollage d'un avion ?",
+      "o": [
+        "La densité de l'air baisse, réduisant portance et puissance moteur et allongeant la distance de décollage",
+        "La densité de l'air hausse, augmentant portance et poussée moteur et raccourcissant la distance de décollage",
+        "La densité de l'air baisse, réduisant assez la traînée pour raccourcir le roulement et accélérer la montée",
+        "La densité de l'air reste stable car la température élevée et la basse pression s'annulent mutuellement"
+      ],
+      "e": "Température élevée, basse pression et altitude élevée diminuent toutes la masse volumique de l'air. Un air moins dense réduit la portance et la puissance des moteurs, ce qui oblige l'avion à utiliser une longueur de piste plus importante au décollage.",
+      "h": "Analysez comment chaleur et basse pression agissent dans le même sens sur la densité de l'air, puis leur effet sur les ailes et moteurs."
+    },
+    "es": {
+      "q": "¿Cómo afectan en conjunto una temperatura elevada, una presión baja y una gran elevación del aeropuerto al rendimiento de despegue de una aeronave?",
+      "o": [
+        "Disminuye la densidad del aire, bajan sustentación y potencia del motor y se requiere pista más larga",
+        "Aumenta la densidad del aire, suben sustentación y empuje del motor y basta una pista más corta",
+        "Disminuye la densidad del aire, cae la resistencia y se acorta la carrera con mayor régimen de ascenso",
+        "La densidad del aire no cambia porque el calor elevado y la baja presión se compensan exactamente"
+      ],
+      "e": "Las altas temperaturas, la baja presión y la gran elevación reducen la densidad del aire. Un aire menos denso disminuye tanto la sustentación de las alas como la potencia generada por los motores, exigiendo mayor longitud de pista para despegar.",
+      "h": "Piensa en cómo el calor y la baja presión modifican la densidad del aire en la misma dirección y cómo responde el avión en aire menos denso."
+    },
+    "it": {
+      "q": "Come influiscono insieme temperatura elevata, bassa pressione atmosferica e alta quota aeroportuale sulle prestazioni di decollo di un velivolo?",
+      "o": [
+        "La densità dell'aria cala, riducendo portanza e potenza dei motori e richiedendo una pista più lunga",
+        "La densità dell'aria sale, aumentando portanza e spinta dei motori e richiedendo una pista più corta",
+        "La densità dell'aria cala, riducendo la resistenza tanto da accorciare la corsa e migliorare la salita",
+        "La densità dell'aria rimane invariata perché alta temperatura e bassa pressione si annullano a vicenda"
+      ],
+      "e": "Alta temperatura, bassa pressione ed elevata altitudine dell'aeroporto riducono la densità dell'aria. Aria meno densa diminuisce sia la portanza sia la potenza sviluppata dai motori, rendendo necessaria una distanza di decollo più lunga.",
+      "h": "Valuta come caldo e bassa pressione agiscano nella stessa direzione sulla densità dell'aria e che effetto abbia ciò su ali e motori."
+    },
+    "ru": {
+      "q": "Как сочетание высокой температуры воздуха, пониженного давления и высокого превышения аэродрома влияет на взлётные характеристики самолёта?",
+      "o": [
+        "Плотность воздуха падает, подъёмная сила и тяга снижаются, поэтому требуется более длинная полоса",
+        "Плотность воздуха растёт, подъёмная сила и тяга увеличиваются, поэтому достаточно более короткой полосы",
+        "Плотность воздуха падает, сопротивление уменьшается, сокращая разбег и ускоряя набор высоты",
+        "Плотность воздуха остаётся неизменной, так как высокая температура и низкое давление компенсируют друг друга"
+      ],
+      "e": "Высокая температура, низкое давление и большое превышение аэродрома уменьшают плотность воздуха. В разрежённом воздухе снижаются и подъёмная сила крыла, и мощность двигателей, поэтому для безопасного взлёта необходима более длинная взлётно-посадочная полоса.",
+      "h": "Подумайте, в одну ли сторону температура и низкое давление меняют плотность воздуха и как разрежённый воздух влияет на крылья и двигатели."
+    },
+    "ar": {
+      "q": "كيف يؤثر اجتماع ارتفاع الحرارة وانخفاض الضغط الجوي وارتفاع المطار عن سطح البحر في أداء إقلاع الطائرة؟",
+      "o": [
+        "تقل كثافة الهواء فينخفض الرفع وقدرة المحركات وتحتاج الطائرة إلى مدرج إقلاع أطول",
+        "تزداد كثافة الهواء فيرتفع الرفع ودفع المحركات وتكتفي الطائرة بمدرج إقلاع أقصر",
+        "تقل كثافة الهواء فينخفض السحب بدرجة تُقصّر مسافة الإقلاع وتزيد معدل التسلق",
+        "تبقى كثافة الهواء ثابتة لأن ارتفاع الحرارة وانخفاض الضغط يُلغي أحدهما أثر الآخر"
+      ],
+      "e": "يؤدي ارتفاع درجة الحرارة وانخفاض الضغط الجوي وارتفاع موقع المطار إلى تناقص كثافة الهواء. ومع رقة الهواء تنخفض قوة الرفع وقدرة المحركات معاً، مما يضطر الطائرة إلى مسافة مدرج أطول لتحقيق سرعة الإقلاع اللازمة.",
+      "h": "فكّر في الاتجاه المشترك الذي يدفع إليه الحرّ والضغط المنخفض كثافة الهواء، وما يعنيه الهواء الرقيق للأجنحة والمحركات."
+    }
+  },
+  {
+    "id": "met-21",
+    "topic": "met",
+    "tier": 4,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Uçuşta Buzlanma Çeşitleri ve Şartları",
+    "tr": {
+      "q": "Hava araçlarında şeffaf (kristal) yapısal buzlanma tipik olarak nasıl oluşur ve en yaygın hangi bulut türü ile sıcaklık aralığında görülür?",
+      "o": [
+        "Kuru buz kristalleri -40 °C altındaki yüksek sirüs bulutlarında kanatlara doğrudan yapışır",
+        "Küçük damlalar -10 ile -20 °C arasındaki stratüs bulutlarında hücum kenarında pürüzlü donar",
+        "Aşırı soğumuş su damlacıkları 0 ile -15 °C arası kümülüform bulutlarda yayılıp sonra donar",
+        "Su buharı 30.000 feet üzerindeki açık havada yalnızca kabin camlarında toz kar oluşturur"
+      ],
+      "e": "Şeffaf/kristal buzlanma, genellikle 0 °C ile -15 °C sıcaklık aralığındaki kümülüform bulutlarda bulunan aşırı soğumuş büyük su damlacıklarının önce hava aracı yüzeyinde yayılıp ardından saydam biçimde donmasıyla oluşur. Hücum kenarlarında pürüzlü beyaz tabaka yapan kar tipi buzlanma ise daha çok -10 °C ile -20 °C aralığında görülür.",
+      "h": "Damlacıkların çarpar çarpmaz pürüzlü donması yerine yüzey boyunca yayıldıktan sonra saydam buz tabakasına dönüştüğü koşulları düşünün."
+    },
+    "en": {
+      "q": "How does clear structural icing typically form on an aircraft, and in which cloud type and temperature range is it most commonly encountered?",
+      "o": [
+        "Dry ice crystals adhere tightly to aircraft wings inside dry cirrus clouds below -40°C",
+        "Small droplets freeze instantly as rough white rime on leading edges in stratus at -10 to -20°C",
+        "Supercooled droplets spread over aircraft surfaces before freezing in cumuliform clouds at 0 to -15°C",
+        "Water vapor deposits slowly as loose powdery snow solely on windshields in clear air above 30,000 feet"
+      ],
+      "e": "Clear icing typically occurs in cumuliform clouds between 0°C and -15°C, where larger supercooled water droplets spread across aircraft surfaces before freezing into a smooth, translucent layer. Rough white rime icing forms more often on leading edges between -10°C and -20°C.",
+      "h": "Focus on supercooled liquid droplets that flow slightly across the skin before solidifying into transparent ice rather than freezing instantly."
+    },
+    "de": {
+      "q": "Wie entsteht Klareis an Flugzeugen typischerweise und in welcher Wolkenart sowie welchem Temperaturbereich tritt es am häufigsten auf?",
+      "o": [
+        "Trockene Eiskristalle haften in hohen Cirruswolken unter -40 °C fest an den Tragflächen an",
+        "Kleine Tropfen gefrieren in Stratus bei -10 bis -20 °C sofort als raues Weiß an der Vorderkante",
+        "Unterkühlte Tropfen verlaufen in Cumuliformwolken bei 0 bis -15 °C auf der Fläche und gefrieren",
+        "Wasserdampf lagert sich in klarer Luft über 30.000 Fuß nur als Pulverschnee an Cockpitscheiben ab"
+      ],
+      "e": "Klareis entsteht vorwiegend in Cumuliformwolken zwischen 0 °C und -15 °C, wenn unterkühlte Wassertropfen zunächst über die Flugzeugoberfläche fließen und dann transparent festfrieren. Raues, weißes Raueis bildet sich dagegen häufiger an den Eintrittskanten zwischen -10 °C und -20 °C.",
+      "h": "Achten Sie auf unterkühlte Tröpfchen, die sich vor dem Durchfrieren auf der Außenhaut ausbreiten statt sofort körnig zu gefrieren."
+    },
+    "fr": {
+      "q": "Comment le givrage structural transparent se forme-t-il généralement sur un aéronef, et dans quel type de nuage et quelle plage de température survient-il surtout ?",
+      "o": [
+        "Des cristaux de glace secs adhèrent solidement aux ailes dans les cirrus secs sous -40 °C",
+        "De fines gouttes gèlent aussitôt en givre blanc rugueux dans les stratus de -10 à -20 °C",
+        "Des gouttes surfondues s'étalent avant de geler dans les nuages cumuliformes de 0 à -15 °C",
+        "La vapeur se dépose en neige sèche sur les pare-brise en air clair au-dessus de 30 000 pieds"
+      ],
+      "e": "Le givrage transparent apparaît surtout dans les nuages cumuliformes entre 0 °C et -15 °C, lorsque des gouttelettes d'eau surfondues s'étalent sur les surfaces de l'appareil avant de geler en couche limpide. Le givre blanc rugueux se forme plus souvent sur les bords d'attaque entre -10 °C et -20 °C.",
+      "h": "Songez aux gouttelettes surfondues qui s'étalent légèrement sur la cellule avant de se solidifier en glace lisse."
+    },
+    "es": {
+      "q": "¿Cómo se forma habitualmente el engelamiento estructural transparente en una aeronave y en qué tipo de nube y rango térmico suele aparecer?",
+      "o": [
+        "Cristales secos de hielo se adhieren a las alas dentro de cirros secos por debajo de -40 °C",
+        "Gotitas pequeñas se congelan al instante en bordes de ataque en estratos de -10 a -20 °C",
+        "Gotas subenfriadas se extienden antes de congelarse en nubes cumuliformes de 0 a -15 °C",
+        "El vapor se deposita como nieve seca solo en parabrisas en aire claro sobre 30.000 pies"
+      ],
+      "e": "El engelamiento transparente o cristalino ocurre sobre todo en nubes cumuliformes entre 0 °C y -15 °C, cuando gotas de agua subenfriada se extienden sobre las superficies del avión antes de solidificarse. El hielo blanco y rugoso suele formarse en los bordes de ataque entre -10 °C y -20 °C.",
+      "h": "Piensa en gotas líquidas subenfriadas que fluyen sobre la superficie antes de formar una capa translúcida."
+    },
+    "it": {
+      "q": "Come si forma tipicamente il ghiacciamento strutturale vetroso su un aeromobile e in quale tipo di nube e intervallo termico è più frequente?",
+      "o": [
+        "Cristalli di ghiaccio secchi aderiscono alle ali dentro cirri asciutti sotto i -40 °C",
+        "Piccole gocce gelano subito come brina ruvida sui bordi d'attacco negli strati tra -10 e -20 °C",
+        "Gocce sopraffuse si espandono prima di gelare sulle superfici nei cumuliformi tra 0 e -15 °C",
+        "Il vapore si deposita come neve polverosa solo sui parabrezza in aria chiara oltre 30.000 piedi"
+      ],
+      "e": "Il ghiacciamento vetroso o trasparente si forma soprattutto nelle nubi cumuliformi tra 0 °C e -15 °C, quando goccioline d'acqua sopraffuse scorrono sulle superfici dell'aereo prima di solidificarsi. Il ghiaccio bianco e ruvido prevale invece sui bordi d'attacco tra -10 °C e -20 °C.",
+      "h": "Concentrati sulle goccioline sopraffuse che si distendono sulla cellula prima di congelare in uno strato liscio."
+    },
+    "ru": {
+      "q": "Как обычно образуется прозрачное конструкционное обледенение на воздушном судне и в каких облаках и при какой температуре оно чаще всего встречается?",
+      "o": [
+        "Сухие кристаллы льда прочно примерзают к крыльям в сухих перистых облаках ниже -40 °C",
+        "Мелкие капли мгновенно замерзают шероховатым слоем на кромках в слоистых облаках от -10 до -20 °C",
+        "Переохлаждённые капли растекаются по обшивке и затем замерзают в кучевообразных облаках от 0 до -15 °C",
+        "Водяной пар медленно оседает сухим снегом только на стёклах кабины в ясном воздухе выше 30 000 футов"
+      ],
+      "e": "Прозрачное (стекловидное) обледенение чаще всего возникает в кучевообразных облаках при температуре от 0 °C до -15 °C, когда переохлаждённые капли воды сначала растекаются по поверхности самолёта, а затем замерзают. Матовое шероховатое обледенение характернее для кромок при -10 °C...-20 °C.",
+      "h": "Вспомните условия, при которых переохлаждённые капли успевают растечься по обшивке до полного замерзания."
+    },
+    "ar": {
+      "q": "كيف يتكوّن التجلّد البنيوي الشفاف على الطائرة عادةً، وفي أي نوع من السحب ونطاق حراري يُرصَد غالباً؟",
+      "o": [
+        "تلتصق بلورات الجليد الجافة بشدة بالأجنحة داخل السحب السمحاقية الجافة دون -40°م",
+        "تتجمّد القطيرات الصغيرة فوراً كطبقة بيضاء خشنة على الحواف الأمامية بين -10 و-20°م",
+        "تنتشر القطيرات فائقة التبريد ثم تتجمّد على الهيكل في السحب الركامية بين 0 و-15°م",
+        "يترسّب بخار الماء كثلج جاف على زجاج القمرة فقط في الهواء الصافي فوق 30000 قدم"
+      ],
+      "e": "يحدث التجلّد الشفاف غالباً في السحب الركامية بين 0°م و-15°م عندما تصطدم قطيرات الماء فائقة التبريد بهيكل الطائرة فتنتشر على السطح قبل أن تتجمّد بطبقة شفافة. أما التجلّد الأبيض الخشن فيتشكّل غالباً على الحواف الأمامية بين -10°م و-20°م.",
+      "h": "ركّز على قطيرات الماء فائقة التبريد التي تنساب فوق سطح الطائرة قليلاً قبل أن تتصلب كجليد شفاف."
+    }
+  },
+  {
+    "id": "met-22",
+    "topic": "met",
+    "tier": 4,
+    "answer": 1,
+    "source": "Temel Meteoroloji - Sıcak Cephe ve Bulut Sıralaması",
+    "tr": {
+      "q": "Bir bölgeye sıcak cephe yaklaşırken gökyüzünde tipik olarak hangi bulut sıralaması gözlenir?",
+      "o": [
+        "Stratüs, nimbostratüs, altostratüs, sirrostratüs ve sirüs",
+        "Sirüs, sirrostratüs, altostratüs, nimbostratüs ve stratüs",
+        "Kümülüs, altokümülüs, sirrokümülüs, sirüs ve kümülonimbüs",
+        "Altostratüs, sirüs, stratokümülüs, sirrostratüs ve kümülüs"
+      ],
+      "e": "Sıcak hava kütlesi daha yoğun soğuk hava kütlesi üzerinde eğimli biçimde yükselirken cephenin önünde önce yüksek seviye sirüs bulutları belirir; ardından giderek alçalan ve kalınlaşan sirrostratüs, altostratüs, nimbostratüs ve stratüs bulutları görülür.",
+      "h": "Sıcak havanın soğuk hava kütlesi üzerine eğimli tırmanışıyla bulut tabanının yüksekten alçağa nasıl indiğini takip edin."
+    },
+    "en": {
+      "q": "As a warm front approaches a region, in what typical sequence do cloud types appear overhead?",
+      "o": [
+        "Stratus, nimbostratus, altostratus, cirrostratus, and cirrus",
+        "Cirrus, cirrostratus, altostratus, nimbostratus, and stratus",
+        "Cumulus, altocumulus, cirrocumulus, cirrus, and cumulonimbus",
+        "Altostratus, cirrus, stratocumulus, cirrostratus, and cumulus"
+      ],
+      "e": "Because warm air glides gently upward over cooler air along a sloped frontal boundary, high-level cirrus clouds arrive first far ahead of the surface front, followed by progressively lower and thicker cirrostratus, altostratus, nimbostratus, and stratus.",
+      "h": "Track the cloud progression from high ice-crystal veils down to low rain-bearing layered clouds as the sloped warm front nears."
+    },
+    "de": {
+      "q": "In welcher typischen Reihenfolge erscheinen die Wolkenarten am Himmel, wenn sich eine Warmfront einer Region nähert?",
+      "o": [
+        "Stratus, Nimbostratus, Altostratus, Cirrostratus und Cirrus",
+        "Cirrus, Cirrostratus, Altostratus, Nimbostratus und Stratus",
+        "Cumulus, Altocumulus, Cirrocumulus, Cirrus und Cumulonimbus",
+        "Altostratus, Cirrus, Stratocumulus, Cirrostratus und Cumulus"
+      ],
+      "e": "Da wärmere Luft entlang einer flachen Grenzfläche über kältere Luft aufgleitet, zeigen sich weit vor der Bodenfront zuerst hohe Cirruswolken, gefolgt von zunehmend tieferen und dichteren Cirrostratus-, Altostratus-, Nimbostratus- und Stratuswolken.",
+      "h": "Verfolgen Sie die absteigende Wolkenfolge von hohen Eiswolken bis zu tiefen, regenbringenden Schichtwolken."
+    },
+    "fr": {
+      "q": "Lorsqu'un front chaud approche d'une région, dans quel ordre typique les genres de nuages se succèdent-ils dans le ciel ?",
+      "o": [
+        "Stratus, nimbostratus, altostratus, cirrostratus puis cirrus",
+        "Cirrus, cirrostratus, altostratus, nimbostratus puis stratus",
+        "Cumulus, altocumulus, cirrocumulus, cirrus puis cumulonimbus",
+        "Altostratus, cirrus, stratocumulus, cirrostratus puis cumulus"
+      ],
+      "e": "L'air chaud glissant progressivement au-dessus de l'air froid le long d'une pente douce, les cirrus élevés apparaissent en premier, suivis de nuages de plus en plus bas et épais : cirrostratus, altostratus, nimbostratus puis stratus.",
+      "h": "Suivez l'abaissement progressif du plafond nuageux, des nuages élevés en cristaux de glace jusqu'aux couches basses pluvieuses."
+    },
+    "es": {
+      "q": "Cuando un frente cálido se aproxima a una región, ¿en qué secuencia típica aparecen los tipos de nubes en el cielo?",
+      "o": [
+        "Estratos, nimboestratos, altostratos, cirrostratos y cirros",
+        "Cirros, cirrostratos, altostratos, nimboestratos y estratos",
+        "Cúmulos, altocúmulos, cirrocúmulos, cirros y cumulonimbos",
+        "Altostratos, cirros, estratocúmulos, cirrostratos y cúmulos"
+      ],
+      "e": "Como el aire cálido asciende suavemente sobre el aire frío por una superficie inclinada, primero aparecen cirros a gran altura, seguidos por nubes cada vez más bajas y densas: cirrostratos, altostratos, nimboestratos y estratos.",
+      "h": "Sigue el descenso progresivo de la base nubosa desde las nubes altas de hielo hasta las capas bajas con lluvia."
+    },
+    "it": {
+      "q": "Quando un fronte caldo si avvicina a una regione, in quale sequenza tipica compaiono i generi di nubi nel cielo?",
+      "o": [
+        "Strati, nembostrati, altostrati, cirrostrati e cirri",
+        "Cirri, cirrostrati, altostrati, nembostrati e strati",
+        "Cumuli, altocumuli, cirrocumuli, cirri e cumulonembi",
+        "Altostrati, cirri, stratocumuli, cirrostrati e cumuli"
+      ],
+      "e": "Poiché l'aria calda scorre dolcemente sopra l'aria più fredda lungo una superficie inclinata, compaiono per primi i cirri ad alta quota, seguiti da nubi via via più basse e spesse: cirrostrati, altostrati, nembostrati e strati.",
+      "h": "Segui il progressivo abbassamento delle nubi stratificate dall'alta quota fino agli strati bassi piovosi."
+    },
+    "ru": {
+      "q": "В какой типичной последовательности сменяются виды облаков на небе при приближении тёплого фронта к региону?",
+      "o": [
+        "Слоистые, слоисто-дождевые, высокослоистые, перисто-слоистые и перистые",
+        "Перистые, перисто-слоистые, высокослоистые, слоисто-дождевые и слоистые",
+        "Кучевые, высококучевые, перисто-кучевые, перистые и кучево-дождевые",
+        "Высокослоистые, перистые, слоисто-кучевые, перисто-слоистые и кучевые"
+      ],
+      "e": "Поскольку тёплый воздух плавно натекает вверх по наклонной поверхности на холодный, впереди фронта сначала появляются высокие перистые облака, затем постепенно снижающиеся и уплотняющиеся перисто-слоистые, высокослоистые, слоисто-дождевые и слоистые облака.",
+      "h": "Проследите постепенное понижение облачного покрова от верхнего яруса ледяных облаков к низким дождевым слоям."
+    },
+    "ar": {
+      "q": "عند اقتراب جبهة دافئة من منطقة ما، بأي تسلسل نموذجي تظهر أنواع السحب في السماء؟",
+      "o": [
+        "طبقية ثم مزن طبقي ثم متوسطة طبقية ثم سمحاقية طبقية ثم سمحاقية",
+        "سمحاقية ثم سمحاقية طبقية ثم متوسطة طبقية ثم مزن طبقي ثم طبقية",
+        "ركامية ثم متوسطة ركامية ثم سمحاقية ركامية ثم سمحاقية ثم مزن ركامي",
+        "متوسطة طبقية ثم سمحاقية ثم طبقية ركامية ثم سمحاقية طبقية ثم ركامية"
+      ],
+      "e": "نظراً لصعود الهواء الدافئ تدريجياً فوق الهواء البارد على سطح مائل، تظهر أولاً السحب السمحاقية العالية، تليها سحب تتدنى وتزداد سماكة بالتتابع: السمحاقية الطبقية ثم المتوسطة الطبقية ثم المزن الطبقي وأخيراً الطبقية.",
+      "h": "تتبّع هبوط قاعدة السحب تدريجياً من السحب الجليدية العالية إلى السحب الطبقية المنخفضة الممطرة."
+    }
+  },
+  {
+    "id": "met-23",
+    "topic": "met",
+    "tier": 5,
+    "answer": 0,
+    "source": "Temel Meteoroloji - Altimetrik Kavramlar ve Q-Kodları",
+    "tr": {
+      "q": "Yüksek rakımlı bir havaalanının pisti üzerinde duran bir uçağın altimetresi QFE ve QNH değerlerine ayarlandığında sırasıyla ne gösterir ve uçuş seviyeleri hangi ayarla elde edilir?",
+      "o": [
+        "QFE sıfır feet, QNH meydan rakımını gösterir ve 1013,25 hPa ayarı uçuş seviyelerini verir",
+        "QFE meydan rakımını, QNH sıfır feet gösterir ve 1013,25 hPa ayarı pist yüksekliğini verir",
+        "QFE uçuş seviyelerini, QNH sıfır feet gösterir ve yerel pist basıncı deniz irtifasını verir",
+        "QFE deniz irtifasını, QNH uçuş seviyelerini gösterir ve 1013,25 hPa ayarı sıfır feet verir"
+      ],
+      "e": "QFE meydan veya pist başı seviyesindeki yerel basınç olduğundan pistte 0 feet yüksekliğini okutur. QNH, QFE'nin standart atmosfere göre ortalama deniz seviyesine indirgenmiş halidir ve pistte meydan rakımını (irtifasını) gösterir. Standart 1013,25 hPa (QNE referansı) ayarı ise uçuş seviyelerini (Flight Level) verir.",
+      "h": "QFE'nin yüksekliği, QNH'nin deniz seviyesine göre irtifayı, standart basınç ayarının ise uçuş seviyelerini referans aldığını eşleştirin."
+    },
+    "en": {
+      "q": "When an aircraft sits on the runway of an elevated airport, what does its altimeter read under QFE versus QNH, and which setting provides Flight Levels?",
+      "o": [
+        "QFE indicates zero feet, QNH indicates airfield elevation, and 1013.25 hPa gives Flight Levels",
+        "QFE indicates airfield elevation, QNH indicates zero feet, and 1013.25 hPa gives runway height",
+        "QFE indicates Flight Levels, QNH indicates zero feet, and local runway pressure gives altitude",
+        "QFE indicates sea-level altitude, QNH indicates Flight Levels, and 1013.25 hPa gives zero feet"
+      ],
+      "e": "QFE is local aerodrome or runway threshold pressure, so the altimeter reads height above the runway—0 feet on the ground. QNH reduces QFE to mean sea level using ISA, reading airfield elevation on the runway. Setting standard 1013.25 hPa (associated with QNE) references Flight Levels.",
+      "h": "Match QFE to height above airfield, QNH to altitude above mean sea level, and standard pressure to nominal Flight Levels."
+    },
+    "de": {
+      "q": "Was zeigt der Höhenmesser eines Flugzeugs auf der Piste eines hochgelegenen Flugplatzes bei QFE bzw. QNH an, und welche Einstellung liefert Flugflächen?",
+      "o": [
+        "QFE zeigt null Fuß, QNH die Platzhöhe und 1013,25 hPa liefert die Flugflächen",
+        "QFE zeigt die Platzhöhe, QNH null Fuß und 1013,25 hPa liefert die Pistenhöhe",
+        "QFE zeigt Flugflächen, QNH null Fuß und lokaler Pistendruck liefert die Höhe",
+        "QFE zeigt Meereshöhe, QNH die Flugflächen und 1013,25 hPa liefert null Fuß"
+      ],
+      "e": "QFE ist der lokale Luftdruck auf Flugplatzhöhe, sodass der Höhenmesser am Boden 0 Fuß anzeigt. QNH ist der nach ISA auf Meereshöhe reduzierte Druck und zeigt am Boden die Flugplatzhöhe über Meer an. Mit dem Standardwert 1013,25 hPa (QNE-Bezug) werden Flugflächen abgelesen.",
+      "h": "Ordnen Sie QFE der Höhe über Platz, QNH der Höhe über Meeresspiegel und den Standarddruck den Flugflächen zu."
+    },
+    "fr": {
+      "q": "Lorsqu'un avion est sur la piste d'un aérodrome élevé, qu'indique son altimètre calé au QFE et au QNH, et quel calage fournit les niveaux de vol ?",
+      "o": [
+        "Le QFE indique zéro pied, le QNH l'altitude du terrain et 1013,25 hPa donne les niveaux de vol",
+        "Le QFE indique l'altitude du terrain, le QNH zéro pied et 1013,25 hPa donne la hauteur piste",
+        "Le QFE indique les niveaux de vol, le QNH zéro pied et la pression locale donne l'altitude",
+        "Le QFE indique l'altitude mer, le QNH les niveaux de vol et 1013,25 hPa donne zéro pied"
+      ],
+      "e": "Le QFE correspond à la pression locale au niveau de l'aérodrome, affichant 0 pied sur la piste. Le QNH ramène cette pression au niveau moyen de la mer selon l'ISA et indique l'altitude du terrain sur la piste. Le calage standard 1013,25 hPa (référence QNE) fournit les niveaux de vol.",
+      "h": "Associez QFE à la hauteur au-dessus du terrain, QNH à l'altitude par rapport à la mer et pression standard aux niveaux de vol."
+    },
+    "es": {
+      "q": "Con una aeronave detenida en la pista de un aeropuerto elevado, ¿qué marca el altímetro con QFE y con QNH, y qué ajuste proporciona los niveles de vuelo?",
+      "o": [
+        "QFE marca cero pies, QNH la elevación del campo y 1013,25 hPa ofrece los niveles de vuelo",
+        "QFE marca la elevación del campo, QNH cero pies y 1013,25 hPa ofrece la altura de pista",
+        "QFE marca los niveles de vuelo, QNH cero pies y la presión local ofrece la altitud media",
+        "QFE marca la altitud sobre el mar, QNH los niveles de vuelo y 1013,25 hPa ofrece cero pies"
+      ],
+      "e": "QFE es la presión local a nivel de pista y hace que el altímetro indique 0 pies sobre el terreno. QNH reduce ese valor al nivel medio del mar según la ISA, mostrando la elevación del aeropuerto en tierra. El ajuste estándar de 1013,25 hPa (referencia QNE) proporciona los niveles de vuelo.",
+      "h": "Relaciona QFE con altura sobre la pista, QNH con altitud sobre el nivel del mar y la presión estándar con niveles de vuelo."
+    },
+    "it": {
+      "q": "Con un velivolo fermo sulla pista di un aeroporto in quota, cosa indica l'altimetro con QFE e con QNH, e quale taratura fornisce i livelli di volo?",
+      "o": [
+        "QFE indica zero piedi, QNH l'elevazione del campo e 1013,25 hPa fornisce i livelli di volo",
+        "QFE indica l'elevazione del campo, QNH zero piedi e 1013,25 hPa fornisce l'altezza pista",
+        "QFE indica i livelli di volo, QNH zero piedi e la pressione locale fornisce l'altitudine",
+        "QFE indica la quota sul mare, QNH i livelli di volo e 1013,25 hPa fornisce zero piedi"
+      ],
+      "e": "Il QFE è la pressione locale a livello pista, quindi al suolo l'altimetro segna 0 piedi. Il QNH riduce il QFE al livello medio del mare secondo l'ISA e mostra l'elevazione dell'aeroporto. La taratura standard di 1013,25 hPa (riferimento QNE) fornisce invece i livelli di volo.",
+      "h": "Abbina QFE all'altezza sulla pista, QNH all'altitudine sul livello del mare e pressione standard ai livelli di volo."
+    },
+    "ru": {
+      "q": "Что показывает высотомер самолёта на полосе высокогорного аэродрома при установке QFE и QNH, и какая настройка задаёт эшелоны полёта?",
+      "o": [
+        "QFE даёт ноль футов, QNH — превышение аэродрома, а 1013,25 гПа задаёт эшелоны полёта",
+        "QFE даёт превышение аэродрома, QNH — ноль футов, а 1013,25 гПа задаёт высоту над полосой",
+        "QFE даёт эшелоны полёта, QNH — ноль футов, а местное давление задаёт высоту от моря",
+        "QFE даёт высоту от моря, QNH — эшелоны полёта, а 1013,25 гПа задаёт ноль футов"
+      ],
+      "e": "QFE — это местное давление на уровне порога ВПП, поэтому на полосе прибор показывает 0 футов. QNH приведено к среднему уровню моря по ISA и показывает превышение аэродрома. Стандартное давление 1013,25 гПа (связанное с QNE) используется для отсчёта эшелонов полёта.",
+      "h": "Соотнесите QFE с высотой над аэродромом, QNH с высотой над уровнем моря, а стандартное давление — с эшелонами."
+    },
+    "ar": {
+      "q": "عندما تقف طائرة على مدرج مطار مرتفع، ماذا يقرأ مقياس الارتفاع عند ضبطه على QFE مقابل QNH، وأي ضبط يعطي مستويات الطيران؟",
+      "o": [
+        "يعرض QFE صفر قدم ويعرض QNH ارتفاع المطار ويمنح ضبط 1013.25 هكتوباسكال مستويات الطيران",
+        "يعرض QFE ارتفاع المطار ويعرض QNH صفر قدم ويمنح ضبط 1013.25 هكتوباسكال ارتفاع المدرج",
+        "يعرض QFE مستويات الطيران ويعرض QNH صفر قدم ويمنح ضغط المدرج المحلي الارتفاع البحري",
+        "يعرض QFE الارتفاع البحري ويعرض QNH مستويات الطيران ويمنح ضبط 1013.25 هكتوباسكال صفراً"
+      ],
+      "e": "يمثّل QFE الضغط المحلي عند مستوى المدرج فيشير المقياس على الأرض إلى صفر قدم، بينما يُحوَّل QNH إلى مستوى سطح البحر وفق ISA فيعرض ارتفاع المطار عن البحر. أما الضبط القياسي 1013.25 هكتوباسكال المرتبط بمفهوم QNE فيُستخدم لقراءة مستويات الطيران.",
+      "h": "اربط QFE بالارتفاع فوق المدرج، وQNH بالارتفاع فوق سطح البحر، والضغط القياسي بمستويات الطيران."
+    }
+  },
+  {
+    "id": "met-24",
+    "topic": "met",
+    "tier": 5,
+    "answer": 3,
+    "source": "Temel Meteoroloji - Alçak Seviye Rüzgar Kayması",
+    "tr": {
+      "q": "İniş yaklaşmasındaki bir uçak 300 feet irtifada 30 knot baş rüzgarıyla uçarken rüzgar yönü değişmeden hızı aniden 10 knota düşerse hangi acil aerodinamik etki oluşur?",
+      "o": [
+        "Hava hızı ile kaldırma gücü aniden yükselir ve uçak yaklaşma hattının çok üzerine fırlar",
+        "Yere göre hız aniden azalırken tırmanış açısı keskin biçimde artar ve alçalış tamamen durur",
+        "Kaldırma gücü hiç değişmez çünkü rüzgar hızı kanat üzerindeki hava akışını etkilemez",
+        "Hava hızı ile kaldırma gücü aniden düşer ve uçak yaklaşma hattının altında irtifa kaybeder"
+      ],
+      "e": "2000 feet altında görülen alçak seviye rüzgar kayması (windshear), iniş ve kalkışta son derece tehlikelidir. Yaklaşma sırasında 30 knotluk baş rüzgarının aniden 10 knota düşmesi kanatlardan geçen bağıl hava akışını ve kaldırma gücünü anında azaltarak uçağın hızla irtifa kaybetmesine ve kaza-kırım riskine yol açar.",
+      "h": "Karşıdan esen rüzgarın aniden zayıflamasının kanatlar üzerindeki hava hızını ve kaldırma kuvvetini ilk anda nasıl etkilediğini düşünün."
+    },
+    "en": {
+      "q": "If an aircraft on final approach at 300 feet into a 30-knot headwind experiences a sudden windshear drop to a 10-knot headwind with no direction change, what immediate aerodynamic effect occurs?",
+      "o": [
+        "Airspeed and lift surge abruptly, forcing the aircraft to balloon high above the approach path",
+        "Ground speed drops sharply while climb angle increases steeply, halting descent to the runway",
+        "Lift remains totally unchanged because wind-speed drops do not alter airflow across the wings",
+        "Airspeed and lift drop abruptly, causing a sudden loss of altitude below the approach path"
+      ],
+      "e": "Low-level windshear below 2,000 feet is highly hazardous during takeoff and landing. When a 30-knot headwind suddenly falls to 10 knots on final approach, inertia prevents instant acceleration, so airspeed and lift drop abruptly and the aircraft loses altitude rapidly below the glide path.",
+      "h": "Think about how an abrupt loss of oncoming headwind immediately changes relative airflow over the wings before the aircraft can accelerate."
+    },
+    "de": {
+      "q": "Welcher unmittelbare aerodynamische Effekt tritt ein, wenn im Endanflug in 300 Fuß Höhe ein Gegenwind von 30 Knoten ohne Richtungswechsel plötzlich auf 10 Knoten abfällt?",
+      "o": [
+        "Fahrt und Auftrieb steigen schlagartig an, sodass das Flugzeug hoch über den Gleitpfad steigt",
+        "Die Geschwindigkeit über Grund sinkt stark und der Steigwinkel nimmt abrupt zu, der Sinkflug stoppt",
+        "Der Auftrieb bleibt völlig unverändert, da Windänderungen die Umströmung der Flügel nicht ändern",
+        "Fahrt und Auftrieb fallen schlagartig ab, sodass das Flugzeug unter dem Gleitpfad rasch Höhe verliert"
+      ],
+      "e": "Bodennahe Windscherung unter 2.000 Fuß ist bei Start und Landung besonders gefährlich. Fällt ein Gegenwind von 30 auf 10 Knoten plötzlich ab, sinken Eigengeschwindigkeit und Auftrieb sofort, sodass das Flugzeug abrupt an Höhe verliert.",
+      "h": "Überlegen Sie, wie ein plötzlicher Verlust an Gegenwind die Anströmung der Tragflächen noch vor einer Beschleunigung verändert."
+    },
+    "fr": {
+      "q": "Si un avion en approche finale à 300 pieds face à un vent de 30 nœuds subit une chute brutale à 10 nœuds sans changement de direction, quel effet aérodynamique immédiat survient ?",
+      "o": [
+        "La vitesse air et la portance bondissent brusquement, faisant remonter l'avion au-dessus du plan",
+        "La vitesse sol chute fortement tandis que l'angle de montée croît vite et bloque la descente",
+        "La portance reste totalement inchangée car la vitesse du vent ne modifie pas l'écoulement sur l'aile",
+        "La vitesse air et la portance chutent brusquement, provoquant une perte d'altitude sous le plan"
+      ],
+      "e": "Le cisaillement de vent à basse altitude sous 2 000 pieds menace gravement les phases de décollage et d'atterrissage. Une baisse soudaine du vent de face de 30 à 10 nœuds réduit aussitôt la vitesse air et la portance, entraînant une perte rapide d'altitude sous la trajectoire d'approche.",
+      "h": "Évaluez l'effet immédiat d'une perte soudaine de vent de face sur l'écoulement relatif autour des ailes avant toute accélération."
+    },
+    "es": {
+      "q": "Si una aeronave en aproximación final a 300 pies con viento en cara de 30 nudos sufre una caída súbita a 10 nudos sin cambio de dirección, ¿qué efecto aerodinámico inmediato se produce?",
+      "o": [
+        "La velocidad aérea y la sustentación suben de golpe y la aeronave asciende sobre la senda",
+        "La velocidad respecto al suelo baja bruscamente mientras el ángulo de ascenso frena el descenso",
+        "La sustentación permanece inalterada porque el cambio de viento no afecta al flujo en las alas",
+        "La velocidad aérea y la sustentación caen de golpe y la aeronave pierde altitud bajo la senda"
+      ],
+      "e": "La cizalladura de viento de bajo nivel por debajo de 2.000 pies es crítica en despegues y aterrizajes. Al caer súbitamente el viento en cara de 30 a 10 nudos, disminuyen de inmediato la velocidad aérea y la sustentación, provocando una brusca pérdida de altitud por debajo de la senda.",
+      "h": "Piensa en cómo una disminución repentina del viento de frente reduce el flujo relativo sobre las alas antes de que el avión acelere."
+    },
+    "it": {
+      "q": "Se un aeromobile in avvicinamento finale a 300 piedi con vento frontale di 30 nodi subisce un calo improvviso a 10 nodi senza cambio di direzione, quale effetto aerodinamico immediato si verifica?",
+      "o": [
+        "Velocità all'aria e portanza aumentano di colpo, spingendo il velivolo sopra il sentiero",
+        "La velocità al suolo cala subito mentre l'angolo di salita cresce arrestando la discesa",
+        "La portanza resta del tutto invariata perché il vento non modifica il flusso sulle ali",
+        "Velocità all'aria e portanza calano di colpo, causando una perdita di quota sotto il sentiero"
+      ],
+      "e": "Il windshear a bassa quota sotto i 2.000 piedi è particolarmente pericoloso in decollo e atterraggio. Se un vento frontale da 30 nodi scende all'improvviso a 10 nodi, velocità relativa e portanza diminuiscono bruscamente e il velivolo perde quota rapidamente sotto il sentiero di discesa.",
+      "h": "Considera come la perdita improvvisa di vento frontale alteri subito il flusso d'aria sulle ali prima che l'aereo possa accelerare."
+    },
+    "ru": {
+      "q": "Какой немедленный аэродинамический эффект возникнет, если при заходе на посадку на высоте 300 футов встречный ветер 30 узлов без смены направления внезапно ослабнет до 10 узлов?",
+      "o": [
+        "Воздушная скорость и подъёмная сила резко возрастут, уводя самолёт высоко над глиссадой",
+        "Путевая скорость резко упадёт, а угол набора вырастет, полностью прекратив снижение к полосе",
+        "Подъёмная сила совсем не изменится, так как скорость ветра не влияет на обтекание крыла",
+        "Воздушная скорость и подъёмная сила резко упадут, вызвав быструю потерю высоты ниже глиссады"
+      ],
+      "e": "Сдвиг ветра на малых высотах ниже 2000 футов крайне опасен на взлёте и посадке. Внезапное ослабление встречного ветра с 30 до 10 узлов мгновенно уменьшает воздушную скорость и подъёмную силу крыла, из-за чего самолёт резко теряет высоту ниже расчётной траектории.",
+      "h": "Оцените, как внезапное ослабление встречного потока мгновенно меняет скорость обтекания крыла до того, как самолёт успеет разогнаться."
+    },
+    "ar": {
+      "q": "إذا واجهت طائرة أثناء الاقتراب النهائي على ارتفاع 300 قدم هبوطاً مفاجئاً في الرياح المقابلة من 30 عقدة إلى 10 عقد دون تغيّر الاتجاه، فما الأثر الديناميكي الهوائي الفوري؟",
+      "o": [
+        "تقفز السرعة الهوائية والرفع فجأة فتندفع الطائرة عالياً فوق مسار الاقتراب المحدد",
+        "تهبط السرعة الأرضية بحدة وترتفع زاوية التسلق فجأة فيتوقف الهبوط نحو المدرج",
+        "يبقى الرفع ثابتاً تماماً لأن تغيّر سرعة الرياح لا يؤثر في تدفّق الهواء فوق الأجنحة",
+        "تهبط السرعة الهوائية والرفع فجأة فتفقد الطائرة ارتفاعها سريعاً دون مسار الاقتراب"
+      ],
+      "e": "يمثّل قصّ الرياح على الارتفاعات المنخفضة دون 2000 قدم خطراً شديداً في الإقلاع والهبوط. فعندما تنخفض الرياح المقابلة فجأة من 30 إلى 10 عقد تتراجع السرعة الهوائية وقوة الرفع فوراً، مما يؤدي إلى فقدان مفاجئ للارتفاع أسفل مسار الهبوط.",
+      "h": "فكّر في كيفية تأثير التراجع المفاجئ للرياح المقابلة على تدفّق الهواء النسبي فوق الأجنحة قبل أن تتمكّن الطائرة من التسارع."
+    }
+  },
+  {
+    "id": "met-25",
+    "topic": "met",
+    "tier": 5,
+    "answer": 2,
+    "source": "Temel Meteoroloji - Küresel Rüzgar ve Basınç Sistemleri",
+    "tr": {
+      "q": "Dünya'nın farklı ısınması ve kendi ekseni etrafında dönmesi sonucu oluşan küresel basınç kuşaklarında 30° ve 60° enlemleri ile Ekvator nasıl sınıflandırılır?",
+      "o": [
+        "30° enlemlerinde dinamik alçak, 60° enlemlerinde dinamik yüksek ve Ekvatorda termik yüksek basınç",
+        "30° enlemlerinde termik yüksek, 60° enlemlerinde termik alçak ve Kutuplarda dinamik alçak basınç",
+        "30° enlemlerinde dinamik yüksek, 60° enlemlerinde dinamik alçak ve Ekvatorda termik alçak basınç",
+        "30° enlemlerinde termik alçak, 60° enlemlerinde termik yüksek ve Ekvatorda dinamik yüksek basınç"
+      ],
+      "e": "Küresel atmosfer dolaşımında Ekvator'da ısınmaya bağlı termik alçak basınç, Kutuplarda ise soğumaya bağlı termik yüksek basınç merkezleri yer alır. Dünya'nın dönüşüne bağlı olarak 30° enlemlerinde dinamik yüksek basınç kuşağı, 60° enlemlerinde ise dinamik alçak basınç merkezleri oluşur.",
+      "h": "Isı kaynaklı termik kuşakların Ekvator ve Kutuplarda, Dünya'nın dönüşüyle ilişkili dinamik kuşakların ise orta enlem sınırlarında oluştuğunu ayırın."
+    },
+    "en": {
+      "q": "In Earth's global pressure system shaped by uneven heating and planetary rotation, how are the belts at 30° and 60° latitudes and the Equator classified?",
+      "o": [
+        "Dynamic low pressure at 30°, dynamic high pressure at 60°, and thermal high at the Equator",
+        "Thermal high pressure at 30°, thermal low pressure at 60°, and dynamic low at the Poles",
+        "Dynamic high pressure at 30°, dynamic low pressure at 60°, and thermal low at the Equator",
+        "Thermal low pressure at 30°, thermal high pressure at 60°, and dynamic high at the Equator"
+      ],
+      "e": "Global atmospheric circulation features a thermal low-pressure belt at the warm Equator and thermal high-pressure centers at the cold Poles. Driven by Earth's rotation, dynamic high-pressure belts develop around 30° latitude while dynamic low-pressure centers form near 60° latitude.",
+      "h": "Separate the heat-driven thermal zones at the Equator and Poles from the rotation-driven dynamic belts at 30° and 60°."
+    },
+    "de": {
+      "q": "Wie werden im globalen Drucksystem aus ungleicher Erwärmung und Erdrotation die Druckgürtel bei 30° und 60° Breite sowie am Äquator klassifiziert?",
+      "o": [
+        "Dynamischer Tiefdruck bei 30°, dynamischer Hochdruck bei 60° und thermisches Hoch am Äquator",
+        "Thermischer Hochdruck bei 30°, thermischer Tiefdruck bei 60° und dynamisches Tief an den Polen",
+        "Dynamischer Hochdruck bei 30°, dynamischer Tiefdruck bei 60° und thermisches Tief am Äquator",
+        "Thermischer Tiefdruck bei 30°, thermischer Hochdruck bei 60° und dynamisches Hoch am Äquator"
+      ],
+      "e": "In der globalen Zirkulation liegt am warmen Äquator ein thermischer Tiefdruckgürtel und an den kalten Polen thermischer Hochdruck. Durch die Erdrotation entstehen um 30° Breite dynamische Hochdruckgürtel und um 60° Breite dynamische Tiefdruckzentren.",
+      "h": "Trennen Sie die thermisch bedingten Druckgebiete an Äquator und Polen von den rotationsbedingten dynamischen Gürteln bei 30° und 60°."
+    },
+    "fr": {
+      "q": "Dans la circulation atmosphérique globale liée au réchauffement inégal et à la rotation terrestre, comment classe-t-on les ceintures à 30°, 60° et à l'équateur ?",
+      "o": [
+        "Basse pression dynamique à 30°, haute pression dynamique à 60° et haute thermique à l'équateur",
+        "Haute pression thermique à 30°, basse pression thermique à 60° et basse dynamique aux pôles",
+        "Haute pression dynamique à 30°, basse pression dynamique à 60° et basse thermique à l'équateur",
+        "Basse pression thermique à 30°, haute pression thermique à 60° et haute dynamique à l'équateur"
+      ],
+      "e": "La circulation globale associe une basse pression thermique à l'équateur et des hautes pressions thermiques aux pôles. Sous l'effet de la rotation terrestre, une ceinture de hautes pressions dynamiques se forme vers 30° et des basses pressions dynamiques vers 60° de latitude.",
+      "h": "Distinguez les zones thermiques liées aux températures extrêmes à l'équateur et aux pôles des ceintures dynamiques à 30° et 60°."
+    },
+    "es": {
+      "q": "En el sistema global de presiones moldeado por el calentamiento desigual y la rotación terrestre, ¿cómo se clasifican los cinturones en 30°, 60° y el ecuador?",
+      "o": [
+        "Baja presión dinámica en 30°, alta presión dinámica en 60° y alta térmica en el ecuador",
+        "Alta presión térmica en 30°, baja presión térmica en 60° y baja dinámica en los polos",
+        "Alta presión dinámica en 30°, baja presión dinámica en 60° y baja térmica en el ecuador",
+        "Baja presión térmica en 30°, alta presión térmica en 60° y alta dinámica en el ecuador"
+      ],
+      "e": "En la circulación global existe una baja presión térmica en el ecuador cálido y altas presiones térmicas en los polos fríos. Debido a la rotación de la Tierra se forman cinturones de altas presiones dinámicas en torno a 30° y bajas presiones dinámicas cerca de 60°.",
+      "h": "Diferencia las zonas térmicas del ecuador y los polos de los cinturones dinámicos generados por la rotación en 30° y 60°."
+    },
+    "it": {
+      "q": "Nel sistema barico globale determinato dal riscaldamento disuguale e dalla rotazione terrestre, come si classificano le fasce a 30°, 60° e all'equatore?",
+      "o": [
+        "Bassa pressione dinamica a 30°, alta pressione dinamica a 60° e alta termica all'equatore",
+        "Alta pressione termica a 30°, bassa pressione termica a 60° e bassa dinamica ai poli",
+        "Alta pressione dinamica a 30°, bassa pressione dinamica a 60° e bassa termica all'equatore",
+        "Bassa pressione termica a 30°, alta pressione termica a 60° e alta dinamica all'equatore"
+      ],
+      "e": "Nella circolazione globale l'equatore caldo ospita una fascia di bassa pressione termica e i poli freddi centri di alta pressione termica. Per effetto della rotazione terrestre si formano fasce di alta pressione dinamica intorno ai 30° e centri di bassa pressione dinamica attorno ai 60°.",
+      "h": "Separa le fasce termiche di equatore e poli dai sistemi dinamici legati alla rotazione terrestre a 30° e 60° di latitudine."
+    },
+    "ru": {
+      "q": "Как в глобальной системе давления, формируемой неравномерным нагревом и вращением Земли, классифицируются пояса на широтах 30°, 60° и на экваторе?",
+      "o": [
+        "Динамически низкое на 30°, динамически высокое на 60° и термически высокое на экваторе",
+        "Термически высокое на 30°, термически низкое на 60° и динамически низкое на полюсах",
+        "Динамически высокое на 30°, динамически низкое на 60° и термически низкое на экваторе",
+        "Термически низкое на 30°, термически высокое на 60° и динамически высокое на экваторе"
+      ],
+      "e": "В глобальной циркуляции атмосферы на тёплом экваторе расположен пояс термически низкого давления, а на холодных полюсах — термически высокого. Из-за вращения Земли около 30° широты формируются пояса динамически высокого давления, а около 60° — динамически низкого.",
+      "h": "Разграничьте термические пояса экватора и полюсов и динамические пояса на 30° и 60°, связанные с вращением Земли."
+    },
+    "ar": {
+      "q": "في منظومة الضغط الجوي العالمية الناتجة عن التفاوت الحراري ودوران الأرض، كيف تُصنَّف نطاقات الضغط عند خطي عرض 30° و60° وخط الاستواء؟",
+      "o": [
+        "ضغط منخفض ديناميكي عند 30° ومرتفع ديناميكي عند 60° ومرتفع حراري عند الاستواء",
+        "ضغط مرتفع حراري عند 30° ومنخفض حراري عند 60° ومنخفض ديناميكي عند القطبين",
+        "ضغط مرتفع ديناميكي عند 30° ومنخفض ديناميكي عند 60° ومنخفض حراري عند الاستواء",
+        "ضغط منخفض حراري عند 30° ومرتفع حراري عند 60° ومرتفع ديناميكي عند الاستواء"
+      ],
+      "e": "يوجد في الدوران الجوي العالمي نطاق ضغط منخفض حراري عند خط الاستواء الدافئ ومراكز ضغط مرتفع حراري عند القطبين الباردين. وبفعل دوران الأرض يتكوّن نطاق ضغط مرتفع ديناميكي قرب 30° ومراكز ضغط منخفض ديناميكي قرب 60°.",
+      "h": "ميّز بين النطاقات الحرارية عند الاستواء والقطبين وبين النطاقات الديناميكية المرتبطة بدوران الأرض عند 30° و60°."
+    }
   }
 ]

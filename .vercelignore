@@ -1,0 +1,10 @@
+# Yalnızca yerel geliştirme araçları ve Admin Paneli — Vercel deploy'una dahil edilmez
+admin.html
+css/admin.css
+js/admin.js
+server.py
+baslat.bat
+tools/
+data/
+__pycache__/
+*.pyc

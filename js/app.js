@@ -16,12 +16,16 @@
   };
 
   const AI_CORE_TOPICS = new Set(["dla", "dlb", "dm", "ops", "genai"]);
+  const AVATARS = ["🧠", "🤖", "🧬", "🚀", "🦉", "⚡", "👑", "🛸"];
 
   const STORAGE_KEYS = {
     lang: "kyz_lang",
     sound: "kyz_sound",
     musicStyle: "kyz_music_style",
     autoRead: "kyz_auto_read",
+    audioMix: "kyz_audio_mix",
+    playerProfile: "kyz_player_profile",
+    wrongIds: "kyz_wrong_ids",
     theme: "kyz_theme",
     bestXp: "kyz_best_xp",
     bestRankIdx: "kyz_best_rank_idx",
@@ -44,10 +48,12 @@
     };
     const fileCfg = (window.GAME_CONFIG && typeof window.GAME_CONFIG === "object") ? window.GAME_CONFIG : {};
     let localCfg = {};
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.adminConfig);
-      if (raw) localCfg = JSON.parse(raw) || {};
-    } catch (_) {}
+    if (isLocalEnvironment()) {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.adminConfig);
+        if (raw) localCfg = JSON.parse(raw) || {};
+      } catch (_) {}
+    }
 
     const merged = Object.assign({}, defaults, fileCfg, localCfg);
     merged.tierSeconds = Object.assign({}, defaults.tierSeconds, fileCfg.tierSeconds || {}, localCfg.tierSeconds || {});
@@ -62,7 +68,10 @@
     lang: "tr",
     theme: "dark", // "dark" | "light"
     autoRead: true,
+    player: { name: "", avatar: "🧠" },
+    draftAvatar: "🧠",
     mode: "all",
+    questionStartedAt: 0,
     screen: "home", // "home" | "quiz" | "result"
     deck: [],
     sparesByTier: { 1: [], 2: [], 3: [], 4: [], 5: [] },
@@ -101,6 +110,29 @@
     btnThemeToggle: $("btn-theme-toggle"),
     themeIcon: $("theme-icon"),
     themeLabel: $("theme-label"),
+    linkAdmin: $("link-admin"),
+    btnProfile: $("btn-profile"),
+    topbarAvatar: $("topbar-avatar"),
+    topbarPlayerName: $("topbar-player-name"),
+    btnRules: $("btn-rules"),
+    btnScores: $("btn-scores"),
+    btnNotebook: $("btn-notebook"),
+    notebookBadge: $("notebook-badge"),
+    topbarMixerWrap: $("topbar-mixer-wrap"),
+    btnMixer: $("btn-mixer"),
+    mixerPopover: $("mixer-popover"),
+    mixStyleFun: $("mix-style-fun"),
+    mixStyleTension: $("mix-style-tension"),
+    mixStyleCustom: $("mix-style-custom"),
+    mixMaster: $("mix-master"),
+    mixMusic: $("mix-music"),
+    mixSfx: $("mix-sfx"),
+    mixValMaster: $("mix-val-master"),
+    mixValMusic: $("mix-val-music"),
+    mixValSfx: $("mix-val-sfx"),
+    mixAutoRead: $("mix-auto-read"),
+    btnFullscreen: $("btn-fullscreen"),
+    fullscreenIcon: $("fullscreen-icon"),
     btnSoundTop: $("btn-sound-top"),
     btnSoundHome: $("btn-sound-home"),
     soundLabelTop: $("sound-label-top"),
@@ -153,8 +185,10 @@
     rankupIcon: $("rankup-icon"),
     rankupBadge: $("rankup-badge"),
     rankupXp: $("rankup-xp"),
+    rankupPlayerLine: $("rankup-player-line"),
     rankupTitle: $("rankup-title"),
     rankupMsg: $("rankup-msg"),
+    rankupTelemetry: $("rankup-telemetry"),
     rankupNext: $("rankup-next"),
     rankupProgressFill: $("rankup-progress-fill"),
     feedbackStatus: $("feedback-status"),
@@ -169,12 +203,15 @@
     resultShowcase: $("result-showcase"),
     resultOrb: $("result-orb"),
     resultKicker: $("result-kicker"),
+    resultPlayerGreeting: $("result-player-greeting"),
     resultBannerLabel: $("result-banner-label"),
     resultGiantTitle: $("result-giant-title"),
     resultSubMessage: $("result-sub-message"),
+    resultTelemetry: $("result-telemetry"),
     btnReplayResultAudio: $("btn-replay-result-audio"),
     replayAudioIcon: $("replay-audio-icon"),
     replayAudioLabel: $("replay-audio-label"),
+    btnAnnounceTitleVoice: $("btn-announce-title-voice"),
     resultHeading: $("result-heading"),
     resScore: $("res-score"),
     resCorrect: $("res-correct"),
@@ -187,21 +224,46 @@
     modalTitle: $("modal-title"),
     modalDesc: $("modal-desc"),
     modalCancel: $("modal-cancel"),
-    modalConfirm: $("modal-confirm")
+    modalConfirm: $("modal-confirm"),
+    profileModal: $("profile-modal"),
+    profileForm: $("profile-form"),
+    profileNameInput: $("profile-name-input"),
+    avatarGrid: $("avatar-grid"),
+    rulesModal: $("rules-modal"),
+    scoresModal: $("scores-modal"),
+    scBestXp: $("sc-best-xp"),
+    scBestRank: $("sc-best-rank"),
+    scGames: $("sc-games"),
+    scAvgAcc: $("sc-avg-acc"),
+    scoresHistoryList: $("scores-history-list"),
+    notebookModal: $("notebook-modal"),
+    btnPracticeWrong: $("btn-practice-wrong"),
+    btnPracticeWrongLbl: $("btn-practice-wrong-lbl"),
+    btnClearWrong: $("btn-clear-wrong"),
+    notebookList: $("notebook-list")
   };
 
   /* ==================== HELPERS ==================== */
+  function isLocalEnvironment() {
+    const proto = (window.location.protocol || "").toLowerCase();
+    const host = (window.location.hostname || "").toLowerCase();
+    if (proto === "file:") return true;
+    return host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
+  }
+
   function getBank() {
     let list = Array.isArray(window.QUESTION_BANK) ? window.QUESTION_BANK : [];
-    try {
-      const raw = localStorage.getItem(STORAGE_KEYS.adminQuestions);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        if (Array.isArray(parsed) && parsed.length > 0) {
-          list = parsed;
+    if (isLocalEnvironment()) {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEYS.adminQuestions);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          if (Array.isArray(parsed) && parsed.length > 0) {
+            list = parsed;
+          }
         }
-      }
-    } catch (_) {}
+      } catch (_) {}
+    }
     return list.filter((q) => q && !q.disabled);
   }
 
@@ -238,7 +300,7 @@
 
   function saveSeenIds(set) {
     try {
-      const arr = Array.from(set).slice(-90);
+      const arr = Array.from(set).slice(-400);
       localStorage.setItem(STORAGE_KEYS.seen, JSON.stringify(arr));
     } catch (_) {}
   }
@@ -323,9 +385,90 @@
     return lvlIdx;
   }
 
+  /* ==================== PLAYER PROFILE & MISTAKES NOTEBOOK ==================== */
+  function getDisplayPlayerName() {
+    const clean = (state.player.name || "").trim();
+    return clean || t("defaultPlayerName");
+  }
+
+  function loadPlayerProfile() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.playerProfile);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed && typeof parsed === "object") {
+          state.player.name = typeof parsed.name === "string" ? parsed.name.slice(0, 24) : "";
+          if (AVATARS.includes(parsed.avatar)) state.player.avatar = parsed.avatar;
+        }
+      }
+    } catch (_) {}
+  }
+
+  function savePlayerProfile(name, avatar) {
+    state.player.name = String(name || "").trim().slice(0, 24);
+    state.player.avatar = AVATARS.includes(avatar) ? avatar : "🧠";
+    try {
+      localStorage.setItem(STORAGE_KEYS.playerProfile, JSON.stringify(state.player));
+    } catch (_) {}
+    syncProfileUI();
+  }
+
+  function syncProfileUI() {
+    if (el.topbarAvatar) el.topbarAvatar.textContent = state.player.avatar;
+    if (el.topbarPlayerName) el.topbarPlayerName.textContent = getDisplayPlayerName();
+  }
+
+  function loadWrongIds() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.wrongIds);
+      const arr = raw ? JSON.parse(raw) : [];
+      return Array.isArray(arr) ? arr : [];
+    } catch (_) {
+      return [];
+    }
+  }
+
+  function saveWrongIds(ids) {
+    try {
+      localStorage.setItem(STORAGE_KEYS.wrongIds, JSON.stringify(Array.from(new Set(ids))));
+    } catch (_) {}
+    syncNotebookBadge();
+  }
+
+  function recordWrongQuestionId(qid) {
+    const arr = loadWrongIds().filter((id) => id !== qid);
+    arr.unshift(qid);
+    saveWrongIds(arr);
+  }
+
+  function clearWrongQuestionId(qid) {
+    const arr = loadWrongIds().filter((id) => id !== qid);
+    saveWrongIds(arr);
+  }
+
+  function syncNotebookBadge() {
+    if (!el.notebookBadge) return;
+    const bankIds = new Set(getBank().map((q) => q.id));
+    const count = loadWrongIds().filter((id) => bankIds.has(id)).length;
+    el.notebookBadge.textContent = String(count);
+    el.notebookBadge.classList.toggle("hidden", count === 0);
+  }
+
   /* ==================== DECK BUILDER ==================== */
   function buildQuizDeck(mode) {
     const bank = getBank();
+
+    if (mode === "wrong") {
+      const wrongIds = new Set(loadWrongIds());
+      const wrongPool = shuffle(bank.filter((q) => wrongIds.has(q.id)))
+        .sort((a, b) => a.tier - b.tier)
+        .slice(0, 15);
+      return {
+        deck: wrongPool,
+        sparesByTier: { 1: [], 2: [], 3: [], 4: [], 5: [] }
+      };
+    }
+
     const allowedTopics = new Set(MODE_TOPICS[mode] || MODE_TOPICS.all);
     const pool = bank.filter((q) => allowedTopics.has(q.topic));
     const seen = loadSeenIds();
@@ -519,6 +662,12 @@
       if (typeof val === "string") node.textContent = val;
     });
 
+    document.querySelectorAll("[data-i18n-title]").forEach((node) => {
+      const key = node.getAttribute("data-i18n-title");
+      const val = t(key);
+      if (typeof val === "string") node.setAttribute("title", val);
+    });
+
     // Active states on language buttons + current flag on "Diller" tabs
     document.querySelectorAll("[data-lang]").forEach((btn) => {
       btn.classList.toggle("active", btn.dataset.lang === state.lang);
@@ -530,8 +679,11 @@
 
     syncSoundUI();
     syncThemeUI();
+    syncProfileUI();
+    syncNotebookBadge();
     syncVoiceUI();
     syncMusicStyleUI();
+    syncMixerUI();
     renderModeCards();
     el.statBankCount.textContent = formatNumber(getBank().length);
     el.statBestScore.textContent = `${formatNumber(getBestXp())} XP`;
@@ -585,6 +737,32 @@
       }
     }
     if (el.btnClearMp3) el.btnClearMp3.classList.toggle("hidden", !hasCustom);
+    syncMixerUI();
+  }
+
+  function setMixerPopoverOpen(open) {
+    if (!el.mixerPopover || !el.btnMixer) return;
+    el.mixerPopover.classList.toggle("hidden", !open);
+    el.btnMixer.setAttribute("aria-expanded", String(open));
+    if (open) syncMixerUI();
+  }
+
+  function syncMixerUI() {
+    const style = window.StudioAudio.musicStyle;
+    const hasCustom = Boolean(window.StudioAudio.customTrackName);
+    if (el.mixStyleFun) el.mixStyleFun.classList.toggle("active", style === "fun");
+    if (el.mixStyleTension) el.mixStyleTension.classList.toggle("active", style === "tension");
+    if (el.mixStyleCustom) {
+      el.mixStyleCustom.classList.toggle("hidden", !hasCustom);
+      el.mixStyleCustom.classList.toggle("active", style === "custom" && hasCustom);
+    }
+    if (el.mixMaster) el.mixMaster.value = String(window.StudioAudio.masterVol);
+    if (el.mixMusic) el.mixMusic.value = String(window.StudioAudio.musicVol);
+    if (el.mixSfx) el.mixSfx.value = String(window.StudioAudio.sfxVol);
+    if (el.mixValMaster) el.mixValMaster.textContent = `${Math.round(window.StudioAudio.masterVol * 100)}%`;
+    if (el.mixValMusic) el.mixValMusic.textContent = `${Math.round(window.StudioAudio.musicVol * 100)}%`;
+    if (el.mixValSfx) el.mixValSfx.textContent = `${Math.round(window.StudioAudio.sfxVol * 100)}%`;
+    if (el.mixAutoRead) el.mixAutoRead.checked = Boolean(state.autoRead);
   }
 
   function syncVoiceUI(isSpeaking = window.StudioAudio.speaking) {
@@ -685,16 +863,19 @@
   }
 
   /* ==================== QUIZ FLOW ==================== */
-  function startNewGame() {
+  function startNewGame(overrideMode = null) {
     const bank = getBank();
     if (!bank.length) {
       alert("Soru bankası henüz yüklenmedi.");
       return;
     }
 
+    const activeMode = typeof overrideMode === "string" ? overrideMode : state.mode;
+    const { deck, sparesByTier } = buildQuizDeck(activeMode);
+    if (!deck.length) return;
+
     window.StudioAudio.stopSpeech();
     window.StudioAudio.playClick();
-    const { deck, sparesByTier } = buildQuizDeck(state.mode);
     state.deck = deck;
     state.sparesByTier = sparesByTier;
     state.currentIndex = 0;
@@ -756,6 +937,7 @@
     renderCurrentQuestionTextOnly();
     const cfg = getActiveConfig();
     const secs = Number(cfg.tierSeconds[String(q.tier)]) || TIER_SECONDS[q.tier] || 35;
+    state.questionStartedAt = Date.now();
     startTimer(secs);
 
     // Automatically read the question aloud in the selected language
@@ -924,7 +1106,13 @@
     buttons[q.answer].classList.add("correct");
     buttons[q.answer].querySelector(".option-status-icon").textContent = "✓";
 
-    state.history.push({ question: q, chosenIdx: -1, correct: false });
+    state.history.push({
+      question: q,
+      chosenIdx: -1,
+      correct: false,
+      elapsedSec: state.timerMax || 30
+    });
+    recordWrongQuestionId(q.id);
     state.lastOutcome = { kind: "timeout", chosenIdx: -1 };
     window.StudioAudio.playWrong();
     renderFeedbackPanel();
@@ -966,32 +1154,50 @@
     state.doubleDipSecondChance = false;
     syncJokerButtons();
 
+    const elapsedSec = Math.max(1, Math.round((Date.now() - (state.questionStartedAt || Date.now())) / 1000));
+    const ranks = t("ranks");
+    const playerName = getDisplayPlayerName();
+
     if (isCorrect) {
       buttons[chosenIdx].classList.add("correct");
       buttons[chosenIdx].querySelector(".option-status-icon").textContent = "✓";
+      clearWrongQuestionId(q.id);
+
       const lvlNum = state.currentIndex + 1;
-      const isGrandWin = lvlNum >= state.deck.length;
+      const isFullRun = state.deck.length >= 15;
+      const isGrandWin = isFullRun && lvlNum >= state.deck.length;
       const cfg = getActiveConfig();
       const isMilestone = cfg.safeLevels.includes(lvlNum);
+      const earnedRank = ranks[Math.min(14, lvlNum - 1)] || "";
 
       // Passing configured unlock milestone (default Level 10) unlocks x2 Double Dip!
-      if (cfg.doubleEnabled && lvlNum >= cfg.doubleUnlockLevel && !state.doubleUnlocked && !isGrandWin) {
+      if (cfg.doubleEnabled && lvlNum >= cfg.doubleUnlockLevel && !state.doubleUnlocked && lvlNum < state.deck.length) {
         state.doubleUnlocked = true;
         state.doubleJustUnlocked = true;
       }
 
       window.StudioAudio.playCorrect(isMilestone, isGrandWin, lvlNum);
       celebrateRankUp(lvlNum);
+
+      // Always announce earned rank title aloud ("ne olursa olsun seslendirilsin ünvanı")
+      if (!isGrandWin && lvlNum < state.deck.length && earnedRank) {
+        window.StudioAudio.speakRankAnnouncement(
+          state.lang,
+          t("rankVoiceMid", { name: playerName, rank: earnedRank }),
+          isMilestone ? 680 : 420
+        );
+      }
     } else {
       buttons[chosenIdx].classList.add("wrong");
       buttons[chosenIdx].querySelector(".option-status-icon").textContent = "✕";
       buttons[q.answer].classList.add("correct");
       buttons[q.answer].querySelector(".option-status-icon").textContent = "✓";
+      recordWrongQuestionId(q.id);
       window.StudioAudio.playWrong();
     }
 
-    state.history.push({ question: q, chosenIdx, correct: isCorrect });
-    state.lastOutcome = { kind: isCorrect ? "correct" : "wrong", chosenIdx };
+    state.history.push({ question: q, chosenIdx, correct: isCorrect, elapsedSec });
+    state.lastOutcome = { kind: isCorrect ? "correct" : "wrong", chosenIdx, elapsedSec };
     renderLadder();
     renderFeedbackPanel();
   }
@@ -1030,8 +1236,27 @@
         el.rankupIcon.textContent = RANK_ICONS[idx] || "🌟";
         el.rankupBadge.textContent = t("rankUpBadge", { lvl: lvlNum });
         el.rankupXp.textContent = `${formatNumber(xpList[idx] || 0)} XP`;
+        if (el.rankupPlayerLine) {
+          el.rankupPlayerLine.textContent = `${state.player.avatar} ${t("celebratePlayer", { name: getDisplayPlayerName() })}`;
+        }
         el.rankupTitle.textContent = ranks[idx] || "";
         el.rankupMsg.textContent = (Array.isArray(congrats) && congrats[idx]) ? congrats[idx] : t("celebrateSub");
+
+        if (el.rankupTelemetry) {
+          const secs = (state.lastOutcome && state.lastOutcome.elapsedSec) || 1;
+          const speedText = secs <= 8 ? t("teleSpeedFast", { s: secs }) : t("teleSpeedNormal", { s: secs });
+          const safeXpNow = getSafeXp(lvlNum);
+          const safeText = safeXpNow > 0 ? `${formatNumber(safeXpNow)} XP` : t("teleNoVaultYet");
+          const totalJokers = getActiveConfig().doubleEnabled ? 5 : 4;
+          const usedJokers = Object.values(state.jokers).filter(Boolean).length;
+          const jokersLeft = Math.max(0, totalJokers - usedJokers);
+          el.rankupTelemetry.innerHTML = `
+            <div class="tele-chip"><span class="tele-lbl">${escapeHtml(t("teleAnswerSpeed"))}</span><strong class="tele-val">⚡ ${escapeHtml(speedText)}</strong></div>
+            <div class="tele-chip"><span class="tele-lbl">${escapeHtml(t("teleStreak"))}</span><strong class="tele-val">🔥 ${lvlNum} / ${state.deck.length || 15}</strong></div>
+            <div class="tele-chip"><span class="tele-lbl">${escapeHtml(t("teleSafeVault"))}</span><strong class="tele-val">🛡️ ${escapeHtml(safeText)}</strong></div>
+            <div class="tele-chip"><span class="tele-lbl">${escapeHtml(t("teleJokersLeft"))}</span><strong class="tele-val">🃏 ${jokersLeft}</strong></div>
+          `;
+        }
 
         if (lvlNum >= state.deck.length) {
           el.rankupNext.textContent = t("rankUpMaxReached");
@@ -1365,15 +1590,16 @@
     const totalPlayed = state.history.length;
     const xpList = window.I18N.LEVEL_XP;
     const ranks = t("ranks");
+    const isFullRun = (state.deck.length || 15) >= 15;
 
     let earnedXp = 0;
     let achievedRankIdx = correctCount > 0 ? Math.min(ranks.length - 1, correctCount - 1) : -1;
 
-    if (state.endReason === "win") {
+    if (state.endReason === "win" && isFullRun) {
       earnedXp = xpList[xpList.length - 1];
       achievedRankIdx = ranks.length - 1;
-    } else if (state.endReason === "walk") {
-      earnedXp = correctCount > 0 ? xpList[correctCount - 1] : 0;
+    } else if (state.endReason === "walk" || state.endReason === "win") {
+      earnedXp = correctCount > 0 ? xpList[Math.min(14, correctCount - 1)] : 0;
     } else {
       earnedXp = getSafeXp(correctCount);
     }
@@ -1382,12 +1608,26 @@
     return { correctCount, totalPlayed, earnedXp, rankTitle, achievedRankIdx };
   }
 
-  function playResultFeedbackSound(correctCount) {
+  function buildRankAnnouncementText(correctCount, rankTitle) {
+    const name = getDisplayPlayerName();
     if (correctCount === 0) {
-      window.StudioAudio.playConsolation(state.lang, t("consolationTitle"));
+      return t("rankVoiceZero", { name, rank: rankTitle });
+    }
+    if (state.endReason === "win" && (state.deck.length || 15) >= 15) {
+      return t("rankVoiceGrandWin", { name, rank: rankTitle });
+    }
+    return t("rankVoiceFinish", { name, rank: rankTitle });
+  }
+
+  function playResultFeedbackSound(correctCount, rankTitle) {
+    const announcement = buildRankAnnouncementText(correctCount, rankTitle);
+    if (correctCount === 0) {
+      window.StudioAudio.playConsolation(state.lang, t("consolationTitle"), true);
+      window.StudioAudio.speakRankAnnouncement(state.lang, announcement, 420);
     } else {
       const intensity = (state.endReason === "win" || correctCount >= 10) ? 3 : correctCount >= 5 ? 2 : 1;
-      window.StudioAudio.playApplause(intensity);
+      window.StudioAudio.playApplause(intensity, true);
+      window.StudioAudio.speakRankAnnouncement(state.lang, announcement, 520);
     }
   }
 
@@ -1400,15 +1640,19 @@
 
     const accuracy = totalPlayed > 0 ? Math.round((correctCount / totalPlayed) * 100) : 0;
     const usedJokers = Object.values(state.jokers).filter(Boolean).length;
+    const totalJokers = getActiveConfig().doubleEnabled ? 5 : 4;
+    const playerName = getDisplayPlayerName();
     if (shouldCelebrate) {
       recordRunHistory({
         ts: new Date().toISOString(),
-        mode: state.mode,
+        player: `${state.player.avatar} ${playerName}`,
+        mode: state.deck.length < 15 && state.history.length ? "wrong" : state.mode,
         correct: correctCount,
         total: state.deck.length || 15,
         xp: earnedXp,
         rank: rankTitle,
         reason: state.endReason || "lose",
+        accuracy,
         jokersUsed: usedJokers
       });
     }
@@ -1416,6 +1660,27 @@
 
     el.resultShowcase.classList.toggle("is-consolation", isConsolation);
     el.resultShowcase.classList.toggle("is-celebration", !isConsolation);
+
+    if (el.resultPlayerGreeting) {
+      const greetText = isConsolation
+        ? t("consolationPlayer", { name: playerName })
+        : t("celebratePlayer", { name: playerName });
+      el.resultPlayerGreeting.textContent = `${state.player.avatar} ${greetText}`;
+    }
+
+    if (el.resultTelemetry) {
+      const rightTimes = state.history.filter((h) => h.correct && h.elapsedSec).map((h) => h.elapsedSec);
+      const fastest = rightTimes.length ? `${Math.min(...rightTimes)} sn` : "—";
+      const safeVault = getSafeXp(correctCount);
+      const safeStr = safeVault > 0 ? `${formatNumber(safeVault)} XP` : t("teleNoVaultYet");
+      const summitPct = Math.round(((achievedRankIdx + 1) / 15) * 100);
+      el.resultTelemetry.innerHTML = `
+        <div class="res-tele-box"><span class="res-tele-lbl">${escapeHtml(t("teleContestant"))}</span><strong class="res-tele-val">${escapeHtml(state.player.avatar)} ${escapeHtml(playerName)}</strong></div>
+        <div class="res-tele-box"><span class="res-tele-lbl">${escapeHtml(t("teleFastestAnswer"))}</span><strong class="res-tele-val">⚡ ${escapeHtml(fastest)}</strong></div>
+        <div class="res-tele-box"><span class="res-tele-lbl">${escapeHtml(t("teleSafeVault"))}</span><strong class="res-tele-val">🛡️ ${escapeHtml(safeStr)}</strong></div>
+        <div class="res-tele-box"><span class="res-tele-lbl">${escapeHtml(t("teleSummitPath"))}</span><strong class="res-tele-val">🚀 ${summitPct}% (${Math.max(0, totalJokers - usedJokers)}/${totalJokers} 🃏)</strong></div>
+      `;
+    }
 
     if (isConsolation) {
       el.resultOrb.textContent = "💪";
@@ -1427,7 +1692,7 @@
       el.replayAudioIcon.textContent = "🔊";
       el.replayAudioLabel.textContent = t("replayConsolationVoice");
       if (shouldCelebrate) {
-        playResultFeedbackSound(0);
+        playResultFeedbackSound(0, rankTitle);
       }
     } else {
       const congratsList = t("rankCongrats");
@@ -1457,7 +1722,7 @@
 
       if (shouldCelebrate) {
         const intensity = (state.endReason === "win" || correctCount >= 10) ? 3 : correctCount >= 5 ? 2 : 1;
-        playResultFeedbackSound(correctCount);
+        playResultFeedbackSound(correctCount, rankTitle);
         launchGrandCelebration(intensity);
       }
     }
@@ -1497,6 +1762,139 @@
   function closeConfirmModal() {
     state.modalAction = null;
     el.confirmModal.classList.add("hidden");
+  }
+
+  /* ==================== STUDIO MODALS (PROFILE, RULES, SCORES, NOTEBOOK, FULLSCREEN) ==================== */
+  function openStudioModal(modalEl) {
+    if (!modalEl) return;
+    setTopbarLangMenuOpen(false);
+    setMixerPopoverOpen(false);
+    modalEl.classList.remove("hidden");
+  }
+
+  function closeAllStudioModals() {
+    [el.profileModal, el.rulesModal, el.scoresModal, el.notebookModal].forEach((m) => {
+      if (m) m.classList.add("hidden");
+    });
+  }
+
+  function renderProfileModal() {
+    state.draftAvatar = state.player.avatar;
+    if (el.profileNameInput) el.profileNameInput.value = state.player.name || "";
+    if (el.avatarGrid) {
+      el.avatarGrid.innerHTML = "";
+      AVATARS.forEach((av) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "avatar-choice" + (av === state.draftAvatar ? " active" : "");
+        btn.textContent = av;
+        btn.addEventListener("click", () => {
+          window.StudioAudio.playClick();
+          state.draftAvatar = av;
+          el.avatarGrid.querySelectorAll(".avatar-choice").forEach((b) => {
+            b.classList.toggle("active", b.textContent === av);
+          });
+        });
+        el.avatarGrid.appendChild(btn);
+      });
+    }
+  }
+
+  function renderScoresModal() {
+    const ranks = t("ranks");
+    const bestXp = getBestXp();
+    const bestIdx = getBestRankIdx();
+    const games = getGamesPlayed();
+    let runs = [];
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.runHistory);
+      const parsed = raw ? JSON.parse(raw) : [];
+      if (Array.isArray(parsed)) runs = parsed;
+    } catch (_) {}
+
+    if (el.scBestXp) el.scBestXp.textContent = `${formatNumber(bestXp)} XP`;
+    if (el.scBestRank) el.scBestRank.textContent = bestIdx >= 0 && ranks[bestIdx] ? ranks[bestIdx] : t("noRank");
+    if (el.scGames) el.scGames.textContent = formatNumber(games);
+
+    let avgAcc = 0;
+    if (runs.length > 0) {
+      const sum = runs.reduce((acc, r) => acc + (typeof r.accuracy === "number" ? r.accuracy : Math.round(((r.correct || 0) / (r.total || 15)) * 100)), 0);
+      avgAcc = Math.round(sum / runs.length);
+    }
+    if (el.scAvgAcc) el.scAvgAcc.textContent = `${avgAcc}%`;
+
+    if (el.scoresHistoryList) {
+      if (runs.length === 0) {
+        el.scoresHistoryList.innerHTML = `<div class="empty-studio-msg">${escapeHtml(t("scoresNoRuns"))}</div>`;
+      } else {
+        const modesMeta = t("modes");
+        el.scoresHistoryList.innerHTML = runs.slice(0, 12).map((r) => {
+          const dt = r.ts ? new Date(r.ts).toLocaleString(state.lang === "ar" ? "ar-EG" : state.lang) : "—";
+          const modeLabel = r.mode === "wrong"
+            ? t("modeWrongBadge")
+            : ((modesMeta[r.mode] && modesMeta[r.mode].name) || r.mode);
+          const who = r.player || `${state.player.avatar} ${getDisplayPlayerName()}`;
+          return `
+            <div class="history-run-row">
+              <div>
+                <strong>${escapeHtml(who)}</strong> • <span>${escapeHtml(r.rank || t("noRank"))}</span>
+                <div style="font-size:0.74rem;color:var(--text-muted);margin-top:2px;">${escapeHtml(modeLabel)} • ${escapeHtml(dt)}</div>
+              </div>
+              <div style="text-align:end;white-space:nowrap;">
+                <strong style="color:var(--cyan);">${formatNumber(r.xp || 0)} XP</strong>
+                <div style="font-size:0.74rem;color:var(--green-bright);font-weight:700;">${r.correct || 0} / ${r.total || 15}</div>
+              </div>
+            </div>
+          `;
+        }).join("");
+      }
+    }
+  }
+
+  function renderNotebookModal() {
+    const bank = getBank();
+    const byId = new Map(bank.map((q) => [q.id, q]));
+    const items = loadWrongIds().map((id) => byId.get(id)).filter(Boolean);
+
+    if (el.btnPracticeWrong) el.btnPracticeWrong.disabled = items.length === 0;
+    if (el.btnClearWrong) el.btnClearWrong.disabled = items.length === 0;
+    if (el.btnPracticeWrongLbl) el.btnPracticeWrongLbl.textContent = t("notebookPracticeBtn", { n: items.length });
+
+    if (el.notebookList) {
+      if (items.length === 0) {
+        el.notebookList.innerHTML = `<div class="empty-studio-msg">${escapeHtml(t("notebookEmpty"))}</div>`;
+      } else {
+        el.notebookList.innerHTML = items.map((q) => {
+          const loc = q[state.lang] || q.tr;
+          return `
+            <div class="wrong-item-card">
+              <div class="wrong-item-body">
+                <div class="wrong-item-q">${escapeHtml(loc.q)}</div>
+                <div class="wrong-item-a">${escapeHtml(t("correctAnswerPrefix"))} ${LETTERS[q.answer]}) ${escapeHtml(loc.o[q.answer])}</div>
+                <div class="wrong-item-e">${escapeHtml(loc.e)}</div>
+              </div>
+              <button type="button" class="btn-got-it" data-clear-wrong="${escapeHtml(q.id)}">✓ ${escapeHtml(t("notebookRemoveItem"))}</button>
+            </div>
+          `;
+        }).join("");
+      }
+    }
+  }
+
+  function toggleFullscreen() {
+    try {
+      if (!document.fullscreenElement) {
+        document.documentElement.requestFullscreen().catch(() => {});
+      } else if (document.exitFullscreen) {
+        document.exitFullscreen().catch(() => {});
+      }
+    } catch (_) {}
+  }
+
+  function syncFullscreenUI() {
+    const isFs = Boolean(document.fullscreenElement);
+    if (el.btnFullscreen) el.btnFullscreen.setAttribute("aria-pressed", String(isFs));
+    if (el.fullscreenIcon) el.fullscreenIcon.textContent = isFs ? "🗗" : "⛶";
   }
 
   function openMobileLadder() {
@@ -1766,13 +2164,149 @@
 
     if (el.btnReplayResultAudio) {
       el.btnReplayResultAudio.addEventListener("click", () => {
-        const correctCount = state.history.filter((h) => h.correct).length;
-        playResultFeedbackSound(correctCount);
+        const { correctCount, rankTitle } = computeFinalResult();
+        playResultFeedbackSound(correctCount, rankTitle);
         if (correctCount > 0) {
           launchGrandCelebration(1);
         }
       });
     }
+
+    if (el.btnAnnounceTitleVoice) {
+      el.btnAnnounceTitleVoice.addEventListener("click", () => {
+        const { correctCount, rankTitle } = computeFinalResult();
+        const msg = buildRankAnnouncementText(correctCount, rankTitle);
+        window.StudioAudio.speakRankAnnouncement(state.lang, msg, 0);
+      });
+    }
+
+    // Studio Topbar Modals, Mixer & Fullscreen
+    if (el.btnProfile) {
+      el.btnProfile.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        renderProfileModal();
+        openStudioModal(el.profileModal);
+        if (el.profileNameInput) window.setTimeout(() => el.profileNameInput.focus(), 50);
+      });
+    }
+
+    if (el.profileForm) {
+      el.profileForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        window.StudioAudio.playClick();
+        savePlayerProfile(el.profileNameInput.value, state.draftAvatar);
+        closeAllStudioModals();
+        if (state.screen === "result") renderResultScreen(false);
+      });
+    }
+
+    if (el.btnRules) {
+      el.btnRules.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        openStudioModal(el.rulesModal);
+      });
+    }
+
+    if (el.btnScores) {
+      el.btnScores.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        renderScoresModal();
+        openStudioModal(el.scoresModal);
+      });
+    }
+
+    if (el.btnNotebook) {
+      el.btnNotebook.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        renderNotebookModal();
+        openStudioModal(el.notebookModal);
+      });
+    }
+
+    if (el.btnPracticeWrong) {
+      el.btnPracticeWrong.addEventListener("click", () => {
+        closeAllStudioModals();
+        startNewGame("wrong");
+      });
+    }
+
+    if (el.btnClearWrong) {
+      el.btnClearWrong.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        saveWrongIds([]);
+        renderNotebookModal();
+      });
+    }
+
+    if (el.notebookList) {
+      el.notebookList.addEventListener("click", (e) => {
+        const btn = e.target.closest("[data-clear-wrong]");
+        if (!btn) return;
+        window.StudioAudio.playClick();
+        clearWrongQuestionId(btn.dataset.clearWrong);
+        renderNotebookModal();
+      });
+    }
+
+    document.querySelectorAll("[data-close-modal]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        closeAllStudioModals();
+      });
+    });
+
+    [el.profileModal, el.rulesModal, el.scoresModal, el.notebookModal].forEach((overlay) => {
+      if (!overlay) return;
+      overlay.addEventListener("click", (e) => {
+        if (e.target === overlay) closeAllStudioModals();
+      });
+    });
+
+    if (el.btnMixer) {
+      el.btnMixer.addEventListener("click", (e) => {
+        e.stopPropagation();
+        window.StudioAudio.playClick();
+        const isOpen = el.btnMixer.getAttribute("aria-expanded") === "true";
+        setTopbarLangMenuOpen(false);
+        setMixerPopoverOpen(!isOpen);
+      });
+    }
+
+    const persistMixLevels = () => {
+      const mix = {
+        master: Number(el.mixMaster.value) || 1.45,
+        music: Number(el.mixMusic.value) || 0.62,
+        sfx: Number(el.mixSfx.value) || 1.2
+      };
+      window.StudioAudio.applyConfig(mix);
+      try { localStorage.setItem(STORAGE_KEYS.audioMix, JSON.stringify(mix)); } catch (_) {}
+      syncMixerUI();
+    };
+    [el.mixMaster, el.mixMusic, el.mixSfx].forEach((inp) => {
+      if (inp) inp.addEventListener("input", persistMixLevels);
+    });
+
+    if (el.mixAutoRead) {
+      el.mixAutoRead.addEventListener("change", () => {
+        state.autoRead = el.mixAutoRead.checked;
+        try { localStorage.setItem(STORAGE_KEYS.autoRead, state.autoRead ? "1" : "0"); } catch (_) {}
+        if (!state.autoRead) window.StudioAudio.stopSpeech();
+        syncVoiceUI();
+      });
+    }
+
+    [el.mixStyleFun, el.mixStyleTension, el.mixStyleCustom].forEach((btn) => {
+      if (!btn) return;
+      btn.addEventListener("click", () => switchMusicStyle(btn.dataset.musicStyle));
+    });
+
+    if (el.btnFullscreen) {
+      el.btnFullscreen.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        toggleFullscreen();
+      });
+    }
+    document.addEventListener("fullscreenchange", syncFullscreenUI);
 
     el.btnBrandHome.addEventListener("click", () => {
       window.StudioAudio.playClick();
@@ -1861,6 +2395,9 @@
     document.addEventListener("click", (e) => {
       if (el.topbarLangWrap && !el.topbarLangWrap.contains(e.target)) {
         setTopbarLangMenuOpen(false);
+      }
+      if (el.topbarMixerWrap && !el.topbarMixerWrap.contains(e.target)) {
+        setMixerPopoverOpen(false);
       }
     });
 
@@ -1962,8 +2499,14 @@
         handleSoundToggle();
         return;
       }
+      if (key === "f") {
+        toggleFullscreen();
+        return;
+      }
       if (key === "escape") {
+        closeAllStudioModals();
         setTopbarLangMenuOpen(false);
+        setMixerPopoverOpen(false);
         setHomeLangDrawerOpen(false);
         closeMobileLadder();
         return;
@@ -1995,8 +2538,23 @@
 
   /* ==================== BOOTSTRAP ==================== */
   function init() {
+    const localEnv = isLocalEnvironment();
+    if (el.linkAdmin) {
+      if (localEnv) {
+        el.linkAdmin.classList.remove("hidden");
+      } else {
+        el.linkAdmin.remove();
+      }
+    }
+
     const cfg = getActiveConfig();
-    window.StudioAudio.applyConfig(cfg.audio);
+    let savedMix = null;
+    try {
+      const rm = localStorage.getItem(STORAGE_KEYS.audioMix);
+      if (rm) savedMix = JSON.parse(rm);
+    } catch (_) {}
+    window.StudioAudio.applyConfig(savedMix || cfg.audio);
+    loadPlayerProfile();
     state.lang = window.I18N.TRANSLATIONS[cfg.defaultLang] ? cfg.defaultLang : "tr";
     state.theme = cfg.defaultTheme === "light" ? "light" : "dark";
 

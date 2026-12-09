@@ -247,6 +247,73 @@
     }
 
     /**
+     * ALWAYS speaks the contestant's earned rank/title aloud ("ne olursa olsun seslendirilsin ünvanı"),
+     * regardless of autoRead or mute toggle, resuming Web Speech API if needed.
+     */
+    speakRankAnnouncement(langCode = "tr", text = "", delayMs = 380, onStateChange = null) {
+      if (typeof onStateChange === "function") {
+        this.speechStateCb = onStateChange;
+      }
+      if (this.speechTimer) {
+        window.clearTimeout(this.speechTimer);
+        this.speechTimer = null;
+      }
+      if (!text || !text.trim()) return false;
+      if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return false;
+
+      const localeMap = {
+        tr: "tr-TR", en: "en-US", de: "de-DE", fr: "fr-FR",
+        es: "es-ES", it: "it-IT", ru: "ru-RU", ar: "ar-SA"
+      };
+      const cleanText = String(text).replace(/\s+/g, " ").trim();
+
+      const dispatchSpeak = () => {
+        try {
+          if (typeof window.speechSynthesis.resume === "function") {
+            window.speechSynthesis.resume();
+          }
+          window.speechSynthesis.cancel();
+        } catch (_) {}
+
+        try {
+          const utter = new SpeechSynthesisUtterance(cleanText);
+          utter.lang = localeMap[langCode] || "tr-TR";
+          utter.rate = 0.96;
+          utter.pitch = 1.03;
+          utter.volume = 1.0;
+          const voice = this._pickBestVoice(langCode);
+          if (voice) utter.voice = voice;
+
+          utter.onstart = () => {
+            if (this.enabled) this.setMusicDucked(true);
+            this._notifySpeechState(true);
+          };
+          const finish = () => {
+            this._notifySpeechState(false);
+            if (this.enabled) this.setMusicDucked(false);
+          };
+          utter.onend = finish;
+          utter.onerror = finish;
+
+          window.speechSynthesis.speak(utter);
+        } catch (_) {
+          this._notifySpeechState(false);
+          if (this.enabled) this.setMusicDucked(false);
+        }
+      };
+
+      if (delayMs > 0) {
+        this.speechTimer = window.setTimeout(() => {
+          this.speechTimer = null;
+          dispatchSpeak();
+        }, delayMs);
+      } else {
+        dispatchSpeak();
+      }
+      return true;
+    }
+
+    /**
      * Reads the active quiz question aloud in the selected language,
      * smoothly ducking the background suspense music while narrating.
      */
@@ -873,9 +940,9 @@
      * Studio audience applause + celebratory triumph chord
      * @param {number} intensity 1 (normal) .. 3 (grand champion)
      */
-    playApplause(intensity = 2) {
+    playApplause(intensity = 2, keepSpeech = false) {
       if (!this.enabled || !this.init()) return;
-      this.stopSpeech();
+      if (!keepSpeech) this.stopSpeech();
       const duration = intensity >= 3 ? 4.2 : intensity === 2 ? 3.4 : 2.6;
       this.duckMusic(duration + 0.5);
 
@@ -954,9 +1021,9 @@
     /**
      * Warm empathetic consolation motif + spoken encouragement ("İyisin ama daha iyi olmalısın!")
      */
-    playConsolation(langCode = "tr", spokenText = "İyisin ama daha iyi olmalısın!") {
+    playConsolation(langCode = "tr", spokenText = "İyisin ama daha iyi olmalısın!", keepSpeech = true) {
       if (!this.enabled || !this.init()) return;
-      this.stopSpeech();
+      if (!keepSpeech) this.stopSpeech();
       this.duckMusic(3.4);
 
       // Gentle empathetic downward-then-hopeful-upward musical phrase
@@ -973,7 +1040,7 @@
         this._synthNote(n.f / 2, n.d + 0.1, "sine", 0.22, this.sfxGain, 900, n.t);
       });
 
-      // Speak the encouraging phrase aloud via Web Speech API
+      // Speak the encouraging phrase aloud only when caller didn't supply external rank announcement
       const localeMap = {
         tr: "tr-TR",
         en: "en-US",
@@ -984,28 +1051,10 @@
         ru: "ru-RU",
         ar: "ar-SA"
       };
-      try {
-        if (window.speechSynthesis && typeof SpeechSynthesisUtterance !== "undefined" && spokenText) {
-          const utter = new SpeechSynthesisUtterance(spokenText);
-          const targetLocale = localeMap[langCode] || "tr-TR";
-          utter.lang = targetLocale;
-          utter.rate = 0.96;
-          utter.pitch = 1.02;
-          utter.volume = 1.0;
-
-          const match = this._pickBestVoice(langCode);
-          if (match) utter.voice = match;
-
-          window.setTimeout(() => {
-            if (this.enabled) {
-              try {
-                window.speechSynthesis.cancel();
-                window.speechSynthesis.speak(utter);
-              } catch (_) {}
-            }
-          }, 360);
-        }
-      } catch (_) {}
+      if (!keepSpeech) {
+        this.speakRankAnnouncement(langCode, spokenText, 360);
+      }
+      void localeMap;
     }
   }
 

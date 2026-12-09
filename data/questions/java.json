@@ -948,5 +948,1430 @@
       "e": "في Java تترابط جميع المعاملات الثنائية عدا معاملات الإسناد من اليسار إلى اليمين، أما معاملات الإسناد فتترابط من اليمين إلى اليسار (مثل a = b = c = 5). كما أن أولوية *, /, % أعلى من <, >، وأولوية ! أعلى من && و ||.",
       "h": "فكّر في اتجاه تقييم عبارات الإسناد المتسلسلة مثل a = b = 5 مقارنة ببقية المعاملات الثنائية."
     }
+  },
+  {
+    "id": "java-11",
+    "topic": "java",
+    "tier": 1,
+    "answer": 1,
+    "source": "Java - Hafta 1-2",
+    "tr": {
+      "q": "Bir Java sınıfının doğrudan çalıştırılabilmesi için yürütmenin başladığı zorunlu metot hangisidir ve Java'da her ifade hangi karakterle sonlandırılır?",
+      "o": [
+        "start metodu ve iki nokta üst üste :",
+        "main metodu ve noktalı virgül ;",
+        "run metodu ve virgül ,",
+        "class metodu ve nokta ."
+      ],
+      "e": "Bir Java programının yürütülmesi sınıf içindeki main metodundan (public static void main(String[] args)) başlar. Java sözdiziminde her ifade (statement) noktalı virgül (;) ile sonlandırılır.",
+      "h": "Tüm çalıştırılabilir Java sınıflarında bulunan ana giriş metodunu ve satır sonu ifade sonlandırıcısını hatırlayın."
+    },
+    "en": {
+      "q": "Which method serves as the required entry point for running a Java class directly, and which character terminates every statement in Java?",
+      "o": [
+        "The start method and the colon :",
+        "The main method and the semicolon ;",
+        "The run method and the comma ,",
+        "The class method and the period ."
+      ],
+      "e": "Execution of a standalone Java program always begins in the main method (public static void main(String[] args)). Every Java statement must end with a semicolon (;) as its statement terminator.",
+      "h": "Recall the standard entry method present in every runnable Java class and Java's statement terminator symbol."
+    },
+    "de": {
+      "q": "Welche Methode ist der erforderliche Einstiegspunkt zum direkten Ausführen einer Java-Klasse, und welches Zeichen beendet jede Anweisung in Java?",
+      "o": [
+        "Die Methode start und der Doppelpunkt :",
+        "Die Methode main und das Semikolon ;",
+        "Die Methode run und das Komma ,",
+        "Die Methode class und der Punkt ."
+      ],
+      "e": "Die Ausführung eines Java-Programms beginnt stets in der Methode main (public static void main(String[] args)). Jede Anweisung in Java endet mit einem Semikolon (;).",
+      "h": "Denken Sie an die Hauptmethode jeder ausführbaren Java-Klasse und das Anweisungsendezeichen."
+    },
+    "fr": {
+      "q": "Quelle méthode constitue le point d'entrée obligatoire pour exécuter directement une classe Java, et quel caractère termine chaque instruction en Java ?",
+      "o": [
+        "La méthode start et les deux-points :",
+        "La méthode main et le point-virgule ;",
+        "La méthode run et la virgule ,",
+        "La méthode class et le point ."
+      ],
+      "e": "L'exécution d'un programme Java commence toujours par la méthode main (public static void main(String[] args)). En Java, chaque instruction se termine par un point-virgule (;).",
+      "h": "Rappelez-vous la méthode principale de toute classe Java exécutable et le symbole qui termine une instruction."
+    },
+    "es": {
+      "q": "¿Qué método actúa como punto de entrada obligatorio para ejecutar directamente una clase Java y qué carácter termina cada sentencia en Java?",
+      "o": [
+        "El método start y los dos puntos :",
+        "El método main y el punto y coma ;",
+        "El método run y la coma ,",
+        "El método class y el punto ."
+      ],
+      "e": "La ejecución de un programa Java comienza siempre en el método main (public static void main(String[] args)). Además, toda sentencia en Java termina con punto y coma (;).",
+      "h": "Recuerda el método principal de cualquier clase ejecutable en Java y el símbolo terminador de sentencias."
+    },
+    "it": {
+      "q": "Quale metodo rappresenta il punto di ingresso obbligatorio per eseguire direttamente una classe Java e quale carattere termina ogni istruzione in Java?",
+      "o": [
+        "Il metodo start e i due punti :",
+        "Il metodo main e il punto e virgola ;",
+        "Il metodo run e la virgola ,",
+        "Il metodo class e il punto ."
+      ],
+      "e": "L'esecuzione di un programma Java parte sempre dal metodo main (public static void main(String[] args)). In Java ogni istruzione deve concludersi con il punto e virgola (;).",
+      "h": "Ricorda il metodo principale necessario in ogni classe Java eseguibile e il carattere che chiude le istruzioni."
+    },
+    "ru": {
+      "q": "Какой метод является обязательной точкой входа для запуска класса Java и каким символом завершается каждая инструкция в Java?",
+      "o": [
+        "Метод start и двоеточие :",
+        "Метод main и точка с запятой ;",
+        "Метод run и запятая ,",
+        "Метод class и точка ."
+      ],
+      "e": "Выполнение программы Java всегда начинается с метода main (public static void main(String[] args)). Каждая инструкция (statement) в Java завершается точкой с запятой (;).",
+      "h": "Вспомните главный метод любого исполняемого класса Java и символ завершения инструкции."
+    },
+    "ar": {
+      "q": "ما الدالة الإلزامية التي يبدأ منها تنفيذ فئة Java مباشرةً، وما الرمز الذي تُنهى به كل عبارة برمجية في Java؟",
+      "o": [
+        "الدالة start والنقطتان الرأسيتان :",
+        "الدالة main والفاصلة المنقوطة ;",
+        "الدالة run والفاصلة ,",
+        "الدالة class والنقطة ."
+      ],
+      "e": "يبدأ تشغيل أي برنامج Java دائماً من الدالة main (public static void main(String[] args))، وتنتهي كل عبارة برمجية في لغة Java بالفاصلة المنقوطة (;).",
+      "h": "تذكّر الدالة الرئيسية التي يبدأ منها تنفيذ البرنامج والرمز الذي ينهي العبارات في Java."
+    }
+  },
+  {
+    "id": "java-12",
+    "topic": "java",
+    "tier": 1,
+    "answer": 3,
+    "source": "Java - 20 Pratik Örnek",
+    "tr": {
+      "q": "Java'da klavyeden tam bir satır metin okumak için oluşturulan Scanner nesnesi üzerinde hangi metot çağrılır ve Scanner sınıfı hangi paketten içe aktarılır?",
+      "o": [
+        "nextInt metodu ve java.math paketi",
+        "nextDouble metodu ve java.lang paketi",
+        "println metodu ve java.io paketi",
+        "nextLine metodu ve java.util paketi"
+      ],
+      "e": "Scanner sınıfı java.util paketinde yer alır (import java.util.Scanner;). Klavyeden tam bir satır String metin okumak için Scanner nesnesi üzerinde nextLine() metodu kullanılır; nextInt() ve nextDouble() ise sayısal değer okur.",
+      "h": "Satır okumayı ifade eden 'Line' kelimesini ve yardımcı araçların bulunduğu standart Java paketini arayın."
+    },
+    "en": {
+      "q": "Which method is called on a Scanner object to read an entire line of text from the keyboard in Java, and from which package is Scanner imported?",
+      "o": [
+        "The nextInt method and the java.math package",
+        "The nextDouble method and the java.lang package",
+        "The println method and the java.io package",
+        "The nextLine method and the java.util package"
+      ],
+      "e": "The Scanner class resides in the java.util package (import java.util.Scanner;). Calling nextLine() reads an entire line of text as a String, whereas nextInt() and nextDouble() read numeric input.",
+      "h": "Look for the method name referencing a full line and the standard utility package in Java."
+    },
+    "de": {
+      "q": "Welche Methode wird bei einem Scanner-Objekt aufgerufen, um eine ganze Textzeile von der Tastatur einzulesen, und aus welchem Paket wird Scanner importiert?",
+      "o": [
+        "Die Methode nextInt und das Paket java.math",
+        "Die Methode nextDouble und das Paket java.lang",
+        "Die Methode println und das Paket java.io",
+        "Die Methode nextLine und das Paket java.util"
+      ],
+      "e": "Die Klasse Scanner gehört zum Paket java.util (import java.util.Scanner;). Mit nextLine() wird eine vollständige Textzeile als String eingelesen, während nextInt() und nextDouble() Zahlen lesen.",
+      "h": "Achten Sie auf den Methodennamen mit Bezug auf eine Zeile („Line“) und das Standard-Hilfspaket von Java."
+    },
+    "fr": {
+      "q": "Quelle méthode appelle-t-on sur un objet Scanner pour lire une ligne complète de texte au clavier en Java, et de quel package importe-t-on Scanner ?",
+      "o": [
+        "La méthode nextInt et le package java.math",
+        "La méthode nextDouble et le package java.lang",
+        "La méthode println et le package java.io",
+        "La méthode nextLine et le package java.util"
+      ],
+      "e": "La classe Scanner se trouve dans le package java.util (import java.util.Scanner;). La méthode nextLine() lit une ligne complète sous forme de String, alors que nextInt() et nextDouble() lisent des nombres.",
+      "h": "Cherchez le nom de méthode évoquant une ligne (« Line ») et le package utilitaire standard de Java."
+    },
+    "es": {
+      "q": "¿Qué método se invoca sobre un objeto Scanner para leer una línea completa de texto desde el teclado en Java y de qué paquete se importa Scanner?",
+      "o": [
+        "El método nextInt y el paquete java.math",
+        "El método nextDouble y el paquete java.lang",
+        "El método println y el paquete java.io",
+        "El método nextLine y el paquete java.util"
+      ],
+      "e": "La clase Scanner pertenece al paquete java.util (import java.util.Scanner;). Su método nextLine() lee una línea completa de texto como String, mientras que nextInt() y nextDouble() leen valores numéricos.",
+      "h": "Busca el método cuyo nombre alude a una línea completa y el paquete de utilidades estándar de Java."
+    },
+    "it": {
+      "q": "Quale metodo si richiama su un oggetto Scanner per leggere un'intera riga di testo da tastiera in Java e da quale package si importa Scanner?",
+      "o": [
+        "Il metodo nextInt e il package java.math",
+        "Il metodo nextDouble e il package java.lang",
+        "Il metodo println e il package java.io",
+        "Il metodo nextLine e il package java.util"
+      ],
+      "e": "La classe Scanner appartiene al package java.util (import java.util.Scanner;). Il metodo nextLine() legge un'intera riga di testo come String, mentre nextInt() e nextDouble() leggono numeri.",
+      "h": "Cerca il metodo che richiama il concetto di riga ('Line') e il package delle utilità standard di Java."
+    },
+    "ru": {
+      "q": "Какой метод вызывается у объекта Scanner для чтения целой строки текста с клавиатуры в Java и из какого пакета импортируется Scanner?",
+      "o": [
+        "Метод nextInt и пакет java.math",
+        "Метод nextDouble и пакет java.lang",
+        "Метод println и пакет java.io",
+        "Метод nextLine и пакет java.util"
+      ],
+      "e": "Класс Scanner находится в пакете java.util (import java.util.Scanner;). Метод nextLine() считывает целую строку текста в виде String, тогда как nextInt() и nextDouble() считывают числа.",
+      "h": "Ищите метод, в названии которого есть слово 'Line' (строка), и стандартный пакет утилит Java."
+    },
+    "ar": {
+      "q": "ما الدالة التي تُستدعى على كائن Scanner لقراءة سطر نصي كامل من لوحة المفاتيح في Java، ومن أي حزمة يُستورَد الصنف Scanner؟",
+      "o": [
+        "الدالة nextInt وحزمة java.math",
+        "الدالة nextDouble وحزمة java.lang",
+        "الدالة println وحزمة java.io",
+        "الدالة nextLine وحزمة java.util"
+      ],
+      "e": "ينتمي الصنف Scanner إلى الحزمة java.util (import java.util.Scanner;). وتُستخدم الدالة nextLine() لقراءة سطر كامل كنص String، بينما تقرأ nextInt() و nextDouble() قيماً رقمية.",
+      "h": "ابحث عن الدالة التي تشير إلى قراءة سطر كامل والحزمة القياسية للأدوات المساعدة في Java."
+    }
+  },
+  {
+    "id": "java-13",
+    "topic": "java",
+    "tier": 1,
+    "answer": 0,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Java'da değeri program boyunca değiştirilemeyen bir sabit (constant) tanımlamak için hangi anahtar sözcük kullanılır ve geleneksel adlandırma kuralına göre sabit adları nasıl yazılır?",
+      "o": [
+        "final anahtar sözcüğü; tüm harfler büyük ve sözcükler alt çizgi ile ayrılarak",
+        "static anahtar sözcüğü; tüm harfler küçük ve sözcükler tire ile ayrılarak",
+        "const anahtar sözcüğü; yalnızca ilk sözcüğün baş harfi büyük yazılarak",
+        "void anahtar sözcüğü; yalnızca ilk harf küçük ve sonraki harfler büyük yazılarak"
+      ],
+      "e": "Java'da sabitler final anahtar sözcüğüyle tanımlanır (örneğin final double PI = 3.14159;). Adlandırma kuralına göre sabit adlarındaki tüm harfler büyük yazılır ve birden fazla sözcük alt çizgi (_) ile ayrılır (örneğin MAX_VALUE).",
+      "h": "PI veya MAX_VALUE gibi sabitlerin başında yer alan anahtar sözcüğü ve büyük harf kuralını düşünün."
+    },
+    "en": {
+      "q": "Which keyword is used in Java to declare a constant whose value cannot change, and what is the standard naming convention for constants?",
+      "o": [
+        "The final keyword, with all uppercase letters and words separated by underscores",
+        "The static keyword, with all lowercase letters and words separated by hyphens",
+        "The const keyword, capitalizing only the first letter of the first word",
+        "The void keyword, using a lowercase first letter followed by all uppercase letters"
+      ],
+      "e": "Java declares constants with the final keyword (for example, final double PI = 3.14159;). By convention, constant names are written in all uppercase letters with underscores separating words, such as MAX_VALUE.",
+      "h": "Think of declarations like PI or MAX_VALUE: which keyword locks the value, and how are the letters formatted?"
+    },
+    "de": {
+      "q": "Welches Schlüsselwort deklariert in Java eine unveränderliche Konstante, und welcher Namenskonvention folgen Konstantennamen?",
+      "o": [
+        "Das Schlüsselwort final, komplett in Großbuchstaben mit Unterstrichen zwischen Wörtern",
+        "Das Schlüsselwort static, komplett in Kleinbuchstaben mit Bindestrichen zwischen Wörtern",
+        "Das Schlüsselwort const, wobei nur der erste Buchstabe großgeschrieben wird",
+        "Das Schlüsselwort void, mit kleinem Anfangsbuchstaben und sonst nur Großbuchstaben"
+      ],
+      "e": "Konstanten werden in Java mit dem Schlüsselwort final definiert (z. B. final double PI = 3.14159;). Gemäß Konvention bestehen Konstantennamen aus Großbuchstaben, wobei Wörter durch Unterstriche (_) getrennt werden, etwa MAX_VALUE.",
+      "h": "Denken Sie an typische Konstanten wie PI oder MAX_VALUE und das Schlüsselwort, das ihren Wert festlegt."
+    },
+    "fr": {
+      "q": "Quel mot-clé permet en Java de déclarer une constante dont la valeur ne peut plus changer, et quelle est la convention de nommage associée ?",
+      "o": [
+        "Le mot-clé final, tout en majuscules avec des tirets bas entre les mots",
+        "Le mot-clé static, tout en minuscules avec des traits d'union entre les mots",
+        "Le mot-clé const, en mettant uniquement la première lettre en majuscule",
+        "Le mot-clé void, avec une minuscule initiale suivie uniquement de majuscules"
+      ],
+      "e": "En Java, une constante se déclare avec le mot-clé final (par exemple final double PI = 3.14159;). Par convention, son nom s'écrit entièrement en majuscules avec des tirets bas (_) entre les mots, comme MAX_VALUE.",
+      "h": "Pensez à des constantes comme PI ou MAX_VALUE : quel mot-clé fige la valeur et quelle casse est utilisée ?"
+    },
+    "es": {
+      "q": "¿Qué palabra clave se utiliza en Java para declarar una constante cuyo valor no cambia y cuál es su convención estándar de nomenclatura?",
+      "o": [
+        "La palabra clave final, con todas las letras en mayúsculas y palabras separadas por guion bajo",
+        "La palabra clave static, con todas las letras en minúsculas y palabras separadas por guion medio",
+        "La palabra clave const, poniendo en mayúscula solo la primera letra de la primera palabra",
+        "La palabra clave void, con la primera letra en minúscula y las demás en mayúscula"
+      ],
+      "e": "En Java las constantes se declaran con final (por ejemplo, final double PI = 3.14159;). Por convención, sus nombres se escriben completamente en mayúsculas separando palabras con guion bajo (_), como MAX_VALUE.",
+      "h": "Recuerda constantes como PI o MAX_VALUE: qué palabra clave impide modificarlas y cómo se escriben sus letras."
+    },
+    "it": {
+      "q": "Quale parola chiave si usa in Java per dichiarare una costante dal valore immutabile e qual è la convenzione di denominazione prevista?",
+      "o": [
+        "La parola chiave final, con tutte lettere maiuscole e parole separate da trattino basso",
+        "La parola chiave static, con tutte lettere minuscole e parole separate da trattino",
+        "La parola chiave const, con la sola iniziale della prima parola in maiuscolo",
+        "La parola chiave void, con la prima lettera minuscola seguita da tutte maiuscole"
+      ],
+      "e": "In Java le costanti si dichiarano con final (ad esempio final double PI = 3.14159;). Per convenzione i nomi delle costanti sono interamente in maiuscolo con le parole separate dal trattino basso (_), come MAX_VALUE.",
+      "h": "Pensa a costanti come PI o MAX_VALUE: quale parola chiave fissa il valore e in che stile si scrivono?"
+    },
+    "ru": {
+      "q": "Какое ключевое слово используется в Java для объявления неизменяемой константы и каково принятое соглашение об именовании констант?",
+      "o": [
+        "Ключевое слово final, все буквы заглавные и слова разделяются подчёркиванием",
+        "Ключевое слово static, все буквы строчные и слова разделяются дефисом",
+        "Ключевое слово const, заглавной пишется только первая буква первого слова",
+        "Ключевое слово void, первая буква строчная, а остальные заглавные"
+      ],
+      "e": "Константы в Java объявляются с помощью ключевого слова final (например, final double PI = 3.14159;). По соглашению имена констант пишут полностью заглавными буквами, разделяя слова символом подчёркивания (_), например MAX_VALUE.",
+      "h": "Вспомните объявления вроде PI или MAX_VALUE: какое ключевое слово запрещает менять значение и какой регистр принят?"
+    },
+    "ar": {
+      "q": "ما الكلمة المفتاحية المستخدمة في Java لتعريف ثابت لا تتغير قيمته، وما قاعدة التسمية المتبعة لأسماء الثوابت؟",
+      "o": [
+        "الكلمة المفتاحية final مع كتابة جميع الأحرف كبيرة وفصل الكلمات بشرطة سفلية",
+        "الكلمة المفتاحية static مع كتابة جميع الأحرف صغيرة وفصل الكلمات بشرطة عادية",
+        "الكلمة المفتاحية const مع تكبير الحرف الأول من الكلمة الأولى فقط",
+        "الكلمة المفتاحية void مع تصغير الحرف الأول وتكبير بقية الأحرف"
+      ],
+      "e": "تُعرَّف الثوابت في Java باستخدام الكلمة المفتاحية final (مثل final double PI = 3.14159;). وبحسب قواعد التسمية تُكتب جميع حروف الثابت كبيرة وتُفصل كلماته بشرطة سفلية (_) مثل MAX_VALUE.",
+      "h": "تذكّر ثوابت مثل PI أو MAX_VALUE: ما الكلمة التي تمنع تعديل القيمة وكيف تُكتب حروفها؟"
+    }
+  },
+  {
+    "id": "java-14",
+    "topic": "java",
+    "tier": 2,
+    "answer": 2,
+    "source": "Java - Hafta 1-2",
+    "tr": {
+      "q": "Komut penceresinde Welcome.java kaynak dosyasını bayt koduna (bytecode) derlemek ve ardından programı JVM üzerinde çalıştırmak için sırasıyla hangi komutlar kullanılır?",
+      "o": [
+        "java Welcome.java ve ardından run Welcome",
+        "compile Welcome ve ardından javac Welcome.class",
+        "javac Welcome.java ve ardından java Welcome",
+        "jdk Welcome.java ve ardından jvm Welcome.java"
+      ],
+      "e": "Java derleyicisi javac Welcome.java komutuyla kaynak kodu derleyip Welcome.class bayt kodu dosyasını oluşturur. Programı çalıştırmak içinse uzantı yazılmadan java Welcome komutu kullanılır.",
+      "h": "Derleyici komutunun sonundaki 'c' harfinin 'compiler' anlamına geldiğini ve çalıştırırken dosya uzantısı yazılmadığını hatırlayın."
+    },
+    "en": {
+      "q": "From the command line, which two commands are used in order to compile Welcome.java into bytecode and then run it on the JVM?",
+      "o": [
+        "java Welcome.java followed by run Welcome",
+        "compile Welcome followed by javac Welcome.class",
+        "javac Welcome.java followed by java Welcome",
+        "jdk Welcome.java followed by jvm Welcome.java"
+      ],
+      "e": "The Java compiler command javac Welcome.java compiles the source file into Welcome.class bytecode. You then launch the program with java Welcome, passing the class name without any file extension.",
+      "h": "Remember that the 'c' in the first command stands for compiler, and the run command takes only the class name."
+    },
+    "de": {
+      "q": "Mit welchen beiden Befehlen in der Eingabeaufforderung wird Welcome.java zuerst in Bytecode kompiliert und anschließend in der JVM ausgeführt?",
+      "o": [
+        "java Welcome.java und danach run Welcome",
+        "compile Welcome und danach javac Welcome.class",
+        "javac Welcome.java und danach java Welcome",
+        "jdk Welcome.java und danach jvm Welcome.java"
+      ],
+      "e": "Der Befehl javac Welcome.java übersetzt den Quellcode in die Bytecode-Datei Welcome.class. Zum Ausführen wird anschließend java Welcome mit dem Klassennamen ohne Dateiendung aufgerufen.",
+      "h": "Das 'c' im ersten Befehl steht für Compiler; beim Starten wird der Klassenname ohne Dateiendung angegeben."
+    },
+    "fr": {
+      "q": "En ligne de commande, quelles deux instructions utilise-t-on dans l'ordre pour compiler Welcome.java en bytecode puis l'exécuter sur la JVM ?",
+      "o": [
+        "java Welcome.java puis run Welcome",
+        "compile Welcome puis javac Welcome.class",
+        "javac Welcome.java puis java Welcome",
+        "jdk Welcome.java puis jvm Welcome.java"
+      ],
+      "e": "La commande javac Welcome.java compile le fichier source en bytecode Welcome.class. On exécute ensuite le programme avec java Welcome, en indiquant le nom de la classe sans extension.",
+      "h": "Rappelez-vous que le « c » de la première commande désigne le compilateur et que l'exécution omet l'extension."
+    },
+    "es": {
+      "q": "Desde la línea de comandos, ¿qué dos órdenes se usan en secuencia para compilar Welcome.java a bytecode y luego ejecutarlo en la JVM?",
+      "o": [
+        "java Welcome.java y luego run Welcome",
+        "compile Welcome y luego javac Welcome.class",
+        "javac Welcome.java y luego java Welcome",
+        "jdk Welcome.java y luego jvm Welcome.java"
+      ],
+      "e": "El comando javac Welcome.java compila el archivo fuente y genera el bytecode Welcome.class. Después se ejecuta con java Welcome, indicando solo el nombre de la clase sin extensión.",
+      "h": "Recuerda que la 'c' del primer comando significa compilador y que al ejecutar no se escribe la extensión."
+    },
+    "it": {
+      "q": "Da riga di comando, quali due comandi si usano in sequenza per compilare Welcome.java in bytecode e poi eseguirlo sulla JVM?",
+      "o": [
+        "java Welcome.java e poi run Welcome",
+        "compile Welcome e poi javac Welcome.class",
+        "javac Welcome.java e poi java Welcome",
+        "jdk Welcome.java e poi jvm Welcome.java"
+      ],
+      "e": "Il comando javac Welcome.java compila il file sorgente producendo il bytecode Welcome.class. Per avviare il programma si esegue quindi java Welcome specificando il nome della classe senza estensione.",
+      "h": "Ricorda che la 'c' del primo comando sta per compiler e che in esecuzione non si mette l'estensione del file."
+    },
+    "ru": {
+      "q": "Какие две команды в командной строке используются по порядку, чтобы скомпилировать Welcome.java в байт-код, а затем запустить его на JVM?",
+      "o": [
+        "java Welcome.java, затем run Welcome",
+        "compile Welcome, затем javac Welcome.class",
+        "javac Welcome.java, затем java Welcome",
+        "jdk Welcome.java, затем jvm Welcome.java"
+      ],
+      "e": "Команда javac Welcome.java компилирует исходный файл в файл байт-кода Welcome.class. Затем программа запускается командой java Welcome с указанием имени класса без расширения.",
+      "h": "Буква 'c' в первой команде означает компилятор, а при запуске расширение файла не указывается."
+    },
+    "ar": {
+      "q": "من سطر الأوامر، ما الأمران المستخدمان بالترتيب لتصريف الملف Welcome.java إلى bytecode ثم تشغيله على JVM؟",
+      "o": [
+        "الأمر java Welcome.java ثم الأمر run Welcome",
+        "الأمر compile Welcome ثم الأمر javac Welcome.class",
+        "الأمر javac Welcome.java ثم الأمر java Welcome",
+        "الأمر jdk Welcome.java ثم الأمر jvm Welcome.java"
+      ],
+      "e": "يقوم الأمر javac Welcome.java بتصريف الملف المصدري لإنتاج ملف البايت كود Welcome.class، ثم يُشغَّل البرنامج بالأمر java Welcome بكتابة اسم الصنف دون امتداد.",
+      "h": "تذكّر أن الحرف 'c' في الأمر الأول يرمز إلى المصرّف (Compiler)، وأن أمر التشغيل يأخذ اسم الصنف بلا امتداد."
+    }
+  },
+  {
+    "id": "java-15",
+    "topic": "java",
+    "tier": 2,
+    "answer": 0,
+    "source": "Java - Operatörler Hızlı Referans",
+    "tr": {
+      "q": "Başlangıçta int x = 10; olarak tanımlanan değişken üzerinde sırasıyla x += 5; x *= 2; x %= 7; bileşik atama deyimleri çalıştırıldığında x'in son değeri kaç olur?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Adım adım: x += 5 ifadesi x'i 10 + 5 = 15 yapar. Ardından x *= 2 ifadesi x'i 15 * 2 = 30 yapar. Son olarak x %= 7 ifadesi 30'un 7'ye bölümünden kalanı (30 = 4 * 7 + 2) hesaplayarak x'i 2 yapar.",
+      "h": "Her bileşik atama operatörünü sırayla uzun haline açıp (x = x + 5 gibi) adım adım izleyin."
+    },
+    "en": {
+      "q": "Starting with int x = 10;, what is the final value of x after executing the compound assignment statements x += 5; x *= 2; x %= 7; in order?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Step by step: x += 5 sets x to 10 + 5 = 15; next, x *= 2 sets x to 15 * 2 = 30; finally, x %= 7 assigns the remainder of 30 divided by 7 (30 = 4 * 7 + 2), so x becomes 2.",
+      "h": "Expand each compound assignment operator in sequence (e.g., x = x + 5) and track x after every line."
+    },
+    "de": {
+      "q": "Gegeben sei int x = 10;. Welchen Endwert hat x nach der schrittweisen Ausführung der kombinierten Zuweisungen x += 5; x *= 2; x %= 7;?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Schrittweise gilt: x += 5 ergibt 10 + 5 = 15; danach ergibt x *= 2 den Wert 15 * 2 = 30; schließlich berechnet x %= 7 den Rest von 30 geteilt durch 7 (30 = 4 * 7 + 2), also 2.",
+      "h": "Schreiben Sie jede kombinierte Zuweisung gedanklich aus (z. B. x = x + 5) und verfolgen Sie x Schritt für Schritt."
+    },
+    "fr": {
+      "q": "En partant de int x = 10;, quelle est la valeur finale de x après l'exécution successive des affectations composées x += 5; x *= 2; x %= 7; ?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Étape par étape : x += 5 donne 10 + 5 = 15 ; ensuite x *= 2 donne 15 * 2 = 30 ; enfin x %= 7 stocke le reste de la division de 30 par 7 (30 = 4 * 7 + 2), soit 2.",
+      "h": "Développez chaque opérateur d'affectation composée l'un après l'autre (ex. x = x + 5) et suivez la valeur de x."
+    },
+    "es": {
+      "q": "Partiendo de int x = 10;, ¿cuál es el valor final de x tras ejecutar en orden las asignaciones compuestas x += 5; x *= 2; x %= 7;?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Paso a paso: x += 5 deja x en 10 + 5 = 15; luego x *= 2 cambia x a 15 * 2 = 30; por último, x %= 7 asigna el resto de dividir 30 entre 7 (30 = 4 * 7 + 2), dando 2.",
+      "h": "Desarrolla cada operador de asignación compuesta paso a paso (como x = x + 5) y actualiza x en cada línea."
+    },
+    "it": {
+      "q": "Partendo da int x = 10;, qual è il valore finale di x dopo l'esecuzione in sequenza delle assegnazioni composte x += 5; x *= 2; x %= 7;?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "Passo dopo passo: x += 5 porta x a 10 + 5 = 15; poi x *= 2 porta x a 15 * 2 = 30; infine x %= 7 assegna il resto della divisione di 30 per 7 (30 = 4 * 7 + 2), cioè 2.",
+      "h": "Espandi ciascun operatore di assegnazione composta in ordine (es. x = x + 5) e aggiorna x a ogni passaggio."
+    },
+    "ru": {
+      "q": "Если изначально задано int x = 10;, какое итоговое значение примет x после последовательного выполнения составных присваиваний x += 5; x *= 2; x %= 7;?",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "По шагам: x += 5 даёт 10 + 5 = 15; затем x *= 2 даёт 15 * 2 = 30; наконец x %= 7 присваивает остаток от деления 30 на 7 (30 = 4 * 7 + 2), то есть 2.",
+      "h": "Раскройте каждый оператор составного присваивания по очереди (например, x = x + 5) и проследите значение x."
+    },
+    "ar": {
+      "q": "إذا كانت القيمة الابتدائية int x = 10;، فما القيمة النهائية للمتغير x بعد تنفيذ عبارات الإسناد المركّب التالية بالترتيب: x += 5; x *= 2; x %= 7; ؟",
+      "o": [
+        "2",
+        "4",
+        "15",
+        "30"
+      ],
+      "e": "خطوة بخطوة: تصبح x بعد x += 5 مساوية 15، ثم بعد x *= 2 تصبح 30، وأخيراً يحسب x %= 7 باقي قسمة 30 على 7 (30 = 4 * 7 + 2) فتصبح x مساوية 2.",
+      "h": "حوّل كل معامل إسناد مركّب إلى صيغته الكاملة بالترتيب وتتبّع قيمة x بعد كل سطر."
+    }
+  },
+  {
+    "id": "java-16",
+    "topic": "java",
+    "tier": 2,
+    "answer": 1,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Haftanın günleri 0 = Pazar, 1 = Pazartesi, 2 = Salı, ..., 6 = Cumartesi biçiminde numaralandırıldığında, bugün Cumartesi (6) ise 10 gün sonrasını bulmak için kullanılan (6 + 10) % 7 ifadesi hangi sonucu ve günü verir?",
+      "o": [
+        "1, yani Pazartesi",
+        "2, yani Salı",
+        "3, yani Çarşamba",
+        "4, yani Perşembe"
+      ],
+      "e": "Önce 6 + 10 = 16 hesaplanır. Kalan (mod) operatörü 16 % 7 işlemini yapar; 16 = 2 * 7 + 2 olduğundan kalan 2'dir. Verilen numaralandırmada 2, Salı gününe karşılık gelir.",
+      "h": "6 ile 10'u toplayıp 7'ye böldüğünüzde elde edilen kalanı gün numaralandırmasıyla eşleştirin."
+    },
+    "en": {
+      "q": "If days of the week are numbered 0 = Sunday, 1 = Monday, 2 = Tuesday, ..., 6 = Saturday, and today is Saturday (6), what value and day does (6 + 10) % 7 produce to find the day 10 days from now?",
+      "o": [
+        "1, which is Monday",
+        "2, which is Tuesday",
+        "3, which is Wednesday",
+        "4, which is Thursday"
+      ],
+      "e": "First, 6 + 10 equals 16. The remainder operator % computes 16 % 7 = 2 (since 16 = 2 * 7 + 2). Under the given numbering, 2 corresponds to Tuesday.",
+      "h": "Add 6 and 10, take the remainder upon dividing by 7, and match the number to the given day scale."
+    },
+    "de": {
+      "q": "Wenn die Wochentage als 0 = Sonntag, 1 = Montag, 2 = Dienstag, ..., 6 = Samstag nummeriert sind und heute Samstag (6) ist, welchen Wert und Tag liefert (6 + 10) % 7 für den Tag in 10 Tagen?",
+      "o": [
+        "1, also Montag",
+        "2, also Dienstag",
+        "3, also Mittwoch",
+        "4, also Donnerstag"
+      ],
+      "e": "Zuerst wird 6 + 10 = 16 berechnet. Der Restoperator % liefert 16 % 7 = 2 (da 16 = 2 * 7 + 2). In dieser Nummerierung entspricht 2 dem Dienstag.",
+      "h": "Addieren Sie 6 und 10, bestimmen Sie den Divisionsrest bei Teilung durch 7 und ordnen Sie die Zahl dem Wochentag zu."
+    },
+    "fr": {
+      "q": "Si les jours sont numérotés 0 = dimanche, 1 = lundi, 2 = mardi, ..., 6 = samedi et qu'aujourd'hui est samedi (6), quels résultat et jour produit (6 + 10) % 7 pour trouver le jour dans 10 jours ?",
+      "o": [
+        "1, soit lundi",
+        "2, soit mardi",
+        "3, soit mercredi",
+        "4, soit jeudi"
+      ],
+      "e": "On calcule d'abord 6 + 10 = 16. L'opérateur modulo % donne ensuite 16 % 7 = 2 (car 16 = 2 * 7 + 2). D'après la numérotation donnée, 2 correspond à mardi.",
+      "h": "Calculez le reste de la division de 6 + 10 par 7, puis faites correspondre ce chiffre au jour."
+    },
+    "es": {
+      "q": "Si los días de la semana se numeran 0 = domingo, 1 = lunes, 2 = martes, ..., 6 = sábado y hoy es sábado (6), ¿qué resultado y día produce (6 + 10) % 7 para hallar el día dentro de 10 días?",
+      "o": [
+        "1, es decir lunes",
+        "2, es decir martes",
+        "3, es decir miércoles",
+        "4, es decir jueves"
+      ],
+      "e": "Primero se calcula 6 + 10 = 16. El operador de resto % evalúa 16 % 7 = 2 (porque 16 = 2 * 7 + 2). Según la numeración dada, 2 corresponde a martes.",
+      "h": "Suma 6 y 10, calcula el resto al dividir entre 7 y asócialo con la numeración de días."
+    },
+    "it": {
+      "q": "Se i giorni della settimana sono numerati 0 = domenica, 1 = lunedì, 2 = martedì, ..., 6 = sabato e oggi è sabato (6), quale risultato e quale giorno fornisce (6 + 10) % 7 per il giorno fra 10 giorni?",
+      "o": [
+        "1, cioè lunedì",
+        "2, cioè martedì",
+        "3, cioè mercoledì",
+        "4, cioè giovedì"
+      ],
+      "e": "Si calcola prima 6 + 10 = 16. L'operatore modulo % calcola poi 16 % 7 = 2 (poiché 16 = 2 * 7 + 2). Con la numerazione indicata, 2 corrisponde a martedì.",
+      "h": "Somma 6 e 10, trova il resto della divisione per 7 e abbinalo al giorno corrispondente."
+    },
+    "ru": {
+      "q": "Если дни недели пронумерованы как 0 = воскресенье, 1 = понедельник, 2 = вторник, ..., 6 = суббота, и сегодня суббота (6), какой результат и день даст выражение (6 + 10) % 7 для дня через 10 дней?",
+      "o": [
+        "1, то есть понедельник",
+        "2, то есть вторник",
+        "3, то есть среда",
+        "4, то есть четверг"
+      ],
+      "e": "Сначала вычисляется 6 + 10 = 16. Затем оператор остатка % вычисляет 16 % 7 = 2 (так как 16 = 2 * 7 + 2). По заданной нумерации число 2 соответствует вторнику.",
+      "h": "Сложите 6 и 10, найдите остаток от деления на 7 и сопоставьте его с днём недели."
+    },
+    "ar": {
+      "q": "إذا رُقّمت أيام الأسبوع بحيث 0 = الأحد، 1 = الإثنين، 2 = الثلاثاء، ...، 6 = السبت، وكان اليوم هو السبت (6)، فما الناتج واليوم الذي يعطيه التعبير (6 + 10) % 7 لمعرفة اليوم بعد 10 أيام؟",
+      "o": [
+        "1 أي يوم الإثنين",
+        "2 أي يوم الثلاثاء",
+        "3 أي يوم الأربعاء",
+        "4 أي يوم الخميس"
+      ],
+      "e": "أولاً نجمع 6 + 10 = 16، ثم يحسب معامل باقي القسمة % ناتج 16 % 7 وهو 2 (لأن 16 = 2 * 7 + 2). ووفق الترقيم المذكور يوافق الرقم 2 يوم الثلاثاء.",
+      "h": "اجمع 6 و10 ثم احسب باقي القسمة على 7 وطابق الرقم مع ترقيم الأيام."
+    }
+  },
+  {
+    "id": "java-17",
+    "topic": "java",
+    "tier": 3,
+    "answer": 3,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Java'da byte b = 1000; ifadesi neden derleme hatasına yol açar ve 1000 tamsayı değerini saklayabilen en küçük işaretli tamsayı veri türü hangisidir?",
+      "o": [
+        "byte 8 bitlik işaretsiz bir tamsayı olup 0 ile 255 arasını tutar; en küçük uygun tür 32 bitlik int türüdür",
+        "byte yalnızca 0 ile 127 arası karakter kodlarını saklayan türdür; en küçük uygun tür 64 bitlik long türüdür",
+        "byte 16 bitlik kayan noktalı bir sayı türü olup kesir saklar; en küçük uygun tür 32 bitlik float türüdür",
+        "byte 8 bitlik işaretli olup -128 ile 127 arasını tutar; en küçük uygun tür 16 bitlik short türüdür"
+      ],
+      "e": "Java'da byte 8 bitlik işaretli bir tamsayı türüdür ve yalnızca -128 ile 127 arasındaki değerleri alabilir; bu nedenle 1000 ataması derleme hatası verir. 16 bitlik işaretli short türü -32768 ile 32767 aralığıyla 1000'i saklayabilen en küçük tamsayı türüdür.",
+      "h": "Java'nın sayısal tamsayı türlerini (byte, short, int, long) bit genişliklerine ve değer aralıklarına göre sıralayın."
+    },
+    "en": {
+      "q": "Why does byte b = 1000; cause a compile-time error in Java, and what is the smallest signed integer data type capable of holding 1000?",
+      "o": [
+        "byte is an 8-bit unsigned integer holding 0 to 255, so the smallest fitting type is 32-bit int",
+        "byte stores only ASCII character codes from 0 to 127, so the smallest fitting type is 64-bit long",
+        "byte is a 16-bit fractional numeric type for decimals, so the smallest fitting type is 32-bit float",
+        "byte is an 8-bit signed type holding -128 to 127, so the smallest fitting type is 16-bit short"
+      ],
+      "e": "In Java, byte is an 8-bit signed integer with a range of -128 to 127, so assigning 1000 fails to compile. The next larger integer type is 16-bit signed short (-32,768 to 32,767), which easily holds 1000.",
+      "h": "Order Java's integer primitives (byte, short, int, long) by bit width and recall their signed ranges."
+    },
+    "de": {
+      "q": "Warum führt byte b = 1000; in Java zu einem Kompilierfehler, und welcher ist der kleinste vorzeichenbehaftete Ganzzahltyp für den Wert 1000?",
+      "o": [
+        "byte ist ein vorzeichenloser 8-Bit-Ganzzahltyp von 0 bis 255; der kleinste passende Typ ist 32-Bit-int",
+        "byte speichert nur ASCII-Zeichencodes von 0 bis 127; der kleinste passende Typ ist 64-Bit-long",
+        "byte ist ein 16-Bit-Gleitkommatyp für Dezimalwerte; der kleinste passende Typ ist 32-Bit-float",
+        "byte ist ein 8-Bit-Typ mit Vorzeichen von -128 bis 127; der kleinste passende Typ ist 16-Bit-short"
+      ],
+      "e": "In Java ist byte ein vorzeichenbehafteter 8-Bit-Typ für den Bereich -128 bis 127; der Wert 1000 überschreitet diesen Bereich und verhindert das Kompilieren. Der nächstgrößere Ganzzahltyp ist 16-Bit-short (-32.768 bis 32.767).",
+      "h": "Ordnen Sie die Ganzzahltypen byte, short, int und long nach ihrer Bitbreite und ihren Wertebereichen."
+    },
+    "fr": {
+      "q": "Pourquoi byte b = 1000; provoque-t-il une erreur de compilation en Java, et quel est le plus petit type entier signé capable de contenir 1000 ?",
+      "o": [
+        "byte est un entier non signé sur 8 bits allant de 0 à 255 ; le plus petit type adapté est int sur 32 bits",
+        "byte ne stocke que des codes ASCII de 0 à 127 ; le plus petit type adapté est long sur 64 bits",
+        "byte est un type décimal sur 16 bits pour fractions ; le plus petit type adapté est float sur 32 bits",
+        "byte est un type signé sur 8 bits de -128 à 127 ; le plus petit type adapté est short sur 16 bits"
+      ],
+      "e": "En Java, byte est un entier signé sur 8 bits limité à l'intervalle -128 à 127, d'où l'erreur de compilation pour 1000. Le plus petit entier signé pouvant stocker 1000 est short sur 16 bits (-32 768 à 32 767).",
+      "h": "Classez les types entiers primitifs de Java (byte, short, int, long) par taille en bits et intervalle."
+    },
+    "es": {
+      "q": "¿Por qué byte b = 1000; produce un error de compilación en Java y cuál es el tipo entero con signo más pequeño capaz de almacenar 1000?",
+      "o": [
+        "byte es un entero sin signo de 8 bits de 0 a 255, así que el menor tipo válido es int de 32 bits",
+        "byte solo guarda códigos ASCII del 0 al 127, así que el menor tipo válido es long de 64 bits",
+        "byte es un tipo decimal de 16 bits para fracciones, así que el menor tipo válido es float de 32 bits",
+        "byte es un tipo con signo de 8 bits de -128 a 127, y el menor tipo válido es short de 16 bits"
+      ],
+      "e": "En Java, byte es un entero con signo de 8 bits cuyo rango va de -128 a 127; asignar 1000 excede ese límite y da error de compilación. El tipo entero más pequeño que admite 1000 es short de 16 bits (-32 768 a 32 767).",
+      "h": "Ordena los tipos enteros de Java (byte, short, int, long) según su tamaño en bits y su rango con signo."
+    },
+    "it": {
+      "q": "Perché byte b = 1000; genera un errore di compilazione in Java e qual è il più piccolo tipo intero con segno capace di contenere 1000?",
+      "o": [
+        "byte è un intero senza segno a 8 bit da 0 a 255, quindi il tipo minimo adatto è int a 32 bit",
+        "byte memorizza solo codici ASCII da 0 a 127, quindi il tipo minimo adatto è long a 64 bit",
+        "byte è un tipo decimale a 16 bit per frazioni, quindi il tipo minimo adatto è float a 32 bit",
+        "byte è un tipo con segno a 8 bit da -128 a 127, e il tipo minimo adatto è short a 16 bit"
+      ],
+      "e": "In Java byte è un intero con segno a 8 bit con intervallo da -128 a 127, perciò assegnare 1000 produce errore di compilazione. Il tipo intero più piccolo in grado di contenere 1000 è short a 16 bit (da -32.768 a 32.767).",
+      "h": "Ordina i tipi interi primitivi di Java (byte, short, int, long) per dimensione in bit e intervallo di valori."
+    },
+    "ru": {
+      "q": "Почему запись byte b = 1000; вызывает ошибку компиляции в Java и какой наименьший знаковый целочисленный тип способен хранить число 1000?",
+      "o": [
+        "byte — это 8-битный беззнаковый тип от 0 до 255, поэтому наименьший подходящий тип — 32-битный int",
+        "byte хранит только ASCII-коды от 0 до 127, поэтому наименьший подходящий тип — 64-битный long",
+        "byte — это 16-битный дробный тип для вещественных чисел, и наименьший подходящий тип — 32-битный float",
+        "byte — это 8-битный знаковый тип от -128 до 127, и наименьший подходящий тип — 16-битный short"
+      ],
+      "e": "В Java тип byte является 8-битным знаковым целым с диапазоном от -128 до 127, поэтому присваивание 1000 приводит к ошибке компиляции. Наименьший целочисленный тип для 1000 — 16-битный short (от -32 768 до 32 767).",
+      "h": "Расположите целочисленные типы Java (byte, short, int, long) по разрядности и вспомните их диапазоны."
+    },
+    "ar": {
+      "q": "لماذا تسبب العبارة byte b = 1000; خطأ تصريف في Java، وما أصغر نوع عدد صحيح مؤشَّر يمكنه تخزين القيمة 1000؟",
+      "o": [
+        "النوع byte صحيح غير مؤشَّر بحجم 8 بت من 0 إلى 255، لذا أصغر نوع مناسب هو int بحجم 32 بت",
+        "النوع byte يخزّن رموز ASCII من 0 إلى 127 فقط، لذا أصغر نوع مناسب هو long بحجم 64 بت",
+        "النوع byte عشري بحجم 16 بت للكسور العددية، لذا أصغر نوع مناسب هو float بحجم 32 بت",
+        "النوع byte مؤشَّر بحجم 8 بت من -128 إلى 127، وأصغر نوع مناسب هو short بحجم 16 بت"
+      ],
+      "e": "في Java يمثل byte عدداً صحيحاً مؤشَّراً بحجم 8 بت ونطاقه من -128 إلى 127 فقط، لذا يرفض المصرّف إسناد 1000 إليه. أما أصغر نوع صحيح يستوعب 1000 فهو short بحجم 16 بت (من -32768 إلى 32767).",
+      "h": "رتّب أنواع الأعداد الصحيحة في Java (byte و short و int و long) حسب حجمها بالبت ونطاق قيمها."
+    }
+  },
+  {
+    "id": "java-18",
+    "topic": "java",
+    "tier": 3,
+    "answer": 2,
+    "source": "Java - 20 Pratik Örnek",
+    "tr": {
+      "q": "Java'da System.currentTimeMillis() metodu hangi zaman değerini döndürür ve bu değerin neden int yerine long türünde bir değişkende saklanması gerekir?",
+      "o": [
+        "Programın başladığı andan beri geçen saniyeleri döndürür; değer ondalıklı olduğu için long gerekir",
+        "Yıl başından beri geçen mikrosaniyeleri döndürür; int yalnızca negatif sayıları tuttuğu için long gerekir",
+        "1 Ocak 1970'ten beri geçen milisaniyeleri döndürür; değer int sınırını aştığı için long gerekir",
+        "İşlemcinin toplam saat döngüsünü döndürür; 1000 ile bölündüğünde metin ürettiği için long gerekir"
+      ],
+      "e": "System.currentTimeMillis() metodu 1 Ocak 1970'ten (UNIX başlangıcı) bu yana geçen süreyi milisaniye cinsinden döndürür. Bu sayı 32 bitlik int sınırının çok üzerinde olduğundan 64 bitlik long değişkeninde saklanır ve 1000'e bölünerek saniyeye çevrilebilir.",
+      "h": "Metot adındaki 'Millis' ifadesini ve 1970'ten günümüze geçen milisaniye sayısının büyüklüğünü düşünün."
+    },
+    "en": {
+      "q": "What time measurement does System.currentTimeMillis() return in Java, and why must it be stored in a long variable rather than an int?",
+      "o": [
+        "Seconds elapsed since the program started; long is needed because the value has decimal places",
+        "Microseconds elapsed since New Year's Day; long is needed because int stores only negative numbers",
+        "Milliseconds elapsed since January 1, 1970; long is needed because the value exceeds int limits",
+        "Total CPU clock cycles since system boot; long is needed because dividing by 1000 produces text"
+      ],
+      "e": "System.currentTimeMillis() returns the number of milliseconds elapsed since January 1, 1970. Because this count far exceeds the 32-bit int maximum, Java returns it as a 64-bit long (dividing by 1000 gives total seconds).",
+      "h": "Look at 'Millis' in the method name and consider how large the count since 1970 is compared to a 32-bit int."
+    },
+    "de": {
+      "q": "Welchen Zeitwert liefert System.currentTimeMillis() in Java, und warum muss das Ergebnis in einer long-Variable statt in einem int gespeichert werden?",
+      "o": [
+        "Sekunden seit dem Programmstart; long ist nötig, weil der Rückgabewert Nachkommastellen hat",
+        "Mikrosekunden seit Jahresbeginn; long ist nötig, weil int nur negative Zahlen speichern kann",
+        "Millisekunden seit dem 1. Januar 1970; long ist nötig, weil der Wert int überschreitet",
+        "Gesamte CPU-Taktzyklen seit dem Start; long ist nötig, weil Division durch 1000 Text ergibt"
+      ],
+      "e": "System.currentTimeMillis() gibt die seit dem 1. Januar 1970 vergangenen Millisekunden zurück. Da diese Zahl weit über dem Maximum eines 32-Bit-int liegt, wird sie als 64-Bit-long geliefert.",
+      "h": "Achten Sie auf „Millis“ im Methodennamen und auf die Größenordnung der seit 1970 vergangenen Zeit."
+    },
+    "fr": {
+      "q": "Quelle mesure de temps renvoie System.currentTimeMillis() en Java, et pourquoi doit-on stocker sa valeur dans une variable long plutôt que int ?",
+      "o": [
+        "Les secondes écoulées depuis le lancement du programme ; long est requis car la valeur est décimale",
+        "Les microsecondes écoulées depuis le début de l'année ; long est requis car int est toujours négatif",
+        "Les millisecondes écoulées depuis le 1er janvier 1970 ; long est requis car cela dépasse un int",
+        "Les cycles d'horloge du processeur depuis le démarrage ; long est requis car diviser par 1000 donne du texte"
+      ],
+      "e": "System.currentTimeMillis() renvoie le nombre de millisecondes écoulées depuis le 1er janvier 1970. Comme ce nombre dépasse largement la limite d'un int sur 32 bits, il est stocké dans un long sur 64 bits.",
+      "h": "Repérez « Millis » dans le nom de la méthode et estimez la taille du nombre écoulé depuis 1970."
+    },
+    "es": {
+      "q": "¿Qué medición de tiempo devuelve System.currentTimeMillis() en Java y por qué debe guardarse en una variable long en lugar de int?",
+      "o": [
+        "Los segundos transcurridos desde el inicio del programa; se usa long porque tiene decimales",
+        "Los microsegundos transcurridos desde inicio de año; se usa long porque int solo guarda negativos",
+        "Los milisegundos desde el 1 de enero de 1970; se usa long porque supera el rango de int",
+        "Los ciclos de reloj de la CPU desde el arranque; se usa long porque dividir entre 1000 da texto"
+      ],
+      "e": "System.currentTimeMillis() devuelve los milisegundos transcurridos desde el 1 de enero de 1970. Como esa cifra excede con creces el límite de un int de 32 bits, se almacena en un long de 64 bits.",
+      "h": "Fíjate en 'Millis' en el nombre del método y en lo grande que resulta el conteo desde 1970."
+    },
+    "it": {
+      "q": "Quale valore temporale restituisce System.currentTimeMillis() in Java e perché va memorizzato in una variabile long anziché int?",
+      "o": [
+        "I secondi trascorsi dall'avvio del programma; serve long perché il valore contiene decimali",
+        "I microsecondi trascorsi dall'inizio dell'anno; serve long perché int accetta solo numeri negativi",
+        "I millisecondi trascorsi dal 1° gennaio 1970; serve long perché il valore supera il limite di int",
+        "I cicli di clock della CPU dall'accensione; serve long perché dividere per 1000 produce testo"
+      ],
+      "e": "System.currentTimeMillis() restituisce il numero di millisecondi trascorsi dal 1° gennaio 1970. Poiché il numero supera ampiamente il limite di un int a 32 bit, viene salvato in un long a 64 bit.",
+      "h": "Osserva 'Millis' nel nome del metodo e pensa a quanto è grande il conteggio dal 1970 rispetto a un int."
+    },
+    "ru": {
+      "q": "Какое значение времени возвращает метод System.currentTimeMillis() в Java и почему его нужно сохранять в переменную типа long, а не int?",
+      "o": [
+        "Секунды с момента запуска программы; тип long нужен, так как возвращается дробное значение",
+        "Микросекунды с начала года; тип long нужен, так как int хранит только отрицательные числа",
+        "Миллисекунды с 1 января 1970 года; тип long нужен, так как число превышает пределы int",
+        "Такты процессора с включения системы; тип long нужен, так как деление на 1000 даёт строку"
+      ],
+      "e": "Метод System.currentTimeMillis() возвращает число миллисекунд, прошедших с 1 января 1970 года. Это значение намного превышает пределы 32-битного типа int, поэтому оно имеет 64-битный тип long.",
+      "h": "Обратите внимание на 'Millis' в имени метода и на величину числа миллисекунд с 1970 года."
+    },
+    "ar": {
+      "q": "ما القيمة الزمنية التي تُرجعها الدالة System.currentTimeMillis() في Java، ولماذا يجب تخزينها في متغير من النوع long بدلاً من int؟",
+      "o": [
+        "الثواني المنقضية منذ بدء تشغيل البرنامج، ويُلزم النوع long لأن القيمة عشرية",
+        "الميكروثواني المنقضية منذ بداية العام، ويُلزم النوع long لأن int يخزّن السوالب فقط",
+        "الملي ثانية المنقضية منذ 1 يناير 1970، ويُلزم النوع long لأن العدد يتجاوز int",
+        "دورات ساعة المعالج منذ تشغيل الجهاز، ويُلزم النوع long لأن القسمة على 1000 تعطي نصاً"
+      ],
+      "e": "تُرجع الدالة System.currentTimeMillis() عدد الملي ثانية المنقضية منذ 1 يناير 1970. وبما أن هذا الرقم ضخم جداً ويتجاوز الحد الأقصى للنوع int ذي 32 بت، فإنه يُخزَّن في النوع long ذي 64 بت.",
+      "h": "لاحظ كلمة 'Millis' في اسم الدالة وفكّر في ضخامة العدد المنقضي منذ عام 1970."
+    }
+  },
+  {
+    "id": "java-19",
+    "topic": "java",
+    "tier": 3,
+    "answer": 0,
+    "source": "Java - Hafta 1-2",
+    "tr": {
+      "q": "Geçerli bir main metodu içinde bulunan System.out.println(1 / 0); satırı derlenip çalıştırıldığında Java'da ne olur?",
+      "o": [
+        "Kod sorunsuz derlenir, ancak çalıştırma sırasında sıfıra bölme çalışma zamanı hatasıyla sonlanır",
+        "Derleyici tamsayı sıfıra bölmeyi sözdizimi hatası sayar ve çalıştırılabilir .class dosyası üretmez",
+        "Derleme ve yürütme hiçbir hata vermeden tamamlanır; program ekrana doğrudan 0 sonucunu yazdırır",
+        "Derleme sonrası JVM işlemi otomatik double türüne çevirir ve ekrana hata vermeden 1.0 yazdırır"
+      ],
+      "e": "System.out.println(1 / 0); ifadesinin sözdizimi tamamen doğrudur, bu yüzden derleyici kodu sorunsuz derler. Ancak bir tamsayıyı sıfıra bölmek çalışma zamanında imkânsız bir işlemdir ve programın beklenmedik şekilde sonlanmasına yol açan bir çalışma zamanı hatası (runtime error) oluşturur.",
+      "h": "Sözdizimi açısından geçerli olup çalıştırma sırasında programı çökerten hata türünü hatırlayın."
+    },
+    "en": {
+      "q": "What happens in Java when System.out.println(1 / 0); inside a valid main method is compiled and executed?",
+      "o": [
+        "Compilation succeeds, but running the program crashes with a runtime error from division by zero",
+        "The compiler treats integer division by zero as a syntax error and produces no .class file at all",
+        "Compilation and execution both finish cleanly without any error and print 0 directly to console",
+        "After compiling, the JVM automatically converts the division to double and prints 1.0 cleanly"
+      ],
+      "e": "Because System.out.println(1 / 0); is syntactically valid, javac compiles it without errors. At execution time, however, integer division by zero is illegal and causes a runtime error that abruptly terminates the program.",
+      "h": "Distinguish between errors caught by the compiler for invalid grammar and illegal operations that crash a running program."
+    },
+    "de": {
+      "q": "Was geschieht in Java, wenn System.out.println(1 / 0); in einer gültigen main-Methode kompiliert und ausgeführt wird?",
+      "o": [
+        "Das Kompilieren gelingt, doch zur Laufzeit bricht das Programm mit einem Laufzeitfehler ab",
+        "Der Compiler meldet bei ganzzahliger Division durch null einen Syntaxfehler ohne .class-Datei",
+        "Kompilieren und Ausführen gelingen ohne jeden Fehler und das Programm gibt 0 auf der Konsole aus",
+        "Nach dem Kompilieren wandelt die JVM die Division automatisch in double um und gibt 1.0 aus"
+      ],
+      "e": "Die Anweisung System.out.println(1 / 0); ist syntaktisch korrekt und wird daher ohne Fehler kompiliert. Erst zur Laufzeit führt die ganzzahlige Division durch null zu einem Laufzeitfehler (Runtime Error), der das Programm unerwartet beendet.",
+      "h": "Unterscheiden Sie zwischen Syntaxfehlern beim Kompilieren und unzulässigen Operationen während der Programmausführung."
+    },
+    "fr": {
+      "q": "Que se passe-t-il en Java lorsque System.out.println(1 / 0);, placé dans une méthode main valide, est compilé puis exécuté ?",
+      "o": [
+        "La compilation réussit, mais la division par zéro déclenche une erreur d'exécution qui arrête le code",
+        "Le compilateur rejette la division entière par zéro comme erreur de syntaxe sans créer de .class",
+        "La compilation et l'exécution s'achèvent sans aucune erreur et le programme affiche 0 dans la console",
+        "Après compilation, la JVM convertit automatiquement cette division en double et affiche 1.0 sans erreur"
+      ],
+      "e": "La syntaxe de System.out.println(1 / 0); est correcte, donc javac le compile sans erreur. En revanche, à l'exécution, la division entière par zéro provoque une erreur d'exécution (runtime error) qui interrompt brutalement le programme.",
+      "h": "Distinguez les erreurs de syntaxe détectées à la compilation des opérations impossibles qui font planter le programme."
+    },
+    "es": {
+      "q": "¿Qué ocurre en Java cuando se compila y ejecuta System.out.println(1 / 0); dentro de un método main válido?",
+      "o": [
+        "Compila con éxito, pero al ejecutarse falla por división entre cero con un error de ejecución",
+        "El compilador marca la división entera entre cero como error de sintaxis y no crea archivo .class",
+        "Tanto la compilación como la ejecución terminan sin ningún error y muestran 0 en la consola",
+        "Tras compilar, la JVM convierte la división entera a double de forma automática y muestra 1.0"
+      ],
+      "e": "La sentencia System.out.println(1 / 0); cumple las reglas de sintaxis y compila sin problemas. Sin embargo, al ejecutarse, dividir un entero entre cero genera un error en tiempo de ejecución (runtime error) que termina el programa de forma inesperada.",
+      "h": "Distingue entre un error de sintaxis detectado por el compilador y una operación imposible al ejecutar el código."
+    },
+    "it": {
+      "q": "Cosa accade in Java quando System.out.println(1 / 0); all'interno di un metodo main valido viene compilato ed eseguito?",
+      "o": [
+        "Compila senza problemi, ma in esecuzione si blocca con un errore di runtime per divisione per zero",
+        "Il compilatore segnala la divisione intera per zero come errore di sintassi senza creare il .class",
+        "Sia la compilazione sia l'esecuzione terminano senza errori e il programma stampa 0 sulla console",
+        "Dopo la compilazione, la JVM trasforma automaticamente la divisione in double e stampa 1.0"
+      ],
+      "e": "La sintassi di System.out.println(1 / 0); è valida, quindi il compilatore genera regolarmente il file .class. Durante l'esecuzione, però, la divisione intera per zero provoca un errore di runtime che interrompe in modo anomalo il programma.",
+      "h": "Distingui tra gli errori di sintassi rilevati in compilazione e le operazioni impossibili che bloccano il programma in esecuzione."
+    },
+    "ru": {
+      "q": "Что произойдёт в Java, если скомпилировать и запустить строку System.out.println(1 / 0); внутри корректного метода main?",
+      "o": [
+        "Компиляция пройдёт успешно, но при запуске деление на ноль вызовет ошибку времени выполнения",
+        "Компилятор сочтёт деление на ноль синтаксической ошибкой и вовсе не создаст файл .class",
+        "Компиляция и выполнение завершатся без каких-либо ошибок, и программа сразу выведет в консоль 0",
+        "После компиляции JVM автоматически переведёт деление в тип double и без ошибки выведет 1.0"
+      ],
+      "e": "Инструкция System.out.println(1 / 0); синтаксически корректна, поэтому javac успешно компилирует её. Однако при выполнении целочисленное деление на ноль невозможно и приводит к ошибке времени выполнения (runtime error).",
+      "h": "Различайте ошибки синтаксиса на этапе компиляции и недопустимые операции во время выполнения программы."
+    },
+    "ar": {
+      "q": "ماذا يحدث في Java عند تصريف وتشغيل العبارة System.out.println(1 / 0); داخل دالة main صالحة؟",
+      "o": [
+        "ينجح التصريف ولكن القسمة على صفر تُحدث خطأ وقت التشغيل يوقف البرنامج فجأة",
+        "يعدّ المصرّف قسمة عدد صحيح على صفر خطأً نحوياً ولا ينشئ ملف .class إطلاقاً",
+        "تنجح عمليتا التصريف والتشغيل دون أي خطأ ويطبع البرنامج القيمة 0 على الشاشة",
+        "بعد التصريف تحوّل JVM القسمة تلقائياً إلى double وتطبع 1.0 دون أي خطأ"
+      ],
+      "e": "العبارة System.out.println(1 / 0); سليمة نحوياً فيصرّفها المصرّف دون اعتراض، ولكن أثناء التشغيل تُعد قسمة عدد صحيح على صفر عملية مستحيلة فتُحدث خطأ وقت التشغيل (Runtime Error) يوقف البرنامج فجأة.",
+      "h": "فرّق بين الأخطاء النحوية التي يكتشفها المصرّف والعمليات المستحيلة التي تُسقط البرنامج أثناء التشغيل."
+    }
+  },
+  {
+    "id": "java-20",
+    "topic": "java",
+    "tier": 4,
+    "answer": 1,
+    "source": "Java - Hafta 5",
+    "tr": {
+      "q": "Java'da int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } kodu çalıştırıldığında ne olur ve if koşulunun sonundaki noktalı virgül hangi tür hataya yol açar?",
+      "o": [
+        "if başlığının sonundaki noktalı virgül derleme hatası üretir ve program hiç çalıştırılamaz",
+        "Kod derlenir ve mantık hatası nedeniyle radius negatif olsa da ekrana OK yazdırılır",
+        "Noktalı virgül çalışma zamanı hatası oluşturarak JVM üzerinde programı anında durdurur",
+        "Koşul yanlış olduğu için takip eden süslü parantezli blok atlanır ve hiçbir şey yazılmaz"
+      ],
+      "e": "if (radius >= 0); ifadesinin sonundaki noktalı virgül, if deyimini boş bir deyimle sonlandırır. Ardından gelen { System.out.println(\"OK\"); } bloğu if'ten bağımsız sıradan bir blok gibi koşulsuz çalışır; bu ne derleme ne de çalışma zamanı hatasıdır, fark edilmesi zor bir mantık hatasıdır.",
+      "h": "if (...) ifadesinin hemen arkasına konulan noktalı virgülün boş bir gövde oluşturduğunu düşünün."
+    },
+    "en": {
+      "q": "In Java, what happens when int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } is executed, and what category of error does the semicolon after the if condition cause?",
+      "o": [
+        "The semicolon after the if header causes a compile-time error and stops the build",
+        "It compiles and runs, printing OK despite negative radius because of a logic error",
+        "The semicolon triggers a fatal runtime error that forces the JVM to abort at once",
+        "Because the condition is false, the curly-brace block is skipped and nothing prints"
+      ],
+      "e": "Placing a semicolon right after if (radius >= 0) makes the body of the if an empty statement. The subsequent block { System.out.println(\"OK\"); } is completely detached from the if and executes unconditionally—making this a subtle logic error rather than a compile or runtime error.",
+      "h": "Remember that a semicolon immediately following an if condition acts as an empty statement terminating the if."
+    },
+    "de": {
+      "q": "Was passiert in Java bei int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); }, und welche Fehlerart verursacht das Semikolon hinter der if-Bedingung?",
+      "o": [
+        "Das Semikolon hinter dem if-Kopf erzeugt einen Kompilierfehler und verhindert den Start",
+        "Der Code läuft und gibt wegen eines Logikfehlers trotz negativem radius OK aus",
+        "Das Semikolon löst einen Laufzeitfehler aus und zwingt die JVM zum sofortigen Abbruch",
+        "Da die Bedingung falsch ist, wird der folgende Block übersprungen und nichts gedruckt"
+      ],
+      "e": "Das Semikolon direkt hinter if (radius >= 0) beendet die if-Anweisung mit einer leeren Anweisung. Der nachfolgende Block { System.out.println(\"OK\"); } gehört nicht mehr zum if und wird unbedingt ausgeführt – ein schwer zu findender Logikfehler.",
+      "h": "Bedenken Sie, dass ein Semikolon direkt nach der if-Bedingung eine leere Anweisung als if-Rumpf bildet."
+    },
+    "fr": {
+      "q": "En Java, que se passe-t-il avec int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); }, et quel type d'erreur provoque le point-virgule après la condition if ?",
+      "o": [
+        "Le point-virgule après l'en-tête if génère une erreur de compilation et bloque tout",
+        "Le code s'exécute et affiche OK malgré radius négatif à cause d'une erreur de logique",
+        "Le point-virgule déclenche une erreur d'exécution qui force la JVM à arrêter le code",
+        "Comme la condition est fausse, le bloc entre accolades suivant est ignoré sans sortie"
+      ],
+      "e": "Le point-virgule juste après if (radius >= 0) termine le if par une instruction vide. Le bloc { System.out.println(\"OK\"); } qui suit devient indépendant du if et s'exécute inconditionnellement : il s'agit d'une erreur de logique.",
+      "h": "Pensez à l'effet d'un point-virgule isolé juste après la parenthèse fermante d'un if : il crée une instruction vide."
+    },
+    "es": {
+      "q": "En Java, ¿qué ocurre al ejecutar int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } y qué tipo de error provoca el punto y coma tras la condición if?",
+      "o": [
+        "El punto y coma tras la cabecera if genera un error de compilación y detiene la fase",
+        "El código compila y, por error de lógica, imprime OK aunque radius sea negativo",
+        "El punto y coma provoca un error en tiempo de ejecución que detiene la JVM al instante",
+        "Como la condición es falsa, el bloque entre llaves se omite y no se imprime nada"
+      ],
+      "e": "El punto y coma justo después de if (radius >= 0) cierra la sentencia if con una instrucción vacía. El bloque { System.out.println(\"OK\"); } queda fuera del if y se ejecuta siempre: no es error de compilación ni de ejecución, sino un error de lógica.",
+      "h": "Recuerda que un punto y coma justo después de una condición if equivale a un cuerpo vacío que termina el if."
+    },
+    "it": {
+      "q": "In Java, cosa accade eseguendo int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } e che tipo di errore provoca il punto e virgola dopo la condizione if?",
+      "o": [
+        "Il punto e virgola dopo l'intestazione if genera un errore di compilazione e blocca tutto",
+        "Il codice compila e, per un errore di logica, stampa OK nonostante radius sia negativo",
+        "Il punto e virgola scatena un errore di runtime che arresta subito la JVM in esecuzione",
+        "Poiché la condizione è falsa, il blocco tra parentesi graffe viene saltato senza output"
+      ],
+      "e": "Il punto e virgola subito dopo if (radius >= 0) chiude l'istruzione if con un'istruzione vuota. Il blocco { System.out.println(\"OK\"); } successivo è separato dall'if e viene eseguito sempre: è un insidioso errore di logica.",
+      "h": "Ricorda che un punto e virgola subito dopo la condizione if crea un'istruzione vuota che conclude l'if."
+    },
+    "ru": {
+      "q": "Что произойдёт в Java при выполнении int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } и к какому типу ошибок относится точка с запятой после условия if?",
+      "o": [
+        "Точка с запятой после заголовка if вызовет ошибку компиляции, и программа не запустится",
+        "Код выполнится и из-за логической ошибки выведет OK, хотя radius отрицательный",
+        "Точка с запятой вызовет сбой времени выполнения, из-за которого JVM прервёт работу",
+        "Поскольку условие ложно, следующий блок в скобках будет пропущен и экран будет пуст"
+      ],
+      "e": "Точка с запятой сразу после if (radius >= 0) завершает оператор if пустой инструкцией. Следующий блок { System.out.println(\"OK\"); } уже не связан с if и выполняется всегда — это не синтаксическая и не runtime-ошибка, а логическая ошибка.",
+      "h": "Подумайте, что означает точка с запятой сразу после условия if: она задаёт пустое тело оператора if."
+    },
+    "ar": {
+      "q": "في Java، ماذا يحدث عند تنفيذ int radius = -5; if (radius >= 0); { System.out.println(\"OK\"); } وما نوع الخطأ الذي تسببه الفاصلة المنقوطة بعد شرط if؟",
+      "o": [
+        "تسبب الفاصلة المنقوطة بعد رأس if خطأ تصريف يمنع تشغيل البرنامج إطلاقاً",
+        "يعمل الكود وبسبب خطأ منطقي يُطبع OK رغم أن قيمة radius سالبة",
+        "تُطلق الفاصلة المنقوطة خطأ وقت التشغيل يوقف عمل JVM على الفور",
+        "بما أن الشرط خاطئ يتم تخطي الكتلة التالية تماماً ولا يُطبع أي نص"
+      ],
+      "e": "تُنهي الفاصلة المنقوطة الموضوعة مباشرة بعد if (radius >= 0) جملة if بعبارة فارغة، فتصبح الكتلة { System.out.println(\"OK\"); } مستقلة عن الشرط وتُنفَّذ دائماً؛ وهذا ليس خطأ تصريف ولا خطأ تشغيل بل خطأ منطقي يصعب اكتشافه.",
+      "h": "تذكّر أن الفاصلة المنقوطة بعد شرط if مباشرة تمثّل عبارة فارغة تُنهي جملة if."
+    }
+  },
+  {
+    "id": "java-21",
+    "topic": "java",
+    "tier": 4,
+    "answer": 3,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "Geleneksel iki nokta üst üste (:) kullanan switch deyimi ile JDK 14'te tanıtılan ok operatörlü (->) switch yapısı arasındaki temel fark nedir?",
+      "o": [
+        "Ok operatörü yalnızca String değerlerle çalışır; tamsayılar için iki nokta üst üste zorunludur",
+        "Ok operatörü kullanıldığında her case dalının sonuna mutlaka iki kez break deyimi yazılmalıdır",
+        "Ok operatörü birden fazla case değerinin virgülle tek satırda birleştirilmesini kesin yasaklar",
+        "Ok operatörü eşleşen daldan sonra switch yapısını kendisi bitirir ve break deyimi gerektirmez"
+      ],
+      "e": "Geleneksel switch yapısında break unutulursa yürütme sonraki case dallarına akar (fall-through). JDK 14 ile gelen ok operatörü (->) yalnızca eşleşen dalı çalıştırıp switch'i otomatik sonlandırır, break gerektirmez ve case 1, 2, 3 -> biçiminde birleştirmeye de izin verir.",
+      "h": "JDK 14'te ok operatörünün hangi yaygın switch hatasını (unutulan bir anahtar sözcüğü) önlemek için getirildiğini hatırlayın."
+    },
+    "en": {
+      "q": "What is the key difference between a traditional switch using colons (:) and a JDK 14 switch using the arrow operator (->)?",
+      "o": [
+        "The arrow operator works only with String values, while integers still require colons",
+        "Using the arrow operator requires writing break twice at the end of every case branch",
+        "The arrow operator forbids combining multiple case labels with commas on a single line",
+        "The arrow operator finishes the switch after the matched branch and requires no break"
+      ],
+      "e": "In traditional colon-based switch statements, forgetting break causes fall-through into subsequent cases. JDK 14 introduced the arrow operator (->) so that once a case matches and executes, the switch finishes automatically without needing break—and multiple cases can even be combined like case 1, 2, 3 ->.",
+      "h": "Recall which common bug involving an omitted keyword JDK 14's arrow syntax was designed to prevent."
+    },
+    "de": {
+      "q": "Was ist der wesentliche Unterschied zwischen einer herkömmlichen switch-Anweisung mit Doppelpunkt (:) und der ab JDK 14 eingeführten Pfeilsyntax (->)?",
+      "o": [
+        "Der Pfeiloperator funktioniert nur mit String-Werten, während Ganzzahlen Doppelpunkte verlangen",
+        "Beim Pfeiloperator muss am Ende jedes einzelnen case-Zweigs zweimal break geschrieben werden",
+        "Der Pfeiloperator verbietet es, mehrere case-Werte durch Kommas in einer Zeile zu verbinden",
+        "Der Pfeiloperator beendet das switch direkt nach dem Treffer und macht break überflüssig"
+      ],
+      "e": "Bei der klassischen Doppelpunkt-Syntax führt ein vergessenes break zum Durchfallen (Fall-through) in die nächsten Zweige. Mit dem JDK-14-Pfeiloperator (->) wird nach Ausführung des passenden Zweigs automatisch beendet, sodass kein break nötig ist; zudem lassen sich Fälle wie case 1, 2, 3 -> zusammenfassen.",
+      "h": "Erinnern Sie sich daran, welches häufig vergessene Schlüsselwort durch die Pfeilsyntax in JDK 14 eingespart wird."
+    },
+    "fr": {
+      "q": "Quelle est la différence principale entre un switch traditionnel utilisant les deux-points (:) et un switch JDK 14 utilisant l'opérateur flèche (->) ?",
+      "o": [
+        "L'opérateur flèche ne fonctionne qu'avec des String, tandis que les entiers exigent les deux-points",
+        "Avec l'opérateur flèche, il faut obligatoirement écrire break deux fois à la fin de chaque case",
+        "L'opérateur flèche interdit de regrouper plusieurs valeurs case avec des virgules sur une ligne",
+        "L'opérateur flèche quitte le switch dès la branche trouvée exécutée, rendant break inutile"
+      ],
+      "e": "Dans un switch classique avec deux-points, oublier break provoque l'exécution en cascade des cas suivants. L'opérateur flèche (->) introduit en JDK 14 exécute uniquement le cas correspondant puis quitte le switch sans break, tout en permettant de regrouper des cas comme case 1, 2, 3 ->.",
+      "h": "Pensez à l'erreur fréquente d'un mot-clé oublié dans les switch classiques que la flèche du JDK 14 corrige."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental entre un switch tradicional con dos puntos (:) y un switch de JDK 14 con el operador flecha (->)?",
+      "o": [
+        "El operador flecha solo funciona con String, mientras que los enteros obligan a usar dos puntos",
+        "Con el operador flecha resulta obligatorio escribir break dos veces al final de cada caso",
+        "El operador flecha prohíbe agrupar varios valores de case separados por comas en una línea",
+        "El operador flecha cierra el switch al terminar la rama coincidente y no necesita break"
+      ],
+      "e": "En el switch tradicional con dos puntos, olvidar break hace que la ejecución continúe en los siguientes casos. El operador flecha (->) de JDK 14 ejecuta solo la rama coincidente y termina automáticamente el switch sin break, además de permitir combinaciones como case 1, 2, 3 ->.",
+      "h": "Recuerda qué error habitual por omitir una palabra clave evita el operador flecha introducido en JDK 14."
+    },
+    "it": {
+      "q": "Qual è la differenza fondamentale tra uno switch tradizionale con i due punti (:) e uno switch di JDK 14 con l'operatore freccia (->)?",
+      "o": [
+        "L'operatore freccia funziona solo con valori String, mentre gli interi richiedono i due punti",
+        "Con l'operatore freccia occorre scrivere break due volte alla fine di ogni singolo ramo case",
+        "L'operatore freccia vieta di combinare più valori case separati da virgola sulla stessa riga",
+        "L'operatore freccia chiude lo switch dopo il ramo corrispondente e non richiede alcun break"
+      ],
+      "e": "Nello switch classico con i due punti, dimenticare break fa proseguire l'esecuzione nei casi successivi. L'operatore freccia (->) di JDK 14 esegue solo il ramo corrispondente ed esce automaticamente senza break, consentendo anche etichette multiple come case 1, 2, 3 ->.",
+      "h": "Ricorda quale parola chiave spesso dimenticata nello switch classico diventa superflua con la freccia di JDK 14."
+    },
+    "ru": {
+      "q": "В чём ключевое различие между классическим switch с двоеточием (:) и switch со стрелочным оператором (->), появившимся в JDK 14?",
+      "o": [
+        "Стрелочный оператор работает только со строками String, а для целых чисел обязательно двоеточие",
+        "При использовании стрелочного оператора в конце каждой ветки case нужно дважды писать break",
+        "Стрелочный оператор запрещает объединять несколько значений case через запятую в одной строке",
+        "Стрелочный оператор сам завершает switch после совпавшей ветки и не требует оператора break"
+      ],
+      "e": "В классическом switch с двоеточием забытый break приводит к проваливанию в следующие ветки. Стрелочный оператор (->) в JDK 14 выполняет только совпавшую ветку и автоматически завершает switch без break, а также позволяет объединять случаи вроде case 1, 2, 3 ->.",
+      "h": "Вспомните, какую частую ошибку с пропуском одного ключевого слова предотвращает синтаксис -> в JDK 14."
+    },
+    "ar": {
+      "q": "ما الفرق الجوهري بين جملة switch التقليدية بالنقطتين (:) وبنية switch باستخدام معامل السهم (->) المقدَّم في JDK 14؟",
+      "o": [
+        "يعمل معامل السهم مع نصوص String فقط، بينما تتطلب الأعداد الصحيحة النقطتين دائماً",
+        "يتطلب استخدام معامل السهم كتابة عبارة break مرتين في نهاية كل فرع case",
+        "يمنع معامل السهم دمج أكثر من قيمة case مفصولة بفواصل في سطر واحد",
+        "يُنهي معامل السهم switch فور تنفيذ الفرع المطابق دون الحاجة إلى break"
+      ],
+      "e": "في switch التقليدية يؤدي نسيان break إلى الاستمرار في تنفيذ الحالات التالية. أما معامل السهم (->) في JDK 14 فيُنفّذ الحالة المطابقة فقط ويُنهي switch تلقائياً دون الحاجة إلى break، كما يتيح دمج الحالات مثل case 1, 2, 3 ->.",
+      "h": "تذكّر الخطأ الشائع المرتبط بنسيان كلمة مفتاحية في switch والذي صُمم معامل السهم في JDK 14 لتفاديه."
+    }
+  },
+  {
+    "id": "java-22",
+    "topic": "java",
+    "tier": 4,
+    "answer": 2,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "Java'da int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; kodu çalıştırıldığında y değişkeninin değeri kaç olur ve ? : operatörü operand sayısına göre nasıl adlandırılır?",
+      "o": [
+        "y = 18 olur ve ikili operatör olarak adlandırılır",
+        "y = 18 olur ve üçlü operatör olarak adlandırılır",
+        "y = 8 olur ve üçlü operatör olarak adlandırılır",
+        "y = 8 olur ve tekli operatör olarak adlandırılır"
+      ],
+      "e": "num = 9 tek sayı olduğu için num % 2 == 0 koşulu false (yanlış) olur; dolayısıyla iki nokta (:) sonrasındaki num - 1 ifadesi çalışır ve y = 8 bulunur. Üç operand (koşul, doğru ifadesi, yanlış ifadesi) aldığı için ? : üçlü operatör (ternary operator) olarak adlandırılır.",
+      "h": "9 % 2 sonucunun 0 olup olmadığını kontrol edin ve ? : operatörünün kaç ifade (operand) aldığını sayın."
+    },
+    "en": {
+      "q": "After executing int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; in Java, what is the value of y, and how is the ? : operator classified by its number of operands?",
+      "o": [
+        "y = 18, and it is classified as a binary operator",
+        "y = 18, and it is classified as a ternary operator",
+        "y = 8, and it is classified as a ternary operator",
+        "y = 8, and it is classified as a unary operator"
+      ],
+      "e": "Because 9 is odd, num % 2 == 0 evaluates to false, selecting the expression after the colon: num - 1 = 8. Since ? : takes three operands (condition, true expression, false expression), it is a ternary operator.",
+      "h": "Check whether 9 % 2 equals 0 to pick the right branch, then count how many operands ? : takes."
+    },
+    "de": {
+      "q": "Welchen Wert erhält y in Java nach int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1;, und wie wird der Operator ? : nach der Anzahl seiner Operanden bezeichnet?",
+      "o": [
+        "y = 18, und er heißt binärer Operator",
+        "y = 18, und er heißt ternärer Operator",
+        "y = 8, und er heißt ternärer Operator",
+        "y = 8, und er heißt unärer Operator"
+      ],
+      "e": "Da 9 ungerade ist, liefert num % 2 == 0 den Wert false, sodass der Ausdruck nach dem Doppelpunkt gewählt wird: num - 1 = 8. Weil ? : drei Operanden besitzt, heißt er ternärer Operator (Ternary Operator).",
+      "h": "Prüfen Sie, ob 9 % 2 gleich 0 ist, und zählen Sie die Operanden des Operators ? :."
+    },
+    "fr": {
+      "q": "Après l'exécution de int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; en Java, quelle est la valeur de y et comment classe-t-on l'opérateur ? : selon son nombre d'opérandes ?",
+      "o": [
+        "y = 18, et il est classé comme opérateur binaire",
+        "y = 18, et il est classé comme opérateur ternaire",
+        "y = 8, et il est classé comme opérateur ternaire",
+        "y = 8, et il est classé comme opérateur unaire"
+      ],
+      "e": "Comme 9 est impair, num % 2 == 0 vaut false ; l'expression après les deux-points est donc retenue : num - 1 = 8. Puisque ? : prend trois opérandes (condition, cas vrai, cas faux), c'est un opérateur ternaire.",
+      "h": "Vérifiez si 9 % 2 vaut 0 pour choisir la bonne branche, puis comptez le nombre d'opérandes de ? :."
+    },
+    "es": {
+      "q": "Tras ejecutar int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; en Java, ¿qué valor toma y y cómo se clasifica el operador ? : según su número de operandos?",
+      "o": [
+        "y = 18, y se clasifica como operador binario",
+        "y = 18, y se clasifica como operador ternario",
+        "y = 8, y se clasifica como operador ternario",
+        "y = 8, y se clasifica como operador unario"
+      ],
+      "e": "Como 9 es impar, num % 2 == 0 es false y se evalúa la expresión tras los dos puntos: num - 1 = 8. Al recibir tres operandos (condición, expresión si es verdadera y expresión si es falsa), ? : es un operador ternario.",
+      "h": "Comprueba si 9 % 2 es igual a 0 para elegir la rama correcta y cuenta los operandos de ? :."
+    },
+    "it": {
+      "q": "Dopo aver eseguito int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; in Java, quanto vale y e come si classifica l'operatore ? : in base al numero di operandi?",
+      "o": [
+        "y = 18, ed è classificato come operatore binario",
+        "y = 18, ed è classificato come operatore ternario",
+        "y = 8, ed è classificato come operatore ternario",
+        "y = 8, ed è classificato come operatore unario"
+      ],
+      "e": "Poiché 9 è dispari, num % 2 == 0 è false e viene scelta l'espressione dopo i due punti: num - 1 = 8. Poiché ? : accetta tre operandi (condizione, ramo vero, ramo falso), è un operatore ternario.",
+      "h": "Verifica se 9 % 2 vale 0 per scegliere il ramo giusto, poi conta quanti operandi richiede ? :."
+    },
+    "ru": {
+      "q": "Чему будет равно y после выполнения int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; в Java и как классифицируется оператор ? : по числу операндов?",
+      "o": [
+        "y = 18, и это бинарный оператор",
+        "y = 18, и это тернарный оператор",
+        "y = 8, и это тернарный оператор",
+        "y = 8, и это унарный оператор"
+      ],
+      "e": "Так как 9 — нечётное число, условие num % 2 == 0 ложно, и выбирается выражение после двоеточия: num - 1 = 8. Поскольку оператор ? : принимает три операнда (условие и два варианта значения), он называется тернарным.",
+      "h": "Проверьте, равно ли 9 % 2 нулю, чтобы выбрать нужную ветвь, и посчитайте число операндов у ? :."
+    },
+    "ar": {
+      "q": "بعد تنفيذ int num = 9; int y = (num % 2 == 0) ? num * 2 : num - 1; في Java، ما قيمة y وكيف يُصنّف المعامل ? : حسب عدد معاملاته؟",
+      "o": [
+        "تساوي y القيمة 18، ويُصنّف كمعامل ثنائي",
+        "تساوي y القيمة 18، ويُصنّف كمعامل ثلاثي",
+        "تساوي y القيمة 8، ويُصنّف كمعامل ثلاثي",
+        "تساوي y القيمة 8، ويُصنّف كمعامل أحادي"
+      ],
+      "e": "بما أن 9 عدد فردي فإن الشرط num % 2 == 0 خاطئ، فيُختار التعبير الواقع بعد النقطتين وهو num - 1 فتصبح y مساوية 8. ولأن المعامل ? : يأخذ ثلاثة أطراف (الشرط ونتيجة الصواب ونتيجة الخطأ) فإنه يُسمّى معاملاً ثلاثياً (Ternary operator).",
+      "h": "تحقّق مما إذا كان 9 % 2 يساوي 0 لاختيار الفرع الصحيح، ثم عدّ عدد أطراف المعامل ? :."
+    }
+  },
+  {
+    "id": "java-23",
+    "topic": "java",
+    "tier": 5,
+    "answer": 0,
+    "source": "Java - Hafta 4",
+    "tr": {
+      "q": "Java'da System.out.println(1.0 - 0.9); ifadesinin tam 0.1 yerine 0.09999999999999998 gibi bir değer üretmesinin temel nedeni nedir ve double ile float hassasiyeti nasıl karşılaştırılır?",
+      "o": [
+        "Kayan noktalı sayılar bellekte yaklaşık tutulur; double yaklaşık 16, float ise yaklaşık 7 anlamlı basamak sunar",
+        "Java çıkarma işleminde her zaman aşağı yuvarlar; 32 bitlik float türü 64 bitlik double türünden daha hassastır",
+        "Tamsayılar yaklaşık, ondalıklı sayılar kesin tutulur; bu fark yalnızca println çıkış biçimlendirmesinden doğar",
+        "1.0 ve 0.9 varsayılan olarak float işlenir; double kullanıldığında tüm ondalık işlemler kesinlikle tam sonuç verir"
+      ],
+      "e": "Tamsayılar bellekte kesin olarak saklanırken, kayan noktalı sayılar ikili (IEEE 754) gösterimde yaklaşık olarak tutulur; bu nedenle 1.0 - 0.9 gibi hesaplamalarda küçük yuvarlama farkları görülür. Ayrıca 64 bitlik double yaklaşık 16 anlamlı basamak, 32 bitlik float ise yaklaşık 7 anlamlı basamak hassasiyetine sahiptir.",
+      "h": "Tamsayıların kesin saklanması ile kayan noktalı sayıların ikili bellekteki yaklaşık gösterimini ve 32 bit ile 64 bit hassasiyet farkını karşılaştırın."
+    },
+    "en": {
+      "q": "Why does System.out.println(1.0 - 0.9); display 0.09999999999999998 instead of an exact 0.1 in Java, and how do double and float compare in precision?",
+      "o": [
+        "Floating-point values are stored approximately in binary; double holds about 16 significant digits and float about 7",
+        "Java always rounds subtraction results downward; 32-bit float preserves more significant digits than 64-bit double",
+        "Integers are stored approximately while floating-point values are exact; the offset comes only from println output",
+        "Literals 1.0 and 0.9 default to float in Java; switching to double makes every decimal calculation completely exact"
+      ],
+      "e": "Whereas integers are stored exactly in memory, floating-point values are stored approximately in binary IEEE 754 format, causing tiny discrepancies in expressions like 1.0 - 0.9. Between the two floating-point types, 64-bit double offers about 16 significant digits while 32-bit float offers about 7.",
+      "h": "Contrast exact integer storage with approximate binary floating-point storage, and compare 64-bit double against 32-bit float precision."
+    },
+    "de": {
+      "q": "Warum gibt System.out.println(1.0 - 0.9); in Java 0.09999999999999998 statt exakt 0.1 aus, und wie unterscheidet sich die Genauigkeit von double und float?",
+      "o": [
+        "Gleitkommazahlen liegen binär nur näherungsweise vor; double bietet rund 16 signifikante Stellen, float rund 7",
+        "Java rundet bei jeder Subtraktion abwärts; 32-Bit-float speichert mehr signifikante Stellen als 64-Bit-double",
+        "Ganzzahlen werden ungenau und Gleitkommazahlen exakt gespeichert; die Abweichung entsteht allein durch println",
+        "Die Literale 1.0 und 0.9 gelten standardmäßig als float; mit double sind alle Dezimalrechnungen absolut exakt"
+      ],
+      "e": "Während Ganzzahlen exakt im Speicher liegen, werden Gleitkommazahlen im binären IEEE-754-Format nur angenähert gespeichert, wodurch bei 1.0 - 0.9 Rundungsabweichungen auftreten. 64-Bit-double erreicht etwa 16 signifikante Ziffern, 32-Bit-float etwa 7.",
+      "h": "Vergleichen Sie die exakte Speicherung von Ganzzahlen mit der näherungsweisen Darstellung von Gleitkommazahlen sowie 64-Bit-double und 32-Bit-float."
+    },
+    "fr": {
+      "q": "Pourquoi System.out.println(1.0 - 0.9); affiche-t-il 0.09999999999999998 au lieu de 0.1 exact en Java, et comment se comparent double et float en précision ?",
+      "o": [
+        "Les flottants sont stockés de façon approchée en binaire ; double offre environ 16 chiffres significatifs contre 7 pour float",
+        "Java arrondit toujours vers le bas lors d'une soustraction ; float sur 32 bits conserve plus de chiffres que double sur 64 bits",
+        "Les entiers sont stockés de façon approchée alors que les flottants sont exacts ; l'écart provient du formatage de println",
+        "Les littéraux 1.0 et 0.9 sont de type float par défaut ; passer en double rend tous les calculs décimaux parfaitement exacts"
+      ],
+      "e": "Contrairement aux entiers stockés exactement, les nombres à virgule flottante sont représentés de manière approximative en binaire (IEEE 754), d'où de légers écarts comme 1.0 - 0.9. Un double (64 bits) offre environ 16 chiffres significatifs contre environ 7 pour un float (32 bits).",
+      "h": "Comparez la représentation exacte des entiers à la représentation binaire approchée des flottants, ainsi que la précision de double face à float."
+    },
+    "es": {
+      "q": "¿Por qué System.out.println(1.0 - 0.9); muestra 0.09999999999999998 en vez de 0.1 exacto en Java y cómo se comparan double y float en precisión?",
+      "o": [
+        "Los flotantes se guardan de forma aproximada en binario; double ofrece unos 16 dígitos significativos y float unos 7",
+        "Java siempre redondea hacia abajo al restar; float de 32 bits conserva más dígitos significativos que double de 64 bits",
+        "Los enteros se guardan de forma aproximada mientras los decimales son exactos; la diferencia se debe solo a println",
+        "Los literales 1.0 y 0.9 son float por defecto; usar double vuelve completamente exactas todas las operaciones decimales"
+      ],
+      "e": "Mientras que los enteros se almacenan con exactitud en memoria, los valores de punto flotante usan una aproximación binaria (IEEE 754) que produce pequeñas diferencias en casos como 1.0 - 0.9. Además, double (64 bits) ofrece cerca de 16 dígitos significativos y float (32 bits) alrededor de 7.",
+      "h": "Compara el almacenamiento exacto de enteros con la aproximación binaria de punto flotante y la precisión de double frente a float."
+    },
+    "it": {
+      "q": "Perché System.out.println(1.0 - 0.9); stampa 0.09999999999999998 invece di 0.1 esatto in Java e come si confrontano double e float per precisione?",
+      "o": [
+        "I valori in virgola mobile sono approssimati in binario; double offre circa 16 cifre significative e float circa 7",
+        "Java arrotonda sempre per difetto nelle sottrazioni; float a 32 bit conserva più cifre significative di double a 64 bit",
+        "Gli interi sono memorizzati in modo approssimato mentre i decimali sono esatti; lo scarto dipende solo da println",
+        "I letterali 1.0 e 0.9 sono float per default; passando a double ogni operazione decimale diventa sempre esatta"
+      ],
+      "e": "Mentre gli interi sono memorizzati esattamente, i numeri in virgola mobile usano una rappresentazione binaria approssimata (IEEE 754), causando piccoli scarti come in 1.0 - 0.9. Il tipo double a 64 bit offre circa 16 cifre significative, mentre float a 32 bit circa 7.",
+      "h": "Confronta la precisione esatta degli interi con la rappresentazione binaria approssimata dei float/double e le relative cifre significative."
+    },
+    "ru": {
+      "q": "Почему System.out.println(1.0 - 0.9); выводит в Java 0.09999999999999998 вместо точного 0.1 и как соотносятся по точности типы double и float?",
+      "o": [
+        "Вещественные числа хранятся в двоичной форме приближённо; double даёт около 16 значащих цифр, а float — около 7",
+        "Java всегда округляет результат вычитания вниз; 32-битный float хранит больше значащих цифр, чем 64-битный double",
+        "Целые числа хранятся приближённо, а дробные точно; погрешность возникает исключительно при выводе через println",
+        "Литералы 1.0 и 0.9 по умолчанию имеют тип float; переход на double делает все десятичные вычисления абсолютно точными"
+      ],
+      "e": "В отличие от целых чисел, которые хранятся точно, вещественные числа представлены в двоичном стандарте IEEE 754 приближённо, поэтому в выражениях вроде 1.0 - 0.9 возникает небольшая погрешность. При этом 64-битный double даёт около 16 значащих цифр, а 32-битный float — около 7.",
+      "h": "Сопоставьте точное хранение целых чисел с приближённым двоичным представлением вещественных и сравните точность double и float."
+    },
+    "ar": {
+      "q": "لماذا يطبع التعبير System.out.println(1.0 - 0.9); في Java قيمة مثل 0.09999999999999998 بدلاً من 0.1 بدقة تامة، وكيف تُقارَن دقة double مع float؟",
+      "o": [
+        "تُخزَّن الأعداد العشرية تقريبياً بالنظام الثنائي؛ ويوفر double نحو 16 رقماً معنوياً مقابل نحو 7 لـ float",
+        "تقوم Java دائماً بالتقريب للأسفل عند الطرح؛ ويحفظ النوع float ذو 32 بت أرقاماً معنوية أكثر من double",
+        "تُخزَّن الأعداد الصحيحة تقريبياً والعشرية بدقة تامة؛ وينتج الفرق البسيط فقط عن طريقة طباعة println",
+        "تُعامل القيمتان 1.0 و 0.9 افتراضياً من النوع float؛ وبالتحويل إلى double تصبح كل العمليات العشرية دقيقة"
+      ],
+      "e": "بينما تُخزَّن الأعداد الصحيحة في الذاكرة بدقة تامة، تُخزَّن أعداد الفاصلة العائمة بنظام ثنائي تقريبي (IEEE 754)، مما يسبب فروقاً طفيفة في عمليات مثل 1.0 - 0.9. ويوفر النوع double (64 بت) نحو 16 رقماً معنوياً مقابل نحو 7 أرقام معنوية للنوع float (32 بت).",
+      "h": "قارن بين دقة تخزين الأعداد الصحيحة والتخزين الثنائي التقريبي لأعداد الفاصلة العائمة، وبين دقة double و float."
+    }
+  },
+  {
+    "id": "java-24",
+    "topic": "java",
+    "tier": 5,
+    "answer": 1,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "int age = 24, weight = 140; değerleri için sırasıyla (age > 18) ^ (weight >= 140) ve !(weight == 150) ^ (age < 18) mantıksal ifadeleri hangi boolean sonuçları üretir?",
+      "o": [
+        "İlki true, ikincisi true",
+        "İlki false, ikincisi true",
+        "İlki true, ikincisi false",
+        "İlki false, ikincisi false"
+      ],
+      "e": "Özel VEYA (^) operatörü yalnızca iki operand farklı doğruluk değerine sahipken true üretir. İlk ifadede (24 > 18) true ve (140 >= 140) true olduğundan true ^ true = false olur. İkinci ifadede !(140 == 150) true ve (24 < 18) false olduğundan true ^ false = true olur.",
+      "h": "Özel VEYA (XOR, ^) doğruluk tablosunda her iki taraf da true olduğunda sonucun false olduğunu unutmayın."
+    },
+    "en": {
+      "q": "Given int age = 24, weight = 140;, what boolean values do the expressions (age > 18) ^ (weight >= 140) and !(weight == 150) ^ (age < 18) evaluate to respectively?",
+      "o": [
+        "First is true, second is true",
+        "First is false, second is true",
+        "First is true, second is false",
+        "First is false, second is false"
+      ],
+      "e": "The exclusive OR (^) operator returns true only when its two operands differ. In the first expression, (24 > 18) is true and (140 >= 140) is true, so true ^ true evaluates to false. In the second, !(140 == 150) is true and (24 < 18) is false, so true ^ false evaluates to true.",
+      "h": "Recall the XOR (^) truth table: when both operands are true, XOR evaluates to false rather than true."
+    },
+    "de": {
+      "q": "Gegeben sei int age = 24, weight = 140;. Welche booleschen Werte ergeben die Ausdrücke (age > 18) ^ (weight >= 140) und !(weight == 150) ^ (age < 18) jeweils?",
+      "o": [
+        "Erster true, zweiter true",
+        "Erster false, zweiter true",
+        "Erster true, zweiter false",
+        "Erster false, zweiter false"
+      ],
+      "e": "Der Exklusiv-ODER-Operator (^) liefert nur dann true, wenn sich beide Operanden unterscheiden. Im ersten Ausdruck gilt true ^ true = false. Im zweiten ist !(140 == 150) gleich true und (24 < 18) gleich false, also ergibt true ^ false den Wert true.",
+      "h": "Beachten Sie bei XOR (^), dass true ^ true den Wert false ergibt, weil genau eine Seite wahr sein muss."
+    },
+    "fr": {
+      "q": "Avec int age = 24, weight = 140;, quelles valeurs booléennes produisent respectivement (age > 18) ^ (weight >= 140) et !(weight == 150) ^ (age < 18) ?",
+      "o": [
+        "La première vaut true, la seconde vaut true",
+        "La première vaut false, la seconde vaut true",
+        "La première vaut true, la seconde vaut false",
+        "La première vaut false, la seconde vaut false"
+      ],
+      "e": "L'opérateur OU exclusif (^) renvoie true uniquement si ses deux opérandes diffèrent. Dans la première expression, (24 > 18) et (140 >= 140) sont tous deux vrais, donc true ^ true donne false. Dans la seconde, !(140 == 150) est true et (24 < 18) est false, donc true ^ false donne true.",
+      "h": "Dans la table de vérité du XOR (^), lorsque les deux conditions sont vraies, le résultat est false."
+    },
+    "es": {
+      "q": "Con int age = 24, weight = 140;, ¿qué valores booleanos producen respectivamente (age > 18) ^ (weight >= 140) y !(weight == 150) ^ (age < 18)?",
+      "o": [
+        "La primera es true, la segunda es true",
+        "La primera es false, la segunda es true",
+        "La primera es true, la segunda es false",
+        "La primera es false, la segunda es false"
+      ],
+      "e": "El operador O exclusivo (^) solo devuelve true cuando sus operandos son distintos. En la primera expresión, ambos lados son true, por lo que true ^ true resulta false. En la segunda, !(140 == 150) es true y (24 < 18) es false, así que true ^ false resulta true.",
+      "h": "Recuerda la tabla de verdad de XOR (^): cuando ambos operandos son true, el resultado es false."
+    },
+    "it": {
+      "q": "Dati int age = 24, weight = 140;, quali valori booleani producono rispettivamente (age > 18) ^ (weight >= 140) e !(weight == 150) ^ (age < 18)?",
+      "o": [
+        "La prima è true, la seconda è true",
+        "La prima è false, la seconda è true",
+        "La prima è true, la seconda è false",
+        "La prima è false, la seconda è false"
+      ],
+      "e": "L'operatore OR esclusivo (^) restituisce true solo quando i due operandi hanno valori diversi. Nella prima espressione entrambi sono true, quindi true ^ true dà false. Nella seconda !(140 == 150) è true e (24 < 18) è false, perciò true ^ false dà true.",
+      "h": "Ricorda che nell'operatore XOR (^) il confronto tra due valori true produce false."
+    },
+    "ru": {
+      "q": "При значениях int age = 24, weight = 140; какие булевы результаты дадут выражения (age > 18) ^ (weight >= 140) и !(weight == 150) ^ (age < 18) соответственно?",
+      "o": [
+        "Первое true, второе true",
+        "Первое false, второе true",
+        "Первое true, второе false",
+        "Первое false, второе false"
+      ],
+      "e": "Оператор исключающего ИЛИ (^) возвращает true только тогда, когда операнды различны. В первом выражении обе части истинны, поэтому true ^ true даёт false. Во втором !(140 == 150) равно true, а (24 < 18) равно false, значит true ^ false даёт true.",
+      "h": "Помните таблицу истинности XOR (^): если оба операнда равны true, результат равен false."
+    },
+    "ar": {
+      "q": "إذا كانت int age = 24, weight = 140;، فما القيم المنطقية الناتجة على الترتيب من التعبيرين (age > 18) ^ (weight >= 140) و !(weight == 150) ^ (age < 18)؟",
+      "o": [
+        "الأول true، والثاني true",
+        "الأول false، والثاني true",
+        "الأول true، والثاني false",
+        "الأول false، والثاني false"
+      ],
+      "e": "يعطي معامل أو الحصري (^) النتيجة true فقط عندما يختلف الطرفان. في التعبير الأول كلا الطرفين true لذا فإن true ^ true تساوي false. وفي الثاني !(140 == 150) تساوي true بينما (24 < 18) تساوي false، لذا فإن true ^ false تساوي true.",
+      "h": "تذكّر جدول الحقيقة للمعامل XOR (^): عندما يكون كلا الطرفين true تكون النتيجة false."
+    }
+  },
+  {
+    "id": "java-25",
+    "topic": "java",
+    "tier": 5,
+    "answer": 2,
+    "source": "Java - Hafta 7",
+    "tr": {
+      "q": "Java'nın operatör önceliği kurallarına göre 3 + 4 * 4 > 5 * (4 + 3) - 1 ifadesinin değerlendirme sırası ve son sonucu aşağıdakilerden hangisidir?",
+      "o": [
+        "Soldan sağa önce toplama yapılır; sol taraf 28, sağ taraf 22 bulunur ve 28 > 22 sonucu true olur",
+        "Önce > operatörü değerlendirildiği için 4 > 5 çalışır ve tür uyuşmazlığıyla derleme hatası verir",
+        "Önce parantez, sonra *, sonra + ve -, en son > hesaplanır; 19 > 34 karşılaştırması false verir",
+        "Solda toplama çarpmadan önce yapılıp 28, sağda 34 bulunur ve 28 > 34 karşılaştırması false verir"
+      ],
+      "e": "Öncelik sırası: parantez içi -> çarpma (*) -> toplama/çıkarma (+, -) -> ilişkisel (>). Buna göre (4 + 3) = 7, ardından 4 * 4 = 16 ve 5 * 7 = 35, sonra 3 + 16 = 19 ve 35 - 1 = 34 hesaplanır. En son 19 > 34 karşılaştırması false sonucunu verir.",
+      "h": "Önce parantezi açın, sonra * işlemlerini, ardından + ve - işlemlerini tamamlayıp en son > karşılaştırmasını yapın."
+    },
+    "en": {
+      "q": "According to Java's operator precedence rules, what is the evaluation order and final result of 3 + 4 * 4 > 5 * (4 + 3) - 1?",
+      "o": [
+        "Addition runs left-to-right first, giving 28 on the left and 22 on the right, so 28 > 22 yields true",
+        "The > operator evaluates first on 4 > 5, causing a compile-time error due to operand type mismatch",
+        "Parentheses, then *, then + and -, and finally > are evaluated; comparing 19 > 34 yields false",
+        "Addition precedes multiplication on the left giving 28 while the right is 34, so 28 > 34 yields false"
+      ],
+      "e": "Precedence order is parentheses, then *, then + and -, and finally relational >. Thus (4 + 3) = 7, then 4 * 4 = 16 and 5 * 7 = 35, then 3 + 16 = 19 and 35 - 1 = 34. Lastly, 19 > 34 evaluates to false.",
+      "h": "Evaluate inside the parentheses first, next all multiplications, then addition and subtraction, and apply > last."
+    },
+    "de": {
+      "q": "Wie lauten Auswertungsreihenfolge und Endergebnis von 3 + 4 * 4 > 5 * (4 + 3) - 1 gemäß der Operatorrangfolge in Java?",
+      "o": [
+        "Zuerst wird von links nach rechts addiert, sodass links 28 und rechts 22 entstehen und 28 > 22 true ergibt",
+        "Der Operator > wird zuerst auf 4 > 5 angewendet, was einen Kompilierfehler wegen Typunverträglichkeit auslöst",
+        "Zuerst Klammerinhalt, dann *, danach + und - und zuletzt >; der Vergleich 19 > 34 ergibt false",
+        "Links hat Addition Vorrang vor Multiplikation und ergibt 28, rechts ergibt sich 34, sodass 28 > 34 false liefert"
+      ],
+      "e": "Die Rangfolge lautet: Klammern, dann *, dann + und -, und zuletzt der Vergleichsoperator >. Damit gilt (4 + 3) = 7, dann 4 * 4 = 16 sowie 5 * 7 = 35, anschließend 3 + 16 = 19 sowie 35 - 1 = 34. Zuletzt ergibt 19 > 34 den Wert false.",
+      "h": "Berechnen Sie zuerst die Klammer, dann die Multiplikationen, anschließend + und - und ganz zum Schluss >."
+    },
+    "fr": {
+      "q": "Selon les règles de priorité des opérateurs en Java, quels sont l'ordre d'évaluation et le résultat final de 3 + 4 * 4 > 5 * (4 + 3) - 1 ?",
+      "o": [
+        "L'addition est évaluée d'abord de gauche à droite, donnant 28 à gauche et 22 à droite, donc 28 > 22 vaut true",
+        "L'opérateur > est évalué en premier sur 4 > 5, provoquant une erreur de compilation par incompatibilité de types",
+        "D'abord les parenthèses, puis *, puis + et -, et enfin > sont évalués ; la comparaison 19 > 34 donne false",
+        "L'addition précède la multiplication à gauche donnant 28 contre 34 à droite, si bien que 28 > 34 donne false"
+      ],
+      "e": "L'ordre de priorité est : parenthèses, puis *, puis + et -, et enfin >. On obtient (4 + 3) = 7, puis 4 * 4 = 16 et 5 * 7 = 35, puis 3 + 16 = 19 et 35 - 1 = 34. Enfin, 19 > 34 vaut false.",
+      "h": "Calculez d'abord les parenthèses, ensuite les multiplications, puis les additions et soustractions, et terminez par >."
+    },
+    "es": {
+      "q": "Según las reglas de precedencia de operadores en Java, ¿cuáles son el orden de evaluación y el resultado final de 3 + 4 * 4 > 5 * (4 + 3) - 1?",
+      "o": [
+        "Primero se suma de izquierda a derecha obteniendo 28 a la izquierda y 22 a la derecha, lo que da true",
+        "El operador > se evalúa primero sobre 4 > 5, provocando un error de compilación por incompatibilidad de tipos",
+        "Primero paréntesis, luego *, después + y - y por último >; la comparación 19 > 34 produce false",
+        "A la izquierda la suma precede a la multiplicación dando 28 frente a 34 a la derecha, por lo que 28 > 34 da false"
+      ],
+      "e": "La precedencia es: paréntesis, luego *, después + y -, y al final el operador relacional >. Así, (4 + 3) = 7, luego 4 * 4 = 16 y 5 * 7 = 35, después 3 + 16 = 19 y 35 - 1 = 34. Por último, 19 > 34 evalúa a false.",
+      "h": "Resuelve primero el paréntesis, después las multiplicaciones, luego suma y resta, y deja > para el final."
+    },
+    "it": {
+      "q": "Secondo le regole di precedenza degli operatori in Java, quali sono l'ordine di valutazione e il risultato finale di 3 + 4 * 4 > 5 * (4 + 3) - 1?",
+      "o": [
+        "Si eseguono prima le somme da sinistra a destra ottenendo 28 a sinistra e 22 a destra, con risultato true",
+        "L'operatore > viene valutato per primo su 4 > 5, causando un errore di compilazione per tipo incompatibile",
+        "Prima le parentesi, poi *, quindi + e - e infine >; il confronto 19 > 34 restituisce il valore false",
+        "A sinistra l'addizione precede la moltiplicazione dando 28 contro 34 a destra, per cui 28 > 34 dà false"
+      ],
+      "e": "La precedenza è: parentesi, poi *, poi + e -, infine l'operatore relazionale >. Quindi (4 + 3) = 7, poi 4 * 4 = 16 e 5 * 7 = 35, quindi 3 + 16 = 19 e 35 - 1 = 34. Infine 19 > 34 restituisce false.",
+      "h": "Calcola prima l'interno delle parentesi, poi le moltiplicazioni, quindi somme e sottrazioni, e lascia > per ultimo."
+    },
+    "ru": {
+      "q": "Согласно правилам приоритета операторов в Java, каковы порядок вычисления и итоговый результат выражения 3 + 4 * 4 > 5 * (4 + 3) - 1?",
+      "o": [
+        "Сначала слева направо выполняется сложение, давая 28 слева и 22 справа, поэтому 28 > 22 даёт true",
+        "Сначала вычисляется оператор > для 4 > 5, из-за чего возникает ошибка компиляции несовместимости типов",
+        "Сначала скобки, затем *, затем + и - и в конце >; сравнение 19 > 34 даёт итоговое значение false",
+        "Слева сложение выполняется раньше умножения и даёт 28, справа получается 34, поэтому 28 > 34 даёт false"
+      ],
+      "e": "Порядок приоритета: скобки, затем *, затем + и -, и в последнюю очередь сравнение >. Получаем (4 + 3) = 7, затем 4 * 4 = 16 и 5 * 7 = 35, далее 3 + 16 = 19 и 35 - 1 = 34. Наконец, 19 > 34 даёт false.",
+      "h": "Сначала вычислите выражение в скобках, затем умножения, после этого сложение и вычитание, и лишь в конце >."
+    },
+    "ar": {
+      "q": "وفقاً لقواعد أولوية المعاملات في Java، ما ترتيب التقييم والنتيجة النهائية للتعبير 3 + 4 * 4 > 5 * (4 + 3) - 1 ؟",
+      "o": [
+        "يُجرى الجمع أولاً من اليسار إلى اليمين فينتج 28 يساراً و 22 يميناً وتكون نتيجة 28 > 22 هي true",
+        "يُقيَّم المعامل > أولاً على 4 > 5 فيحدث خطأ تصريف مباشر بسبب عدم توافق أنواع المعاملات",
+        "تُقيَّم الأقواس أولاً ثم * ثم + و - وأخيراً >، فتعطي المقارنة 19 > 34 النتيجة false",
+        "يُسبق الجمع الضرب في الطرف الأيسر فينتج 28 مقابل 34 في الطرف الأيمن، فتعطي 28 > 34 النتيجة false"
+      ],
+      "e": "ترتيب الأولوية هو: ما داخل الأقواس أولاً، ثم الضرب (*)، ثم الجمع والطرح (+ و -)، وأخيراً معامل المقارنة (>). وعليه: (4 + 3) = 7، ثم 4 * 4 = 16 و 5 * 7 = 35، ثم 3 + 16 = 19 و 35 - 1 = 34، وأخيراً 19 > 34 تعطي false.",
+      "h": "احسب ما داخل الأقواس أولاً، ثم عمليات الضرب، ثم الجمع والطرح، واترك المقارنة > إلى النهاية."
+    }
   }
 ]

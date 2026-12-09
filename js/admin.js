@@ -5,6 +5,20 @@
      when opened directly via file://
    ========================================================================== */
 (function () {
+  function isLocalEnvironment() {
+    const proto = (window.location.protocol || "").toLowerCase();
+    const host = (window.location.hostname || "").toLowerCase();
+    if (proto === "file:") return true;
+    return host === "localhost" || host === "127.0.0.1" || host === "::1" || host === "[::1]";
+  }
+
+  if (window.__ADMIN_BLOCKED__ || !isLocalEnvironment()) {
+    document.documentElement.classList.add("admin-blocked");
+    const gate = document.getElementById("local-only-gate");
+    if (gate) gate.classList.remove("hidden");
+    return;
+  }
+
   const LANGS = ["tr", "en", "de", "fr", "es", "it", "ru", "ar"];
   const TOPICS = ["dla", "dlb", "dm", "ops", "genai", "bil", "java", "isg", "met"];
   const LETTERS = ["A", "B", "C", "D"];

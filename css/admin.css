@@ -6,6 +6,27 @@
   min-height: 100vh;
 }
 
+.local-only-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+}
+
+html.admin-blocked .pin-gate,
+html.admin-blocked .admin-topbar,
+html.admin-blocked .admin-shell,
+html.admin-blocked #editor-modal,
+html.admin-blocked #admin-toast {
+  display: none !important;
+}
+
+html.admin-blocked .local-only-gate {
+  display: grid !important;
+}
+
 .admin-topbar {
   justify-content: space-between;
 }

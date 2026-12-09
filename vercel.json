@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "src": "^/admin(\\.html)?$", "status": 404, "dest": "/404.html" },
+    { "src": "^/(css/admin\\.css|js/admin\\.js|server\\.py|baslat\\.bat)$", "status": 404, "dest": "/404.html" },
+    { "src": "^/(tools|data|api)(/.*)?$", "status": 404, "dest": "/404.html" },
+    { "handle": "filesystem" }
+  ]
+}

@@ -10,8 +10,28 @@
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Exo+2:wght@400;500;600;700;800;900&family=Orbitron:wght@600;700;800;900&family=Tektur:wght@600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
   <link rel="stylesheet" href="css/admin.css">
+  <script>
+    (function () {
+      var p = (window.location.protocol || "").toLowerCase();
+      var h = (window.location.hostname || "").toLowerCase();
+      var isLocal = p === "file:" || h === "localhost" || h === "127.0.0.1" || h === "::1" || h === "[::1]";
+      if (!isLocal) {
+        window.__ADMIN_BLOCKED__ = true;
+        document.documentElement.classList.add("admin-blocked");
+      }
+    })();
+  </script>
 </head>
 <body class="admin-body">
+  <!-- Shown only if someone somehow opens admin.html on a public domain -->
+  <div class="local-only-gate hidden" id="local-only-gate">
+    <div class="pin-card glass-panel">
+      <div class="pin-orb" aria-hidden="true">🚫</div>
+      <h1 class="pin-title">Yalnızca Yerel Erişim</h1>
+      <p class="pin-desc">Admin paneli güvenlik nedeniyle yalnızca kendi bilgisayarınızda (localhost / 127.0.0.1) çalışır.</p>
+      <a href="index.html" class="btn-primary-hero sm" style="text-decoration:none;">Yarışmaya Dön</a>
+    </div>
+  </div>
   <div class="aurora-layer" aria-hidden="true">
     <div class="aurora aurora-purple"></div>
     <div class="aurora aurora-blue"></div>
@@ -331,7 +351,7 @@
           </div>
           <div class="kpi-card glass-panel accent-green">
             <span class="kpi-lbl">Çözülen Farklı Soru</span>
-            <strong class="kpi-val" id="st-seen">0 / 112</strong>
+            <strong class="kpi-val" id="st-seen">0 / 300</strong>
           </div>
         </div>
 

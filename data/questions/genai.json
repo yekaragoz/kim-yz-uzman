@@ -948,5 +948,1430 @@
       "e": "تختار النماذج اللغوية الكبيرة الكلمة التالية وفق احتمالات تتضمن قدراً من العشوائية، مما يجعل الصياغة أو البنية تختلف بين المحاولات. ويساعد تحديد صيغة المخرجات والمعايير الواضحة وتضمين مثال في تقليل هذا التفاوت.",
       "h": "تذكّر الطبيعة الاحتمالية لاختيار الكلمة التالية ودور تحديد الصيغة والمعايير والأمثلة في تثبيت النتائج."
     }
+  },
+  {
+    "id": "genai-11",
+    "topic": "genai",
+    "tier": 1,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zeka Uygulamaları",
+    "tr": {
+      "q": "Doğal dil işlemeye dayalı olarak web üzerinde arama yapan ve sonuçları özetleyip referanslarıyla birlikte sunan üretken yapay zekâ uygulaması hangisidir?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI, doğal dil işlemeye dayalı bir web arama motorudur ve arama sonuçlarını özetleyerek referanslarıyla birlikte sunar. GitHub Copilot kod tamamlamaya, PMI Infinity proje yönetimine, MidJourney ise görsel üretimine odaklanır.",
+      "h": "Kod tamamlama, proje yönetimi ve görsel üretimine odaklanan araçları eleyerek kaynakçalı web araması yapan uygulamayı bulun."
+    },
+    "en": {
+      "q": "Which Generative AI application acts as an NLP-based web search engine that summarizes search results and presents them with references?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI is a natural language processing web search engine that summarizes results alongside their references. GitHub Copilot assists with code completion, PMI Infinity targets project management, and MidJourney creates visuals.",
+      "h": "Rule out the tools built for code completion, project management, and image creation to identify the referenced search engine."
+    },
+    "de": {
+      "q": "Welche Generative-AI-Anwendung arbeitet als NLP-basierte Websuchmaschine, die Suchergebnisse zusammenfasst und mit Quellenangaben darstellt?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI ist eine auf natürlicher Sprachverarbeitung basierende Websuchmaschine, die Ergebnisse zusammenfasst und mit Quellen angibt. GitHub Copilot unterstützt beim Programmieren, PMI Infinity im Projektmanagement und MidJourney bei der Bilderzeugung.",
+      "h": "Schließen Sie die Werkzeuge für Code, Projektmanagement und Bilderzeugung aus; gesucht ist eine Suchmaschine mit Quellen."
+    },
+    "fr": {
+      "q": "Quelle application de Generative AI fonctionne comme un moteur de recherche web basé sur le NLP qui résume les résultats en citant leurs références ?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI est un moteur de recherche web fondé sur le traitement du langage naturel qui résume les résultats avec leurs références. GitHub Copilot aide au code, PMI Infinity cible la gestion de projet et MidJourney crée des images.",
+      "h": "Écartez les outils dédiés au code, à la gestion de projet et aux images pour repérer le moteur de recherche avec références."
+    },
+    "es": {
+      "q": "¿Qué aplicación de Generative AI funciona como un buscador web basado en NLP que resume los resultados y los presenta junto con sus referencias?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI es un motor de búsqueda web basado en procesamiento del lenguaje natural que resume los resultados con sus referencias. GitHub Copilot asiste en programación, PMI Infinity en gestión de proyectos y MidJourney genera imágenes.",
+      "h": "Descarta las herramientas de programación, gestión de proyectos e imágenes y busca el buscador con fuentes."
+    },
+    "it": {
+      "q": "Quale applicazione di Generative AI opera come motore di ricerca web basato su NLP che riassume i risultati mostrandoli con le relative fonti?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI è un motore di ricerca web basato sull'elaborazione del linguaggio naturale che riassume i risultati includendo i riferimenti. GitHub Copilot aiuta nello sviluppo software, PMI Infinity nella gestione progetti e MidJourney nelle immagini.",
+      "h": "Escludi gli strumenti dedicati a codice, gestione progetti e immagini per trovare il motore di ricerca con citazioni."
+    },
+    "ru": {
+      "q": "Какое приложение Generative AI работает как веб-поисковик на основе NLP, обобщая результаты поиска и приводя ссылки на источники?",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI — это поисковая система на базе обработки естественного языка, которая кратко излагает результаты вместе со ссылками. GitHub Copilot помогает писать код, PMI Infinity создан для управления проектами, а MidJourney генерирует изображения.",
+      "h": "Исключите инструменты для кода, управления проектами и графики; нужен поисковик со ссылками на источники."
+    },
+    "ar": {
+      "q": "أي تطبيق للذكاء الاصطناعي التوليدي يعمل كمحرك بحث على الويب يعتمد على معالجة اللغة الطبيعية ويلخّص النتائج مع تقديم مراجعها؟",
+      "o": [
+        "GitHub Copilot",
+        "PMI Infinity",
+        "Perplexity AI",
+        "MidJourney"
+      ],
+      "e": "Perplexity AI هو محرك بحث ويب قائم على معالجة اللغة الطبيعية يلخّص نتائج البحث ويعرضها مع المراجع. أما GitHub Copilot فلإكمال الشيفرة، وPMI Infinity لإدارة المشاريع، وMidJourney لتوليد الصور.",
+      "h": "استبعد أدوات البرمجة وإدارة المشاريع وتوليد الصور لتجد محرك البحث الذي يقدّم الملخصات مع المصادر."
+    }
+  },
+  {
+    "id": "genai-12",
+    "topic": "genai",
+    "tier": 1,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zeka Modelleri",
+    "tr": {
+      "q": "Girilen metnin karşılığı olarak üç boyutlu nesneler üreten ve özellikle oyun endüstrisi ile metaverse ortamları için uygun olan model türü hangisidir?",
+      "o": [
+        "Metinden 3D nesne modelleri",
+        "Metinden metine çeviri modelleri",
+        "Metinden göreve eylem modelleri",
+        "Üretken dil tamamlama modelleri"
+      ],
+      "e": "Metinden üç boyutlu nesne modelleri (Text-to-3D models), girilen metne karşılık üç boyutlu nesneler oluşturur ve özellikle oyun endüstrisi ile metaverse gibi 3D ortamlarda kullanım için uygundur.",
+      "h": "Oyunlar ve sanal üç boyutlu ortamlar için doğrudan hacimli nesneler üreten model kategorisini seçin."
+    },
+    "en": {
+      "q": "Which Generative AI model category creates three-dimensional objects from text prompts and is especially suited for gaming and metaverse environments?",
+      "o": [
+        "Text-to-3D object models",
+        "Text-to-text mapping models",
+        "Text-to-task action models",
+        "Generative language models"
+      ],
+      "e": "Text-to-3D models generate three-dimensional objects from text descriptions and are widely suited for the gaming industry and 3D environments such as the metaverse.",
+      "h": "Look for the category whose output directly consists of three-dimensional assets for games and virtual worlds."
+    },
+    "de": {
+      "q": "Welche Generative-AI-Modellkategorie erzeugt dreidimensionale Objekte aus Texteingaben und eignet sich besonders für die Spielebranche und Metaverse-Umgebungen?",
+      "o": [
+        "Text-to-3D-Objektmodelle",
+        "Text-to-Text-Sprachmodelle",
+        "Text-to-Task-Aufgabenmodelle",
+        "Generative Sprachmodelle"
+      ],
+      "e": "Text-to-3D-Modelle erstellen dreidimensionale Objekte auf Basis von Textbeschreibungen und eignen sich besonders für die Spieleentwicklung sowie 3D-Umgebungen wie das Metaverse.",
+      "h": "Wählen Sie die Kategorie, die direkt dreidimensionale Objekte für Spiele und virtuelle Welten erzeugt."
+    },
+    "fr": {
+      "q": "Quelle catégorie de modèles de Generative AI crée des objets tridimensionnels à partir de texte et convient particulièrement au jeu vidéo et au métavers ?",
+      "o": [
+        "Modèles texte-vers-objets 3D",
+        "Modèles texte-vers-texte naturel",
+        "Modèles texte-vers-tâche dédiée",
+        "Modèles de langage génératifs"
+      ],
+      "e": "Les modèles texte-vers-3D (Text-to-3D) génèrent des objets en trois dimensions à partir d'un texte et sont particulièrement adaptés à l'industrie du jeu vidéo et aux environnements 3D comme le métavers.",
+      "h": "Repérez la catégorie qui produit directement des objets en trois dimensions."
+    },
+    "es": {
+      "q": "¿Qué categoría de modelos de Generative AI crea objetos tridimensionales a partir de texto y resulta especialmente adecuada para videojuegos y entornos del metaverso?",
+      "o": [
+        "Modelos de texto a objetos 3D",
+        "Modelos de texto a texto natural",
+        "Modelos de texto a tarea directa",
+        "Modelos de lenguaje generativos"
+      ],
+      "e": "Los modelos de texto a 3D (Text-to-3D) generan objetos tridimensionales a partir de descripciones escritas y son idóneos para la industria del videojuego y entornos 3D como el metaverso.",
+      "h": "Elige la categoría orientada directamente a generar objetos en tres dimensiones."
+    },
+    "it": {
+      "q": "Quale categoria di modelli di Generative AI genera oggetti tridimensionali a partire da testo ed è particolarmente adatta al settore dei videogiochi e al metaverso?",
+      "o": [
+        "Modelli text-to-3D per oggetti",
+        "Modelli text-to-text di traduzione",
+        "Modelli text-to-task operativi",
+        "Modelli linguistici generativi"
+      ],
+      "e": "I modelli text-to-3D creano oggetti tridimensionali in risposta al testo inserito e sono particolarmente indicati per l'industria videoludica e gli ambienti 3D come il metaverso.",
+      "h": "Individua la categoria che produce direttamente oggetti tridimensionali per giochi e ambienti virtuali."
+    },
+    "ru": {
+      "q": "Какой тип моделей Generative AI создаёт трёхмерные объекты по текстовому описанию и особенно подходит для игровой индустрии и метавселенных?",
+      "o": [
+        "Модели создания 3D-объектов из текста",
+        "Модели перевода текста в другой текст",
+        "Модели выполнения задач по тексту",
+        "Генеративные языковые модели речи"
+      ],
+      "e": "Модели Text-to-3D формируют трёхмерные объекты на основе текстового запроса и хорошо подходят для игровой индустрии и 3D-сред вроде метавселенной.",
+      "h": "Выберите категорию, которая напрямую создаёт объёмные объекты для игр и виртуальных миров."
+    },
+    "ar": {
+      "q": "ما فئة نماذج الذكاء الاصطناعي التوليدي التي تُنشئ مجسمات ثلاثية الأبعاد انطلاقاً من النص وتناسب صناعة الألعاب وبيئات الميتافيرس؟",
+      "o": [
+        "نماذج تحويل النص إلى مجسمات 3D",
+        "نماذج تحويل النص إلى نص لغوي",
+        "نماذج تحويل النص إلى مهمة عملية",
+        "النماذج اللغوية التوليدية العامة"
+      ],
+      "e": "تُستخدم نماذج تحويل النص إلى ثلاثي الأبعاد (Text-to-3D) لإنشاء مجسمات ثلاثية الأبعاد استناداً إلى الوصف النصي، وتلائم صناعة الألعاب والبيئات ثلاثية الأبعاد مثل الميتافيرس.",
+      "h": "اختر الفئة التي تُنتج مباشرةً أجساماً ثلاثية الأبعاد للألعاب والعوالم الافتراضية."
+    }
+  },
+  {
+    "id": "genai-13",
+    "topic": "genai",
+    "tier": 1,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekanın Dezavantajları",
+    "tr": {
+      "q": "Üretken yapay zekânın gerçekçi sahte ses, görüntü ve videolar (deepfake) oluşturabilmesi hangi riski doğrudan artırır?",
+      "o": [
+        "Doğal dil çevirisinde kültürel bağlamın güçlenmesi",
+        "Yazılım süreçlerinde kod okunabilirliğinin artması",
+        "Veri merkezlerindeki enerji ve su tüketiminin azalması",
+        "Kamuoyunu yanıltan dezenformasyon ve dolandırıcılık riski"
+      ],
+      "e": "Deepfake teknolojisiyle son derece gerçekçi sahte ses, görüntü ve videolar üretilebilmesi, kamuoyunu yanıltmaya yönelik dezenformasyon ve kimlik taklidine dayalı dolandırıcılık risklerini doğrudan artırır.",
+      "h": "Sahte ama gerçekçi görünen medya içeriklerinin kötü niyetli kullanım sonuçlarını düşünün."
+    },
+    "en": {
+      "q": "Which risk is directly heightened by Generative AI's ability to create realistic fake audio, images, and videos known as deepfakes?",
+      "o": [
+        "Stronger cultural accuracy in language translation",
+        "Higher code readability in software development",
+        "Lower electricity and water demand in data centers",
+        "Heightened risks of disinformation and online fraud"
+      ],
+      "e": "Enabling realistic fake audio, images, and videos through deepfakes directly heightens the risks of disinformation and fraud, representing a major ethical challenge of Generative AI.",
+      "h": "Think about the malicious consequences of convincing fabricated media."
+    },
+    "de": {
+      "q": "Welches Risiko wird direkt dadurch erhöht, dass Generative AI realistische gefälschte Audio-, Bild- und Videoinhalte (Deepfakes) erzeugen kann?",
+      "o": [
+        "Stärkere Berücksichtigung kultureller Sprachkontexte",
+        "Höhere Lesbarkeit von Code in der Softwareentwicklung",
+        "Geringerer Strom- und Wasserbedarf in Rechenzentren",
+        "Deutlich höhere Risiken für Desinformation und Betrug"
+      ],
+      "e": "Die Erstellung täuschend echter gefälschter Audio-, Bild- und Videodateien durch Deepfakes erhöht unmittelbar die Gefahren von Desinformation und Betrug.",
+      "h": "Überlegen Sie, wofür täuschend echt wirkende gefälschte Medien missbraucht werden können."
+    },
+    "fr": {
+      "q": "Quel risque est directement accru par la capacité de la Generative AI à produire de faux contenus audio, visuels et vidéo réalistes (deepfakes) ?",
+      "o": [
+        "Le renforcement du contexte culturel en traduction",
+        "L'amélioration de la lisibilité du code logiciel",
+        "La baisse de consommation électrique des data centers",
+        "La hausse marquée des risques de désinformation et fraude"
+      ],
+      "e": "La génération de faux sons, images et vidéos très réalistes via les deepfakes accroît directement les risques de désinformation, de manipulation et de fraude.",
+      "h": "Pensez aux dérives malveillantes rendues possibles par des médias truqués très convaincants."
+    },
+    "es": {
+      "q": "¿Qué riesgo aumenta directamente cuando la Generative AI permite crear audios, imágenes y videos falsos muy realistas (deepfakes)?",
+      "o": [
+        "Un mayor contexto cultural en la traducción de textos",
+        "Una mejor legibilidad del código en programación",
+        "Una menor demanda de energía y agua en servidores",
+        "Un notable aumento de la desinformación y el fraude"
+      ],
+      "e": "La facilidad para generar audios, imágenes y videos falsos convincentes mediante deepfakes incrementa directamente los riesgos de desinformación, manipulación y fraude.",
+      "h": "Piensa en el uso malicioso de contenidos falsificados que parecen auténticos."
+    },
+    "it": {
+      "q": "Quale rischio aumenta direttamente grazie alla capacità della Generative AI di produrre audio, immagini e video falsi ma realistici (deepfake)?",
+      "o": [
+        "Un contesto culturale più ricco nelle traduzioni",
+        "Una maggiore leggibilità del codice software",
+        "Un minor consumo di energia e acqua nei data center",
+        "Un netto incremento di disinformazione e frodi"
+      ],
+      "e": "La produzione di contenuti audio, visivi e video falsi molto credibili tramite deepfake aumenta direttamente i rischi di disinformazione, manipolazione e frode.",
+      "h": "Rifletti sulle conseguenze dell'uso illecito di media falsificati dall'aspetto autentico."
+    },
+    "ru": {
+      "q": "Какой риск напрямую возрастает из-за способности Generative AI создавать реалистичные поддельные аудио, изображения и видео (deepfake)?",
+      "o": [
+        "Усиление культурного контекста при переводе",
+        "Повышение читаемости программного кода",
+        "Снижение расхода энергии и воды в дата-центрах",
+        "Резкий рост угроз дезинформации и мошенничества"
+      ],
+      "e": "Возможность создавать правдоподобные поддельные аудиозаписи, изображения и видео (deepfake) напрямую усиливает угрозы дезинформации, манипуляций и мошенничества.",
+      "h": "Подумайте о злоупотреблениях, связанных с убедительными поддельными медиаматериалами."
+    },
+    "ar": {
+      "q": "ما الخطر الذي يتزايد مباشرةً نتيجة قدرة الذكاء الاصطناعي التوليدي على إنشاء مقاطع صوتية وصور وفيديوهات مزيفة واقعية (Deepfake)؟",
+      "o": [
+        "تعزيز السياق الثقافي في الترجمة الآلية",
+        "تحسين قابلية قراءة الشيفرة البرمجية",
+        "خفض استهلاك الكهرباء والمياه في الخوادم",
+        "تزايد مخاطر التضليل الإعلامي والاحتيال"
+      ],
+      "e": "إن إتاحة إنشاء صوت وصور وفيديوهات مزيفة بالغة الواقعية عبر تقنيات Deepfake يرفع مباشرةً مخاطر التضليل والتلاعب والاحتيال.",
+      "h": "فكّر في العواقب السلبية لاستخدام وسائط مفبركة تبدو حقيقية تماماً."
+    }
+  },
+  {
+    "id": "genai-14",
+    "topic": "genai",
+    "tier": 2,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Prompt Mühendisliği Yöntemleri",
+    "tr": {
+      "q": "Karmaşık matematik problemleri, mantık soruları veya aşamalı süreçlerde büyük dil modelinin adım adım düşünerek daha doğru sonuca ulaşmasını sağlayan prompt yöntemi hangisidir?",
+      "o": [
+        "Zero-Shot Prompting yöntemi",
+        "Chain-of-Thought Prompting",
+        "Görsel üretim prompt yapısı",
+        "Genel sistem promptu kuralı"
+      ],
+      "e": "Chain-of-Thought Prompting, modelin karmaşık görevlerde adım adım düşünerek mantıklı bir süreç izlemesini sağlar; böylece matematik, mantık ve aşamalı problemlerde daha isabetli sonuçlar elde edilir. Zero-Shot ise hiç örnek vermeden doğrudan basit görevler için kullanılır.",
+      "h": "İngilizce adı 'düşünce zinciri' anlamına gelen ve aşamalı akıl yürütmeyi tetikleyen tekniği seçin."
+    },
+    "en": {
+      "q": "Which prompting technique guides a large language model to think step by step in complex math problems, logic puzzles, or multi-stage processes to reach more accurate answers?",
+      "o": [
+        "Direct Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Visual generation prompting",
+        "Conversation system prompts"
+      ],
+      "e": "Chain-of-Thought Prompting prompts the model to reason step by step through a logical sequence, improving accuracy on complex math, logic, and staged problems. Zero-Shot gives a direct task with no examples and works best on simpler tasks.",
+      "h": "Select the method whose name literally describes linking reasoning steps into a chain."
+    },
+    "de": {
+      "q": "Welche Prompting-Methode regt ein großes Sprachmodell bei komplexen Mathematikaufgaben, Logikrätseln oder mehrstufigen Prozessen zum schrittweisen Denken an?",
+      "o": [
+        "Direktes Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Bildgenerierungs-Prompting",
+        "Allgemeiner System-Prompt"
+      ],
+      "e": "Chain-of-Thought Prompting leitet das Modell an, komplexe Aufgaben Schritt für Schritt logisch durchzugehen, was bei Mathematik-, Logik- und Stufenproblemen genauere Ergebnisse liefert.",
+      "h": "Gesucht ist die Technik, deren Name wörtlich eine Gedankenkette beschreibt."
+    },
+    "fr": {
+      "q": "Quelle technique de prompt incite un grand modèle de langage à raisonner étape par étape face à des problèmes complexes de mathématiques, de logique ou multi-étapes ?",
+      "o": [
+        "Zero-Shot Prompting direct",
+        "Chain-of-Thought Prompting",
+        "Prompt de création visuelle",
+        "Prompt système permanent"
+      ],
+      "e": "Le Chain-of-Thought Prompting amène le modèle à suivre un raisonnement logique étape par étape, ce qui améliore la précision sur les calculs complexes, les énigmes logiques et les processus séquentiels.",
+      "h": "Repérez la méthode dont le nom signifie littéralement « chaîne de pensée »."
+    },
+    "es": {
+      "q": "¿Qué técnica de prompting guía a un modelo de lenguaje a razonar paso a paso en problemas complejos de matemáticas, lógica o procesos por etapas?",
+      "o": [
+        "Zero-Shot Prompting directo",
+        "Chain-of-Thought Prompting",
+        "Prompt de creación visual",
+        "Prompt general del sistema"
+      ],
+      "e": "Chain-of-Thought Prompting impulsa al modelo a pensar paso a paso siguiendo un proceso lógico, logrando resultados más precisos en matemáticas complejas, lógica y tareas por etapas.",
+      "h": "Busca la técnica cuyo nombre alude literalmente a una cadena de pensamiento."
+    },
+    "it": {
+      "q": "Quale tecnica di prompting spinge un modello linguistico a ragionare passo dopo passo in problemi complessi di matematica, logica o processi a più fasi?",
+      "o": [
+        "Zero-Shot Prompting diretto",
+        "Chain-of-Thought Prompting",
+        "Prompt di creazione visiva",
+        "Prompt di sistema generale"
+      ],
+      "e": "Il Chain-of-Thought Prompting guida il modello a procedere per passaggi logici ordinati, migliorando l'accuratezza in calcoli complessi, quesiti logici e processi sequenziali.",
+      "h": "Scegli il termine inglese che significa letteralmente «catena di pensiero»."
+    },
+    "ru": {
+      "q": "Какая техника промптинга побуждает большую языковую модель рассуждать шаг за шагом при решении сложных математических, логических и поэтапных задач?",
+      "o": [
+        "Метод Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "Промпт визуальной генерации",
+        "Базовый системный промпт"
+      ],
+      "e": "Chain-of-Thought Prompting направляет модель к пошаговому логическому рассуждению, что повышает точность при решении сложных задач по математике, логике и многоэтапным процессам.",
+      "h": "Выберите метод, название которого буквально переводится как «цепочка рассуждений»."
+    },
+    "ar": {
+      "q": "ما تقنية صياغة الأوامر التي توجّه النموذج اللغوي الكبير للتفكير خطوة بخطوة في مسائل الرياضيات المعقدة والمنطق والعمليات متعددة المراحل؟",
+      "o": [
+        "أسلوب Zero-Shot Prompting",
+        "Chain-of-Thought Prompting",
+        "أمر توليد الصور والمشاهد",
+        "أمر النظام وقواعد الحوار"
+      ],
+      "e": "يساعد أسلوب Chain-of-Thought Prompting النموذج على اتباع تسلسل منطقي خطوة بخطوة، مما يرفع دقة الحل في المسائل الرياضية المعقدة وأسئلة المنطق والمهام المرحلية.",
+      "h": "اختر المصطلح الذي يعني حرفياً «سلسلة الأفكار»."
+    }
+  },
+  {
+    "id": "genai-15",
+    "topic": "genai",
+    "tier": 2,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zeka Modelleri",
+    "tr": {
+      "q": "Metinden görüntüye modeller (Text-to-image models) nasıl eğitilir ve bu modellerde görüntü oluşturmak için yaygın kullanılan yöntemlerden biri nedir?",
+      "o": [
+        "Yalnızca ham ses kayıtlarından oluşan veri setleriyle eğitilir ve çıktı üretirken sabit kural tabloları kullanır",
+        "Etiketsiz sayısal veri tablolarıyla eğitilir ve yeni görseller oluşturmak için ikili sınıflandırma uygular",
+        "Kısa metin açıklamalı çok sayıda görselle eğitilir ve görsel oluşturmak için difüzyon gibi yöntemler kullanır",
+        "Sadece programlama kodları içeren veri tabanlarıyla eğitilir ve metin özetleme kurallarıyla görsel çizer"
+      ],
+      "e": "Metinden görüntüye modeller, her bir görsel için kısa metin açıklaması (caption) barındıran çok sayıda görselden oluşan veri setleriyle eğitilir. Görüntü üretimi için kullanılan başlıca yöntemlerden biri difüzyon (diffusion) tekniğidir.",
+      "h": "Görsellerin kısa metin başlıklarıyla eşleştirilmesini ve görsel üretiminde öne çıkan difüzyon kavramını hatırlayın."
+    },
+    "en": {
+      "q": "How are text-to-image models trained, and what is one of the key methods used to generate images from text?",
+      "o": [
+        "They train solely on raw audio archives and render images by matching entries inside fixed rule tables",
+        "They train on unlabeled numeric tables and construct visual scenes using simple binary classification",
+        "They train on vast image sets paired with short text captions and generate visuals via methods like diffusion",
+        "They train exclusively on source code repositories and draw pictures using text summarization templates"
+      ],
+      "e": "Text-to-image models are trained on vast image datasets in which each image has a short text description called a caption. One of the main methods used to generate new visuals from text is diffusion.",
+      "h": "Look for image datasets paired with text captions and the diffusion technique."
+    },
+    "de": {
+      "q": "Wie werden Text-to-Image-Modelle trainiert, und welche Methode wird dabei häufig zur Bilderzeugung eingesetzt?",
+      "o": [
+        "Sie lernen ausschließlich aus rohen Audioarchiven und erzeugen Ergebnisse über starre Regeltabellen",
+        "Sie lernen aus unbeschrifteten Zahlentabellen und nutzen dafür rein binäre Klassifikationsregeln",
+        "Sie lernen aus großen Bildmengen mit kurzen Bildbeschreibungen und nutzen Verfahren wie Diffusion",
+        "Sie lernen ausschließlich aus Programmcode-Archiven und erstellen Bilder per Zusammenfassungsvorlage"
+      ],
+      "e": "Text-to-Image-Modelle lernen aus umfangreichen Bilddatensätzen, in denen jedes Bild mit einer kurzen Textbeschreibung (Caption) versehen ist. Zu den zentralen Verfahren der Bildgenerierung gehört die Diffusion.",
+      "h": "Achten Sie auf die Verbindung aus Bildbeschreibungen und dem Diffusionsverfahren."
+    },
+    "fr": {
+      "q": "Comment les modèles texte-vers-image (Text-to-image) sont-ils entraînés, et quelle méthode clé utilisent-ils pour générer des visuels ?",
+      "o": [
+        "Ils apprennent uniquement sur des archives audio brutes et appliquent ensuite des tables de règles fixes",
+        "Ils apprennent sur des tableaux numériques sans étiquettes et appliquent une simple classification binaire",
+        "Ils apprennent sur de nombreuses images dotées de courtes légendes et utilisent des méthodes comme la diffusion",
+        "Ils apprennent seulement sur du code source informatique et dessinent via des modèles de résumé automatique"
+      ],
+      "e": "Les modèles texte-vers-image sont entraînés sur de nombreux visuels associés chacun à une courte description textuelle (caption). La diffusion figure parmi les méthodes majeures permettant cette génération.",
+      "h": "Repérez l'association entre images légendées et technique de diffusion."
+    },
+    "es": {
+      "q": "¿Cómo se entrenan los modelos de texto a imagen (Text-to-image) y cuál es uno de los métodos principales que emplean para crear imágenes?",
+      "o": [
+        "Se entrenan solo con archivos de audio sin procesar y producen salidas mediante tablas de reglas fijas",
+        "Se entrenan con hojas numéricas sin etiquetas y generan resultados aplicando clasificación binaria",
+        "Se entrenan con muchas imágenes acompañadas de breves textos descriptivos y usan técnicas como la difusión",
+        "Se entrenan únicamente con código fuente informático y dibujan imágenes usando plantillas de resumen"
+      ],
+      "e": "Los modelos de texto a imagen se entrenan con grandes colecciones de imágenes que incluyen una breve descripción escrita (caption) para cada una, y emplean técnicas como la difusión (diffusion) para generar nuevas imágenes.",
+      "h": "Busca la combinación de imágenes con descripciones cortas y el método de difusión."
+    },
+    "it": {
+      "q": "Come vengono addestrati i modelli text-to-image e qual è uno dei metodi principali utilizzati per generare le immagini?",
+      "o": [
+        "Si addestrano solo su archivi audio grezzi e generano risultati consultando tabelle di regole fisse",
+        "Si addestrano su tabelle numeriche prive di etichette ed eseguono una semplice classificazione binaria",
+        "Si addestrano su molte immagini con brevi didascalie testuali e usano metodi come la diffusione",
+        "Si addestrano soltanto su archivi di codice sorgente e disegnano tramite modelli di riassunto"
+      ],
+      "e": "I modelli text-to-image vengono addestrati su moltissime immagini corredate ciascuna da una breve descrizione testuale (caption), e tra i metodi principali per generare i risultati rientra la diffusione (diffusion).",
+      "h": "Cerca il binomio tra didascalie testuali abbinate alle immagini e tecnica di diffusione."
+    },
+    "ru": {
+      "q": "Как обучаются модели преобразования текста в изображение (Text-to-image) и какой метод широко применяется для генерации картинок?",
+      "o": [
+        "Обучаются только на необработанных аудиозаписях и создают картинки по жёстким таблицам правил",
+        "Обучаются на неразмеченных числовых таблицах и строят изображения методом бинарной классификации",
+        "Обучаются на множестве изображений с краткими подписями и применяют методы вроде диффузии",
+        "Обучаются исключительно на исходном коде программ и рисуют картинки по шаблонам реферирования"
+      ],
+      "e": "Модели Text-to-image обучаются на обширных датасетах изображений, каждому из которых соответствует короткая текстовая подпись (caption). Одним из ключевых методов генерации выступает диффузия (diffusion).",
+      "h": "Обратите внимание на изображения с текстовыми подписями и метод диффузии."
+    },
+    "ar": {
+      "q": "كيف تُدرَّب نماذج تحويل النص إلى صورة (Text-to-image)، وما إحدى الطرق الأساسية المستخدمة لتوليد الصور؟",
+      "o": [
+        "تُدرَّب على أرشيفات صوتية خام فقط وتنتج المخرجات عبر جداول قواعد ثابتة",
+        "تُدرَّب على جداول رقمية غير مصنفة وتبني المشاهد باستخدام التصنيف الثنائي",
+        "تُدرَّب على صور كثيرة بأوصاف نصية قصيرة وتستخدم أساليب مثل الانتشار",
+        "تُدرَّب على مستودعات شيفرة برمجية فقط وترسم الصور بقوالب تلخيص النصوص"
+      ],
+      "e": "تُدرَّب نماذج تحويل النص إلى صورة على مجموعات كبيرة من الصور يحمل كل منها وصفاً نصياً قصيراً (caption)، وتُعد تقنية الانتشار (diffusion) من أبرز الأساليب المستخدمة في توليد الصور.",
+      "h": "ابحث عن اقتران الصور بأوصاف نصية قصيرة مع استخدام تقنية الانتشار."
+    }
+  },
+  {
+    "id": "genai-16",
+    "topic": "genai",
+    "tier": 2,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekanın Dezavantajları",
+    "tr": {
+      "q": "Üretken yapay zekâ modelleri kararlarında ve ürettikleri içeriklerde neden önyargı ve toplumsal eşitsizlikleri pekiştirebilir?",
+      "o": [
+        "Hiçbir eğitim verisi kullanmadan yalnızca rastgele kural listeleri uyguladıkları için sonuçlar sapar",
+        "Sistem promptları her sohbet oturumunda tüm etik ve doğruluk denetimlerini otomatik kapattığı için",
+        "Toplumsal kavramları yalnızca görsel ve ses üreten araçlar işleyebildiği için metinler dengesizleşir",
+        "Eğitildikleri büyük veri setlerindeki insan kaynaklı önyargıları öğrenip çıktılarına yansıtabildikleri için"
+      ],
+      "e": "Üretken yapay zekâ modelleri, eğitildikleri büyük veri setlerinde yer alan insan kaynaklı önyargıları kalıp olarak öğrenebilir; bu durum modelin kararlarında ve ürettiği çıktılarda toplumsal eşitsizliklerin pekişmesine yol açabilir.",
+      "h": "Modelin öğrendiği kalıpların kaynağı olan eğitim verilerinin niteliğini düşünün."
+    },
+    "en": {
+      "q": "Why can Generative AI models reinforce bias and social inequalities in their decisions and generated outputs?",
+      "o": [
+        "Because they operate without training data and instead apply random lists of fixed decision rules",
+        "Because system prompts automatically disable all ethical filters and accuracy checks in every chat",
+        "Because only audio and visual generators process social concepts, leaving text models unbalanced",
+        "Because they can learn human biases embedded in huge training datasets and reflect them in outputs"
+      ],
+      "e": "Generative AI models learn patterns from vast training datasets that contain human-originated biases, which can cause the models to perpetuate and amplify social inequalities in their decisions and outputs.",
+      "h": "Consider where the models acquire their patterns and what flaws those data sources can carry."
+    },
+    "de": {
+      "q": "Warum können Generative-AI-Modelle in ihren Entscheidungen und Ausgaben Vorurteile und gesellschaftliche Ungleichheiten verstärken?",
+      "o": [
+        "Weil sie ganz ohne Trainingsdaten arbeiten und zufällige Listen fester Entscheidungsregeln anwenden",
+        "Weil System-Prompts in jedem Gespräch automatisch sämtliche ethischen Filter und Prüfungen abschalten",
+        "Weil nur Bild- und Audiomodelle gesellschaftliche Begriffe verarbeiten und Textmodelle verzerren",
+        "Weil sie menschliche Vorurteile aus riesigen Trainingsdatensätzen erlernen und in Ausgaben abbilden"
+      ],
+      "e": "Modelle der generativen KI lernen aus gewaltigen Datensätzen, die menschliche Vorurteile enthalten können. Dadurch laufen sie Gefahr, gesellschaftliche Ungleichheiten in Entscheidungen und Ausgaben zu reproduzieren.",
+      "h": "Denken Sie an die Herkunft der Muster, aus denen die Modelle während des Trainings lernen."
+    },
+    "fr": {
+      "q": "Pourquoi les modèles de Generative AI peuvent-ils renforcer les biais et les inégalités sociales dans leurs décisions et leurs sorties ?",
+      "o": [
+        "Parce qu'ils fonctionnent sans données d'entraînement en appliquant des listes aléatoires de règles fixes",
+        "Parce que les prompts système désactivent automatiquement tous les filtres éthiques à chaque discussion",
+        "Parce que seuls les générateurs visuels et audio traitent les notions sociales, déséquilibrant les textes",
+        "Parce qu'ils peuvent assimiler les biais humains présents dans leurs vastes données et les reproduire"
+      ],
+      "e": "Les modèles génératifs apprennent à partir d'immenses ensembles de données contenant des biais humains, ce qui peut les conduire à reproduire ou amplifier des inégalités sociales dans leurs résultats.",
+      "h": "Réfléchissez à l'origine des données sur lesquelles ces modèles sont entraînés."
+    },
+    "es": {
+      "q": "¿Por qué los modelos de Generative AI pueden reforzar sesgos y desigualdades sociales en sus decisiones y resultados?",
+      "o": [
+        "Porque operan sin datos de entrenamiento aplicando listas aleatorias de reglas fijas de decisión",
+        "Porque los prompts del sistema desactivan automáticamente todos los filtros éticos en cada sesión",
+        "Porque solo los generadores de audio e imagen procesan temas sociales y sesgan los modelos de texto",
+        "Porque pueden aprender sesgos humanos presentes en enormes conjuntos de datos y reflejarlos al responder"
+      ],
+      "e": "Al entrenarse con conjuntos de datos masivos que reflejan sesgos humanos, los modelos generativos pueden asimilar esos patrones y reforzar desigualdades sociales en sus salidas y decisiones.",
+      "h": "Piensa en el origen humano de los datos utilizados durante el entrenamiento del modelo."
+    },
+    "it": {
+      "q": "Perché i modelli di Generative AI possono rafforzare pregiudizi e disuguaglianze sociali nelle proprie decisioni e nei propri output?",
+      "o": [
+        "Perché lavorano senza dati di addestramento applicando elenchi casuali di regole fisse predefinite",
+        "Perché i prompt di sistema disattivano automaticamente ogni filtro etico e controllo di qualità",
+        "Perché solo i generatori di immagini e audio trattano concetti sociali sbilanciando i modelli testuali",
+        "Perché possono apprendere i pregiudizi umani presenti nei grandi dataset di addestramento e replicarli"
+      ],
+      "e": "I modelli generativi imparano da enormi dataset che spesso incorporano pregiudizi umani, rischiando così di replicare e amplificare disuguaglianze sociali nei propri risultati e decisioni.",
+      "h": "Pensa ai dati su cui vengono addestrati i modelli e ai pregiudizi che possono contenere."
+    },
+    "ru": {
+      "q": "Почему модели Generative AI способны закреплять предвзятость и социальное неравенство в своих решениях и ответах?",
+      "o": [
+        "Потому что они работают без обучающих данных по случайным спискам жёстких правил решений",
+        "Потому что системные промпты автоматически отключают все этические фильтры в каждом диалоге",
+        "Потому что социальные понятия обрабатывают только генераторы аудио и видео, искажая текст",
+        "Потому что они усваивают человеческие предубеждения из огромных датасетов и переносят их в ответы"
+      ],
+      "e": "Генеративные модели обучаются на массивах данных, содержащих человеческие предубеждения; усваивая эти закономерности, модели могут воспроизводить и усиливать социальное неравенство в своих результатах.",
+      "h": "Подумайте о качестве и происхождении огромных данных, на которых обучается модель."
+    },
+    "ar": {
+      "q": "لماذا قد تعزز نماذج الذكاء الاصطناعي التوليدي التحيّز وأوجه عدم المساواة الاجتماعية في قراراتها ومخرجاتها؟",
+      "o": [
+        "لأنها تعمل من دون بيانات تدريب وتطبق قوائم عشوائية من قواعد القرار الثابتة",
+        "لأن أوامر النظام تعطّل تلقائياً جميع مرشحات الأخلاقيات وفحوص الدقة في كل محادثة",
+        "لأن مولدات الصور والصوت وحدها تعالج المفاهيم الاجتماعية مما يخلّ بتوازن النصوص",
+        "لأنها تتعلم التحيزات البشرية الموجودة في بيانات التدريب الضخمة وتعيد إنتاجها في المخرجات"
+      ],
+      "e": "تتعلم النماذج التوليدية الأنماط من مجموعات بيانات هائلة قد تتضمن تحيزات بشرية، مما قد يؤدي إلى تكريس أو تضخيم أوجه عدم المساواة الاجتماعية في نتائجها وقراراتها.",
+      "h": "فكّر في مصدر الأنماط التي يتعلمها النموذج أثناء تدريبه وما قد تحمله تلك البيانات من تحيزات."
+    }
+  },
+  {
+    "id": "genai-17",
+    "topic": "genai",
+    "tier": 3,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Üretken Yapay Zekâda Birkaç Tanım",
+    "tr": {
+      "q": "Üretken yapay zekâda 'temel model' (foundation model) kavramını en doğru tanımlayan ifade hangisidir?",
+      "o": [
+        "Çok büyük verilerle önceden eğitilmiş, farklı veri türlerini işleyebilen ve duygu analizi gibi alt görevlere uyarlanabilen büyük modeldir",
+        "Tek bir sabit sınıflandırma görevi için küçük bir veri kümesiyle eğitilen ve başka hiçbir alana uyarlanamayan geleneksel kural yazılımıdır",
+        "Ön eğitim gerektirmeden yalnızca kullanıcının sohbet kutusuna yazdığı tek cümleyle sıfırdan ağırlık oluşturan hafif tarayıcı eklentisidir",
+        "Sadece iki dil arasında sabit sözlük eşleştirmesi yapmak üzere geliştirilen, ses, görüntü veya yapılandırılmış veri almayan çeviri aracıdır"
+      ],
+      "e": "Temel model (foundation model), çok büyük miktarda veri üzerinde önceden eğitilmiş ve duygu analizi, soru yanıtlama, resim yazısı veya nesne tanıma gibi çok çeşitli alt görevler için uyarlanabilecek ya da ince ayar yapılabilecek biçimde tasarlanmış büyük yapay zekâ modelidir. Metin, ses, görüntü veya yapılandırılmış veri alabilir.",
+      "h": "Geniş ön eğitim, farklı girdi türleri ve birçok alt göreve uyarlanabilirlik özelliklerini birleştiren tanımı seçin."
+    },
+    "en": {
+      "q": "Which statement most accurately defines a 'foundation model' in Generative AI?",
+      "o": [
+        "A large model pre-trained on vast data that accepts varied inputs and adapts or fine-tunes for diverse downstream tasks",
+        "A traditional rule-based tool built on tiny data for one fixed classification task that cannot adapt to other domains",
+        "A lightweight browser plug-in requiring no pre-training that creates every neural weight from a single chat sentence",
+        "A fixed dictionary translator restricted to two languages that rejects audio, visual, and structured data inputs"
+      ],
+      "e": "A foundation model is a large AI model pre-trained on massive amounts of data and designed to be adapted or fine-tuned across a wide range of downstream tasks like sentiment analysis, image captioning, question answering, and object recognition, accepting text, audio, images, or structured data.",
+      "h": "Look for the definition combining large-scale pre-training, varied inputs, and adaptability to many downstream tasks."
+    },
+    "de": {
+      "q": "Welche Aussage definiert ein „Foundation Model“ (Basismodell) in der generativen KI am treffendsten?",
+      "o": [
+        "Ein großes, auf riesigen Datenmengen vortrainiertes Modell, das vielseitige Eingaben nutzt und für zahlreiche Folgeaufgaben anpassbar ist",
+        "Ein starres regelbasiertes Programm, das mit wenig Daten für eine einzige Klassifikation erstellt wurde und sich nicht anpassen lässt",
+        "Ein leichtes Browser-Plugin ohne Vortraining, das sämtliche neuronalen Gewichte spontan aus einem einzigen Chat-Satz neu erzeugt",
+        "Ein festes Wörterbuch-Werkzeug für genau zwei Sprachen, das weder Audio noch Bilder oder strukturierte Datentabellen verarbeiten kann"
+      ],
+      "e": "Ein Foundation Model ist ein großes KI-Modell, das auf enormen Datenmengen vortrainiert wurde und für zahlreiche Folgeaufgaben wie Stimmungsanalyse, Bildbeschreibung, Fragebeantwortung oder Objekterkennung angepasst bzw. feinabgestimmt werden kann.",
+      "h": "Suchen Sie die Beschreibung mit umfangreichem Vortraining, vielseitigen Eingaben und Anpassbarkeit an viele Aufgaben."
+    },
+    "fr": {
+      "q": "Quelle affirmation définit le plus fidèlement un « modèle de fondation » (foundation model) en Generative AI ?",
+      "o": [
+        "Un grand modèle pré-entraîné sur des données massives, acceptant des entrées variées et adaptable à de multiples tâches aval",
+        "Un logiciel à règles fixes entraîné sur peu de données pour une seule classification et totalement impossible à réutiliser",
+        "Une extension de navigateur légère sans pré-entraînement qui crée tous ses poids à partir d'une seule phrase de chat",
+        "Un traducteur par dictionnaire limité à deux langues qui refuse les fichiers audio, les images et les données structurées"
+      ],
+      "e": "Un modèle de fondation est un grand modèle pré-entraîné sur d'immenses volumes de données et conçu pour être adapté ou affiné pour de multiples tâches aval telles que l'analyse de sentiment, le légendage d'images, le question-réponse ou la reconnaissance d'objets.",
+      "h": "Choisissez la définition réunissant pré-entraînement massif, entrées variées et adaptabilité à de nombreuses tâches."
+    },
+    "es": {
+      "q": "¿Qué afirmación define con mayor precisión un «modelo fundacional» (foundation model) en Generative AI?",
+      "o": [
+        "Un gran modelo preentrenado con enormes datos que admite entradas variadas y se adapta o ajusta a diversas tareas posteriores",
+        "Un programa clásico de reglas entrenado con pocos datos para una sola clasificación fija y sin capacidad de adaptación",
+        "Un complemento ligero de navegador sin preentrenamiento que genera todos sus pesos desde cero con una sola frase del chat",
+        "Un traductor por diccionario restringido a dos idiomas que no acepta archivos de audio, imágenes ni datos estructurados"
+      ],
+      "e": "Un modelo fundacional es un gran modelo de IA preentrenado sobre grandes cantidades de datos y diseñado para adaptarse o recibir ajuste fino en diversas tareas posteriores como análisis de sentimiento, subtítulos de imágenes, respuesta a preguntas o reconocimiento de objetos.",
+      "h": "Busca la opción que combina preentrenamiento a gran escala, entradas diversas y adaptabilidad a múltiples tareas."
+    },
+    "it": {
+      "q": "Quale affermazione definisce più accuratamente un «foundation model» (modello di base) nella Generative AI?",
+      "o": [
+        "Un grande modello pre-addestrato su enormi dati, capace di gestire input vari e adattabile o rifinibile per molti compiti",
+        "Un software classico a regole addestrato su pochi dati per una sola classificazione fissa e impossibile da adattare altrove",
+        "Un'estensione leggera del browser senza pre-addestramento che genera tutti i pesi da zero partendo da una singola frase",
+        "Un traduttore a dizionario fisso limitato a due lingue che non accetta file audio, immagini né dati strutturati"
+      ],
+      "e": "Un foundation model è un grande modello di IA pre-addestrato su moltissimi dati e progettato per essere adattato o sottoposto a fine-tuning per svariati compiti, come analisi del sentimento, didascalie di immagini, risposta a domande e riconoscimento di oggetti.",
+      "h": "Individua la definizione che unisce pre-addestramento su larga scala, input vari e adattabilità a molti compiti."
+    },
+    "ru": {
+      "q": "Какое утверждение наиболее точно определяет понятие «базовой модели» (foundation model) в Generative AI?",
+      "o": [
+        "Крупная модель, предобученная на огромных данных, принимающая разные входы и адаптируемая под множество прикладных задач",
+        "Обычная программа на жёстких правилах, обученная на малых данных для одной фиксированной классификации без адаптации",
+        "Лёгкое расширение браузера без предобучения, которое выстраивает все нейронные веса с нуля по одной фразе в чате",
+        "Словарный переводчик для двух языков, неспособный принимать аудиофайлы, изображения и структурированные таблицы данных"
+      ],
+      "e": "Базовая модель (foundation model) — это крупная модель ИИ, предварительно обученная на огромных массивах данных и рассчитанная на адаптацию или дообучение для широкого круга прикладных задач: анализа тональности, ответов на вопросы, описания изображений и распознавания объектов.",
+      "h": "Выберите вариант, объединяющий масштабное предобучение, разные виды входных данных и адаптацию под множество задач."
+    },
+    "ar": {
+      "q": "أي عبارة تُعرّف مفهوم «النموذج الأساسي» (Foundation Model) في الذكاء الاصطناعي التوليدي بأدق صورة؟",
+      "o": [
+        "نموذج كبير مُدرَّب مسبقاً على بيانات ضخمة يقبل مدخلات متنوعة ويمكن تكييفه أو ضبطه لمهام فرعية عديدة",
+        "برنامج تقليدي قائم على القواعد يُدرَّب على بيانات قليلة لمهمة تصنيف ثابتة واحدة ولا يقبل التكييف أبداً",
+        "إضافة متصفح خفيفة بلا تدريب مسبق تنشئ جميع أوزانها العصبية من الصفر انطلاقاً من جملة دردشة واحدة",
+        "أداة ترجمة قاموسية ثابتة مقتصرة على لغتين فقط ولا تقبل ملفات الصوت أو الصور أو البيانات المهيكلة"
+      ],
+      "e": "النموذج الأساسي (Foundation Model) هو نموذج ذكاء اصطناعي كبير مُدرَّب مسبقاً على بيانات ضخمة ومصمم ليكون قابلاً للتكييف أو الضبط الدقيق لتنفيذ مهام فرعية متعددة مثل تحليل المشاعر والإجابة عن الأسئلة ووصف الصور والتعرف على الكائنات، ويمكنه استقبال نصوص أو صوت أو صور أو بيانات مهيكلة.",
+      "h": "اختر التعريف الذي يجمع بين التدريب المسبق الواسع وتعدد أنواع المدخلات وقابلية التكييف لمهام كثيرة."
+    }
+  },
+  {
+    "id": "genai-18",
+    "topic": "genai",
+    "tier": 3,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Etkili Prompt Nasıl Yazılır?",
+    "tr": {
+      "q": "İş hayatında etkili bir prompt hazırlarken yanıt kalitesini belirgin biçimde artıran dört temel unsur hangileridir?",
+      "o": [
+        "Donanım, sunucu konumu, enerji maliyeti ve lisans",
+        "Görev, bağlam, kriterler ve çıktı formatı",
+        "Kodlayıcı, kod çözücü, difüzyon ve halüsinasyon",
+        "Önyargı, telif denetimi, sızıntı ve otomasyon"
+      ],
+      "e": "Etkili bir iş promptu şu dört unsuru netleştirerek modeli doğru yönlendirir: Görev (ne yapılacak), Bağlam (kimin için, hangi durumda, hangi veriyle), Kriterler (sınırlar, dahil edilecek ve dışarıda bırakılacak noktalar) ve Çıktı formatı (tablo, liste, e-posta veya belirli uzunluk).",
+      "h": "Modelin ne yapacağını, hangi çerçevede çalışacağını, hangi sınırlara uyacağını ve sonucu hangi biçimde sunacağını belirleyen dörtlüye bakın."
+    },
+    "en": {
+      "q": "Which four core elements significantly improve the quality of business prompts when clearly specified?",
+      "o": [
+        "Hardware, server site, energy cost, and license",
+        "Task, context, criteria, and output format",
+        "Encoder, decoder, diffusion, and hallucination",
+        "Bias, copyright, data leakage, and automation"
+      ],
+      "e": "Most business prompts improve markedly by clarifying four elements: Task (what the AI should do), Context (for whom, in what situation, with what data), Criteria (boundaries and inclusions or exclusions), and Output format (table, bullet list, email draft, or length).",
+      "h": "Focus on the four practical building blocks that specify what to do, under what conditions, within what limits, and in what layout."
+    },
+    "de": {
+      "q": "Welche vier Kernelemente verbessern die Qualität von Prompts im Berufsalltag deutlich, wenn sie klar festgelegt werden?",
+      "o": [
+        "Hardware, Serverstandort, Stromkosten und Lizenz",
+        "Aufgabe, Kontext, Kriterien und Ausgabeformat",
+        "Encoder, Decoder, Diffusion und Halluzination",
+        "Vorurteil, Urheberrecht, Datenleck und Automatik"
+      ],
+      "e": "Ein wirkungsvoller Prompt im Arbeitsalltag stützt sich auf vier Elemente: Aufgabe (was genau tun), Kontext (für wen, welche Situation und Daten), Kriterien (Grenzen, ein- und auszuschließende Punkte) sowie Ausgabeformat (Tabelle, Liste, E-Mail oder Länge).",
+      "h": "Suchen Sie die vier praktischen Bausteine, die Inhalt, Rahmen, Grenzen und Darstellungsform definieren."
+    },
+    "fr": {
+      "q": "Quels quatre éléments fondamentaux améliorent nettement la qualité d'un prompt professionnel lorsqu'ils sont définis avec précision ?",
+      "o": [
+        "Matériel, lieu du serveur, coût énergie et licence",
+        "Tâche, contexte, critères et format de sortie",
+        "Encodeur, décodeur, diffusion et hallucination",
+        "Biais, droit d'auteur, fuite et automatisation"
+      ],
+      "e": "Dans le travail quotidien, un prompt gagne fortement en efficacité grâce à quatre éléments : la tâche (quoi faire), le contexte (pour qui, quelle situation, quelles données), les critères (limites et éléments à inclure ou exclure) et le format de sortie (tableau, liste, e-mail ou longueur).",
+      "h": "Identifiez les quatre piliers qui précisent l'objectif, le cadre, les limites et la mise en forme attendue."
+    },
+    "es": {
+      "q": "¿Qué cuatro elementos clave mejoran de forma notable la calidad de un prompt profesional cuando se definen con claridad?",
+      "o": [
+        "Hardware, sede del servidor, energía y licencia",
+        "Tarea, contexto, criterios y formato de salida",
+        "Codificador, decodificador, difusión y ruido",
+        "Sesgo, derechos de autor, fuga y automatización"
+      ],
+      "e": "Los prompts profesionales mejoran claramente al definir cuatro elementos: Tarea (qué debe hacer la IA), Contexto (para quién, en qué situación y con qué datos), Criterios (límites y aspectos a incluir o excluir) y Formato de salida (tabla, lista, borrador de correo o extensión).",
+      "h": "Busca los cuatro pilares prácticos que concretan qué hacer, en qué marco, bajo qué límites y en qué formato."
+    },
+    "it": {
+      "q": "Quali quattro elementi fondamentali migliorano sensibilmente la qualità di un prompt in ambito lavorativo se definiti con chiarezza?",
+      "o": [
+        "Hardware, sede del server, energia e licenza",
+        "Compito, contesto, criteri e formato di output",
+        "Encoder, decoder, diffusione e allucinazione",
+        "Pregiudizi, copyright, fuga dati e automazione"
+      ],
+      "e": "Nel lavoro quotidiano un prompt diventa molto più efficace definendo quattro elementi: Compito (cosa fare), Contesto (per chi, in quale situazione e con quali dati), Criteri (limiti, elementi da includere o escludere) e Formato di output (tabella, elenco puntato, bozza di e-mail o lunghezza).",
+      "h": "Individua i quattro pilastri che chiariscono obiettivo, scenario, vincoli e struttura finale della risposta."
+    },
+    "ru": {
+      "q": "Какие четыре основных элемента заметно повышают качество рабочего промпта при их чётком указании?",
+      "o": [
+        "Железо, адрес сервера, энергия и лицензия",
+        "Задача, контекст, критерии и формат вывода",
+        "Кодировщик, декодировщик, диффузия и шум",
+        "Предвзятость, авторские права, утечка и риск"
+      ],
+      "e": "Эффективный деловой промпт строится на четырёх опорах: задача (что именно сделать), контекст (для кого, в какой ситуации и по каким данным), критерии (ограничения, что включить и что исключить) и формат вывода (таблица, список, письмо или объём).",
+      "h": "Ищите четыре практических составляющих, определяющих цель, вводные условия, рамки и вид результата."
+    },
+    "ar": {
+      "q": "ما العناصر الأربعة الأساسية التي تحسّن جودة الأوامر (Prompts) في بيئة العمل بشكل ملحوظ عند تحديدها بوضوح؟",
+      "o": [
+        "العتاد، موقع الخادم، تكلفة الطاقة، الترخيص",
+        "المهمة، والسياق، والمعايير، وصيغة المخرجات",
+        "المُرمِّز، مُفكِّك الترميز، الانتشار، الهلوسة",
+        "التحيّز، حقوق النشر، التسرب، الأتمتة"
+      ],
+      "e": "تتحسن معظم الأوامر العملية بوضوح عند تحديد أربعة عناصر: المهمة (ما المطلوب بالضبط)، والسياق (لمن وفي أي حالة وبأي بيانات)، والمعايير (الحدود وما يجب تضمينه أو استبعاده)، وصيغة المخرجات (جدول أو قائمة نقطية أو مسودة بريد أو طول محدد).",
+      "h": "ابحث عن العناصر العملية الأربعة التي توضّح المطلوب وإطاره وحدوده وشكل عرضه."
+    }
+  },
+  {
+    "id": "genai-19",
+    "topic": "genai",
+    "tier": 3,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - İş Dünyasına Etkileri",
+    "tr": {
+      "q": "Dünya Ekonomik Forumu Davos 2024 Zirvesi sonrasında üretken yapay zekâ ile ortaya çıkacağı öne sürülen beş yeni rolden 'Veri Yöneticileri ve Eğitmenleri' (Data Curators and Trainers) hangi sorumluluğu üstlenir?",
+      "o": [
+        "Daha iyi algoritmalar geliştirmek, yeni çip setleri tasarlamak ve daha büyük sunucu sistemleri kurmak",
+        "Eğitilmiş büyük dil modellerini yapay zekâ asistanları, eğitmenleri ve koçları için arayüzlere hazırlamak",
+        "Veri kalitesi ile bütünlüğünü kontrol etmek ve büyük dil modellerinin ürettiği verilerin kalitesini denetlemek",
+        "Kitaplardan eğitim kaynaklarına ve film altyazılarına kadar çeşitli içeriklerle derinlemesine içerik üretmek"
+      ],
+      "e": "Davos 2024 sonrasında tanımlanan beş yeni rolden 'Veri Yöneticileri ve Eğitmenleri', veri kalitesi ile veri bütünlüğünü kontrol ederek büyük dil modellerinden çıkan verilerin kalitesini izler ve denetler. Diğer seçenekler sırasıyla Model/Komut Mühendisleri, Arayüz/Etkileşim Tasarımcıları ve Yapay Zekâ İçerik Üreticilerine aittir.",
+      "h": "Donanım, arayüz veya içerik üretimi yerine verinin doğruluğu, bütünlüğü ve çıktı kalitesi denetimine odaklanan seçeneği bulun."
+    },
+    "en": {
+      "q": "Among the five new roles highlighted after the World Economic Forum Davos 2024 Summit, what is the primary responsibility of 'Data Curators and Trainers'?",
+      "o": [
+        "Building better algorithms, designing new chipsets, and deploying larger, stronger server infrastructure",
+        "Designing interactive interfaces for trained LLMs to power AI assistants, personal tutors, and coaches",
+        "Checking data quality and integrity while monitoring and controlling the quality of LLM output data",
+        "Leveraging books, training guides, and film subtitles through LLMs to produce deep content across fields"
+      ],
+      "e": "In the WEF Davos 2024 framework, Data Curators and Trainers verify data quality and integrity while monitoring and controlling the quality of outputs generated by large language models. The other roles correspond to AI Model & Prompt Engineers, AI Interface & Interaction Designers, and AI Content Creators.",
+      "h": "Distinguish data quality and output integrity oversight from hardware engineering, interface design, and content production."
+    },
+    "de": {
+      "q": "Welche Kernaufgabe übernehmen „Data Curators and Trainers“ (Datenkuratoren und -trainer) unter den fünf nach dem Weltwirtschaftsforum Davos 2024 hervorgehobenen neuen KI-Berufsbildern?",
+      "o": [
+        "Bessere Algorithmen entwickeln, neue Chipsätze entwerfen und größere, leistungsfähigere Server aufbauen",
+        "Schnittstellen für trainierte LLMs entwerfen und diese für KI-Assistenten, Tutoren und Coaches einrichten",
+        "Datenqualität und Datenintegrität prüfen sowie die Qualität der von Sprachmodellen erzeugten Daten überwachen",
+        "Mithilfe großer Sprachmodelle aus Büchern, Lernmaterialien und Filmuntertiteln fundierte Inhalte erzeugen"
+      ],
+      "e": "Laut dem Ausblick nach dem WEF Davos 2024 überwachen und prüfen Datenkuratoren und -trainer die Datenqualität und -integrität sowie die Ausgabequalität großer Sprachmodelle. Die anderen Beschreibungen betreffen Modell-/Prompt-Ingenieure, Interaktionsdesigner und KI-Content-Creator.",
+      "h": "Trennen Sie die Sicherung von Datenqualität und Ausgabegüte von Chipsatz-Entwicklung, Interface-Design und Content-Erstellung."
+    },
+    "fr": {
+      "q": "Parmi les cinq nouveaux métiers mis en avant après le sommet de Davos 2024 du Forum économique mondial, quelle est la responsabilité des « Data Curators and Trainers » ?",
+      "o": [
+        "Créer de meilleurs algorithmes, concevoir de nouvelles puces et déployer des serveurs plus puissants",
+        "Concevoir des interfaces pour les LLM entraînés destinées aux assistants, tuteurs et coachs d'IA",
+        "Vérifier la qualité et l'intégrité des données tout en contrôlant la qualité des sorties des LLM",
+        "Exploiter livres, supports pédagogiques et sous-titres via les LLM pour créer des contenus approfondis"
+      ],
+      "e": "Parmi les cinq métiers évoqués après Davos 2024, les Data Curators and Trainers assurent la qualité et l'intégrité des données et contrôlent la qualité des données issues des LLM. Les autres descriptions relèvent des ingénieurs modèles/prompts, des designers d'interaction et des créateurs de contenu IA.",
+      "h": "Repérez la mission centrée sur la qualité et l'intégrité des données plutôt que sur le matériel, les interfaces ou la création de contenu."
+    },
+    "es": {
+      "q": "Entre los cinco nuevos perfiles laborales señalados tras la cumbre de Davos 2024 del Foro Económico Mundial, ¿cuál es la responsabilidad principal de los «Data Curators and Trainers»?",
+      "o": [
+        "Crear mejores algoritmos, diseñar nuevos conjuntos de chips e instalar servidores más potentes y grandes",
+        "Diseñar interfaces para modelos LLM entrenados destinadas a asistentes, tutores y entrenadores de IA",
+        "Verificar la calidad e integridad de los datos y supervisar la calidad de los datos generados por LLM",
+        "Aprovechar libros, guías formativas y subtítulos de cine con LLM para producir contenido en profundidad"
+      ],
+      "e": "En la lista destacada tras Davos 2024, los Data Curators and Trainers velan por la calidad e integridad de los datos y supervisan la calidad de las salidas de los grandes modelos de lenguaje. Las demás opciones corresponden a ingenieros de modelos/prompts, diseñadores de interacción y creadores de contenido IA.",
+      "h": "Diferencia el control de calidad e integridad de los datos frente al diseño de chips, interfaces o producción de contenidos."
+    },
+    "it": {
+      "q": "Tra i cinque nuovi ruoli professionali evidenziati dopo il vertice di Davos 2024 del World Economic Forum, qual è il compito dei «Data Curators and Trainers»?",
+      "o": [
+        "Scrivere algoritmi migliori, progettare nuovi chipset e allestire server sempre più grandi e potenti",
+        "Progettare interfacce per LLM già addestrati destinati ad assistenti, tutor e coach basati su IA",
+        "Controllare qualità e integrità dei dati e monitorare la qualità delle uscite dei modelli linguistici",
+        "Creare contenuti approfonditi tramite LLM attingendo a libri, risorse formative e sottotitoli di film"
+      ],
+      "e": "Tra le cinque figure delineate dopo Davos 2024, i Data Curators and Trainers verificano la qualità e l'integrità dei dati e controllano la qualità delle uscite degli LLM. Le altre opzioni descrivono rispettivamente ingegneri di modelli/prompt, interaction designer e content creator di IA.",
+      "h": "Distingui il controllo della qualità e dell'integrità dei dati da hardware, design delle interfacce e creazione di contenuti."
+    },
+    "ru": {
+      "q": "Какую задачу выполняют «Кураторы и тренеры данных» (Data Curators and Trainers) среди пяти новых профессий, выделенных после саммита ВЭФ в Давосе 2024 года?",
+      "o": [
+        "Создавать улучшенные алгоритмы, разрабатывать новые чипсеты и разворачивать более мощные серверы",
+        "Проектировать интерфейсы для обученных LLM, готовя их для ИИ-ассистентов, наставников и коучей",
+        "Проверять качество и целостность данных, а также контролировать качество выходных данных LLM",
+        "Создавать глубокий контент с помощью LLM на основе книг, учебных пособий и субтитров к фильмам"
+      ],
+      "e": "Среди пяти ролей, обозначенных после Давоса 2024, кураторы и тренеры данных отвечают за качество и целостность данных и контролируют качество выводов больших языковых моделей. Остальные варианты описывают инженеров моделей/промптов, дизайнеров взаимодействия и создателей ИИ-контента.",
+      "h": "Отделите контроль качества и целостности данных от разработки железа, проектирования интерфейсов и создания контента."
+    },
+    "ar": {
+      "q": "ضمن الأدوار الوظيفية الخمسة الجديدة التي برزت بعد قمة دافوس 2024 للمنتدى الاقتصادي العالمي، ما المسؤولية الأساسية لـ «أمناء ومدربي البيانات» (Data Curators and Trainers)؟",
+      "o": [
+        "كتابة خوارزميات أفضل وتصميم شرائح معالجة جديدة وبناء خوادم أكبر وأقوى للأنظمة",
+        "تصميم واجهات للنماذج اللغوية المدربة لإعدادها كمساعدين ومدربين وموجهين بالذكاء الاصطناعي",
+        "فحص جودة البيانات وسلامتها ومراقبة وضبط جودة المخرجات الصادرة عن النماذج اللغوية الكبيرة",
+        "إنتاج محتوى معمّق عبر النماذج اللغوية بالاستفادة من الكتب والمصادر التدريبية وترجمات الأفلام"
+      ],
+      "e": "في قائمة المهن الخمس بعد قمة دافوس 2024، يتولى أمناء ومدربو البيانات التحقق من جودة البيانات وسلامتها ومراقبة جودة البيانات الناتجة عن النماذج اللغوية الكبيرة. أما الخيارات الأخرى فتخص مهندسي النماذج والأوامر ومصممي الواجهات ومنتجي محتوى الذكاء الاصطناعي.",
+      "h": "ميّز الدور المعني بجودة البيانات وسلامتها عن تصميم العتاد أو الواجهات أو إنتاج المحتوى."
+    }
+  },
+  {
+    "id": "genai-20",
+    "topic": "genai",
+    "tier": 4,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Rol Vermek ve Gerekçe İstemek",
+    "tr": {
+      "q": "Yalnızca 'Bir SEO uzmanı gibi davran ve bu sayfayı değerlendir' yazmak yerine, SEO uzmanı bakış açısıyla birlikte arama niyeti, içerik kapsamı, başlık yapısı, iç linkleme ve dönüşüm potansiyeli gibi ölçütleri de belirtmek neden çok daha etkili sonuç verir?",
+      "o": [
+        "Büyük dil modelleri rol tanımı verildiğinde açık ölçütler bulunmazsa teknik olarak yanıt üretmeyi reddeder",
+        "Rol ataması yapıldığında modelin eğitim veri seti gerçek zamanlı güncellenir ve bütün önyargılar silinir",
+        "Değerlendirme ölçütleri eklemek modeli büyük dil modelinden metinden görüntüye difüzyon modeline dönüştürür",
+        "Rol yalnızca bakış açısını belirler; cevabın asıl kalitesini değerlendirmenin hangi kriterlere göre yapılacağı belirler"
+      ],
+      "e": "Prompta bir rol eklemek modele hangi perspektiften yaklaşacağını gösterir; ancak yüzeysel bir yorum yerine nitelikli ve uygulanabilir bir analiz elde edilmesini sağlayan asıl unsur, değerlendirmenin hangi somut kriterlere ve öncelik sırasına göre yapılacağının belirtilmesidir.",
+      "h": "Bakış açısı tanımlamak ile değerlendirme standardını netleştirmek arasındaki iş bölümüne odaklanın."
+    },
+    "en": {
+      "q": "Why is specifying an SEO expert's perspective together with explicit criteria like search intent, content scope, heading structure, internal linking, and conversion potential far more effective than simply writing 'Act like an SEO expert and evaluate this page'?",
+      "o": [
+        "Because large language models technically refuse to produce any reply when a role has no criteria list",
+        "Because assigning a role updates the model's training dataset in real time and erases all social biases",
+        "Because adding evaluation criteria switches the system from a language model into an image diffusion model",
+        "Because a role only sets the perspective, while explicit evaluation criteria actually drive answer quality"
+      ],
+      "e": "Assigning a role frames the viewpoint the model adopts, but defining explicit evaluation criteria and priority ordering is what actually determines the depth, rigor, and practical quality of the resulting analysis.",
+      "h": "Focus on the division of labor between framing a viewpoint and specifying the standards of evaluation."
+    },
+    "de": {
+      "q": "Warum ist es deutlich wirksamer, die Perspektive eines SEO-Experten mit konkreten Kriterien wie Suchintention, Inhaltsumfang, Überschriftenstruktur, interner Verlinkung und Konversionspotenzial zu kombinieren, statt nur „Verhalte dich wie ein SEO-Experte“ zu schreiben?",
+      "o": [
+        "Weil große Sprachmodelle technisch jede Antwort verweigern, sobald eine Rolle ohne Kriterienliste steht",
+        "Weil eine Rollenzuweisung die Trainingsdaten sofort in Echtzeit aktualisiert und alle Vorurteile tilgt",
+        "Weil zusätzliche Prüfkriterien das Sprachmodell automatisch in ein Diffusionsmodell für Bilder verwandeln",
+        "Weil die Rolle nur die Perspektive festlegt, während konkrete Bewertungskriterien die Antwortqualität bestimmen"
+      ],
+      "e": "Eine Rolle legt den Blickwinkel fest, aus dem das Modell antwortet; die eigentliche Tiefe und Qualität der Auswertung entsteht jedoch erst durch klar benannte Kriterien und deren Priorisierung.",
+      "h": "Achten Sie auf den Unterschied zwischen dem Einnehmen einer Perspektive und dem Festlegen konkreter Prüfungsmaßstäbe."
+    },
+    "fr": {
+      "q": "Pourquoi est-il bien plus efficace d'associer la perspective d'un expert SEO à des critères précis comme l'intention de recherche, la portée du contenu, la structure des titres, le maillage interne et la conversion plutôt que d'écrire simplement « Agis comme un expert SEO » ?",
+      "o": [
+        "Parce que les modèles de langage refusent techniquement de répondre si un rôle est donné sans critères",
+        "Parce que l'attribution d'un rôle met à jour les données d'entraînement en direct et supprime tout biais",
+        "Parce que l'ajout de critères transforme un grand modèle de langage en modèle de diffusion d'images",
+        "Parce que le rôle fixe seulement l'angle de vue, tandis que les critères précisés font la qualité du résultat"
+      ],
+      "e": "Donner un rôle définit le point de vue adopté par le modèle, mais ce sont les critères d'évaluation précis et leur hiérarchisation qui déterminent concrètement la rigueur et la qualité de la réponse.",
+      "h": "Distinguez ce qui définit l'angle d'approche de ce qui garantit réellement la qualité de l'analyse."
+    },
+    "es": {
+      "q": "¿Por qué resulta mucho más eficaz combinar la perspectiva de un experto en SEO con criterios explícitos como intención de búsqueda, alcance del contenido, estructura de encabezados, enlazado interno y potencial de conversión, en lugar de escribir solo «Actúa como un experto en SEO»?",
+      "o": [
+        "Porque los grandes modelos de lenguaje se niegan técnicamente a responder si un rol no incluye criterios",
+        "Porque asignar un rol actualiza en tiempo real todo el conjunto de entrenamiento y borra cualquier sesgo",
+        "Porque añadir criterios de análisis convierte un modelo de lenguaje en un modelo de difusión de imágenes",
+        "Porque el rol solo marca el punto de vista, mientras los criterios explícitos definen la calidad de la respuesta"
+      ],
+      "e": "El rol orienta la perspectiva del modelo, pero la profundidad y la calidad real del análisis dependen de explicitar los criterios concretos de evaluación y su orden de prioridad.",
+      "h": "Fíjate en la diferencia entre fijar un punto de vista y definir los estándares concretos de evaluación."
+    },
+    "it": {
+      "q": "Perché combinare la prospettiva di un esperto SEO con criteri espliciti come intento di ricerca, ampiezza dei contenuti, struttura dei titoli, link interni e potenziale di conversione è molto più efficace del semplice «Comportati come un esperto SEO»?",
+      "o": [
+        "Perché i grandi modelli linguistici rifiutano tecnicamente di rispondere se un ruolo è privo di criteri",
+        "Perché assegnare un ruolo aggiorna in tempo reale i dati di addestramento e cancella ogni pregiudizio",
+        "Perché aggiungere criteri di verifica trasforma il modello linguistico in un modello di diffusione visiva",
+        "Perché il ruolo imposta solo il punto di vista, mentre i criteri espliciti determinano la qualità della risposta"
+      ],
+      "e": "Il ruolo stabilisce la prospettiva adottata dal modello, ma ciò che determina davvero la precisione e l'utilità della risposta è specificare i criteri concreti e l'ordine di importanza con cui condurre la valutazione.",
+      "h": "Concentrati sulla differenza tra indicare un punto di vista e precisare i parametri oggettivi di giudizio."
+    },
+    "ru": {
+      "q": "Почему указание роли SEO-специалиста вместе с явными критериями — поисковым намерением, охватом контента, структурой заголовков, перелинковкой и конверсией — намного эффективнее простой фразы «Веди себя как SEO-специалист»?",
+      "o": [
+        "Потому что большие языковые модели технически отказываются отвечать, если роль задана без списка критериев",
+        "Потому что назначение роли в реальном времени обновляет обучающий датасет и полностью убирает предвзятость",
+        "Потому что добавление критериев оценки переключает языковую модель в режим диффузионной генерации картинок",
+        "Потому что роль задаёт лишь угол зрения, а реальное качество ответа определяется явными критериями оценки"
+      ],
+      "e": "Назначение роли определяет точку зрения модели, однако глубину и практическую ценность анализа обеспечивают именно конкретные критерии проверки и порядок их значимости.",
+      "h": "Разделите задание угла зрения и определение конкретных стандартов, по которым проводится оценка."
+    },
+    "ar": {
+      "q": "لماذا يُعد الجمع بين منظور خبير تحسين محركات البحث ومعايير صريحة مثل نية البحث ونطاق المحتوى وبنية العناوين والربط الداخلي وإمكانات التحويل أكثر فاعلية بكثير من الاكتفاء بكتابة «تصرّف كخبير SEO»؟",
+      "o": [
+        "لأن النماذج اللغوية الكبيرة ترفض تقنياً إنتاج أي إجابة عندما يُذكر الدور دون قائمة معايير",
+        "لأن تعيين الدور يحدّث بيانات تدريب النموذج في الوقت الفعلي ويزيل جميع التحيزات بالكامل",
+        "لأن إضافة معايير التقييم تحوّل النموذج اللغوي تلقائياً إلى نموذج انتشار لتوليد الصور",
+        "لأن الدور يحدد زاوية النظر فقط، بينما تحدد معايير التقييم الصريحة جودة الإجابة الفعلية"
+      ],
+      "e": "يحدد الدور المنظور الذي ينطلق منه النموذج، أما جودة التحليل وعمقه وقيمته العملية فتتوقف أساساً على تحديد المعايير الملموسة وترتيب أولوياتها في التقييم.",
+      "h": "ركّز على الفرق بين تحديد زاوية النظر وبين وضع معايير التقييم الواضحة."
+    }
+  },
+  {
+    "id": "genai-21",
+    "topic": "genai",
+    "tier": 4,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Takip Promptlarıyla Sonucu Geliştirmek",
+    "tr": {
+      "q": "Takip promptlarıyla sonucu geliştirme yaklaşımına göre, yapay zekânın verdiği ilk cevap nasıl değerlendirilmeli ve nasıl ilerlenmelidir?",
+      "o": [
+        "İlk cevap her zaman nihai karar kabul edilmeli, aynı sohbette düzeltici veya ek soru sormaktan kaçınılmalıdır",
+        "İlk cevap eksikleri gösteren bir taslak sayılmalı ve hedefli takip promptlarıyla sonuç adım adım daraltılmalıdır",
+        "İlk cevap yetersizse tüm şirket belgeleri filtresiz biçimde tek bir yeni prompta yığılıp kusursuz çıktı beklenmelidir",
+        "İlk cevap yalnızca kelime uzunluğuna göre ölçülmeli, yeterince uzunsa içerik incelemesi yapılmadan kullanılmalıdır"
+      ],
+      "e": "Prompt yazımı tek seferlik bir komuttan çok bir diyalogdur. İlk cevap nelerin eksik veya genel kaldığını gösteren bir taslak işlevi görür; ardından maliyet-etki karşılaştırması istemek, genel öneriyi uygulama planına dönüştürmek veya varsayımları sormak gibi takip promptlarıyla çıktı adım adım iyileştirilir.",
+      "h": "Prompt kullanımının tek atımlık bir emir değil, taslaktan olgun sonuca ilerleyen etkileşimli bir süreç olduğunu hatırlayın."
+    },
+    "en": {
+      "q": "According to the principle of refining results with follow-up prompts, how should a user treat the AI's initial response and proceed?",
+      "o": [
+        "Treat the initial reply as completely final and avoid asking corrective questions in the same chat session",
+        "Treat the initial reply as a draft revealing gaps and refine it step by step with targeted follow-up prompts",
+        "Paste every company document unfiltered into a single massive prompt whenever the first response falls short",
+        "Judge the initial reply purely by its word count and adopt it without checking accuracy if it looks detailed"
+      ],
+      "e": "Prompting works best as a dialogue rather than a one-shot command. The first answer acts as a draft showing what is missing or overly generic, allowing targeted follow-up prompts to compare impact, demand concrete plans, or expose assumptions.",
+      "h": "Remember that effective AI collaboration is an iterative dialogue starting from a draft rather than a single command."
+    },
+    "de": {
+      "q": "Wie sollte man nach dem Prinzip der schrittweisen Verfeinerung durch Folge-Prompts mit der ersten Antwort einer KI umgehen?",
+      "o": [
+        "Die erste Antwort immer als endgültig ansehen und im selben Chat keine korrigierenden Rückfragen stellen",
+        "Die erste Antwort als Entwurf sehen, Lücken erkennen und das Ergebnis mit gezielten Folge-Prompts schärfen",
+        "Bei schwacher Erstantwort alle Firmendokumente ungefiltert in einen einzigen riesigen Prompt hineinpacken",
+        "Die erste Antwort allein nach der Wortzahl bewerten und sie bei ausreichender Länge ungeprüft verwenden"
+      ],
+      "e": "Prompting ist eher ein Dialog als ein einmaliger Befehl. Die erste Antwort dient als Entwurf, an dem fehlende Details sichtbar werden; gezielte Folgefragen zu Kosten, Umsetzung oder Annahmen verbessern das Ergebnis deutlich.",
+      "h": "Denken Sie daran, dass gutes Prompting ein iterativer Dialog ausgehend von einem ersten Entwurf ist."
+    },
+    "fr": {
+      "q": "Selon l'approche d'amélioration par prompts de suivi, comment faut-il considérer la première réponse fournie par l'IA et poursuivre l'échange ?",
+      "o": [
+        "Considérer la première réponse comme définitive et éviter toute question de correction dans le même échange",
+        "Voir la première réponse comme un brouillon et affiner le résultat étape par étape par des relances ciblées",
+        "Coller sans filtre tous les documents de l'entreprise dans un seul immense prompt dès que la réponse déçoit",
+        "Évaluer la première réponse uniquement à sa longueur et l'adopter sans vérification si elle paraît détaillée"
+      ],
+      "e": "L'utilisation de prompts s'apparente davantage à un dialogue qu'à une commande unique. La première réponse sert de brouillon pour repérer les manques, puis des relances ciblées permettent de préciser un plan d'action, comparer des coûts ou expliciter des hypothèses.",
+      "h": "Rappelez-vous que le travail avec l'IA est un dialogue itératif à partir d'un premier jet, non une commande unique."
+    },
+    "es": {
+      "q": "Según el enfoque de mejorar los resultados con prompts de seguimiento, ¿cómo debe tratarse la primera respuesta de la IA y cómo conviene avanzar?",
+      "o": [
+        "Aceptar la primera respuesta como definitiva y evitar formular preguntas correctivas en la misma conversación",
+        "Tratar la primera respuesta como un borrador inicial y afinar el resultado paso a paso con prompts de seguimiento",
+        "Volcar sin filtro todos los documentos corporativos en un solo prompt gigante si la primera respuesta falla",
+        "Valorar la primera respuesta únicamente por su extensión y usarla sin revisión alguna si parece completa"
+      ],
+      "e": "Escribir prompts es más un diálogo que una orden única. La primera respuesta funciona como un borrador para detectar vacíos o generalidades, y luego los prompts de seguimiento permiten concretar planes, comparar costes e impacto o revisar supuestos.",
+      "h": "Recuerda que trabajar eficazmente con IA es un diálogo iterativo que parte de un borrador inicial."
+    },
+    "it": {
+      "q": "Secondo l'approccio di miglioramento tramite prompt di approfondimento, come va trattata la prima risposta dell'IA e come bisogna proseguire?",
+      "o": [
+        "Considerare la prima risposta sempre definitiva ed evitare ulteriori domande correttive nella stessa sessione",
+        "Trattare la prima risposta come una bozza iniziale e affinare il risultato passo dopo passo con prompt mirati",
+        "Inserire senza filtri tutti i documenti aziendali in un solo enorme prompt appena la prima risposta delude",
+        "Valutare la prima risposta solo in base al numero di parole e adottarla senza alcuna verifica se è lunga"
+      ],
+      "e": "Scrivere prompt è più un dialogo che un comando isolato. La prima risposta funge da bozza che mostra cosa manca o resta generico; i prompt successivi consentono poi di stringere il campo, chiedere piani concreti o far emergere le ipotesi usate.",
+      "h": "Ricorda che la collaborazione efficace con l'IA è un dialogo progressivo che migliora una bozza iniziale."
+    },
+    "ru": {
+      "q": "Согласно подходу улучшения результатов с помощью уточняющих промптов, как следует относиться к первому ответу ИИ и как действовать дальше?",
+      "o": [
+        "Всегда принимать первый ответ как окончательный и не задавать уточняющих вопросов в том же диалоге",
+        "Воспринимать первый ответ как черновик и пошагово улучшать результат точными уточняющими промптами",
+        "При слабом первом ответе без фильтрации загрузить все документы компании в один гигантский промпт",
+        "Оценивать первый ответ только по объёму текста и принимать его без проверки, если он достаточно длинный"
+      ],
+      "e": "Работа с промптами — это скорее диалог, чем разовая команда. Первый ответ служит черновиком, по которому видны пробелы и слишком общие места, а уточняющие запросы позволяют сравнить затраты и эффект, конкретизировать план и раскрыть допущения.",
+      "h": "Вспомните, что эффективная работа с ИИ строится как итеративный диалог на основе первого черновика."
+    },
+    "ar": {
+      "q": "وفق نهج تطوير النتائج عبر أوامر المتابعة (Follow-up Prompts)، كيف ينبغي التعامل مع الإجابة الأولى للذكاء الاصطناعي والمضي قدماً؟",
+      "o": [
+        "اعتبار الإجابة الأولى نهائية تماماً وتجنب طرح أي أسئلة تصحيحية في المحادثة نفسها",
+        "التعامل مع الإجابة الأولى كمسودة أولى وتطويرها خطوة بخطوة بأوامر متابعة موجهة",
+        "تكديس جميع وثائق الشركة دون تنقيح في أمر واحد ضخم كلما جاءت الإجابة الأولى ناقصة",
+        "تقييم الإجابة الأولى بعدد كلماتها فقط واعتمادها دون مراجعة لمحتواها إذا بدت طويلة"
+      ],
+      "e": "صياغة الأوامر أقرب إلى حوار متدرج منها إلى أمر من مرة واحدة؛ إذ تعمل الإجابة الأولى كمسودة توضّح الجوانب الناقصة أو العامة، ثم تتيح أوامر المتابعة المقارنة من حيث التكلفة والأثر أو تحويل الاقتراح إلى خطة عملية أو كشف الافتراضات.",
+      "h": "تذكّر أن العمل الفعّال مع الذكاء الاصطناعي حوار تفاعلي ينطلق من مسودة أولى ويحسّنها تدريجياً."
+    }
+  },
+  {
+    "id": "genai-22",
+    "topic": "genai",
+    "tier": 4,
+    "answer": 0,
+    "source": "Üretken Yapay Zeka Ders Notları - Prompt Yazarken Sık Yapılan Hatalar",
+    "tr": {
+      "q": "Bir çalışan, kurumunun onaylamadığı bir yapay zekâ aracına gizli finansal verileri girip tek bir promptta hem pazar analizi, hem rakip araştırması, hem fiyatlandırma önerisi hem de yönetim sunumu istiyor ve çıkan sonucu doğrulamadan yönetim kararında kullanmayı planlıyor. Bu senaryoda hangi sık yapılan hatalar bir arada işlenmektedir?",
+      "o": [
+        "Tek promptta çok iş istemek, gizli verileri izinsiz araca girmek ve kritik kararda insan doğrulamasını atlamak",
+        "Promptu yerel dilde yazmak, hazır şablon uyarlamak ve modelden emin olmadığı noktaları açıkça işaretlemesini istemek",
+        "Karmaşık görevi aşamalara bölmek, çıktı formatını netleştirmek ve modelden temel varsayımlarını listelemesini istemek",
+        "Konuşma için sistem promptu belirlemek, hedef kitleyi tanımlamak ve takip sorularıyla ilk taslağı adım adım daraltmak"
+      ],
+      "e": "Ders notlarında vurgulanan temel prompt hatalarından üçü bu senaryoda bir aradadır: karmaşık görevleri aşamalara bölmek yerine tek promptta çok sayıda farklı iş istemek, gizli/kişisel verileri kurum onaylı olmayan araçlara girmek ve finansal ya da kritik kararlarda çıktıyı insan kontrolü ve doğrulamasından geçirmeden doğru kabul etmek.",
+      "h": "Görev yüklemesi, veri güvenliği ihlali ve doğrulama eksikliğini birlikte yakalayan seçeneği bulun."
+    },
+    "en": {
+      "q": "An employee pastes confidential financial figures into an unapproved external AI tool, asks in a single prompt for market analysis, competitor research, pricing recommendations, and an executive presentation, and plans to use the output directly in a board decision without review. Which combination of common prompting mistakes is being committed?",
+      "o": [
+        "Packing too many tasks in one prompt, exposing private data to an unapproved tool, and skipping human review",
+        "Writing prompts in the local language, adapting a ready template, and asking the model to flag uncertain points",
+        "Splitting complex work into clear stages, specifying output format, and requesting explicit model assumptions",
+        "Defining a persistent system prompt, naming the target audience, and narrowing the draft with follow-up turns"
+      ],
+      "e": "This scenario combines three major pitfalls highlighted in the notes: bundling too many distinct tasks into a single prompt instead of staging them, exposing confidential or personal data to tools not approved by the organization, and accepting outputs without human review in critical financial decisions.",
+      "h": "Look for the option capturing task overload, data confidentiality breaches, and missing human verification."
+    },
+    "de": {
+      "q": "Ein Mitarbeiter gibt vertrauliche Finanzdaten in ein nicht freigegebenes KI-Tool ein, verlangt in einem einzigen Prompt Marktanalyse, Wettbewerbsforschung, Preisempfehlung und Vorstandspräsentation und will das Ergebnis ungeprüft für eine Entscheidung nutzen. Welche Kombination typischer Prompt-Fehler liegt hier vor?",
+      "o": [
+        "Zu viele Aufgaben in einem Prompt bündeln, vertrauliche Daten unbefugt teilen und die menschliche Prüfung weglassen",
+        "Den Prompt in der Landessprache verfassen, eine Vorlage anpassen und das Modell unsichere Punkte markieren lassen",
+        "Komplexe Arbeit in klare Phasen teilen, ein Ausgabeformat festlegen und offene Annahmen vom Modell abfragen",
+        "Einen System-Prompt festlegen, die Zielgruppe klar definieren und den Erstentwurf mit Folgefragen schrittweise schärfen"
+      ],
+      "e": "Dieses Szenario vereint drei zentrale Fehler aus den Unterlagen: mehrere komplexe Aufgaben in einen Prompt zu packen statt sie in Phasen zu teilen, vertrauliche Daten in nicht zugelassene Systeme einzugeben und Ergebnisse bei kritischen Entscheidungen ohne menschliche Kontrolle zu übernehmen.",
+      "h": "Suchen Sie die Kombination aus Aufgabenüberladung, Datenschutzrisiko und fehlender menschlicher Kontrolle."
+    },
+    "fr": {
+      "q": "Un salarié saisit des données financières confidentielles dans un outil d'IA non autorisé par son entreprise, demande en un seul prompt une analyse de marché, une étude concurrentielle, une stratégie tarifaire et une présentation de direction, puis prévoit d'utiliser le résultat sans vérification. Quelles erreurs courantes cumule-t-il ?",
+      "o": [
+        "Cumuler trop de tâches dans un prompt, exposer des données privées sur un outil non agréé et omettre le contrôle humain",
+        "Rédiger le prompt dans la langue cible, adapter un modèle prêt à l'emploi et faire signaler les zones d'incertitude",
+        "Découper un projet complexe en étapes claires, préciser le format attendu et demander au modèle ses hypothèses clés",
+        "Définir un prompt système durable, préciser le public visé et affiner progressivement le brouillon par des relances"
+      ],
+      "e": "Ce scénario cumule trois erreurs majeures : regrouper trop de tâches différentes dans un seul prompt au lieu de procéder par étapes, exposer des informations confidentielles sur un outil non approuvé, et valider sans contrôle humain une sortie destinée à une décision financière critique.",
+      "h": "Repérez l'option qui associe surcharge de tâches, fuite de données confidentielles et absence de contrôle humain."
+    },
+    "es": {
+      "q": "Un empleado introduce cifras financieras confidenciales en una herramienta de IA no autorizada, solicita en un único prompt análisis de mercado, estudio de competencia, recomendación de precios y presentación directiva, y planea usar el resultado sin revisarlo. ¿Qué errores frecuentes comete a la vez?",
+      "o": [
+        "Juntar demasiadas tareas en un prompt, subir datos privados a una herramienta sin permiso y omitir la revisión humana",
+        "Redactar el prompt en el idioma objetivo, adaptar una plantilla base y pedir al modelo que señale sus puntos inciertos",
+        "Dividir una labor compleja en etapas claras, definir el formato de salida y pedir al modelo que detalle sus supuestos",
+        "Establecer un prompt del sistema, concretar la audiencia objetivo y afinar el borrador inicial con preguntas de seguimiento"
+      ],
+      "e": "El caso reúne tres errores clave destacados en los apuntes: concentrar demasiadas tareas complejas en un único prompt en vez de dividirlas en etapas, exponer datos confidenciales en herramientas no aprobadas por la empresa y aceptar resultados críticos sin verificación humana.",
+      "h": "Busca la opción que reúne sobrecarga de tareas, riesgo de confidencialidad y falta de revisión humana."
+    },
+    "it": {
+      "q": "Un dipendente inserisce dati finanziari riservati in uno strumento di IA non autorizzato dall'azienda, chiede in un solo prompt analisi di mercato, ricerca sui concorrenti, prezzi consigliati e presentazione direzionale, e intende usare l'output senza verificarlo. Quali errori comuni sta combinando?",
+      "o": [
+        "Unire troppi compiti in un solo prompt, inserire dati riservati in un tool non approvato e saltare il controllo umano",
+        "Scrivere il prompt nella lingua desiderata, adattare un modello pronto e chiedere al modello di segnalare i punti incerti",
+        "Dividere il lavoro complesso in fasi ordinate, fissare il formato di output e richiedere le ipotesi di partenza del modello",
+        "Impostare un prompt di sistema coerente, indicare il pubblico destinatario e rifinire la bozza con domande di approfondimento"
+      ],
+      "e": "Lo scenario combina tre errori tipici: chiedere troppi compiti distinti in un solo prompt invece di procedere per fasi, immettere informazioni riservate in strumenti esterni non approvati e accettare senza controllo umano risultati destinati a decisioni finanziarie critiche.",
+      "h": "Individua l'opzione che riunisce sovraccarico di compiti, violazione della riservatezza e mancata verifica umana."
+    },
+    "ru": {
+      "q": "Сотрудник вводит конфиденциальные финансовые данные в не одобренный компанией ИИ-сервис, в одном промпте запрашивает анализ рынка, исследование конкурентов, рекомендации по ценам и презентацию для руководства, а затем планирует использовать ответ без проверки. Какие частые ошибки он допускает одновременно?",
+      "o": [
+        "Смешивает много задач в одном промпте, вводит секретные данные в сторонний сервис и пропускает проверку человеком",
+        "Пишет промпт на нужном языке, адаптирует готовый шаблон под задачу и просит модель отмечать сомнительные места",
+        "Делит сложный проект на последовательные этапы, задаёт формат вывода и запрашивает ключевые допущения модели",
+        "Настраивает системный промпт на весь диалог, указывает целевую аудиторию и дорабатывает черновик уточнениями"
+      ],
+      "e": "В этом сценарии совмещены три типичные ошибки: попытка уместить слишком много разных задач в один промпт вместо поэтапной работы, ввод конфиденциальных данных в несанкционированный инструмент и отказ от человеческой проверки при критически важных финансовых решениях.",
+      "h": "Выберите вариант, объединяющий перегрузку задачами, риск утечки данных и отсутствие проверки человеком."
+    },
+    "ar": {
+      "q": "يُدخل موظف بيانات مالية سرية في أداة ذكاء اصطناعي غير معتمدة من مؤسسته، ويطلب في أمر واحد تحليل السوق ودراسة المنافسين وتوصيات التسعير وعرضاً للإدارة العليا، وينوي اعتماد النتيجة دون مراجعة. ما الأخطاء الشائعة التي يرتكبها معاً في هذا السيناريو؟",
+      "o": [
+        "تكديس مهام مختلفة في أمر واحد، وإدخال بيانات سرية في أداة غير معتمدة، وإهمال التحقق البشري",
+        "كتابة الأمر باللغة المستهدفة، وتكييف قالب جاهز للمهمة، والطلب من النموذج تمييز النقاط غير المؤكدة",
+        "تقسيم العمل المعقد إلى مراحل متتابعة، وتحديد صيغة المخرجات، ومطالبة النموذج بذكر افتراضاته",
+        "ضبط أمر النظام لكامل المحادثة، وتحديد الجمهور المستهدف، وتطوير المسودة الأولى بأسئلة متابعة"
+      ],
+      "e": "يجمع هذا السيناريو ثلاثة أخطاء رئيسية حذّرت منها المادة: حشر مهام متعددة ومختلفة في أمر واحد بدلاً من تقسيمها إلى مراحل، وإدخال بيانات سرية في أدوات غير معتمدة مؤسسياً، وقبول المخرجات في القرارات المالية الحساسة دون مراجعة وتحقق بشري.",
+      "h": "ابحث عن الخيار الذي يجمع بين تكديس المهام وانتهاك سرية البيانات وإهمال المراجعة البشرية."
+    }
+  },
+  {
+    "id": "genai-23",
+    "topic": "genai",
+    "tier": 5,
+    "answer": 2,
+    "source": "Üretken Yapay Zeka Ders Notları - Rol Vermek ve Gerekçe İstemek",
+    "tr": {
+      "q": "Güncel büyük dil modellerinin çoğu karmaşık görevlerde akıl yürütme sürecini zaten kendiliğinden işletebildiğine göre, iş hayatında bir karar önerisini yalnızca okumak yerine sağlıklı biçimde değerlendirebilmek için modelden özellikle ne istenmelidir?",
+      "o": [
+        "Modelin arka plandaki ham eğitim veri setini listelemesi ve rastlantısallığı sıfırlayan donanım katmanını seçmesi",
+        "Modelin yalnızca tek cümlelik kesin bir tercih bildirmesi ve belirsiz bulduğu bütün noktaları yanıttan gizlemesi",
+        "Önerinin temel gerekçeleriyle varsayımlarını ayırması, emin olmadığı yerleri işaretlemesi ve kriterlere göre yeniden denetlemesi",
+        "Her karar önerisinin görsel üretim promptuyla şemaya dökülmesi ve yalnızca başka bir dile çevrilerek doğrulanması"
+      ],
+      "e": "Güncel modeller karmaşık görevlerde içsel akıl yürütmeyi zaten yürütebildiğinden, iş hayatında en yararlı yaklaşım kararın kontrol edilebilir parçalarını istemektir: önerinin temel gerekçeleri, dayandığı varsayımlar, emin olunmayan noktaların işaretlenmesi ve çıktının verilen kriterlere göre yeniden kontrol edilmesi değerlendirmeyi kolaylaştırır.",
+      "h": "Kararın doğrulanabilir ve denetlenebilir parçalarını görünür kılan isteklere odaklanın."
+    },
+    "en": {
+      "q": "Given that many modern LLMs already perform internal step-by-step reasoning on complex tasks, what should you explicitly request in business workflows so you can rigorously evaluate — rather than merely read — a model's recommendation?",
+      "o": [
+        "Ask the model to export its raw training corpus and rewrite the hardware layer to eliminate all randomness",
+        "Ask for a single-sentence absolute verdict while instructing the model to conceal every point of uncertainty",
+        "Ask for key justifications and assumptions separately, mark uncertain points, and re-check against criteria",
+        "Ask to convert every decision into an image-generation prompt and validate it only via foreign translation"
+      ],
+      "e": "Because modern models often handle internal reasoning on their own, the most practical business technique is asking for inspectable decision components: core justifications, explicit assumptions, flagged uncertainties, and a self-check against the specified criteria.",
+      "h": "Focus on requesting verifiable parts of the decision that let a human judge its soundness."
+    },
+    "de": {
+      "q": "Da viele moderne Sprachmodelle komplexe Gedankengänge bereits eigenständig ausführen, was sollte man im Geschäftsalltag gezielt anfordern, um eine Empfehlung nicht nur lesen, sondern fundiert bewerten zu können?",
+      "o": [
+        "Die Ausgabe des kompletten rohen Trainingsdatensatzes samt Hardware-Änderung zur Ausschaltung jedes Zufalls",
+        "Ein endgültiges Ein-Satz-Urteil unter der strengen Vorgabe, sämtliche Zweifel und Unsicherheiten zu verbergen",
+        "Kernbegründungen und Annahmen getrennt anzugeben, Unsicherheiten zu markieren und gegen Kriterien zu prüfen",
+        "Jede Entscheidung per Bild-Prompt zu visualisieren und sie ausschließlich über eine Fremdsprachen-Übersetzung zu prüfen"
+      ],
+      "e": "Weil aktuelle Modelle logische Schritte oft selbstständig durchführen, sind im Arbeitsalltag überprüfbare Entscheidungsbausteine besonders wertvoll: Hauptgründe, offengelegte Annahmen, markierte Unsicherheiten und eine abschließende Selbstprüfung anhand der vorgegebenen Kriterien.",
+      "h": "Achten Sie auf prüfbare Bestandteile einer Entscheidung, die eine menschliche Kontrolle erleichtern."
+    },
+    "fr": {
+      "q": "Puisque de nombreux modèles récents conduisent déjà leur propre raisonnement sur les tâches complexes, que convient-il de demander dans un cadre professionnel afin de pouvoir réellement évaluer — et pas seulement lire — une recommandation ?",
+      "o": [
+        "Exiger l'export brut de tout le jeu d'entraînement et une modification matérielle supprimant tout aléa",
+        "Demander un verdict définitif en une seule phrase en ordonnant au modèle de cacher toutes ses incertitudes",
+        "Demander séparément raisons clés et hypothèses, signaler les doutes et revérifier selon les critères fixés",
+        "Convertir chaque décision en prompt de génération d'image et ne la valider que par une traduction étrangère"
+      ],
+      "e": "Les modèles actuels raisonnant souvent déjà par étapes, le plus utile en entreprise consiste à exiger les éléments contrôlables de la décision : justifications principales, hypothèses explicites, signalement des incertitudes et relecture critique au regard des critères fixés.",
+      "h": "Ciblez les demandes qui rendent les fondements et les limites de la décision vérifiables par un humain."
+    },
+    "es": {
+      "q": "Dado que muchos modelos actuales ya ejecutan su propio razonamiento paso a paso en tareas complejas, ¿qué conviene pedir en el entorno profesional para poder evaluar — y no solo leer — una recomendación del modelo?",
+      "o": [
+        "Pedir que exporte en bruto todo su conjunto de entrenamiento y cambie el hardware para anular cualquier azar",
+        "Solicitar un veredicto absoluto en una sola frase ordenando al modelo ocultar cualquier duda o incertidumbre",
+        "Pedir aparte motivos clave y supuestos, marcar los puntos inciertos y revisar la salida según los criterios",
+        "Transformar cada decisión laboral en un prompt visual y validarla únicamente traduciéndola a otro idioma"
+      ],
+      "e": "Puesto que los modelos modernos suelen razonar internamente, lo más útil en el trabajo es pedir piezas auditables de la decisión: razones principales, supuestos explícitos, señalización de dudas y una comprobación final frente a los criterios establecidos.",
+      "h": "Concéntrate en las partes verificables de la decisión que facilitan su evaluación crítica."
+    },
+    "it": {
+      "q": "Poiché molti modelli moderni svolgono già autonomamente il ragionamento nei compiti complessi, che cosa conviene richiedere in ambito lavorativo per poter valutare — e non solo leggere — una raccomandazione del modello?",
+      "o": [
+        "Chiedere l'esportazione grezza dell'intero dataset di addestramento e un cambio hardware per azzerare il caso",
+        "Chiedere un verdetto definitivo in una sola frase imponendo al modello di nascondere ogni punto incerto",
+        "Chiedere a parte ragioni chiave e ipotesi, segnalare i dubbi e ricontrollare l'output rispetto ai criteri",
+        "Convertire ogni decisione aziendale in un prompt visivo e convalidarla soltanto tramite una traduzione estera"
+      ],
+      "e": "Poiché i modelli attuali conducono spesso il ragionamento internamente, nel lavoro è più efficace richiedere le parti controllabili della decisione: giustificazioni chiave, ipotesi esplicite, segnalazione dei punti incerti e verifica finale rispetto ai criteri forniti.",
+      "h": "Punta sugli elementi verificabili che consentono di giudicare la solidità della proposta."
+    },
+    "ru": {
+      "q": "Поскольку многие современные LLM уже самостоятельно выполняют пошаговое рассуждение в сложных задачах, что особенно полезно запрашивать в деловой практике, чтобы не просто прочитать, а полноценно оценить рекомендацию модели?",
+      "o": [
+        "Потребовать выгрузить весь сырой обучающий корпус и изменить аппаратный слой ради отмены случайности",
+        "Запросить окончательный вердикт одной фразой с жёстким запретом упоминать любые сомнительные моменты",
+        "Попросить отдельно указать доводы и допущения, отметить неясности и перепроверить ответ по критериям",
+        "Перевести каждое деловое решение в промпт для картинок и проверять его только переводом на другой язык"
+      ],
+      "e": "Так как современные модели нередко сами ведут внутреннее рассуждение, на практике эффективнее запрашивать проверяемые составляющие решения: основные аргументы, явные допущения, отметки неуверенности и повторную проверку ответа по заданным критериям.",
+      "h": "Ориентируйтесь на проверяемые элементы решения, которые помогают человеку оценить его обоснованность."
+    },
+    "ar": {
+      "q": "نظراً لأن كثيراً من النماذج اللغوية الحديثة تنفّذ الاستدلال الداخلي ذاتياً في المهام المعقدة، ما الذي يُنصح بطلبه تحديداً في بيئة الأعمال كي تتمكن من تقييم توصية النموذج بعمق بدلاً من الاكتفاء بقراءتها؟",
+      "o": [
+        "مطالبة النموذج بعرض كامل بيانات تدريبه الخام وتغيير طبقة العتاد لإلغاء العشوائية تماماً",
+        "طلب حكم قاطع في جملة واحدة فقط مع إلزام النموذج بإخفاء كل نقطة يشوبها عدم اليقين",
+        "طلب المبررات والافتراضات منفصلة، وتمييز النقاط غير المؤكدة، وإعادة الفحص وفق المعايير",
+        "تحويل كل قرار تجاري إلى أمر لتوليد الصور والتحقق منه فقط عبر ترجمته إلى لغة أخرى"
+      ],
+      "e": "لأن النماذج الحديثة غالباً ما تجري التفكير المتسلسل داخلياً، يصبح الأنفع عملياً طلب الأجزاء القابلة للتدقيق في القرار: المبررات الجوهرية، والافتراضات المستخدمة، وتأشير مواطن عدم اليقين، وإعادة مراجعة الإجابة وفق المعايير المعطاة.",
+      "h": "ركّز على العناصر القابلة للفحص والتدقيق التي تمكّن الإنسان من تقييم جودة التوصية."
+    }
+  },
+  {
+    "id": "genai-24",
+    "topic": "genai",
+    "tier": 5,
+    "answer": 3,
+    "source": "Üretken Yapay Zeka Ders Notları - Sık Sorulan Sorular",
+    "tr": {
+      "q": "Aynı promptun ChatGPT, Gemini ve Claude gibi farklı platformlarda genellikle farklı sonuçlar üretmesinin temel nedeni nedir ve modeller arasında daha tutarlı çıktı nasıl elde edilir?",
+      "o": [
+        "Bu platformların yalnızca biri büyük dil modeli kullanır; tutarlılık hazır şablonları hiç değiştirmeden kopyalamakla sağlanır",
+        "Modeller aynı promptu arka planda başka dillere rastgele çevirir; tutarlılık için bağlamı silip tek kelimelik komut verilmelidir",
+        "Sistem promptları yalnızca tek bir tarayıcıda çalışır; tutarlılık tüm görevleri İngilizce görsel promptuna çevirerek sağlanır",
+        "Modeller farklı veriler ve varsayılan davranışlara sahiptir; görev, bağlam ve kriterleri açıkça yazmak tutarlılığı artırır"
+      ],
+      "e": "ChatGPT, Gemini ve Claude gibi modeller farklı veri setleriyle eğitildikleri ve farklı varsayılan davranışlara sahip oldukları için aynı prompta biri daha kısa ve net, diğeri daha ayrıntılı cevap verebilir. Görev, bağlam ve kriterler açıkça tanımlandığında modeller arası tutarlılık artar.",
+      "h": "Farklı modellerin eğitim verileri ile varsayılan davranış farklarını ve açık yapılandırılmış promptların dengeleyici etkisini düşünün."
+    },
+    "en": {
+      "q": "Why does the exact same prompt usually yield different outputs across ChatGPT, Gemini, and Claude, and what improves consistency across models?",
+      "o": [
+        "Only one of those platforms uses a true LLM; consistency requires copying ready-made templates with zero edits",
+        "The models randomly translate prompts into other languages; consistency requires hiding context in one-word cues",
+        "System prompts run in just one web browser; consistency depends on turning tasks into English visual prompts",
+        "Models differ in training data and defaults; explicitly writing task, context, and criteria improves consistency"
+      ],
+      "e": "ChatGPT, Gemini, and Claude are trained on different datasets and exhibit distinct default behaviors — one may respond concisely while another responds in greater detail. Explicitly specifying task, context, and criteria reduces divergence across models.",
+      "h": "Think about differences in training data and default style across platforms, and how explicit task framing narrows the gap."
+    },
+    "de": {
+      "q": "Warum liefert exakt derselbe Prompt bei ChatGPT, Gemini und Claude meist unterschiedliche Antworten, und wie lässt sich modellübergreifend mehr Konsistenz erzielen?",
+      "o": [
+        "Nur eine Plattform nutzt wirklich ein großes Sprachmodell; Konsistenz entsteht durch unverändertes Kopieren von Vorlagen",
+        "Die Modelle übersetzen Prompts intern zufällig in fremde Sprachen; Konsistenz braucht Ein-Wort-Befehle ohne Kontext",
+        "System-Prompts laufen nur in einem Browsertyp; Konsistenz erfordert englische Bild-Prompts für sämtliche Aufgaben",
+        "Modelle nutzen verschiedene Daten und Standards; klare Angaben zu Aufgabe, Kontext und Kriterien erhöhen die Konsistenz"
+      ],
+      "e": "ChatGPT, Gemini und Claude basieren auf unterschiedlichen Trainingsdaten und Standardeinstellungen, weshalb ein Modell knapper und ein anderes ausführlicher antwortet. Werden Aufgabe, Kontext und Kriterien klar benannt, fallen die Ergebnisse über Modelle hinweg deutlich konsistenter aus.",
+      "h": "Berücksichtigen Sie unterschiedliche Trainingsdaten und Standardstile sowie die stabilisierende Wirkung klarer Vorgaben."
+    },
+    "fr": {
+      "q": "Pourquoi un même prompt donne-t-il généralement des résultats différents sur ChatGPT, Gemini et Claude, et comment obtenir des réponses plus cohérentes d'un modèle à l'autre ?",
+      "o": [
+        "Une seule plateforme emploie réellement un LLM ; la cohérence exige de copier des modèles prêts sans retouche",
+        "Les modèles traduisent aléatoirement le prompt en coulisses ; la cohérence impose d'ôter tout contexte du texte",
+        "Les prompts système ne marchent que sur un navigateur ; la cohérence repose sur des prompts visuels en anglais",
+        "Leurs données et réglages par défaut diffèrent ; expliciter tâche, contexte et critères renforce la cohérence"
+      ],
+      "e": "ChatGPT, Gemini et Claude reposent sur des données d'entraînement et des comportements par défaut distincts : l'un répondra de façon brève et directe, un autre de manière plus détaillée. Préciser clairement la tâche, le contexte et les critères réduit ces écarts entre modèles.",
+      "h": "Pensez aux différences de données d'entraînement et de comportements par défaut, ainsi qu'à l'effet unificateur d'un cahier des charges clair."
+    },
+    "es": {
+      "q": "¿Por qué exactamente el mismo prompt suele producir respuestas distintas en ChatGPT, Gemini y Claude, y qué estrategia mejora la consistencia entre modelos?",
+      "o": [
+        "Solo una plataforma usa de verdad un LLM; la consistencia se logra copiando plantillas fijas sin adaptarlas",
+        "Los modelos traducen al azar el prompt internamente; la consistencia mejora quitando contexto y dando una palabra",
+        "Los prompts del sistema solo sirven en un navegador; la consistencia exige pasar todo a prompts visuales en inglés",
+        "Varían sus datos de entrenamiento y estilo base; detallar tarea, contexto y criterios eleva la consistencia"
+      ],
+      "e": "ChatGPT, Gemini y Claude se entrenan con conjuntos de datos distintos y mantienen comportamientos por defecto diferentes, por lo que uno puede ser más conciso y otro más detallado. Definir de forma explícita tarea, contexto y criterios aumenta la consistencia entre plataformas.",
+      "h": "Considera las diferencias de entrenamiento y comportamiento por defecto entre plataformas, y cómo las instrucciones explícitas acotan esas variaciones."
+    },
+    "it": {
+      "q": "Perché lo stesso prompt genera di solito risultati differenti su ChatGPT, Gemini e Claude, e che cosa favorisce una maggiore coerenza tra modelli diversi?",
+      "o": [
+        "Solo una piattaforma impiega un vero LLM; la coerenza si ottiene copiando modelli pronti senza alcuna modifica",
+        "I modelli traducono a caso il prompt in altre lingue; la coerenza cresce togliendo contesto e usando una parola",
+        "I prompt di sistema operano in un solo browser; la coerenza impone di usare sempre prompt visivi in inglese",
+        "Cambiano dati di addestramento e stile di base; esplicitare compito, contesto e criteri aumenta la coerenza"
+      ],
+      "e": "ChatGPT, Gemini e Claude vengono addestrati su dati differenti e adottano comportamenti predefiniti distinti: uno può rispondere in modo sintetico e un altro in modo più esteso. Esplicitare compito, contesto e criteri aumenta la coerenza trasversale.",
+      "h": "Rifletti sulle differenze di dati di addestramento e stile predefinito, e su come indicazioni esplicite riducano lo scarto."
+    },
+    "ru": {
+      "q": "Почему один и тот же промпт обычно даёт разные результаты в ChatGPT, Gemini и Claude и что позволяет добиться большей согласованности между моделями?",
+      "o": [
+        "Лишь одна из платформ реально использует LLM; согласованность даёт дословное копирование шаблонов без правок",
+        "Модели случайно переводят промпт на другие языки; согласованность требует убрать контекст до одного слова",
+        "Системные промпты работают только в одном браузере; согласованность дают лишь визуальные промпты на английском",
+        "У моделей разные данные обучения и настройки; чёткие задача, контекст и критерии повышают согласованность"
+      ],
+      "e": "ChatGPT, Gemini и Claude обучаются на различных наборах данных и обладают разным поведением по умолчанию: одна модель отвечает кратко и сухо, другая — подробнее. Чёткое описание задачи, контекста и критериев сглаживает различия между платформами.",
+      "h": "Учитывайте различия в обучающих данных и настройках по умолчанию, а также выравнивающий эффект чётких требований."
+    },
+    "ar": {
+      "q": "لماذا يُنتج الأمر (Prompt) نفسه نتائج مختلفة غالباً في ChatGPT وGemini وClaude، وكيف يمكن زيادة الاتساق بين هذه النماذج؟",
+      "o": [
+        "لأن منصة واحدة فقط تستخدم نموذجاً لغوياً، ويتحقق الاتساق بنسخ القوالب الجاهزة دون أي تعديل",
+        "لأن النماذج تترجم الأمر عشوائياً في الخلفية، ويزداد الاتساق بحذف السياق واستخدام كلمة واحدة",
+        "لأن أوامر النظام تعمل في متصفح واحد فقط، ويتطلب الاتساق تحويل المهام إلى أوامر صور إنجليزية",
+        "لاختلاف بيانات التدريب والسلوك الافتراضي؛ وتوضيح المهمة والسياق والمعايير يعزز الاتساق بينها"
+      ],
+      "e": "تختلف نماذج مثل ChatGPT وGemini وClaude في بيانات تدريبها وسلوكياتها الافتراضية؛ فقد يقدّم أحدها إجابة موجزة بينما يفصّل الآخر. وكلما كُتبت المهمة والسياق والمعايير بوضوح زاد اتساق النتائج عبر النماذج المختلفة.",
+      "h": "فكّر في اختلاف بيانات التدريب والسلوك الافتراضي بين المنصات ودور الصياغة الواضحة في تقليل التباين."
+    }
+  },
+  {
+    "id": "genai-25",
+    "topic": "genai",
+    "tier": 5,
+    "answer": 1,
+    "source": "Üretken Yapay Zeka Ders Notları - Sık Sorulan Sorular",
+    "tr": {
+      "q": "Şirket içinde ortak bir prompt kütüphanesi kurmak ve hazır prompt şablonlarından yararlanmak ekipler arasında sürdürülebilir kalite ve hız sağlamak için hangi uygulamaları gerektirir?",
+      "o": [
+        "Hazır şablonların tek sefer yazılıp hiç değiştirilmemesi ve tüm ekiplerin bağlam açıklamadan aynı metni kopyalaması",
+        "Doğrulanmış promptların bağlamının belirtilmesi, zamanla test edilip güncellenmesi ve hedef ile veriye uyarlanması",
+        "Kütüphaneye yalnızca tek cümlelik Zero-Shot komutlarının alınması ve çıktıların insan incelemesi olmadan onaylanması",
+        "Tüm gizli müşteri verilerinin ortak şablonlara doğrudan gömülmesi ve tüm promptların yalnızca İngilizce saklanması"
+      ],
+      "e": "Hazır şablonlar iyi bir başlangıç noktasıdır ancak kendi hedefinize, verinize, hedef kitlenize ve beklenen çıktıya göre uyarlanmalıdır. Şirket içi ortak prompt kütüphanesi de tekrarlanan işlerde kalite ve hız kazandırır; ancak doğrulanmış promptların zaman içinde test edilmesi, güncellenmesi ve kullanım bağlamlarının açıkça belgelenmesi gerekir.",
+      "h": "Şablonların uyarlanmasını ve kütüphanenin bağlam belgelemesiyle birlikte canlı biçimde güncel tutulmasını birleştiren seçeneği seçin."
+    },
+    "en": {
+      "q": "Which governance and adaptation practices are required for a shared corporate prompt library and ready-made prompt templates to deliver sustained quality and speed across teams?",
+      "o": [
+        "Writing templates once without ever revising them and having all teams copy the exact text without stating context",
+        "Documenting usage context for verified prompts, testing and updating them over time, and adapting templates to each goal",
+        "Restricting the library to one-sentence Zero-Shot prompts and approving model outputs automatically without human review",
+        "Embedding confidential customer records directly inside shared templates and storing every prompt exclusively in English"
+      ],
+      "e": "Ready-made templates serve as helpful starting points only when adapted to your specific goal, data, audience, and expected output. Likewise, a corporate prompt library improves speed and quality for recurring tasks only if verified prompts have clear usage contexts and are continually tested and updated.",
+      "h": "Choose the practice that combines task-specific template adaptation with ongoing testing, updates, and documented usage context."
+    },
+    "de": {
+      "q": "Welche Pflege- und Anpassungspraktiken sind erforderlich, damit eine gemeinsame Unternehmens-Prompt-Bibliothek und fertige Prompt-Vorlagen teamübergreifend nachhaltige Qualität und Geschwindigkeit liefern?",
+      "o": [
+        "Vorlagen einmalig schreiben, niemals anpassen und in allen Teams ohne jede Kontextangabe wörtlich kopieren",
+        "Einsatzkontexte geprüfter Prompts angeben, sie regelmäßig testen und pflegen sowie Vorlagen ans Ziel anpassen",
+        "Die Bibliothek strikt auf Ein-Satz-Zero-Shot-Prompts begrenzen und Ausgaben ohne menschliche Prüfung freigeben",
+        "Vertrauliche Kundendaten fest in geteilte Vorlagen einbetten und sämtliche Prompts nur auf Englisch ablegen"
+      ],
+      "e": "Fertige Vorlagen bieten einen guten Einstieg, müssen aber stets an Ziel, Daten, Zielgruppe und erwartetes Ergebnis angepasst werden. Eine geteilte Prompt-Bibliothek im Unternehmen steigert Tempo und Qualität bei wiederkehrenden Aufgaben nur dann nachhaltig, wenn geprüfte Prompts dokumentierte Einsatzkontexte besitzen und regelmäßig getestet sowie gepflegt werden.",
+      "h": "Wählen Sie die Option, die individuelle Anpassung mit laufender Prüfung, Aktualisierung und klarer Kontextdokumentation verbindet."
+    },
+    "fr": {
+      "q": "Quelles pratiques de gouvernance et d'adaptation sont nécessaires pour qu'une bibliothèque partagée de prompts en entreprise et des modèles prêts à l'emploi apportent durablement qualité et rapidité aux équipes ?",
+      "o": [
+        "Rédiger les modèles une seule fois sans les réviser et exiger des équipes qu'elles les copient sans contexte",
+        "Préciser le contexte des prompts validés, les tester et actualiser, puis adapter les modèles à chaque objectif",
+        "Limiter la bibliothèque aux prompts Zero-Shot d'une phrase et approuver les réponses sans relecture humaine",
+        "Intégrer des données clients confidentielles dans les modèles communs et tout conserver uniquement en anglais"
+      ],
+      "e": "Les modèles prêts à l'emploi constituent un bon point de départ à condition d'être adaptés à votre objectif, vos données, votre audience et la sortie attendue. De même, une bibliothèque partagée reste efficace dans la durée si ses prompts vérifiés précisent leur contexte d'emploi et sont régulièrement testés et actualisés.",
+      "h": "Sélectionnez l'approche qui combine adaptation au besoin, tests continus, mises à jour et documentation du contexte d'utilisation."
+    },
+    "es": {
+      "q": "¿Qué prácticas de gestión y adaptación se requieren para que una biblioteca corporativa compartida de prompts y las plantillas listas para usar aporten calidad y rapidez sostenidas a los equipos?",
+      "o": [
+        "Redactar las plantillas una sola vez sin revisarlas jamás y pedir que todos los equipos copien el texto sin contexto",
+        "Definir el contexto de los prompts validados, probarlos y actualizarlos y adaptar cada plantilla al objetivo y datos",
+        "Limitar la biblioteca a prompts Zero-Shot de una frase y aprobar automáticamente los resultados sin revisión humana",
+        "Incrustar datos confidenciales de clientes dentro de plantillas comunes y guardar todos los prompts solo en inglés"
+      ],
+      "e": "Las plantillas son un buen punto de partida si se adaptan al objetivo, los datos, la audiencia y el formato esperado. Asimismo, una biblioteca corporativa de prompts aporta calidad y agilidad en tareas repetitivas siempre que los prompts verificados incluyan su contexto de uso y se prueben y actualicen periódicamente.",
+      "h": "Elige la opción que une la adaptación de plantillas con pruebas continuas, actualizaciones y documentación del contexto."
+    },
+    "it": {
+      "q": "Quali pratiche di gestione e adattamento servono affinché una libreria aziendale condivisa di prompt e i modelli pronti offrano qualità e velocità durature tra i team?",
+      "o": [
+        "Scrivere i modelli una sola volta senza aggiornarli mai e farli copiare identici ai team senza alcun contesto",
+        "Indicare il contesto dei prompt verificati, testarli e aggiornarli nel tempo e adattare i modelli a scopo e dati",
+        "Limitare la libreria a prompt Zero-Shot di una sola frase e approvare ogni output senza alcuna revisione umana",
+        "Inserire dati riservati dei clienti nei modelli condivisi e archiviare tutti i prompt esclusivamente in inglese"
+      ],
+      "e": "I modelli pronti sono un buon punto di partenza solo se adattati al proprio obiettivo, ai dati, al pubblico e all'output atteso. Allo stesso modo, una libreria aziendale condivisa migliora qualità e rapidità se i prompt verificati vengono testati, aggiornati nel tempo e corredati da un chiaro contesto d'uso.",
+      "h": "Scegli la pratica che unisce adattamento al caso specifico, test continui, aggiornamenti e chiara documentazione del contesto."
+    },
+    "ru": {
+      "q": "Какие практики сопровождения и адаптации необходимы, чтобы общая корпоративная библиотека промптов и готовые шаблоны обеспечивали командам устойчивое качество и скорость работы?",
+      "o": [
+        "Написать шаблоны один раз без обновлений и копировать их во всех командах дословно без указания контекста",
+        "Указывать контекст проверенных промптов, тестировать и обновлять их, а шаблоны адаптировать под цель и данные",
+        "Ограничить библиотеку однострочными Zero-Shot промптами и утверждать ответы модели без проверки человеком",
+        "Встраивать конфиденциальные данные клиентов в общие шаблоны и хранить все промпты исключительно на английском"
+      ],
+      "e": "Готовые шаблоны полезны как отправная точка, но их нужно подстраивать под конкретную цель, данные, аудиторию и ожидаемый результат. Общая корпоративная библиотека промптов ускоряет повторяющиеся задачи и повышает качество при условии регулярного тестирования, обновления и ясного описания контекста использования.",
+      "h": "Выберите вариант, сочетающий адаптацию шаблонов с регулярным тестированием, обновлением и фиксацией контекста применения."
+    },
+    "ar": {
+      "q": "ما ممارسات الحوكمة والتكييف المطلوبة لكي تحقق مكتبة الأوامر المشتركة داخل الشركة وقوالب الأوامر الجاهزة جودةً وسرعةً مستدامتين بين الفرق؟",
+      "o": [
+        "كتابة القوالب مرة واحدة دون تحديثها أبداً وإلزام الفرق بنسخ النص نفسه حرفياً دون توضيح السياق",
+        "توضيح سياق الأوامر المُتحقق منها واختبارها وتحديثها باستمرار وتكييف القوالب وفق الهدف والبيانات",
+        "قصر المكتبة على أوامر Zero-Shot من جملة واحدة واعتماد مخرجات النموذج تلقائياً دون مراجعة بشرية",
+        "تضمين بيانات العملاء السرية داخل القوالب المشتركة وحفظ جميع الأوامر باللغة الإنجليزية فقط"
+      ],
+      "e": "تُعد القوالب الجاهزة نقطة انطلاق مفيدة شرط تكييفها حسب الهدف والبيانات والجمهور والمخرجات المتوقعة. وبالمثل، تفيد مكتبة الأوامر المؤسسية المشتركة في المهام المتكررة عند اختبار الأوامر المعتمدة وتحديثها بمرور الوقت وتوضيح سياقات استخدامها بدقة.",
+      "h": "اختر الممارسة التي تجمع بين تكييف القوالب واختبارها وتحديثها المستمر وتوثيق سياق استخدامها."
+    }
   }
 ]

@@ -948,5 +948,1430 @@
       "e": "يؤدي انخفاض الذراعين عن سطح المكتب والضغط المستمر للمعصمين على حافته إلى إصابات الأعصاب والأوتار، لذا ينبغي بقاء الأدوات ضمن دائرة الذراع. وللوقاية من الانزلاق الغضروفي يجب تجنب الانحناء بركبتين مستقيمتين أو الالتفاف، والاعتماد على ثني الوركين والركبتين وتقريب الحمل من الجسم.",
       "h": "اجمع بين نطاق العمل المريح الذي يجنّب المعصمين الضغط على الحافة، وتقنية الرفع المعتمدة على الساقين لحماية العمود الفقري."
     }
+  },
+  {
+    "id": "isg-11",
+    "topic": "isg",
+    "tier": 1,
+    "answer": 0,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "Elektrik güvenliği ilkelerine göre elektrik çarpmalarına karşı en etkili korunma yöntemi hangisidir ve hangi gerilim sınırının üzeri daima riskli kabul edilir?",
+      "o": [
+        "Elektrikli makine ve tezgâh gövdelerinin topraklanması; 50 Volt üzeri",
+        "Sigorta ve şalter dolaplarının sürekli kilitli tutulması; 120 Volt üzeri",
+        "Elektrik kablolarının zeminden açıkta serbest serilmesi; 220 Volt üzeri",
+        "Arızalı elektrikli cihazların fişini çalışırken çekmek; 380 Volt üzeri"
+      ],
+      "e": "Elektrikle çalışan tüm makine ve tezgâhların gövdeleri toprak hattına bağlanmalıdır; topraklama elektrik çarpmalarına karşı en etkili korunma yöntemidir. Ayrıca 50 Volt üzerindeki gerilimler insan sağlığı için daima risklidir.",
+      "h": "Makine gövdelerini toprağa bağlayan temel koruma uygulamasını ve 50 Volt risk eşiğini hatırlayın."
+    },
+    "en": {
+      "q": "Under electrical safety principles, what is the most effective protection against electric shock, and above which voltage threshold is electricity always considered hazardous?",
+      "o": [
+        "Grounding all electrical machine and bench frames; above 50 Volts",
+        "Keeping main fuse and breaker boxes locked shut; above 120 Volts",
+        "Running electrical power cables loosely on floors; above 220 Volts",
+        "Unplugging faulty appliances while still running; above 380 Volts"
+      ],
+      "e": "The frames of all electrically powered machines and benches must be connected to ground, as grounding is the most effective protection against electric shock. Any voltage above 50 Volts is always considered risky.",
+      "h": "Recall the protective connection of machine housings to earth and the 50-Volt danger threshold."
+    },
+    "de": {
+      "q": "Welche Maßnahme gilt in der elektrischen Sicherheit als wirksamster Schutz gegen Stromschläge, und ab welcher Spannungsgrenze besteht stets Gefahr?",
+      "o": [
+        "Erdung der Gehäuse von Maschinen und Werkbänken; über 50 Volt",
+        "Ständiges Abschließen aller Sicherungsschränke; über 120 Volt",
+        "Offenes Verlegen der Stromkabel auf dem Boden; über 220 Volt",
+        "Steckerziehen defekter Geräte im Vollbetrieb; über 380 Volt"
+      ],
+      "e": "Die Gehäuse sämtlicher elektrisch betriebener Maschinen und Werkbänke müssen geerdet werden, da die Erdung den wirksamsten Schutz vor Stromschlägen bietet. Spannungen über 50 Volt sind grundsätzlich gefährlich.",
+      "h": "Denken Sie an die Verbindung von Maschinengehäusen mit dem Schutzleiter und an die 50-Volt-Grenze."
+    },
+    "fr": {
+      "q": "Selon les principes de sécurité électrique, quelle est la méthode la plus efficace contre l'électrocution et au-delà de quel seuil de tension le danger est-il toujours présent ?",
+      "o": [
+        "Mise à la terre des carcasses de machines et établis ; au-dessus de 50 volts",
+        "Verrouillage permanent des armoires à fusibles ; au-dessus de 120 volts",
+        "Passage libre des câbles électriques sur le sol ; au-dessus de 220 volts",
+        "Débranchement d'appareils défectueux en marche ; au-dessus de 380 volts"
+      ],
+      "e": "Les carcasses de toutes les machines et postes alimentés à l'électricité doivent être raccordées à la terre : la mise à la terre est la protection la plus efficace contre les chocs électriques, et toute tension supérieure à 50 volts est toujours dangereuse.",
+      "h": "Rappelez-vous la liaison des carcasses métalliques à la terre et le seuil de risque de 50 volts."
+    },
+    "es": {
+      "q": "Según los principios de seguridad eléctrica, ¿cuál es el método más eficaz contra las descargas eléctricas y a partir de qué voltaje existe siempre riesgo?",
+      "o": [
+        "Puesta a tierra de carcasas de máquinas y bancos; más de 50 voltios",
+        "Cierre permanente con llave de cajas de fusibles; más de 120 voltios",
+        "Tendido suelto de cables eléctricos por el suelo; más de 220 voltios",
+        "Desconexión de equipos averiados en pleno uso; más de 380 voltios"
+      ],
+      "e": "Las carcasas de todas las máquinas y bancos eléctricos deben conectarse a la línea de tierra, pues la puesta a tierra es la medida más eficaz contra descargas eléctricas. Además, toda tensión superior a 50 voltios resulta siempre peligrosa.",
+      "h": "Recuerda la conexión de las carcasas metálicas a tierra y el límite de peligro de 50 voltios."
+    },
+    "it": {
+      "q": "Secondo i principi di sicurezza elettrica, qual è il metodo più efficace contro la folgorazione e oltre quale soglia di tensione sussiste sempre un rischio?",
+      "o": [
+        "Messa a terra delle carcasse di macchine e banchi; oltre 50 Volt",
+        "Chiusura fissa a chiave degli armadi dei fusibili; oltre 120 Volt",
+        "Posa libera dei cavi elettrici lungo il pavimento; oltre 220 Volt",
+        "Scollegamento di apparecchi guasti mentre accesi; oltre 380 Volt"
+      ],
+      "e": "Le carcasse di tutte le macchine e postazioni elettriche devono essere collegate a terra: la messa a terra è la protezione più efficace contro le scosse elettriche e ogni tensione superiore a 50 Volt è sempre rischiosa.",
+      "h": "Ricorda il collegamento a terra delle carcasse metalliche e la soglia di pericolo di 50 Volt."
+    },
+    "ru": {
+      "q": "Какой способ защиты от поражения электрическим током считается наиболее эффективным и свыше какого порога напряжения всегда существует риск?",
+      "o": [
+        "Заземление корпусов электромашин и станков; свыше 50 Вольт",
+        "Постоянное запирание шкафов предохранителей; свыше 120 Вольт",
+        "Свободная прокладка электрокабелей по полу; свыше 220 Вольт",
+        "Выдёргивание вилки неисправного прибора; свыше 380 Вольт"
+      ],
+      "e": "Корпуса всех машин и станков с электроприводом должны быть подключены к контуру заземления — это самая эффективная защита от удара током. Напряжение свыше 50 Вольт всегда представляет опасность.",
+      "h": "Вспомните подключение корпусов оборудования к земле и опасный порог в 50 Вольт."
+    },
+    "ar": {
+      "q": "وفق مبادئ السلامة الكهربائية، ما الوسيلة الأكثر فاعلية للوقاية من الصدمة الكهربائية، وفوق أي حدّ للجهد يصبح الخطر قائمًا دائمًا؟",
+      "o": [
+        "تأريض هياكل الآلات والطاولات الكهربائية؛ فوق 50 فولت",
+        "إقفال خزائن المصهرات بالمفتاح دائمًا؛ فوق 120 فولت",
+        "تمديد الكابلات الكهربائية مكشوفة أرضًا؛ فوق 220 فولت",
+        "فصل قابس الأجهزة المعطّلة أثناء عملها؛ فوق 380 فولت"
+      ],
+      "e": "يجب توصيل هياكل جميع الآلات والمعدات الكهربائية بخط التأريض، إذ يُعد التأريض أنجع وسيلة للوقاية من الصدمات الكهربائية، كما أن أي جهد يتجاوز 50 فولت يُعد خطيرًا دائمًا.",
+      "h": "تذكّر ربط الهياكل المعدنية بالأرض والحدّ الخطير للجهد البالغ 50 فولت."
+    }
+  },
+  {
+    "id": "isg-12",
+    "topic": "isg",
+    "tier": 1,
+    "answer": 2,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Bina içi yangınlarda çoğu zaman alevden bile daha öldürücü olan ve görüşü azaltıp zehirli gazlarla bilinci etkileyen başlıca tehlike unsuru hangisidir?",
+      "o": [
+        "Doğrudan görülen açık alevin yaydığı parlak ve yoğun ışık",
+        "Zemin seviyesinde biriken soğuk ve temiz hava akıntısı",
+        "Yükselip tavan altında biriken sıcak ve zehirli duman",
+        "Yangına dayanıklı kapıların ısınan metal menteşeleri"
+      ],
+      "e": "Yangında asıl öldürücü unsur çoğu zaman alev değil dumandır. Sıcak olduğu için yükselerek tavan altında duman tabakası oluşturur; merdiven boşlukları, asansör kuyuları, tesisat şaftları ve havalandırma kanalları boyunca hızla yayılır, görüşü azaltır ve zehirli gazlarla bilinci etkiler.",
+      "h": "Bina boşluklarından hızla yayılıp solunum ve bilinci tehdit eden sıcak yanma ürününü düşünün."
+    },
+    "en": {
+      "q": "In building fires, what is often even more lethal than the flames themselves, reducing visibility and impairing consciousness through toxic gases?",
+      "o": [
+        "The intense bright glare emitted directly by open flames",
+        "Cool fresh air currents collecting along the floor level",
+        "Hot toxic smoke rising to layer beneath the ceiling",
+        "Warm metal hinges on fire-resistant compartment doors"
+      ],
+      "e": "In most building fires, the main killer is smoke rather than flames. Because it is hot, smoke rises into a ceiling layer, spreads rapidly through stairwells, elevator shafts, utility shafts, and air ducts, cuts visibility, and impairs consciousness via toxic gases.",
+      "h": "Think of the hot combustion product that travels rapidly through building shafts and threatens breathing and alertness."
+    },
+    "de": {
+      "q": "Welcher Faktor ist bei Gebäudebränden oft noch tödlicher als die Flammen selbst, da er die Sicht nimmt und durch giftige Gase das Bewusstsein beeinträchtigt?",
+      "o": [
+        "Das grelle direkte Leuchten offener Flammen im Brandraum",
+        "Kühle Frischluftströme direkt entlang der Bodenfläche",
+        "Heißer giftiger Rauch, der unter der Decke aufsteigt",
+        "Erwärmte Metallscharniere an feuerbeständigen Türen"
+      ],
+      "e": "Bei Bränden ist meist nicht das Feuer, sondern der Rauch die eigentliche Todesursache. Da Rauch heiß ist, steigt er auf, verteilt sich rasch über Treppenhäuser, Aufzugs- und Installationsschächte sowie Lüftungskanäle, behindert die Sicht und betäubt durch giftige Gase.",
+      "h": "Denken Sie an das heiße Verbrennungsprodukt, das sich über Schächte ausbreitet und die Atmung gefährdet."
+    },
+    "fr": {
+      "q": "Dans les incendies de bâtiment, quel facteur est souvent encore plus mortel que les flammes elles-mêmes, en réduisant la visibilité et en altérant la conscience par des gaz toxiques ?",
+      "o": [
+        "La lumière vive dégagée directement par les flammes",
+        "Les courants d'air frais restant au niveau du sol",
+        "La fumée chaude toxique accumulée sous le plafond",
+        "Les charnières métalliques des portes coupe-feu"
+      ],
+      "e": "Dans un incendie, le principal danger mortel est le plus souvent la fumée plutôt que la flamme. Chaude, elle monte former une couche sous le plafond, se propage vite par les cages d'escalier, gaines d'ascenseur et conduits de ventilation, obscurcit la vue et intoxique les occupants.",
+      "h": "Pensez au produit chaud de la combustion qui circule vite par les gaines et affecte la respiration et la conscience."
+    },
+    "es": {
+      "q": "En los incendios dentro de edificios, ¿qué elemento suele ser incluso más mortal que las llamas, reduciendo la visibilidad y afectando la conciencia mediante gases tóxicos?",
+      "o": [
+        "El brillo intenso emitido por las llamas abiertas",
+        "Las corrientes de aire fresco acumuladas en el suelo",
+        "El humo caliente tóxico acumulado bajo el techo",
+        "Las bisagras metálicas de las puertas cortafuegos"
+      ],
+      "e": "En un incendio, el mayor peligro mortal suele ser el humo y no las llamas. Al estar caliente asciende, forma una capa bajo el techo y se extiende rápidamente por huecos de escaleras, ascensores, patinillos y conductos de ventilación, nublando la vista e intoxicando con gases.",
+      "h": "Piensa en el producto caliente de la combustión que se extiende por conductos y amenaza la respiración y la conciencia."
+    },
+    "it": {
+      "q": "Negli incendi all'interno degli edifici, quale fattore risulta spesso più letale delle fiamme stesse, riducendo la visibilità e compromettendo la coscienza tramite gas tossici?",
+      "o": [
+        "La luce intensa emessa direttamente dalle fiamme vive",
+        "Le correnti di aria fresca ferme vicino al pavimento",
+        "Il fumo caldo e tossico che sale sotto il soffitto",
+        "Le cerniere metalliche calde delle porte tagliafuoco"
+      ],
+      "e": "Negli incendi il principale fattore letale è spesso il fumo, non la fiamma. Essendo caldo sale formando uno strato sotto il soffitto, si propaga rapidamente attraverso vani scala, ascensori, cavedi e condotti di ventilazione, riduce la visibilità e intossica con gas nocivi.",
+      "h": "Pensa al prodotto caldo della combustione che si diffonde nei vani dell'edificio minacciando respiro e lucidità."
+    },
+    "ru": {
+      "q": "Какой фактор при пожарах в зданиях зачастую оказывается смертоноснее самого пламени, ухудшая видимость и нарушая сознание из-за токсичных газов?",
+      "o": [
+        "Яркое свечение, исходящее прямо от открытого пламени",
+        "Потоки прохладного свежего воздуха у самой поверхности пола",
+        "Горячий ядовитый дым, скапливающийся слоем под потолком",
+        "Нагретые металлические петли противопожарных дверей"
+      ],
+      "e": "При пожаре главной причиной гибели чаще становится дым, а не огонь. Горячий дым поднимается к потолку, быстро распространяется через лестничные клетки, лифтовые и инженерные шахты и вентиляцию, лишает видимости и отравляет токсичными газами.",
+      "h": "Подумайте о горячем продукте горения, который быстро заполняет шахты здания и угрожает дыханию."
+    },
+    "ar": {
+      "q": "في حرائق المباني، ما العنصر الذي يكون غالبًا أكثر فتكًا من اللهب نفسه، إذ يضعف الرؤية ويؤثر في الوعي عبر الغازات السامة؟",
+      "o": [
+        "الضوء الساطع المنبعث مباشرة من ألسنة اللهب المكشوفة",
+        "تيارات الهواء النقي البارد المتجمّعة على مستوى الأرضية",
+        "الدخان الساخن والسام المتجمع طبقةً تحت السقف",
+        "المفصلات المعدنية الساخنة للأبواب المقاومة للحريق"
+      ],
+      "e": "في معظم حرائق المباني يكون القاتل الحقيقي هو الدخان لا اللهب. ولأنه ساخن فإنه يصعد ليكوّن طبقة تحت السقف، وينتشر بسرعة عبر فراغات السلالم ومناور المصاعد وقنوات التهوية، مقلّلًا الرؤية ومؤثرًا في الوعي بغازاته السامة.",
+      "h": "فكّر في ناتج الاحتراق الساخن الذي ينتشر بسرعة عبر المناور ويهدد التنفس والوعي."
+    }
+  },
+  {
+    "id": "isg-13",
+    "topic": "isg",
+    "tier": 1,
+    "answer": 3,
+    "source": "İSG - Kişisel Koruyucu Donanım",
+    "tr": {
+      "q": "Fiziksel, kimyasal ve radyasyon tehlikelerine açık olan gözleri korumak amacıyla kullanılan koruyucu gözlüklerle ilgili doğru uygulama hangisidir?",
+      "o": [
+        "Gözlük sıkı geliyor veya yoğun terleme yapıyorsa iş bitene kadar çıkarılmalıdır",
+        "Yalnızca sıvı kimyasallarla çalışırken takılmalı, taşlama işlerinde bırakılmalıdır",
+        "Baş ağrısı veya cilt rahatsızlığı oluştuğunda gözlüksüz çalışmaya devam edilmelidir",
+        "Sıkılık, cilt rahatsızlığı, baş ağrısı veya terleme nedeniyle kullanımı kesilmemelidir"
+      ],
+      "e": "Gözler fiziksel, kimyasal ve radyasyon kaynaklı tehlikelere doğrudan maruz kalır ve ciddi biçimde korunmalıdır. Koruyucu gözlüklerin sıkı olması, cildi rahatsız etmesi, baş ağrısı veya terleme yapması gibi şikâyetlerle kullanımına kesinlikle ara verilmemelidir.",
+      "h": "Göz yaralanmalarının ciddiyeti karşısında konfor şikâyetlerinin koruyucuyu çıkarmak için gerekçe olup olamayacağını düşünün."
+    },
+    "en": {
+      "q": "What is the proper rule regarding safety glasses used to protect the eyes from physical, chemical, and radiation hazards?",
+      "o": [
+        "Remove them until the shift ends whenever they feel tight or cause heavy sweating",
+        "Wear them only with liquid chemicals and leave them off during grinding and cutting",
+        "Continue working without eye protection whenever headaches or skin irritation occur",
+        "Never pause their use because of tightness, skin irritation, headaches, or sweating"
+      ],
+      "e": "Eyes face serious physical, chemical, and radiation hazards and require strict protection. Workers must never stop wearing protective glasses because of discomfort such as tightness, skin irritation, headaches, or perspiration.",
+      "h": "Consider whether comfort complaints justify removing eye protection in a hazardous work environment."
+    },
+    "de": {
+      "q": "Welche Regel gilt für Schutzbrillen, die die Augen vor physikalischen, chemischen und Strahlungsgefahren schützen?",
+      "o": [
+        "Bei engem Sitz oder starkem Schwitzen bis zum Schichtende einfach abnehmen",
+        "Nur bei flüssigen Chemikalien tragen und bei Schleifarbeiten ganz weglassen",
+        "Bei Kopfschmerzen oder Hautreizungen ohne Augenschutz weiterarbeiten",
+        "Das Tragen wegen Druck, Hautreizung, Kopfschmerz oder Schwitzen nicht abbrechen"
+      ],
+      "e": "Die Augen sind physikalischen, chemischen und Strahlungsgefahren ausgesetzt und müssen zuverlässig geschützt werden. Beschwerden wie enger Sitz, Hautreizungen, Kopfschmerzen oder Schwitzen dürfen kein Grund sein, das Tragen der Schutzbrille zu unterbrechen.",
+      "h": "Überlegen Sie, ob Tragebeschwerden das Ablegen des Augenschutzes bei bestehenden Gefahren rechtfertigen."
+    },
+    "fr": {
+      "q": "Quelle est la bonne règle concernant les lunettes de protection utilisées contre les risques physiques, chimiques et de rayonnement pour les yeux ?",
+      "o": [
+        "Les retirer jusqu'à la fin de la tâche dès qu'elles serrent ou font beaucoup transpirer",
+        "Ne les porter qu'avec des liquides chimiques et les ôter pendant le meulage et la coupe",
+        "Poursuivre la tâche sans protection oculaire en cas de maux de tête ou d'irritation",
+        "Ne jamais interrompre leur port pour serrage, irritation, maux de tête ou transpiration"
+      ],
+      "e": "Les yeux sont exposés à des dangers physiques, chimiques et radiatifs qui exigent une protection rigoureuse. Des désagréments tels qu'une monture serrée, une irritation de la peau, des maux de tête ou la transpiration ne doivent pas interrompre le port des lunettes.",
+      "h": "Demandez-vous si un inconfort justifie de retirer la protection oculaire face à un danger réel."
+    },
+    "es": {
+      "q": "¿Cuál es la norma correcta respecto a las gafas de protección empleadas para resguardar los ojos frente a riesgos físicos, químicos y de radiación?",
+      "o": [
+        "Quitarlas hasta concluir la tarea cuando aprieten o causen sudoración intensa",
+        "Usarlas solo con líquidos químicos y prescindir de ellas al amolar o cortar",
+        "Seguir trabajando sin protección ocular si causan cefalea o irritación cutánea",
+        "No suspender su uso por presión, irritación cutánea, dolor de cabeza o sudor"
+      ],
+      "e": "Los ojos están expuestos a riesgos físicos, químicos y de radiación que exigen una protección estricta. Por ello, no debe suspenderse el uso de gafas protectoras debido a quejas como presión, molestias en la piel, dolor de cabeza o sudor.",
+      "h": "Piensa si las molestias de uso justifican quitarse la protección ocular ante peligros graves."
+    },
+    "it": {
+      "q": "Qual è la regola corretta riguardo agli occhiali protettivi usati per difendere gli occhi da rischi fisici, chimici e da radiazioni?",
+      "o": [
+        "Toglierli fino a fine turno appena stringono o causano forte sudorazione",
+        "Indossarli solo con liquidi chimici ed evitarli durante molatura e taglio",
+        "Continuare a lavorare senza occhiali se causano cefalea o pelle irritata",
+        "Non sospenderne l'uso per pressione, irritazione, mal di testa o sudore"
+      ],
+      "e": "Gli occhi sono esposti a pericoli fisici, chimici e di radiazione e vanno protetti con rigore. L'uso degli occhiali protettivi non deve essere interrotto per lamentele come vestibilità stretta, irritazione della pelle, mal di testa o sudorazione.",
+      "h": "Valuta se eventuali fastidi giustifichino la rimozione della protezione oculare in presenza di rischi."
+    },
+    "ru": {
+      "q": "Какое правило действует в отношении защитных очков, оберегающих глаза от физических, химических и радиационных опасностей?",
+      "o": [
+        "Снять их до конца смены, если они жмут или вызывают сильную потливость",
+        "Надевать их только с жидкими химикатами и снимать при шлифовке и резке",
+        "Продолжать работу без защиты глаз при головной боли или раздражении кожи",
+        "Не прерывать их ношение из-за давления, раздражения, головной боли и пота"
+      ],
+      "e": "Глаза подвержены серьёзным физическим, химическим и радиационным рискам и требуют надёжной защиты. Нельзя прерывать ношение защитных очков из-за таких жалоб, как плотная посадка, дискомфорт кожи, головная боль или потливость.",
+      "h": "Подумайте, могут ли жалобы на дискомфорт служить основанием для снятия защиты глаз."
+    },
+    "ar": {
+      "q": "ما القاعدة الصحيحة بشأن النظارات الواقية المستخدمة لحماية العينين من المخاطر الفيزيائية والكيميائية والإشعاعية؟",
+      "o": [
+        "خلعها حتى انتهاء الوردية إذا كانت ضيقة أو تسبب تعرقًا شديدًا",
+        "ارتداؤها مع السوائل الكيميائية فقط وتركها أثناء الجلخ والقطع",
+        "مواصلة العمل دون حماية للعين عند الشعور بصداع أو تهيّج الجلد",
+        "عدم إيقاف استخدامها بسبب الضيق أو تهيّج الجلد أو الصداع أو التعرّق"
+      ],
+      "e": "تتعرض العين لمخاطر فيزيائية وكيميائية وإشعاعية خطيرة تتطلب حماية جادة. ولذلك لا يجوز التوقف عن ارتداء النظارات الواقية بدعوى الضيق أو إزعاج البشرة أو الصداع أو التعرّق.",
+      "h": "فكّر هل تُعد شكاوى عدم الارتياح مبررًا لخلع واقي العينين أثناء وجود خطر فعلي."
+    }
+  },
+  {
+    "id": "isg-14",
+    "topic": "isg",
+    "tier": 2,
+    "answer": 1,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Benzin, tiner, solvent ve alkol gibi yanıcı sıvıların yol açtığı B sınıfı yangınlarda en etkili söndürme maddesi hangisidir ve nasıl etki eder?",
+      "o": [
+        "Tazyikli su; yanıcı sıvıyı parçalayarak alevi hızla çevreye dağıtır",
+        "Köpük; yanan sıvının yüzeyini kaplayarak oksijenle temasını keser",
+        "Kuru metal tozu; sıvının ısısını artırarak buharlaşmayı hızlandırır",
+        "Basınçlı hava; yüzeyden çıkan yanıcı buharları ortama yayarak iter"
+      ],
+      "e": "B sınıfı yangınlarda sıvının kendisi değil, yüzeyinden çıkan buharlar yanar ve su kullanmak tehlikeli olabilir. Köpük yanan sıvının yüzeyini kaplayarak oksijenle temasını keser; bu nedenle B sınıfı sıvı yangınlarında en etkili söndürme maddesidir.",
+      "h": "Yanıcı sıvı yüzeyini örtüp oksijeni kesen söndürme maddesini düşünün."
+    },
+    "en": {
+      "q": "Which extinguishing agent is most effective on Class B flammable liquid fires such as gasoline, thinner, solvents, and alcohol, and how does it work?",
+      "o": [
+        "High-pressure water; it breaks up the burning liquid and scatters flames",
+        "Foam; it blankets the burning liquid surface and cuts off oxygen contact",
+        "Dry metal powder; it heats the liquid surface to speed up vaporization",
+        "Compressed air; it blows flammable surface vapors across the entire room"
+      ],
+      "e": "In Class B fires, it is the vapors rising from the liquid surface that burn, and applying water can be hazardous. Foam is the most effective agent because it covers the surface of the burning liquid and cuts off its oxygen supply.",
+      "h": "Think of the agent that forms a blanket over a burning liquid to isolate it from air."
+    },
+    "de": {
+      "q": "Welches Löschmittel ist bei Flüssigkeitsbränden der Klasse B wie Benzin, Verdünner, Lösungsmitteln und Alkohol am wirksamsten, und wie wirkt es?",
+      "o": [
+        "Starkes Druckwasser; es zerteilt brennende Flüssigkeiten und streut Flammen",
+        "Schaum; er bedeckt die brennende Oberfläche und kappt den Sauerstoffkontakt",
+        "Metallbrandpulver; es erhitzt die Flüssigkeit und beschleunigt Verdampfung",
+        "Druckluft; sie bläst brennbare Oberflächendämpfe großflächig in den Raum"
+      ],
+      "e": "Bei Bränden der Klasse B brennt nicht die Flüssigkeit selbst, sondern die an ihrer Oberfläche entstehenden Dämpfe; Wasser ist dabei gefährlich. Schaum legt sich als Decke auf die Flüssigkeit, trennt sie vom Sauerstoff und ist das wirksamste Mittel.",
+      "h": "Denken Sie an das Löschmittel, das eine trennende Schicht über die brennende Flüssigkeit legt."
+    },
+    "fr": {
+      "q": "Quel agent extincteur est le plus efficace sur les feux de liquides inflammables de classe B tels que l'essence, les diluants, les solvants et l'alcool, et comment agit-il ?",
+      "o": [
+        "L'eau sous forte pression ; elle disperse aussitôt le liquide et propage les flammes",
+        "La mousse ; elle recouvre la surface du liquide en feu et coupe l'accès à l'oxygène",
+        "La poudre métallique sèche ; elle chauffe le liquide pour accélérer sa vaporisation",
+        "L'air comprimé ; il souffle les vapeurs inflammables à travers l'ensemble du local"
+      ],
+      "e": "Dans un feu de classe B, ce sont les vapeurs émises à la surface du liquide qui brûlent et l'eau peut s'avérer dangereuse. La mousse est l'agent le plus efficace car elle forme un tapis isolant sur le liquide qui bloque l'oxygène.",
+      "h": "Pensez à l'agent qui forme une couverture sur la surface du liquide pour priver le feu d'oxygène."
+    },
+    "es": {
+      "q": "¿Qué agente extintor resulta más eficaz en los incendios de líquidos inflamables de clase B como gasolina, disolventes, pinturas y alcohol, y cómo actúa?",
+      "o": [
+        "Agua a alta presión; fragmenta el líquido ardiente y dispersa las llamas",
+        "Espuma; cubre la superficie del líquido en llamas y bloquea el oxígeno",
+        "Polvo seco metálico; eleva el calor del líquido acelerando su evaporación",
+        "Aire comprimido; empuja los vapores inflamables por todo el recinto cerrado"
+      ],
+      "e": "En los incendios de clase B arden los vapores que desprende la superficie del líquido, por lo que usar agua puede ser peligroso. La espuma es el agente más eficaz porque sella la superficie líquida y corta el suministro de oxígeno.",
+      "h": "Piensa en el agente que forma una capa protectora sobre el líquido ardiente para aislarlo del aire."
+    },
+    "it": {
+      "q": "Quale agente estinguente è il più efficace sugli incendi di liquidi infiammabili di classe B come benzina, diluenti, solventi e alcol, e come agisce?",
+      "o": [
+        "Acqua ad alta pressione; frantuma il liquido ardente disperdendo le fiamme",
+        "Schiuma; ricopre la superficie del liquido e blocca il contatto con l'aria",
+        "Polvere per metalli; scalda il liquido accelerandone subito l'evaporazione",
+        "Aria compressa; sospinge i vapori infiammabili in tutto il locale chiuso"
+      ],
+      "e": "Negli incendi di classe B bruciano i vapori emessi dalla superficie del liquido e l'uso dell'acqua può essere pericoloso. La schiuma è l'agente più efficace perché forma uno strato isolante sulla superficie che blocca l'ossigeno.",
+      "h": "Pensa all'agente che copre la superficie del liquido in fiamme isolandola dall'aria."
+    },
+    "ru": {
+      "q": "Какое огнетушащее средство наиболее эффективно при пожарах горючих жидкостей класса B, таких как бензин, растворители и спирт, и как оно действует?",
+      "o": [
+        "Вода под высоким давлением; она разбивает жидкость и рассеивает пламя",
+        "Пена; она накрывает поверхность жидкости и перекрывает доступ кислорода",
+        "Порошок для металлов; он нагревает жидкость и ускоряет её испарение",
+        "Сжатый воздух; он раздувает горючие пары по всему закрытому помещению"
+      ],
+      "e": "При пожарах класса B горит не сама жидкость, а пары над её поверхностью, поэтому вода может быть опасна. Пена — наиболее эффективное средство: она накрывает поверхность жидкости и изолирует её от кислорода.",
+      "h": "Вспомните средство, которое образует изолирующий слой на поверхности горящей жидкости."
+    },
+    "ar": {
+      "q": "ما مادة الإطفاء الأكثر فاعلية في حرائق السوائل القابلة للاشتعال من الفئة B مثل البنزين والمذيبات والكحول، وكيف تعمل؟",
+      "o": [
+        "الماء المضغوط بقوة؛ إذ يفتّت السائل المشتعل ويشتّت اللهب حوله",
+        "الرغوة؛ إذ تغطي سطح السائل المشتعل وتقطع اتصاله بالأكسجين",
+        "بودرة المعادن الجافة؛ إذ ترفع حرارة السائل لتسريع تبخره فورًا",
+        "الهواء المضغوط؛ إذ يدفع الأبخرة المشتعلة لتنتشر في كامل الغرفة"
+      ],
+      "e": "في حرائق الفئة B لا يحترق السائل نفسه بل الأبخرة المتصاعدة من سطحه، وقد يكون استخدام الماء خطيرًا. وتُعد الرغوة المادة الأكثر فاعلية لأنها تغطي سطح السائل المشتعل وتمنع وصول الأكسجين إليه.",
+      "h": "فكّر في المادة التي تشكّل طبقة عازلة فوق السائل المشتعل لحجب الأكسجين."
+    }
+  },
+  {
+    "id": "isg-15",
+    "topic": "isg",
+    "tier": 2,
+    "answer": 0,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Uzun süre bilgisayar ekranı başında çalışan bir kişinin göz sağlığını korumak için uygulaması gereken doğru dinlendirme alışkanlığı hangisidir?",
+      "o": [
+        "Her 20 dakikada uzağa bakmak, 10–15 sn göz kapatmak ve sık göz kırpmak",
+        "Göz kırpmayı azaltarak ekrana en az iki saat boyunca aralıksız odaklanmak",
+        "Ekranda çok küçük karakterler kullanıp kontrastı gözü yoracak kadar açmak",
+        "Parlak tavan ışığının tam karşıdan ekran üstünden doğrudan göze gelmesini sağlamak"
+      ],
+      "e": "Ergonomik ekran kullanımında 20 dakikalık aralarla gözler ekrandan ayrılıp uzakta bir noktaya odaklanmalı ve 10–15 saniye kapatılarak dinlendirilmelidir. Sık göz kırpma, çok küçük karakterlerden kaçınma ve gözü yormayan kontrast ayarı da önem taşır.",
+      "h": "Kısa aralıklarla uzağa bakma, göz kapama süresi ve göz kırpma alışkanlığını hatırlayın."
+    },
+    "en": {
+      "q": "What visual-rest routine should someone working long hours at a computer monitor follow to protect eye health?",
+      "o": [
+        "Look far away every 20 minutes, close eyes 10–15 seconds, and blink often",
+        "Minimize blinking while staring continuously at the monitor for two full hours",
+        "Select very small screen fonts and raise display contrast to a harsh glare",
+        "Position bright lamps directly in front of your face right above the screen"
+      ],
+      "e": "Ergonomic screen habits call for looking away from the monitor at a distant point every 20 minutes, resting the eyes closed for 10–15 seconds, blinking often, avoiding tiny fonts, and adjusting contrast comfortably.",
+      "h": "Recall the 20-minute interval for focusing far away, brief eye closure, and regular blinking."
+    },
+    "de": {
+      "q": "Welche Gewohnheit zur Augenentlastung sollte bei langer Bildschirmarbeit zum Schutz der Augen eingehalten werden?",
+      "o": [
+        "Alle 20 Minuten fernblicken, Augen 10–15 Sekunden schließen und oft blinzeln",
+        "Möglichst selten blinzeln und mindestens zwei Stunden pausenlos starren",
+        "Winzige Schriftzeichen wählen und den Bildschirmkontrast grell übersteuern",
+        "Helle Lichtquellen direkt von vorn über dem Bildschirm ins Gesicht richten"
+      ],
+      "e": "Bei ergonomischer Bildschirmarbeit sollten die Augen alle 20 Minuten vom Monitor gelöst, auf einen fernen Punkt gerichtet und 10–15 Sekunden geschlossen werden. Häufiges Blinzeln, gut lesbare Schriftgrößen und augenschonender Kontrast beugen Ermüdung vor.",
+      "h": "Denken Sie an die 20-Minuten-Regel mit Blick in die Ferne, kurzem Augenschließen und regelmäßigem Blinzeln."
+    },
+    "fr": {
+      "q": "Quelle habitude de repos visuel doit adopter une personne travaillant longuement sur écran d'ordinateur pour préserver ses yeux ?",
+      "o": [
+        "Regarder au loin toutes les 20 minutes, fermer les yeux 10–15 s et cligner souvent",
+        "Réduire au maximum le clignement et fixer l'écran sans pause durant deux heures",
+        "Utiliser de très petits caractères à l'écran et pousser le contraste à l'excès",
+        "Placer une vive source lumineuse juste de face au-dessus de l'écran d'ordinateur"
+      ],
+      "e": "Pour ménager la vue devant un ordinateur, il convient toutes les 20 minutes de fixer un point lointain puis de fermer les yeux 10 à 15 secondes, de cligner souvent, d'éviter les caractères trop petits et d'ajuster le contraste sans excès.",
+      "h": "Rappelez-vous la pause toutes les 20 minutes en regardant au loin, la fermeture brève des paupières et le clignement régulier."
+    },
+    "es": {
+      "q": "¿Qué hábito de descanso visual conviene aplicar durante jornadas largas frente a la pantalla de la computadora para cuidar la salud ocular?",
+      "o": [
+        "Mirar lejos cada 20 minutos, cerrar los ojos 10–15 segundos y parpadear mucho",
+        "Reducir el parpadeo al mínimo y fijar la vista en la pantalla dos horas seguidas",
+        "Elegir letras diminutas en pantalla y elevar el contraste hasta cansar la vista",
+        "Orientar una fuente de luz brillante de frente justo por encima del monitor"
+      ],
+      "e": "Las medidas ergonómicas recomiendan apartar la vista del monitor cada 20 minutos para enfocar un punto lejano, cerrar los ojos entre 10 y 15 segundos, parpadear con frecuencia, evitar textos diminutos y ajustar un contraste cómodo.",
+      "h": "Recuerda el intervalo de 20 minutos para mirar a lo lejos, cerrar brevemente los ojos y parpadear a menudo."
+    },
+    "it": {
+      "q": "Quale abitudine di riposo visivo dovrebbe seguire chi lavora a lungo davanti al monitor di un computer per tutelare la salute degli occhi?",
+      "o": [
+        "Guardare lontano ogni 20 minuti, chiudere gli occhi 10–15 s e battere spesso le palpebre",
+        "Ridurre al minimo il battito palpebrale fissando lo schermo per due ore di fila",
+        "Scegliere caratteri minuscoli sullo schermo e alzare il contrasto in modo eccessivo",
+        "Posizionare una forte luce direttamente di fronte subito sopra il monitor del computer"
+      ],
+      "e": "Per un uso ergonomico del monitor occorre distogliere lo sguardo ogni 20 minuti verso un punto lontano, riposare gli occhi chiusi per 10–15 secondi, ammiccare spesso, evitare caratteri troppo piccoli e regolare il contrasto in modo confortevole.",
+      "h": "Ricorda la pausa ogni 20 minuti guardando lontano, la breve chiusura degli occhi e il battito frequente delle palpebre."
+    },
+    "ru": {
+      "q": "Какой режим отдыха для глаз следует соблюдать при длительной работе за экраном компьютера?",
+      "o": [
+        "Каждые 20 минут смотреть вдаль, закрывать глаза на 10–15 с и часто моргать",
+        "Моргать как можно реже и непрерывно смотреть на монитор не менее двух часов",
+        "Выбирать предельно мелкий шрифт и выставлять утомительно резкий контраст",
+        "Направлять яркую лампу прямо навстречу глазам сразу поверх экрана монитора"
+      ],
+      "e": "При работе за компьютером рекомендуется каждые 20 минут отрывать взгляд от экрана, фокусироваться на удалённом предмете и закрывать глаза на 10–15 секунд. Также важно часто моргать, избегать слишком мелкого шрифта и правильно настраивать контрастность.",
+      "h": "Вспомните 20-минутный интервал, взгляд вдаль, короткое закрытие глаз и частое моргание."
+    },
+    "ar": {
+      "q": "ما العادة الصحيحة لإراحة العينين التي ينبغي اتباعها عند العمل لفترات طويلة أمام شاشة الحاسوب؟",
+      "o": [
+        "النظر بعيدًا كل 20 دقيقة وإغماض العينين 10–15 ثانية مع الرمش المتكرر",
+        "تقليل الرمش لأدنى حد والتحديق المتواصل في الشاشة لساعتين دون توقف",
+        "اختيار أحرف بالغة الصغر على الشاشة ورفع التباين إلى حدّ يرهق البصر",
+        "توجيه مصدر إضاءة ساطع مباشرة من الأمام فوق شاشة الحاسوب نحو الوجه"
+      ],
+      "e": "توصي مبادئ الإرغونوميكس بإبعاد النظر عن الشاشة كل 20 دقيقة للتركيز على نقطة بعيدة وإغماض العينين لمدة 10–15 ثانية للراحة، مع الرمش المتكرر وتجنب الأحرف الصغيرة جدًا وضبط التباين بشكل مريح للعين.",
+      "h": "تذكّر قاعدة الـ 20 دقيقة والنظر إلى نقطة بعيدة وإغماض العينين لفترة وجيزة والرمش المتكرر."
+    }
+  },
+  {
+    "id": "isg-16",
+    "topic": "isg",
+    "tier": 2,
+    "answer": 2,
+    "source": "İSG - Kişisel Koruyucu Donanım",
+    "tr": {
+      "q": "El ve kol koruyucuları kapsamında yer alan özel koruyucu eldivenler hangi temel tehlike gruplarına karşı koruma sağlamak üzere sınıflandırılır?",
+      "o": [
+        "Havada asılı metal ve silis tozları; kaynak dumanları; çözücü buharları",
+        "Yüksek ortam gürültüsü; darbeli ses basıncı; işitsel yorgunluk riskleri",
+        "Makinelerdeki delinme, kesilme ve titreşim; kimyasallar; elektrik ve ısı",
+        "Yoğun optik radyasyon; ekran kamaşması; tavan altı sıcak duman tabakası"
+      ],
+      "e": "El ve kol koruyucuları arasında yer alan özel koruyucu eldivenler; makinelerden kaynaklanan delinme, kesilme ve titreşim gibi risklere, kimyasallara ve elektrik ile ısı tehlikelerine karşı koruma sağlar. Buna ek olarak kolluklar, parmak kılıfları ve ağır işler için bileklikler de kullanılır.",
+      "h": "Mekanik darbeler, kimyasal temas ve termal-elektriksel riskleri birlikte kapsayan üç ana eldiven grubunu düşünün."
+    },
+    "en": {
+      "q": "Within hand and arm personal protective equipment, which core hazard groups are special protective gloves designed to guard against?",
+      "o": [
+        "Airborne metal and silica dust; welding fumes; hazardous solvent vapors",
+        "High workplace noise levels; sudden sound pressure; auditory fatigue risks",
+        "Machine punctures, cuts, and vibration; chemicals; electricity and heat",
+        "Intense optical radiation; bright screen glare; hot ceiling smoke layers"
+      ],
+      "e": "Special protective gloves protect hands against mechanical machine risks like punctures, cuts, and vibration, against chemical agents, and against electrical and thermal hazards. Hand and arm PPE also includes sleeves, finger cots, mittens, and heavy-duty wrist guards.",
+      "h": "Think of the three main hazard categories for hands: mechanical impacts, chemical exposure, and electricity or heat."
+    },
+    "de": {
+      "q": "Gegen welche zentralen Gefahrengruppen bieten spezielle Schutzhandschuhe im Bereich des Hand- und Armschutzes Schutz?",
+      "o": [
+        "Schwebende Metall- und Quarzstäube; Schweißrauche; schädliche Lösungsmitteldämpfe",
+        "Hohe Lärmbelastung am Arbeitsplatz; impulsartiger Schalldruck; Hörermüdung",
+        "Durchstich, Schnitt und Vibration an Maschinen; Chemikalien; Strom und Hitze",
+        "Starke optische Strahlung; helle Bildschirmblendung; heiße Rauchschichten"
+      ],
+      "e": "Spezielle Schutzhandschuhe schützen vor mechanischen Gefahren durch Maschinen wie Durchstichen, Schnitten und Vibrationen, vor Chemikalien sowie vor Elektrizität und Hitze. Ergänzt wird der Hand- und Armschutz unter anderem durch Armstulpen, Fingerlinge und Handgelenkschützer.",
+      "h": "Denken Sie an die drei Hauptgefahren für Hände: mechanische Risiken, Chemikalien sowie Strom und Hitze."
+    },
+    "fr": {
+      "q": "Dans la catégorie des équipements de protection des mains et des bras, contre quels grands groupes de risques les gants de protection spéciaux protègent-ils ?",
+      "o": [
+        "Poussières métalliques et de silice ; fumées de soudage ; vapeurs de solvants",
+        "Bruit ambiant élevé au poste ; pression acoustique forte ; fatigue auditive",
+        "Coupure, perforation et vibration ; agents chimiques ; électricité et chaleur",
+        "Rayonnement optique intense ; éblouissement d'écran ; couches de fumée chaude"
+      ],
+      "e": "Les gants de protection spéciaux protègent contre les dangers mécaniques des machines (perforation, coupure, vibration), contre les substances chimiques et contre l'électricité et la chaleur. Ils s'accompagnent au besoin de manchettes, doigtiers et protège-poignets.",
+      "h": "Pensez aux trois grandes familles de dangers pour les mains : mécaniques, chimiques et électriques ou thermiques."
+    },
+    "es": {
+      "q": "Dentro de los equipos de protección para manos y brazos, ¿contra qué grupos principales de peligros protegen los guantes protectores especiales?",
+      "o": [
+        "Polvo metálico y de sílice en aire; humos de soldadura; vapores de solventes",
+        "Ruido laboral elevado; presión acústica intensa; fatiga auditiva prolongada",
+        "Perforación, corte y vibración de máquinas; sustancias químicas; electricidad y calor",
+        "Radiación óptica intensa; deslumbramiento visual; capas altas de humo caliente"
+      ],
+      "e": "Los guantes protectores especiales resguardan frente a peligros mecánicos de maquinaria (perforación, corte y vibración), frente a productos químicos y frente a electricidad y calor. El equipo de manos y brazos incluye además manguitos, dediles y muñequeras para trabajos pesados.",
+      "h": "Piensa en las tres grandes categorías de riesgo manual: mecánico, químico y eléctrico o térmico."
+    },
+    "it": {
+      "q": "Nell'ambito dei dispositivi di protezione di mani e braccia, da quali principali categorie di rischio difendono i guanti protettivi speciali?",
+      "o": [
+        "Polveri metalliche e di silice nell'aria; fumi di saldatura; vapori di solventi",
+        "Rumore ambientale elevato; pressione acustica forte; affaticamento dell'udito",
+        "Perforazione, taglio e vibrazioni di macchine; agenti chimici; elettricità e calore",
+        "Radiazioni ottiche intense; abbagliamento da monitor; strati di fumo caldo"
+      ],
+      "e": "I guanti protettivi speciali proteggono dai rischi delle macchine (perforazione, taglio, vibrazioni), dalle sostanze chimiche e da elettricità e calore. Tra i dispositivi per mani e braccia rientrano anche manicotti, ditali e polsini protettivi per lavori pesanti.",
+      "h": "Pensa alle tre grandi categorie di pericolo per le mani: meccanico, chimico ed elettrico o termico."
+    },
+    "ru": {
+      "q": "От каких основных групп опасностей защищают специальные защитные перчатки в составе средств защиты рук?",
+      "o": [
+        "Взвешенная металлическая и кремниевая пыль; сварочный дым; пары растворителей",
+        "Высокий производственный шум; ударное звуковое давление; усталость слуха",
+        "Проколы, порезы и вибрация машин; химические вещества; электричество и тепло",
+        "Яркое оптическое излучение; блики монитора; слои горячего дыма под потолком"
+      ],
+      "e": "Специальные защитные перчатки предохраняют руки от механических воздействий машин (проколов, порезов, вибрации), от химических веществ, а также от электрического тока и высоких температур. Для защиты рук применяются также нарукавники, напальчники и напульсники для тяжёлых работ.",
+      "h": "Вспомните три ключевые группы рисков для рук: механические, химические и электротермические."
+    },
+    "ar": {
+      "q": "ضمن معدات الوقاية الشخصية لليدين والذراعين، ما مجموعات المخاطر الأساسية التي صُممت القفازات الواقية الخاصة للحماية منها؟",
+      "o": [
+        "غبار المعادن والسيليكا العالق؛ دخان اللحام؛ أبخرة المذيبات الكيميائية",
+        "الضوضاء المرتفعة في الموقع؛ الضغط الصوتي المفاجئ؛ إجهاد حاسة السمع",
+        "ثقب الآلات وقطعها واهتزازها؛ المواد الكيميائية؛ الكهرباء والحرارة",
+        "الإشعاع البصري القوي؛ وهج الشاشات الساطع؛ طبقات الدخان الساخن"
+      ],
+      "e": "تحمي القفازات الواقية الخاصة اليدين من مخاطر الآلات الميكانيكية (الثقب والقطع والاهتزاز)، ومن المواد الكيميائية، ومن الكهرباء والحرارة. كما تشمل واقيات اليد والذراع الأكمام الواقية وواقيات الأصابع وواقيات المعصم للأعمال الشاقة.",
+      "h": "فكّر في الفئات الثلاث الأساسية لمخاطر اليدين: الميكانيكية والكيميائية والكهربائية أو الحرارية."
+    }
+  },
+  {
+    "id": "isg-17",
+    "topic": "isg",
+    "tier": 3,
+    "answer": 3,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "Elektrik akımının insan vücudu üzerindeki etkileri dikkate alındığında, 100 Volt üzerindeki gerilime maruz kalmanın yol açtığı kritik fizyolojik sonuçlar hangisinde doğru verilmiştir?",
+      "o": [
+        "Cilt yüzeyinde hafif kızarıklık yapar, nabzı korur ve iç organları hiç etkilemez",
+        "Vücuttaki su oranını hızla düşürür, direnci artırır ve akımı kendiliğinden keser",
+        "Geçici kas yorgunluğu oluşturur, solunumu korur ve nemli ortamda etkisi zayıflar",
+        "Kalbin normal çalışmasını önler, solunumu felç eder ve 4 dakikada beyin ölümü yapar"
+      ],
+      "e": "İnsan vücudunun yaklaşık dörtte üçü sudan oluşur ve elektrik temasında toprağa ileten bir devre gibi davranır; nemlilik etkiyi artırır. 100 Volt üzerindeki gerilimler kalbin normal çalışmasını önler, solunum organlarını felç eder ve 4 dakika içinde beyin ölümüne neden olur.",
+      "h": "Yüksek gerilimin kalp ritmi, solunum sistemi ve beyin üzerindeki dakikalar içindeki ölümcül etkisini hatırlayın."
+    },
+    "en": {
+      "q": "Considering the physiological effects of electric current on the human body, what are the critical consequences of exposure to voltages above 100 Volts?",
+      "o": [
+        "Mild skin redness appears, pulse stays normal, and vital internal organs remain unharmed",
+        "Body moisture drops fast, electrical resistance rises, and current stops flowing to earth",
+        "Temporary muscle fatigue occurs, breathing continues, and effects weaken in humid spaces",
+        "Normal heart function stops, breathing organs paralyze, and brain death occurs in 4 minutes"
+      ],
+      "e": "Roughly three-quarters of the human body is water, so on contact it acts as a conductor to ground, with humidity intensifying the shock. Exposure above 100 Volts disrupts normal heart function, paralyzes breathing organs, and leads to brain death in 4 minutes.",
+      "h": "Recall the fatal impact of voltages over 100 Volts on heart activity, respiration, and the brain within minutes."
+    },
+    "de": {
+      "q": "Welche kritischen physiologischen Folgen hat die Einwirkung von Spannungen über 100 Volt auf den menschlichen Körper?",
+      "o": [
+        "Leichte Hautrötung entsteht, der Puls bleibt stabil und innere Organe bleiben unversehrt",
+        "Der Wasseranteil sinkt rasch, der Widerstand steigt und der Stromfluss bricht von selbst ab",
+        "Kurze Muskelermüdung tritt auf, die Atmung läuft weiter und Feuchtigkeit mindert die Wirkung",
+        "Die Herzfunktion wird gestört, die Atmung gelähmt und binnen 4 Minuten tritt der Hirntod ein"
+      ],
+      "e": "Der menschliche Körper besteht zu etwa drei Vierteln aus Wasser und leitet Strom zur Erde ab, wobei Feuchtigkeit die Wirkung verstärkt. Spannungen über 100 Volt stören die normale Herzfunktion, lähmen die Atmungsorgane und verursachen innerhalb von 4 Minuten den Hirntod.",
+      "h": "Denken Sie an die lebensbedrohlichen Folgen über 100 Volt für Herz, Atmung und Gehirn innerhalb weniger Minuten."
+    },
+    "fr": {
+      "q": "Compte tenu des effets du courant électrique sur le corps humain, quelles sont les conséquences physiologiques critiques d'une exposition supérieure à 100 volts ?",
+      "o": [
+        "Une rougeur cutanée apparaît, le pouls reste stable et les organes internes demeurent intacts",
+        "L'eau corporelle diminue vite, la résistance grimpe et le courant s'arrête de lui-même",
+        "Une fatigue musculaire brève survient, le souffle reste normal et l'humidité réduit l'effet",
+        "Le cœur est perturbé, la respiration est paralysée et la mort cérébrale survient en 4 minutes"
+      ],
+      "e": "Composé aux trois quarts d'eau, le corps humain conduit le courant vers la terre et l'humidité amplifie le choc. Au-dessus de 100 volts, le courant perturbe le cœur, paralyse les organes respiratoires et entraîne une mort cérébrale en 4 minutes.",
+      "h": "Rappelez-vous les atteintes vitales au cœur, à la respiration et au cerveau en quelques minutes au-delà de 100 volts."
+    },
+    "es": {
+      "q": "Según los efectos fisiológicos de la corriente eléctrica en el cuerpo humano, ¿qué consecuencias críticas provoca la exposición a tensiones superiores a 100 voltios?",
+      "o": [
+        "Produce leve enrojecimiento cutáneo, conserva el pulso y deja intactos los órganos vitales",
+        "Reduce rápido el agua corporal, eleva la resistencia y frena el paso eléctrico a tierra",
+        "Provoca fatiga muscular breve, mantiene la respiración y se debilita en ambientes húmedos",
+        "Altera el ritmo normal del corazón, paraliza la respiración y causa muerte cerebral en 4 minutos"
+      ],
+      "e": "Cerca de tres cuartas partes del cuerpo humano son agua, por lo que actúa como conductor hacia tierra y la humedad agrava el daño. Superar los 100 voltios altera el funcionamiento normal del corazón, paraliza la respiración y produce muerte cerebral en 4 minutos.",
+      "h": "Recuerda el efecto letal de más de 100 voltios sobre el corazón, la respiración y el cerebro en pocos minutos."
+    },
+    "it": {
+      "q": "Considerando gli effetti della corrente elettrica sul corpo umano, quali sono le conseguenze fisiologiche critiche di un'esposizione oltre i 100 Volt?",
+      "o": [
+        "Causa lieve arrossamento cutaneo, mantiene stabile il polso e non lede gli organi vitali",
+        "Riduce subito l'acqua corporea, alza la resistenza e interrompe il passaggio verso terra",
+        "Provoca breve stanchezza muscolare, lascia il respiro regolare e si attenua con l'umidità",
+        "Impedisce il lavoro del cuore, paralizza la respirazione e porta a morte cerebrale in 4 minuti"
+      ],
+      "e": "Il corpo umano è composto per circa tre quarti d'acqua e conduce la corrente verso terra, con l'umidità che amplifica l'effetto. Tensioni superiori a 100 Volt bloccano la normale attività cardiaca, paralizzano la respirazione e causano la morte cerebrale in 4 minuti.",
+      "h": "Ricorda l'impatto letale oltre i 100 Volt su cuore, respirazione e cervello nel giro di pochi minuti."
+    },
+    "ru": {
+      "q": "Каковы критические физиологические последствия воздействия на организм человека электрического напряжения свыше 100 Вольт?",
+      "o": [
+        "Появляется лёгкое покраснение кожи, пульс остаётся ровным, а внутренние органы не страдают",
+        "Снижается содержание воды в теле, растёт сопротивление и уход тока в землю прекращается",
+        "Возникает краткая усталость мышц, дыхание сохраняется, а влажность ослабляет поражение",
+        "Нарушается работа сердца, парализуются органы дыхания и за 4 минуты наступает смерть мозга"
+      ],
+      "e": "Тело человека примерно на три четверти состоит из воды и при контакте проводит ток в землю, а влажность усиливает поражение. Напряжение выше 100 Вольт нарушает работу сердца, парализует дыхательные органы и вызывает смерть мозга за 4 минуты.",
+      "h": "Вспомните смертельные последствия напряжения свыше 100 Вольт для сердца, дыхания и мозга в течение нескольких минут."
+    },
+    "ar": {
+      "q": "بالنظر إلى تأثيرات التيار الكهربائي في جسم الإنسان، ما النتائج الفسيولوجية الخطيرة للتعرض لجهد يتجاوز 100 فولت؟",
+      "o": [
+        "يحدث احمرار جلدي خفيف، ويبقى النبض مستقرًا، ولا تتأثر الأعضاء الداخلية الحيوية",
+        "تنخفض نسبة الماء سريعًا، وترتفع مقاومة الجسم، ويتوقف انتقال التيار نحو الأرض",
+        "يظهر إجهاد عضلي مؤقت، ويستمر التنفس طبيعيًا، ويضعف التأثير في الأماكن الرطبة",
+        "يختل عمل القلب الطبيعي، وتُشلّ أعضاء التنفس، ويحدث موت الدماغ خلال 4 دقائق"
+      ],
+      "e": "يتكون نحو ثلاثة أرباع جسم الإنسان من الماء مما يجعله موصلًا للتيار نحو الأرض، وتزيد الرطوبة من شدة الصدمة. والجهد الذي يفوق 100 فولت يمنع عمل القلب الطبيعي ويشلّ أعضاء التنفس ويسبب موت الدماغ خلال 4 دقائق.",
+      "h": "تذكّر الأثر القاتل للجهد فوق 100 فولت على القلب والتنفس والدماغ خلال دقائق معدودة."
+    }
+  },
+  {
+    "id": "isg-18",
+    "topic": "isg",
+    "tier": 3,
+    "answer": 1,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Büro işlerinde ortam havası için önerilen sıcaklık, nem ve havalandırma koşulları nelerdir; havanın aşırı kuruması hangi sağlık sorunlarına yol açar?",
+      "o": [
+        "10–14 °C sıcaklık, %25 nem ve kapalı düzen; kuru hava kas krampları, işitme kaybı ve denge bozukluğu yapar",
+        "19–23 °C sıcaklık, %70 nem ve günlük havalandırma; kuru hava bronşit, göz kuruluğu, deri döküntüsü ve alerjiyi artırır",
+        "26–30 °C sıcaklık, %95 nem ve haftalık havalandırma; kuru hava bel fıtığı, boyun tutulması ve bilek ağrısı yapar",
+        "14–17 °C sıcaklık, %35 nem ve aylık havalandırma; kuru hava nezle, bronşit ve solunum alerjilerini tamamen önler"
+      ],
+      "e": "Büro ortamlarında hava sıcaklığı 19–23 °C aralığında, nem oranı %70 dolayında tutulmalı ve oda her gün mutlaka havalandırılmalıdır. Aşırı kuru hava akciğer rahatsızlıkları, bronşit, soğuk algınlığı, göz kuruluğu, deri döküntüleri ve alerjik duyarlılık artışına neden olur.",
+      "h": "Büro için konforlu oda sıcaklığını, günlük havalandırma gereğini ve kuru havanın solunum, göz ve deri üzerindeki etkilerini hatırlayın."
+    },
+    "en": {
+      "q": "What indoor temperature, humidity, and ventilation conditions are recommended for office work, and what health problems result from excessively dry air?",
+      "o": [
+        "10–14 °C, 25% humidity, sealed rooms; dry air causes muscle cramps, hearing loss, and balance problems",
+        "19–23 °C, 70% humidity, daily airing; dry air increases bronchitis, dry eyes, skin rashes, and allergies",
+        "26–30 °C, 95% humidity, weekly airing; dry air leads strictly to disc hernias, neck stiffness, and wrist pain",
+        "14–17 °C, 35% humidity, monthly airing; dry air completely eliminates colds, bronchitis, and lung allergies"
+      ],
+      "e": "Recommended office climate standards specify air temperatures of 19–23 °C, humidity around 70%, and mandatory daily room ventilation. Very dry office air increases respiratory illnesses, bronchitis, colds, eye dryness, skin rashes, and allergic sensitivity.",
+      "h": "Recall comfortable office temperatures, daily airing, and how overly dry air affects lungs, eyes, and skin."
+    },
+    "de": {
+      "q": "Welche Raumtemperatur-, Luftfeuchtigkeits- und Lüftungsbedingungen werden für Büroarbeiten empfohlen, und welche Beschwerden verursacht sehr trockene Luft?",
+      "o": [
+        "10–14 °C, 25 % Feuchte, geschlossene Räume; trockene Luft bewirkt Muskelkrämpfe, Hörverlust und Schwindel",
+        "19–23 °C, 70 % Feuchte, tägliches Lüften; trockene Luft fördert Bronchitis, Augentrockenheit, Hautausschlag und Allergien",
+        "26–30 °C, 95 % Feuchte, wöchentliches Lüften; trockene Luft erzeugt nur Bandscheibenvorfälle und Handgelenkschmerz",
+        "14–17 °C, 35 % Feuchte, monatliches Lüften; trockene Luft verhindert Erkältungen, Bronchitis und Atemwegsallergien"
+      ],
+      "e": "Für Bürotätigkeiten gelten 19–23 °C Raumtemperatur, rund 70 % Luftfeuchtigkeit sowie tägliches Lüften als Richtwerte. Sehr trockene Büroluft begünstigt Lungenbeschwerden, Bronchitis, Erkältungen, trockene Augen, Hautausschläge und stärkere allergische Empfindlichkeit.",
+      "h": "Denken Sie an die angenehme Bürotemperatur, tägliches Lüften und die Folgen trockener Luft für Atemwege, Augen und Haut."
+    },
+    "fr": {
+      "q": "Quelles conditions de température, d'humidité et d'aération sont recommandées pour le travail de bureau, et quels troubles provoque un air excessivement sec ?",
+      "o": [
+        "10–14 °C, 25 % d'humidité, locaux fermés ; l'air sec cause crampes musculaires, perte auditive et vertiges",
+        "19–23 °C, 70 % d'humidité, aération quotidienne ; l'air sec accroît bronchite, yeux secs, éruptions et allergies",
+        "26–30 °C, 95 % d'humidité, aération hebdomadaire ; l'air sec produit seulement hernies discales et douleurs du poignet",
+        "14–17 °C, 35 % d'humidité, aération mensuelle ; l'air sec supprime totalement rhumes, bronchites et allergies"
+      ],
+      "e": "Pour les bureaux, on recommande une température de 19 à 23 °C, une humidité proche de 70 % et une aération quotidienne indispensable. Un air très sec accroît les troubles pulmonaires, bronchites, rhumes, sécheresses oculaires, éruptions cutanées et sensibilités allergiques.",
+      "h": "Rappelez-vous la plage de température confortable d'un bureau, l'aération quotidienne et l'impact d'un air trop sec sur les voies respiratoires, les yeux et la peau."
+    },
+    "es": {
+      "q": "¿Qué condiciones de temperatura, humedad y ventilación se recomiendan en oficinas, y qué problemas de salud provoca un aire excesivamente seco?",
+      "o": [
+        "10–14 °C, 25 % humedad, salas cerradas; el aire seco causa calambres musculares, sordera y mareos",
+        "19–23 °C, 70 % humedad, ventilación diaria; el aire seco agrava bronquitis, ojo seco, erupciones y alergias",
+        "26–30 °C, 95 % humedad, ventilación semanal; el aire seco provoca solo hernias discales y dolor de muñeca",
+        "14–17 °C, 35 % humedad, ventilación mensual; el aire seco evita por completo catarros, bronquitis y alergias"
+      ],
+      "e": "En el trabajo de oficina se recomiendan temperaturas de 19 a 23 °C, humedad en torno al 70 % y ventilación diaria obligatoria. Un aire demasiado seco favorece afecciones pulmonares, bronquitis, resfriados, sequedad ocular, erupciones en la piel y mayor sensibilidad alérgica.",
+      "h": "Recuerda la temperatura confortable de oficina, la ventilación diaria y cómo el aire seco perjudica pulmones, ojos y piel."
+    },
+    "it": {
+      "q": "Quali condizioni di temperatura, umidità e ricambio d'aria sono raccomandate in ufficio, e quali disturbi provoca un'aria eccessivamente secca?",
+      "o": [
+        "10–14 °C, 25% umidità, locali chiusi; l'aria secca causa crampi muscolari, calo uditivo e vertigini",
+        "19–23 °C, 70% umidità, aerazione quotidiana; l'aria secca aggrava bronchite, occhi secchi, sfoghi e allergie",
+        "26–30 °C, 95% umidità, aerazione settimanale; l'aria secca genera solo ernie discali e dolori ai polsi",
+        "14–17 °C, 35% umidità, aerazione mensile; l'aria secca elimina del tutto raffreddori, bronchiti e allergie"
+      ],
+      "e": "Negli uffici si raccomandano una temperatura di 19–23 °C, un'umidità intorno al 70% e l'aerazione quotidiana del locale. L'aria molto secca aumenta disturbi polmonari, bronchiti, raffreddori, secchezza degli occhi, eruzioni cutanee e sensibilità allergica.",
+      "h": "Ricorda la temperatura confortevole d'ufficio, l'aerazione giornaliera e gli effetti dell'aria secca su polmoni, occhi e pelle."
+    },
+    "ru": {
+      "q": "Какие показатели температуры, влажности и проветривания рекомендуются для офисной работы и к каким проблемам приводит чрезмерно сухой воздух?",
+      "o": [
+        "10–14 °C, 25% влажности, закрытые окна; сухой воздух вызывает судороги, потерю слуха и головокружение",
+        "19–23 °C, 70% влажности, ежедневное проветривание; сухой воздух усиливает бронхит, сухость глаз, сыпь и аллергию",
+        "26–30 °C, 95% влажности, проветривание раз в неделю; сухой воздух вызывает лишь грыжи и боль в запястьях",
+        "14–17 °C, 35% влажности, проветривание раз в месяц; сухой воздух полностью убирает простуды и бронхит"
+      ],
+      "e": "Для офисов рекомендуются температура 19–23 °C, влажность около 70% и обязательное ежедневное проветривание. Чрезмерно сухой воздух способствует заболеваниям лёгких, бронхиту, простудам, сухости глаз, кожным высыпаниям и усилению аллергии.",
+      "h": "Вспомните комфортную температуру офиса, ежедневное проветривание и вред пересушенного воздуха для дыхания, глаз и кожи."
+    },
+    "ar": {
+      "q": "ما ظروف الحرارة والرطوبة والتهوية الموصى بها في الأعمال المكتبية، وما المشكلات الصحية التي يسببها الجفاف الشديد للهواء؟",
+      "o": [
+        "10–14 درجة مئوية ورطوبة 25% وغرف مغلقة؛ ويسبب الهواء الجاف تشنجات عضلية وفقدان السمع والدوخة",
+        "19–23 درجة مئوية ورطوبة 70% وتهوية يومية؛ ويزيد الهواء الجاف التهاب الشعب وجفاف العين والطفح والحساسية",
+        "26–30 درجة مئوية ورطوبة 95% وتهوية أسبوعية؛ ويسبب الهواء الجاف الانزلاق الغضروفي وتيبّس الرقبة وآلام المعصم",
+        "14–17 درجة مئوية ورطوبة 35% وتهوية شهرية؛ ويمنع الهواء الجاف نزلات البرد والتهاب الشعب والحساسية تمامًا"
+      ],
+      "e": "يُوصى في المكاتب بأن تتراوح حرارة الهواء بين 19 و23 درجة مئوية ونسبة الرطوبة حول 70% مع تهوية الغرفة يوميًا. أما جفاف الهواء الشديد فيزيد أمراض الرئة والتهاب الشعب الهوائية ونزلات البرد وجفاف العين والطفح الجلدي والحساسية.",
+      "h": "تذكّر درجة الحرارة المكتبية المريحة والتهوية اليومية وتأثير الهواء شديد الجفاف في الرئتين والعينين والجلد."
+    }
+  },
+  {
+    "id": "isg-19",
+    "topic": "isg",
+    "tier": 3,
+    "answer": 0,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Yangının yayılma yollarından 'çevrim' ile 'temas' arasındaki temel fark aşağıdakilerden hangisidir?",
+      "o": [
+        "Çevrimde ısınan gazlar yükselip uzağı ısıtır; temasta ısı iletken katı boyunca doğrudan aktarılır",
+        "Çevrimde yanıcı sıvılar zemin boyunca akar; temasta ısı ışık ışınları gibi boşlukta doğrusal yayılır",
+        "Çevrimde kablo yalıtımı yumuşayıp kısa devre yapar; temasta korlaşan parçalar havaya sıçrayarak yayılır",
+        "Çevrimde alevler yalnızca aşağı yönde ilerler; temasta ısı hareketsiz gaz katmanları arasında iletilir"
+      ],
+      "e": "Yangın beş yolla yayılır: temas, çevrim, ışınım, akma-sıçrama ve elektrik akımı. Çevrimde ısınan gaz ve sıvılar genleşip hafifleyerek yükselir ve uzaktaki cisimleri tutuşturur; temasta ise ısı, demir çubuk gibi iletken bir cisim boyunca doğrudan dokunmayla iletilir.",
+      "h": "Yükselen sıcak gaz akımıyla ısının katı bir iletken üzerinden aktarılması arasındaki farkı karşılaştırın."
+    },
+    "en": {
+      "q": "What is the key difference between convection and conduction among the mechanisms of fire spread?",
+      "o": [
+        "Convection carries heat up via expanding hot gases; conduction moves heat directly along a solid conductor",
+        "Convection spreads burning liquids across floors; conduction radiates heat linearly like rays of sunlight",
+        "Convection melts cable insulation to short circuits; conduction flings glowing solid embers into the air",
+        "Convection drives flames strictly downward indoors; conduction shifts heat solely through still gas layers"
+      ],
+      "e": "Fire spreads by five mechanisms: conduction, convection, radiation, flow or spattering, and electrical current. In convection, heated gases and fluids expand, rise, and heat distant items; in conduction, heat travels directly along a conductive solid such as an iron bar.",
+      "h": "Contrast rising currents of heated gas with direct heat flow along a conductive solid object."
+    },
+    "de": {
+      "q": "Worin besteht der wesentliche Unterschied zwischen Konvektion und Wärmeleitung als Ausbreitungswegen eines Brandes?",
+      "o": [
+        "Bei Konvektion steigen heiße Gase auf und erhitzen Entferntes; bei Wärmeleitung wandert Hitze durch Festkörper",
+        "Bei Konvektion fließen brennende Flüssigkeiten am Boden weiter; bei Wärmeleitung strahlt Hitze wie Licht geradeaus",
+        "Bei Konvektion schmilzt Kabelisolierung zu Kurzschlüssen; bei Wärmeleitung springen glühende Funken durch die Luft",
+        "Bei Konvektion ziehen Flammen nur nach unten; bei Wärmeleitung bewegt sich Hitze allein durch ruhende Gasschichten"
+      ],
+      "e": "Brände breiten sich über fünf Wege aus: Wärmeleitung, Konvektion, Strahlung, Fließen-Spritzen und elektrischen Strom. Bei Konvektion dehnen sich erhitzte Gase aus, steigen auf und entzünden entfernte Stoffe; bei Wärmeleitung überträgt ein leitender Festkörper die Hitze direkt.",
+      "h": "Vergleichen Sie aufsteigende heiße Gasströmungen mit der direkten Wärmeübertragung durch einen leitfähigen Körper."
+    },
+    "fr": {
+      "q": "Quelle est la différence essentielle entre la convection et la conduction parmi les modes de propagation d'un incendie ?",
+      "o": [
+        "La convection élève des gaz chauds qui chauffent au loin ; la conduction transmet la chaleur dans un solide conducteur",
+        "La convection fait couler des liquides enflammés au sol ; la conduction diffuse la chaleur droit comme la lumière",
+        "La convection fait fondre les gaines jusqu'au court-circuit ; la conduction projette des braises ardentes dans l'air",
+        "La convection pousse les flammes vers le bas seulement ; la conduction transfère la chaleur dans des gaz immobiles"
+      ],
+      "e": "Un incendie se propage selon cinq voies : conduction, convection, rayonnement, écoulement-projection et courant électrique. En convection, les gaz chauds s'allègent et montent chauffer des objets éloignés ; en conduction, la chaleur chemine directement dans un solide conducteur.",
+      "h": "Comparez la montée de gaz chauffés avec le transfert direct de chaleur le long d'un matériau solide conducteur."
+    },
+    "es": {
+      "q": "¿Cuál es la diferencia fundamental entre la convección y la conducción entre las vías de propagación del fuego?",
+      "o": [
+        "En la convección los gases calientes suben y calientan lejos; en la conducción el calor viaja por un sólido conductor",
+        "En la convección los líquidos ardientes corren por el suelo; en la conducción el calor viaja recto como la luz solar",
+        "En la convección el aislante de cables funde en cortocircuito; en la conducción saltan brasas sólidas por el aire",
+        "En la convección las llamas avanzan solo hacia abajo; en la conducción el calor circula por capas de gas inmóviles"
+      ],
+      "e": "El fuego se propaga por cinco vías: conducción, convección, radiación, flujo-salpicadura y corriente eléctrica. En la convección los gases y fluidos calientes se expanden y suben calentando objetos lejanos; en la conducción el calor pasa directamente por un sólido conductor.",
+      "h": "Compara las corrientes ascendentes de gas caliente con el paso directo del calor a lo largo de un sólido conductor."
+    },
+    "it": {
+      "q": "Qual è la differenza fondamentale tra convezione e conduzione tra i meccanismi di propagazione dell'incendio?",
+      "o": [
+        "Nella convezione i gas caldi salgono scaldando lontano; nella conduzione il calore passa lungo un solido conduttore",
+        "Nella convezione i liquidi accesi scorrono sul pavimento; nella conduzione il calore viaggia dritto come la luce",
+        "Nella convezione gli isolanti fondono in cortocircuiti; nella conduzione braci solide incandescenti saltano in aria",
+        "Nella convezione le fiamme scendono solo verso il basso; nella conduzione il calore passa solo tra gas immobili"
+      ],
+      "e": "Un incendio si propaga in cinque modi: conduzione, convezione, irraggiamento, scorrimento-proiezione e corrente elettrica. Nella convezione i gas caldi si espandono e salgono riscaldando corpi distanti; nella conduzione il calore si trasmette direttamente tramite un solido conduttore.",
+      "h": "Confronta le correnti ascendenti di gas caldi con la trasmissione diretta del calore attraverso un corpo solido."
+    },
+    "ru": {
+      "q": "В чём основное различие между конвекцией и теплопроводностью среди способов распространения пожара?",
+      "o": [
+        "При конвекции горячие газы поднимаются и греют вдалеке; при теплопроводности тепло идёт по твёрдому проводнику",
+        "При конвекции горящие жидкости растекаются по полу; при теплопроводности тепло идёт прямолинейно, как лучи света",
+        "При конвекции изоляция кабелей плавится до замыкания; при теплопроводности тлеющие частицы разлетаются в воздухе",
+        "При конвекции пламя движется исключительно вниз; при теплопроводности тепло передаётся только через стоячие газы"
+      ],
+      "e": "Пожар распространяется пятью путями: теплопроводностью, конвекцией, излучением, растеканием-разбрызгиванием и электрическим током. При конвекции нагретые газы расширяются и поднимаются вверх, нагревая удалённые предметы, а при теплопроводности тепло передаётся по твёрдому проводнику.",
+      "h": "Сравните восходящий поток горячих газов с прямой передачей тепла вдоль твёрдого проводящего предмета."
+    },
+    "ar": {
+      "q": "ما الفرق الجوهري بين الحمل الحراري والتوصيل الحراري ضمن طرق انتشار الحريق؟",
+      "o": [
+        "في الحمل تصعد الغازات الساخنة لتسخين الأجسام البعيدة؛ وفي التوصيل تنتقل الحرارة عبر جسم صلب موصل",
+        "في الحمل تتدفق السوائل المشتعلة على الأرضية؛ وفي التوصيل تنتشر الحرارة بخطوط مستقيمة مثل الضوء",
+        "في الحمل يذوب عازل الكابلات مسببًا تماسًا؛ وفي التوصيل تتطاير الشرارات والجمرات الصلبة في الهواء",
+        "في الحمل يتجه اللهب إلى الأسفل حصرًا؛ وفي التوصيل تنتقل الحرارة فقط عبر طبقات الغاز الساكنة"
+      ],
+      "e": "ينتشر الحريق بخمس طرق: التوصيل، والحمل، والإشعاع، والتدفق والتطاير، والتيار الكهربائي. في الحمل تتمدد الغازات والسوائل الساخنة وتصعد لتسخن الأجسام البعيدة، أما في التوصيل فتنتقل الحرارة عبر جسم صلب موصل كقضيب حديدي.",
+      "h": "قارن بين صعود الغازات الساخنة وانتقال الحرارة المباشر على طول مادة صلبة موصلة."
+    }
+  },
+  {
+    "id": "isg-20",
+    "topic": "isg",
+    "tier": 4,
+    "answer": 2,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "Sabit elektrik panoları ve elektrikli el aletleriyle çalışırken uyulması gereken doğru güvenlik uygulamaları bütünü hangisidir?",
+      "o": [
+        "Pano önüne malzeme yığmak, sigorta dolabını kilitli tutmak, metal takı takmak ve cihaz açıkken fiş takmak",
+        "Pano tabanını ıslak tutmak, yalıtımsız saplı alet seçmek, dolabı açık bırakmak ve arızayı kendin onarmak",
+        "Pano tabanına paspas koymak, sigorta dolabını kilitsiz kapalı tutmak, izole alet kullanmak ve kapalıyken fiş takmak",
+        "Pano önüne çelik levha sermek, kabloları ısıtıcı yanından geçirmek, eldivensiz çalışmak ve kılavuzu atlamak"
+      ],
+      "e": "Elektrik panolarının önü açık bırakılmalı ve tabanına tahta ızgara veya lastik paspas gibi yalıtkan konmalıdır. Sigortalar kapalı ama kilitli olmayan dolapta bulunmalı; izole saplı alet ile izole eldiven kullanılmalı, fişi takmadan önce cihazın kapalı olduğu kontrol edilmeli ve yetkisiz onarım yapılmamalıdır.",
+      "h": "Yalıtkan zemin paspası, kilitsiz kapalı sigorta dolabı, izole ekipman ve fiş öncesi kapalı konum kontrolünü arayın."
+    },
+    "en": {
+      "q": "Which complete set of safety practices must be followed when working with fixed electrical panels and electric hand tools?",
+      "o": [
+        "Store items in front of panels, keep fuse boxes locked, wear metal jewelry, and plug devices in while switched on",
+        "Dampen panel floors to curb static, pick bare-handled tools, leave panels open, and repair faulty gear yourself",
+        "Place rubber mats by panels, keep fuse cabinets closed yet unlocked, use insulated gear, and plug tools in off",
+        "Lay steel plates before panels, route cords past heaters, skip gloves, and start equipment without reading manuals"
+      ],
+      "e": "Keep the area in front of electrical panels clear and insulate the floor with rubber mats or wooden gratings. Fuses belong in closed but unlocked cabinets; workers should use insulated-handle tools and insulated gloves, verify devices are switched off before plugging in, and avoid unauthorized repairs.",
+      "h": "Look for floor insulation, closed yet unlocked fuse cabinets, insulated tools, and verifying power-off before plugging in."
+    },
+    "de": {
+      "q": "Welches vollständige Maßnahmenpaket gilt für den sicheren Umgang mit festen Schaltschränken und elektrischen Handwerkzeugen?",
+      "o": [
+        "Material vor Schaltschränken lagern, Sicherungskästen abschließen, Metallschmuck tragen und eingeschaltete Geräte einstecken",
+        "Böden vor Schränken anfeuchten, unisolierte Werkzeuge wählen, Kästen offen lassen und Defekte eigenständig reparieren",
+        "Gummimatten vor Schränken auslegen, Sicherungskästen zu aber unverschlossen lassen, isoliert arbeiten und ausgeschaltet einstecken",
+        "Stahlplatten vor Schränke legen, Kabel an Heizungen führen, ohne Handschuhe arbeiten und Geräte ohne Anleitung starten"
+      ],
+      "e": "Vor Schaltschränken muss der Zugang frei bleiben und der Boden mit Gummimatten oder Holzrosten isoliert werden. Sicherungen gehören in geschlossene, aber nicht abgeschlossene Schränke; isolierte Werkzeuge und Handschuhe nutzen, Geräte vor dem Einstecken ausschalten und nicht selbst reparieren.",
+      "h": "Achten Sie auf Bodenisolierung, geschlossene aber unverschlossene Sicherungsschränke, isoliertes Werkzeug und Ausschaltkontrolle."
+    },
+    "fr": {
+      "q": "Quel ensemble complet de bonnes pratiques doit être respecté autour des tableaux électriques fixes et des outils électroportatifs ?",
+      "o": [
+        "Entreposer devant les tableaux, verrouiller les coffrets de fusibles, porter des bijoux métalliques et brancher appareil allumé",
+        "Humidifier le sol devant les tableaux, prendre des outils non isolés, laisser ouvert et réparer soi-même les pannes",
+        "Poser des tapis isolants, garder les coffrets fermés sans verrou, utiliser des outils isolés et brancher appareil éteint",
+        "Placer des plaques d'acier au sol, passer les câbles près des chauffages, retirer les gants et ignorer la notice"
+      ],
+      "e": "L'accès aux tableaux électriques doit rester dégagé avec un tapis en caoutchouc ou caillebotis isolant au sol. Les fusibles se placent dans une armoire fermée mais non verrouillée ; il faut des outils et gants isolants, vérifier que l'appareil est éteint avant branchement et ne pas le réparer soi-même.",
+      "h": "Cherchez le tapis isolant, l'armoire à fusibles fermée mais non verrouillée, l'équipement isolant et le contrôle d'arrêt."
+    },
+    "es": {
+      "q": "¿Qué conjunto completo de prácticas seguras debe cumplirse con cuadros eléctricos fijos y herramientas eléctricas manuales?",
+      "o": [
+        "Apilar objetos ante cuadros, mantener los fusibles bajo llave, llevar joyas metálicas y enchufar equipos encendidos",
+        "Mojar el suelo ante los cuadros, elegir mangos sin aislar, dejar el armario abierto y reparar averías uno mismo",
+        "Colocar alfombrillas aislantes, tener los fusibles cerrados sin llave, usar equipo aislado y enchufar equipos apagados",
+        "Tender planchas de acero al suelo, cruzar cables junto a estufas, trabajar sin guantes y encender sin leer manuales"
+      ],
+      "e": "Debe mantenerse despejado el frente de los cuadros y aislar el suelo con alfombrillas de goma o tarimas de madera. Los fusibles van en armarios cerrados pero sin llave; han de usarse herramientas y guantes aislantes, comprobar que el aparato esté apagado antes de enchufarlo y no intentar repararlo.",
+      "h": "Busca aislamiento del suelo, armario de fusibles cerrado sin llave, herramientas aislantes y verificación de apagado."
+    },
+    "it": {
+      "q": "Quale insieme completo di misure di sicurezza va rispettato lavorando con quadri elettrici fissi e utensili elettrici manuali?",
+      "o": [
+        "Accatastare merce davanti ai quadri, chiudere i fusibili a chiave, indossare gioielli metallici e inserire spine a dispositivo acceso",
+        "Inumidire il pavimento dei quadri, usare manici non isolati, lasciare gli sportelli aperti e riparare i guasti da soli",
+        "Posare tappeti isolanti ai quadri, tenere i fusibili chiusi senza chiave, usare attrezzatura isolata e inserire spine a dispositivo spento",
+        "Stendere lastre d'acciaio a terra, far passare cavi vicino alle stufe, lavorare senza guanti e avviare senza leggere manuali"
+      ],
+      "e": "L'accesso ai quadri elettrici va lasciato libero e il pavimento isolato con tappeti in gomma o pedane in legno. I fusibili stanno in armadi chiusi ma non bloccati a chiave; si usano utensili e guanti isolanti, si verifica che l'apparecchio sia spento prima di collegarlo e non si fanno riparazioni improvvisate.",
+      "h": "Cerca tappeti isolanti, armadio fusibili chiuso ma non bloccato a chiave, dotazioni isolate e controllo di spegnimento."
+    },
+    "ru": {
+      "q": "Какой полный комплекс правил безопасности необходимо соблюдать при работе со стационарными электрощитами и электроинструментом?",
+      "o": [
+        "Загромождать проход к щитам, запирать шкаф предохранителей на замок, носить металлические украшения и включать вилку при работающем приборе",
+        "Увлажнять пол перед щитами, брать инструмент без изоляции, оставлять шкафы открытыми и самостоятельно ремонтировать неисправные приборы",
+        "Класть резиновые коврики у щитов, держать шкаф предохранителей закрытым без замка, применять изоляцию и включать вилку выключенного прибора",
+        "Стелить стальные листы у щитов, прокладывать кабели возле обогревателей, работать без перчаток и запускать технику без изучения инструкции"
+      ],
+      "e": "Проход к электрощитам должен быть свободным, а пол — изолирован резиновыми ковриками или деревянными настилами. Предохранители хранятся в закрытом, но незапертом шкафу; применяются изолированный инструмент и перчатки, перед включением вилки проверяется выключенное состояние прибора, а самостоятельный ремонт запрещён.",
+      "h": "Ищите изоляцию пола, закрытый но незапертый шкаф предохранителей, изолированные средства и проверку выключения перед включением."
+    },
+    "ar": {
+      "q": "ما المجموعة الكاملة من ممارسات السلامة الواجب اتباعها عند التعامل مع اللوحات الكهربائية الثابتة والأدوات الكهربائية اليدوية؟",
+      "o": [
+        "تكديس المواد أمام اللوحات، وإقفال خزانة المصهرات بالمفتاح، وارتداء الحلي المعدنية، وتوصيل القابس والجهاز يعمل",
+        "ترطيب أرضية اللوحات، واستخدام أدوات غير معزولة المقابض، وترك الخزائن مفتوحة، وإصلاح الأعطال ذاتيًا دون مختص",
+        "وضع حصائر عازلة أمام اللوحات، وإغلاق خزانة المصهرات دون قفل، واستخدام أدوات وقفازات معزولة، والتوصيل والجهاز مطفأ",
+        "فرش ألواح فولاذية أمام اللوحات، وتمرير الكابلات قرب المدافئ، والعمل بلا قفازات، وتشغيل الأجهزة دون قراءة الدليل"
+      ],
+      "e": "يجب إبقاء الممر أمام اللوحات الكهربائية خاليًا وعزل الأرضية بحصيرة مطاطية أو شبكة خشبية. وتُحفظ المصهرات في خزانة مغلقة غير مقفلة بالمفتاح، مع استخدام أدوات وقفازات معزولة، والتأكد من إطفاء الجهاز قبل توصيل القابس وعدم محاولة إصلاحه ذاتيًا.",
+      "h": "ابحث عن عزل الأرضية، وخزانة المصهرات المغلقة دون قفل، والأدوات المعزولة، والتأكد من إطفاء الجهاز قبل التوصيل."
+    }
+  },
+  {
+    "id": "isg-21",
+    "topic": "isg",
+    "tier": 4,
+    "answer": 3,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Ofis aydınlatması ve bilgisayar monitörü kaynaklı ergonomik hatalar ile yol açtıkları sağlık sonuçları hangisinde doğru eşleştirilmiştir?",
+      "o": [
+        "Önde pencere bulunması yorgunluğu giderir; titreşen düşük kaliteli ekran göz kaslarını güçlendirir; ekran yükü tozları iter",
+        "Arkada pencere bulunması odaklanmayı artırır; ekran eğimini değiştirmek kamaşmayı büyütür; zayıf renkler miyobu düzeltir",
+        "Tavan ışığının ekrandan yansıması baş ağrısını önler; bozuk renkler yalnızca kulak çınlaması yapar; uzun bakış alerjiyi keser",
+        "Ön veya arka pencere kamaşma ve baş ağrısı yapar; titreşen ekran miyop ve astigmatı artırır; çekilen toz konjonktivite yol açar"
+      ],
+      "e": "Çalışma alanının önünde ışık kaynağı bulunması kamaşma ve baş ağrısına, bakış açısında veya arkada pencere olması yansımayla zihinsel-algısal yüklenmeye ve göz yorgunluğuna yol açar; yansıma ekran eğimiyle önlenmelidir. Düşük ekran kalitesi ve titreme miyop ile astigmatı ilerletir; monitör kaynaklı elektrik yükünün çektiği tozlar gözde konjonktivite neden olabilir.",
+      "h": "Kamaşma-yansıma, ekran titremesinin mevcut göz kusurlarına etkisi ve elektrostatik tozların göz iltihabı riskini birlikte düşünün."
+    },
+    "en": {
+      "q": "Which pairing accurately links office lighting and computer monitor ergonomic errors with their documented health consequences?",
+      "o": [
+        "A front window relieves visual fatigue; flickering low-quality screens strengthen eye muscles; monitor charge repels airborne dust",
+        "A rear window boosts mental focus; adjusting monitor tilt worsens glare; distorted display colors gradually correct nearsightedness",
+        "Ceiling reflections on screens prevent headaches; poor color rendering causes only ear ringing; long viewing curbs eye allergies",
+        "Front or rear windows cause glare and headaches; screen flicker worsens myopia and astigmatism; attracted dust triggers conjunctivitis"
+      ],
+      "e": "A light source in front of the workstation causes glare, eye strain, and headaches, while a window behind or in the line of sight creates reflections and heavy mental-perceptual fatigue that should be mitigated by tilting the monitor. Poor screen quality and flicker worsen myopia and astigmatism, and dust drawn by electrostatic charge around monitors can trigger conjunctivitis.",
+      "h": "Combine glare and reflections, screen flicker worsening existing vision defects, and dust-induced eye irritation."
+    },
+    "de": {
+      "q": "Welche Zuordnung verknüpft ergonomische Fehler bei Bürobeleuchtung und Bildschirm korrekt mit ihren gesundheitlichen Folgen?",
+      "o": [
+        "Ein Fenster vorn lindert Ermüdung deutlich; flimmernde Bildschirme stärken Augenmuskeln; Monitorladung hält Raumstaub fern",
+        "Ein Fenster im Rücken stärkt die Konzentration; Neigen des Monitors erhöht Blendung; schlechte Farben bessern Kurzsichtigkeit",
+        "Deckenreflexe auf dem Schirm mindern Kopfschmerz; Bildfehler lösen nur Ohrgeräusche aus; lange Bildschirmzeit senkt Allergien",
+        "Fenster vorn oder hinten verursachen Blendung und Kopfschmerz; Flimmern verstärkt Fehlsichtigkeit; Staub fördert Konjunktivitis"
+      ],
+      "e": "Lichtquellen vor dem Arbeitsplatz verursachen Blendung und Kopfschmerzen, Fenster im Blickfeld oder Rücken führen durch Reflexionen zu hoher Wahrnehmungsbelastung und Augenmüdigkeit, weshalb der Monitor geneigt werden sollte. Geringe Bildschirmqualität und Flimmern verstärken Myopie sowie Astigmatismus, und angezogene Staubpartikel begünstigen Konjunktivitis.",
+      "h": "Verknüpfen Sie Blendung und Spiegelungen, verschlimmerte Sehfehler durch Flimmern sowie staubbedingte Augenreizungen."
+    },
+    "fr": {
+      "q": "Quelle association relie exactement les erreurs d'éclairage de bureau et d'écran d'ordinateur à leurs conséquences sanitaires ?",
+      "o": [
+        "Une fenêtre devant soulage la fatigue visuelle ; un écran scintillant renforce l'œil ; la charge du moniteur repousse la poussière",
+        "Une fenêtre derrière accroît la concentration ; incliner l'écran amplifie les reflets ; des couleurs altérées corrigent la myopie",
+        "Les reflets du plafond évitent les maux de tête ; une image floue cause seulement des acouphènes ; un long usage réduit l'allergie",
+        "Une fenêtre devant ou derrière cause éblouissement et maux de tête ; le scintillement aggrave myopie ; la poussière cause conjonctivite"
+      ],
+      "e": "Une source lumineuse face au poste provoque éblouissement et maux de tête, tandis qu'une fenêtre derrière ou dans l'axe crée des reflets et une lourde charge perceptive qu'on corrige en inclinant l'écran. Le scintillement et une faible qualité d'image aggravent myopie et astigmatisme, et les poussières attirées par charge électrique favorisent la conjonctivite.",
+      "h": "Reliez éblouissement et reflets, aggravation des troubles visuels par scintillement et conjonctivite liée aux poussières."
+    },
+    "es": {
+      "q": "¿Qué correspondencia relaciona con precisión los errores ergonómicos de iluminación y monitor en oficinas con sus efectos en la salud?",
+      "o": [
+        "Una ventana frontal alivia la fatiga visual; pantallas con parpadeo fortalecen los músculos oculares; la carga del monitor repele polvo",
+        "Una ventana trasera mejora la concentración; inclinar la pantalla aumenta el reflejo; colores alterados corrigen la miopía gradualmente",
+        "Los reflejos del techo evitan cefaleas; la mala calidad de imagen solo produce zumbidos; el uso prolongado frena las alergias oculares",
+        "Ventanas delante o detrás causan deslumbramiento y cefalea; el parpadeo agrava miopía y astigmatismo; el polvo provoca conjuntivitis"
+      ],
+      "e": "Una fuente de luz frente al puesto genera deslumbramiento y dolor de cabeza, mientras una ventana detrás o en el ángulo visual produce reflejos y sobrecarga perceptiva que requiere ajustar la inclinación del monitor. La baja calidad y el parpadeo agravan miopía y astigmatismo, y el polvo atraído electrostáticamente favorece la conjuntivitis.",
+      "h": "Une deslumbramiento y reflejos, empeoramiento de defectos visuales por parpadeo y conjuntivitis por partículas de polvo."
+    },
+    "it": {
+      "q": "Quale abbinamento collega correttamente gli errori ergonomici di illuminazione e monitor in ufficio alle rispettive conseguenze per la salute?",
+      "o": [
+        "Una finestra di fronte riduce la fatica visiva; schermi tremolanti rafforzano i muscoli oculari; la carica del monitor respinge polvere",
+        "Una finestra alle spalle migliora la concentrazione; inclinare lo schermo aumenta i riflessi; colori distorti migliorano la miopia",
+        "I riflessi dal soffitto prevengono il mal di testa; bassa qualità visiva causa solo ronzii; l'uso prolungato placa le allergie oculari",
+        "Finestre davanti o dietro causano abbagliamento e cefalea; lo sfarfallio aggrava miopia e astigmatismo; la polvere causa congiuntivite"
+      ],
+      "e": "Una fonte luminosa davanti alla postazione causa abbagliamento e mal di testa, mentre una finestra dietro o nel campo visivo genera riflessi e affaticamento percettivo da prevenire regolando l'inclinazione dello schermo. Bassa qualità e sfarfallio aggravano miopia e astigmatismo, e le polveri attratte elettricamente possono causare congiuntivite.",
+      "h": "Collega abbagliamento e riflessi, peggioramento dei difetti visivi da sfarfallio e congiuntivite da polveri."
+    },
+    "ru": {
+      "q": "Какое соответствие точно связывает эргономические ошибки освещения и монитора в офисе с их последствиями для здоровья?",
+      "o": [
+        "Окно спереди снимает зрительную усталость; мерцающий экран тренирует мышцы глаз; заряд монитора надёжно отталкивает пыль",
+        "Окно сзади заметно усиливает концентрацию; наклон экрана усиливает блики; искажение цветов постепенно исправляет близорукость",
+        "Отражение ламп в экране предупреждает головную боль; дефекты цвета дают лишь шум в ушах; долгий просмотр снижает аллергию",
+        "Окно спереди или сзади даёт блики и головную боль; мерцание усиливает миопию и астигматизм; притянутая пыль вызывает конъюнктивит"
+      ],
+      "e": "Источник света перед рабочим местом вызывает ослепление и головную боль, а окно позади или в поле зрения создаёт блики и сильную зрительно-умственную нагрузку, от которой защищает наклон экрана. Низкое качество изображения и мерцание усиливают близорукость и астигматизм, а притягиваемая пыль способна вызывать конъюнктивит.",
+      "h": "Свяжите блики и ослепление, ухудшение зрения из-за мерцания экрана и конъюнктивит от притянутой пыли."
+    },
+    "ar": {
+      "q": "أي اقتران يربط بدقة بين أخطاء الإضاءة وشاشة الحاسوب في المكاتب وما ينجم عنها من آثار صحية؟",
+      "o": [
+        "النافذة الأمامية تزيل تعب العين؛ واهتزاز الشاشة الرديئة يقوّي عضلاتها؛ وشحنة الشاشة تطرد الغبار تمامًا",
+        "النافذة الخلفية تعزّز التركيز الذهني؛ وتعديل ميل الشاشة يزيد الوهج؛ والألوان المشوّهة تصحّح قصر النظر تدريجيًا",
+        "انعكاس مصابيح السقف يمنع الصداع؛ ورداءة الصورة تسبّب طنين الأذن فقط؛ والجلوس الطويل يخفّف حساسية العين",
+        "النافذة أمام العامل أو خلفه تسبّب الوهج والصداع؛ وارتعاش الشاشة يزيد قصر النظر؛ والغبار يسبّب التهاب الملتحمة"
+      ],
+      "e": "يؤدي وجود مصدر ضوء أمام منطقة العمل إلى الوهج والصداع، بينما تسبب النافذة خلف العامل أو في مجال النظر انعكاسات وإجهادًا ذهنيًا وإدراكيًا يستدعي تعديل زاوية ميل الشاشة. كما تزيد رداءة الشاشة وارتعاشها قصر النظر واللابؤرية، ويسبب الغبار المنجذب بالشحنة الكهربائية التهاب الملتحمة.",
+      "h": "اربط بين الوهج والانعكاس، وتفاقم عيوب الإبصار بسبب ارتعاش الشاشة، والتهاب الملتحمة الناتج عن الغبار."
+    }
+  },
+  {
+    "id": "isg-22",
+    "topic": "isg",
+    "tier": 4,
+    "answer": 0,
+    "source": "İSG - Kişisel Koruyucu Donanım",
+    "tr": {
+      "q": "Kulak tıkaçlarının işyerinde kullanımını zorlaştıran çalışan itirazları ile göze yönelik 'gaz ve sıvı' tehlikesi oluşturan iş örneği hangisinde doğru eşleştirilmiştir?",
+      "o": [
+        "Ağrı, uğultu, baş dönmesi ve gerekli sesleri duyamama itirazı; galvanoplastideki solventler, asitler ve alkaliler",
+        "Terleme, gözlük camı buğulanması ve baş sıkışması şikâyetleri; demir-çelik pres kalıp ve matkap uçucu parçaları",
+        "Gürültünün sıfırlanması ve soğuk algınlığı artışı şikâyetleri; kaynak, taşlama ve taş oyma toz ile kıvılcımları",
+        "Alerjik cilt döküntüsü ve göz kuruluğu artışı şikâyetleri; metal döküm ve eritilmiş metal akıtma metal parçaları"
+      ],
+      "e": "Kulak tıkaçlarında çalışanlar ağrı, uğultu ve baş dönmesi gibi şikâyetlerle tıkaç takmak istememekte ve kulaklar kapandığında gerekli sesleri işitemeyeceklerini öne sürmektedir. Gözlere yönelik 'gazlar ve sıvılar' tehlike grubuna ise galvanoplasti işlemlerindeki solventler, anorganik asitler ve alkaliler girer.",
+      "h": "Kulak tıkaçlarıyla ilgili fiziksel rahatsızlık ve ses duyamama kaygısını, kimyasal solvent ve asit-alkali işleriyle eşleştirin."
+    },
+    "en": {
+      "q": "Which pairing accurately matches common worker objections to wearing earplugs with a workplace example of gas and liquid eye hazards?",
+      "o": [
+        "Complaints of pain, ringing, dizziness, and missing vital sounds; electroplating solvents, inorganic acids, and alkalis",
+        "Complaints of sweating, lens fogging, and tight pressure frames; flying fragments from steel stamping presses and drills",
+        "Complaints of total silence and frequent upper head colds; dust, wind, and sparks from welding, grinding, and stone work",
+        "Complaints of allergic rashes and dry eyes indoors; hot metal fragments from foundry casting and pouring molten metals"
+      ],
+      "e": "Workers often resist earplugs because of pain, buzzing or ringing, dizziness, and concern that blocked ears will prevent hearing necessary workplace sounds. Meanwhile, gas and liquid eye hazards specifically cover solvents, inorganic acids, and alkalis used in electroplating.",
+      "h": "Pair physical ear discomfort and fear of missing vital sounds with chemical solvents, inorganic acids, and alkalis."
+    },
+    "de": {
+      "q": "Welche Zuordnung verbindet typische Einwände gegen Ohrstöpsel korrekt mit einem Arbeitsbeispiel für Augenrisiken durch Gase und Flüssigkeiten?",
+      "o": [
+        "Klagen über Schmerz, Brummen, Schwindel und Überhören wichtiger Laute; Lösungsmittel, Säuren und Laugen in der Galvanik",
+        "Klagen über starkes Schwitzen, beschlagene Gläser und engen Rahmen; wegfliegende Teile beim Stahlpressen und Bohren",
+        "Klagen über völlige Stille und häufige Erkältungen im Betrieb; Staub, Wind und Funken beim Schweißen und Schleifen",
+        "Klagen über allergische Ausschläge und sehr trockene Augen; heiße Metallteile beim Gießen geschmolzener Metalle"
+      ],
+      "e": "Bei Ohrstöpseln lehnen Beschäftigte das Tragen oft wegen Schmerzen, Ohrensausen, Schwindel und der Sorge ab, notwendige Signale nicht mehr zu hören. Zur Gruppe der Augenrisiken durch Gase und Flüssigkeiten zählen Lösungsmittel, anorganische Säuren und Laugen in der Galvanotechnik.",
+      "h": "Verbinden Sie Ohrbeschwerden und Angst vor dem Überhören wichtiger Signale mit Lösungsmitteln, Säuren und Laugen."
+    },
+    "fr": {
+      "q": "Quelle association fait correspondre exactement les objections fréquentes au port de bouchons d'oreilles avec un exemple de danger oculaire par gaz et liquides ?",
+      "o": [
+        "Douleur, bourdonnement, vertiges et crainte de rater des sons utiles ; solvants, acides et alcalis en galvanoplastie",
+        "Sueur abondante, buée sur les verres et monture trop serrée ; éclats projetés lors du pressage d'acier et du perçage",
+        "Silence jugé excessif et rhumes répétés en atelier ; poussières, vent et étincelles en soudage, meulage et taillage",
+        "Éruptions allergiques cutanées et yeux très secs ; projections de métal lors de la fonderie et coulée de métaux fondus"
+      ],
+      "e": "Les travailleurs hésitent souvent à porter des bouchons d'oreilles à cause de douleurs, bourdonnements, vertiges et de la peur de ne plus entendre les sons indispensables. Côté protection oculaire, les dangers liés aux gaz et liquides incluent les solvants, acides inorganiques et alcalis utilisés en galvanoplastie.",
+      "h": "Associez gêne auditive et crainte de ne plus entendre les sons utiles aux solvants, acides et alcalis chimiques."
+    },
+    "es": {
+      "q": "¿Qué emparejamiento une correctamente las objeciones habituales al uso de tapones auditivos con un ejemplo laboral de peligro ocular por gases y líquidos?",
+      "o": [
+        "Dolor, zumbido, mareos y miedo a no oír sonidos necesarios; disolventes, ácidos inorgánicos y álcalis en galvanoplastia",
+        "Sudoración intensa, lentes empañadas y montura apretada; partículas proyectadas en prensas de acero y taladros de corte",
+        "Silencio percibido como total y catarros muy frecuentes; polvo, viento y chispas en soldadura, amolado y talla de piedra",
+        "Brotes alérgicos en la piel y marcada sequedad ocular; fragmentos calientes en fundición y vertido de metales fundidos"
+      ],
+      "e": "Los trabajadores suelen rechazar los tapones auditivos por dolor, zumbidos, mareos y por temer que los oídos tapados impidan escuchar sonidos necesarios. Respecto a los ojos, los riesgos por gases y líquidos corresponden a disolventes, ácidos inorgánicos y álcalis empleados en galvanoplastia.",
+      "h": "Relaciona las molestias en el oído y el miedo a no oír avisos con disolventes, ácidos inorgánicos y álcalis."
+    },
+    "it": {
+      "q": "Quale abbinamento collega esattamente le obiezioni comuni all'uso dei tappi auricolari con un esempio lavorativo di rischio oculare da gas e liquidi?",
+      "o": [
+        "Dolore, ronzio, vertigini e timore di non udire suoni utili; solventi, acidi inorganici e alcali nella galvanostegia",
+        "Sudore intenso, lenti appannate e montatura troppo stretta; schegge volanti nelle presse per acciaio e nei trapani",
+        "Silenzio percepito come totale e frequenti raffreddori; polveri, vento e scintille in saldatura, molatura e taglio",
+        "Sfoghi allergici cutanei e forte secchezza oculare; frammenti metallici nella fonderia e nella colata di metalli fusi"
+      ],
+      "e": "I lavoratori spesso rifiutano i tappi auricolari per dolore, ronzii, capogiri e per il timore che le orecchie tappate impediscano di sentire suoni necessari. Tra i pericoli oculari da gas e liquidi rientrano solventi, acidi inorganici e alcali usati nei processi di galvanostegia.",
+      "h": "Abbina il disagio auricolare e il timore di perdere suoni essenziali a solventi, acidi inorganici e alcali."
+    },
+    "ru": {
+      "q": "Какое соответствие верно объединяет типичные возражения работников против берушей с производственным примером угрозы глазам от газов и жидкостей?",
+      "o": [
+        "Боль, гул, головокружение и страх не слышать нужные звуки; растворители, неорганические кислоты и щёлочи в гальванике",
+        "Сильная потливость, запотевание линз и тесная оправа; летящие осколки при штамповке стали и сверлении отверстий",
+        "Полная тишина вокруг и частые простуды в цехе; пыль, ветер и искры при сварке, шлифовке и обработке камня",
+        "Аллергическая сыпь на коже и сильная сухость глаз; горячие металлические частицы при литье расплавленных металлов"
+      ],
+      "e": "Работники нередко отказываются от берушей из-за боли, гула, головокружения и опасений не услышать важные производственные звуки. К группе рисков для глаз от газов и жидкостей относятся растворители, неорганические кислоты и щёлочи, используемые при гальванопластике.",
+      "h": "Сопоставьте дискомфорт и боязнь не услышать нужные звуки с химическими растворителями, кислотами и щелочами."
+    },
+    "ar": {
+      "q": "أي اقتران يجمع بدقة بين اعتراضات العاملين الشائعة على سدادات الأذن ومثال عملي لمخاطر الغازات والسوائل على العين؟",
+      "o": [
+        "الألم والطنين والدوخة وخشية عدم سماع الأصوات المهمة؛ والمذيبات والأحماض والقلويات في الطلاء الكهربائي",
+        "التعرّق الشديد وضبابية العدسات وضيق الإطار؛ والشظايا المتطايرة من مكابس الفولاذ والمثاقب القاطعة",
+        "الصمت التام وكثرة نزلات البرد داخل الورشة؛ والغبار والرياح والشرر في أعمال اللحام والتجليخ ونحت الحجر",
+        "الطفح التحسسي الجلدي والجفاف الشديد للعين؛ والجسيمات المعدنية في المسابك وصب المعادن المنصهرة"
+      ],
+      "e": "يرفض كثير من العاملين ارتداء سدادات الأذن بسبب شكاوى الألم والطنين والدوخة، فضلاً عن الاعتراض بأن سد الأذنين يمنع سماع الأصوات الضرورية. أما مخاطر الغازات والسوائل على العين فتشمل المذيبات والأحماض غير العضوية والقلويات في عمليات الطلاء الكهربائي.",
+      "h": "اربط بين شكاوى الأذن والخوف من فقدان الأصوات المهمة، وبين المذيبات والأحماض والقلويات الكيميائية."
+    }
+  },
+  {
+    "id": "isg-23",
+    "topic": "isg",
+    "tier": 5,
+    "answer": 1,
+    "source": "İSG - Yangın Güvenliği",
+    "tr": {
+      "q": "Yangın güvenliğinde buharlaşma davranışı, özel söndürme maddeleri ve bina kaçış yolu kuralları açısından hangi eşleştirme bütünüyle doğrudur?",
+      "o": [
+        "Düşük buharlaşmalı maddeler yalnızca ek ısıtmayla parlar; sistem odalarında D sınıfı metal tozu kullanılır; 2 katlı binalarda kaçış kapıları akşam kilitlenebilir",
+        "Düşük buharlaşmalı maddeler normal ortamda parlamaya hazır karışım yapar; sistem odalarında FM200 veya Novec 1230 kullanılır; 50 kişiyi aşan 2 kat üstü binalarda çıkışlar kilitlenemez",
+        "Düşük buharlaşmalı maddeler sadece alevsiz yavaş yanar; magnezyum ve alüminyum yangınlarında tazyikli su kullanılır; yangın merdiveni yalnız 5 kat üstü yapılarda zorunludur",
+        "Düşük buharlaşmalı maddeler oksijen %16 altında hızla parlar; müze ve arşivlerde yoğun köpüklü söndürme önerilir; 50 kişiyi aşan binalarda çıkışlara eşya konabilir"
+      ],
+      "e": "Buharlaşma derecesi düşük maddeler ek ısıtma gerekmeden normal iklim koşullarında parlamaya hazır karışım oluşturur. Sistem odaları, müze ve arşivlerde ozon dostu, iletken olmayan FM200 ve Novec 1230 gibi temiz gazlar, magnezyum ve alüminyum gibi hafif metal yangınlarında D tozu kullanılır. Ayrıca 50 kişiden fazla kişinin bulunduğu 2 kat ve üstü binalarda kaçış yolları zorunludur ve 24 saat tahliye ekibi bulunan tutuklu ya da ağır engelli tesisleri hariç kilitlenemez ve engellenemez.",
+      "h": "Ek ısıtmasız buharlaşma riskini, iletken olmayan temiz gaz kullanım alanlarını ve 50 kişi / 2 kat kaçış kuralını birlikte doğrulayın."
+    },
+    "en": {
+      "q": "In fire safety, which pairing of vaporization hazard, specialized extinguishing agents, and building escape-route rules is completely accurate?",
+      "o": [
+        "Low-vaporization materials flash only after extra heating; server rooms use Class D dry metal powder; escape doors in 2-story buildings may lock after hours",
+        "Low-vaporization materials form ignitable ambient mixtures; server rooms and archives use clean gases like FM200; escape routes in 2+ floor buildings over 50 people stay unlocked",
+        "Low-vaporization materials undergo only slow flameless burn; magnesium and aluminum fires require water jets; fire stairs are mandatory only in buildings of 5+ floors",
+        "Low-vaporization materials flare faster below 16% oxygen; museums and archives rely primarily on heavy foam; escape corridors in buildings over 50 people allow storage"
+      ],
+      "e": "Substances with low vaporization temperatures form flash-ready mixtures under ordinary ambient conditions without external heating. Non-conductive, ozone-safe clean agents like FM200 and Novec 1230 protect server rooms, museums, and archives, while Class D dry metal powders fight light-metal fires such as magnesium and aluminum. Escape routes are mandatory in buildings of 2 or more floors holding over 50 people and may never be locked or obstructed, except in guarded detention or severe-disability facilities with 24-hour evacuation staff.",
+      "h": "Verify ambient vaporization hazards, clean-agent use in server rooms and archives, and the 2-floor / 50-occupant unlocked escape rule."
+    },
+    "de": {
+      "q": "Welche Kombination aus Verdampfungsgefahr, speziellen Löschmitteln und Fluchtwegregeln im Brandschutz ist vollständig korrekt?",
+      "o": [
+        "Leicht verdampfende Stoffe zünden erst nach Erhitzen; Serverräume nutzen Klasse-D-Metallpulver; Fluchttüren in 2-geschossigen Bauten dürfen abends verschlossen werden",
+        "Leicht verdampfende Stoffe bilden bei Normalklima zündfähige Gemische; Serverräume nutzen saubere Gase wie FM200; Fluchtwege ab 2 Etagen mit über 50 Personen bleiben unverschlossen",
+        "Leicht verdampfende Stoffe glimmen nur langsam ohne Flamme; Magnesium- und Aluminiumbrände löscht man mit Wasserstrahl; Fluchttreppen sind erst ab 5 Geschossen Pflicht",
+        "Leicht verdampfende Stoffe flammen unter 16 % Sauerstoff stärker auf; Museen und Archive setzen schweren Schaum ein; Fluchtwege bei über 50 Personen dienen als Lager"
+      ],
+      "e": "Stoffe mit niedrigem Verdampfungspunkt bilden ohne zusätzliches Erhitzen bereits bei normalen Klimabedingungen zündfähige Gemische. Nichtleitende, ozonschonende saubere Gase wie FM200 oder Novec 1230 schützen Serverräume, Museen und Archive, während Metallbrandpulver der Klasse D für Magnesium und Aluminium dient. In Gebäuden ab 2 Geschossen mit mehr als 50 Personen sind Fluchtwege Pflicht und dürfen — außer in rund um die Uhr betreuten Sonderanstalten — niemals versperrt oder verschlossen werden.",
+      "h": "Prüfen Sie zusammen die normale Verdampfungsgefahr, saubere Löschgase für Archive und die Regel ab 2 Etagen und 50 Personen."
+    },
+    "fr": {
+      "q": "En sécurité incendie, quelle combinaison entre comportement d'évaporation, agents extincteurs spéciaux et règles d'évacuation est entièrement exacte ?",
+      "o": [
+        "Les produits très volatils ne s'enflamment qu'après chauffage ; les salles serveurs utilisent de la poudre D ; les sorties d'immeubles de 2 étages se ferment à clé la nuit",
+        "Les produits très volatils forment un mélange inflammable à l'air ambiant ; les salles serveurs utilisent des gaz propres comme FM200 ; dès 2 étages et 50 personnes les issues restent libres",
+        "Les produits très volatils subissent seulement une combustion lente sans flamme ; les feux de magnésium s'éteignent à l'eau sous pression ; l'escalier de secours est exigé dès 5 étages",
+        "Les produits très volatils s'embrasent plus vite sous 16 % d'oxygène ; musées et archives emploient de la mousse épaisse ; les voies d'évacuation admettent un stockage temporaire"
+      ],
+      "e": "Les substances à faible température d'évaporation créent sans chauffage supplémentaire un mélange prêt à s'enflammer dans les conditions ambiantes. Les gaz propres non conducteurs comme FM200 et Novec 1230 protègent salles serveurs, musées et archives, et la poudre D éteint les métaux légers comme le magnésium et l'aluminium. Les voies d'évacuation sont obligatoires dès 2 étages et plus de 50 occupants et ne doivent jamais être verrouillées ni bloquées, hors établissements spécifiques disposant d'une équipe d'évacuation 24 h/24.",
+      "h": "Vérifiez ensemble l'évaporation à température normale, les gaz propres des salles serveurs et la règle des 2 étages et 50 personnes."
+    },
+    "es": {
+      "q": "En seguridad contra incendios, ¿qué combinación de riesgo de evaporación, agentes extintores especiales y normas de vías de escape es totalmente correcta?",
+      "o": [
+        "Las sustancias muy volátiles solo arden si se calientan antes; las salas de servidores usan polvo metálico D; en edificios de 2 plantas las salidas pueden cerrarse con llave",
+        "Las sustancias muy volátiles forman mezclas inflamables en ambiente normal; las salas de servidores usan gases limpios como FM200; desde 2 plantas y 50 personas las salidas no se cierran",
+        "Las sustancias muy volátiles solo muestran combustión lenta sin llama; los fuegos de magnesio y aluminio exigen agua a presión; las escaleras de incendio se piden desde 5 plantas",
+        "Las sustancias muy volátiles arden más rápido con menos del 16 % de oxígeno; museos y archivos prefieren espuma densa; las vías de escape admiten almacenaje temporal de objetos"
+      ],
+      "e": "Las sustancias con bajo punto de evaporación forman mezclas listas para inflamarse en condiciones ambientales normales sin calentamiento adicional. Los gases limpios no conductores como FM200 y Novec 1230 protegen salas de sistemas, museos y archivos, mientras el polvo clase D combate metales ligeros como magnesio y aluminio. Las rutas de evacuación son obligatorias en edificios de 2 o más pisos con más de 50 ocupantes y jamás pueden cerrarse ni obstruirse, salvo centros vigilados con equipo de evacuación las 24 horas.",
+      "h": "Verifica a la vez la evaporación en ambiente normal, los gases limpios en archivos y la norma de 2 plantas y 50 ocupantes."
+    },
+    "it": {
+      "q": "Nella sicurezza antincendio, quale abbinamento tra comportamento di evaporazione, agenti estinguenti speciali e norme sulle vie di fuga è interamente corretto?",
+      "o": [
+        "Le sostanze molto volatili si incendiano solo se riscaldate; le sale server usano polvere metallica D; negli edifici di 2 piani le porte di fuga si chiudono a chiave la sera",
+        "Le sostanze molto volatili creano miscele infiammabili in ambiente normale; le sale server usano gas puliti come FM200; da 2 piani con oltre 50 persone le vie di fuga restano aperte",
+        "Le sostanze molto volatili bruciano solo lentamente senza fiamma; gli incendi di magnesio e alluminio richiedono acqua a getto; le scale antincendio servono solo oltre i 5 piani",
+        "Le sostanze molto volatili divampano più in fretta sotto il 16% di ossigeno; musei e archivi usano schiuma densa; nelle vie di fuga si può depositare merce in modo temporaneo"
+      ],
+      "e": "Le sostanze con bassa temperatura di evaporazione creano miscele pronte a incendiarsi già in condizioni ambientali normali senza riscaldamento aggiuntivo. Gas puliti non conduttivi come FM200 e Novec 1230 proteggono sale sistemi, musei e archivi, mentre la polvere D spegne metalli leggeri come magnesio e alluminio. Le vie di fuga sono obbligatorie negli edifici da almeno 2 piani con oltre 50 persone e non possono essere chiuse né ostruite, salvo strutture sorvegliate con squadra di evacuazione attiva 24 ore.",
+      "h": "Controlla insieme evaporazione a temperatura ambiente, gas puliti per sale server e regola dei 2 piani con oltre 50 persone."
+    },
+    "ru": {
+      "q": "Какое сочетание свойств испарения, специальных средств тушения и правил эвакуационных путей является полностью верным?",
+      "o": [
+        "Легко испаряющиеся вещества вспыхивают лишь при нагреве; в серверных применяют металлический порошок D; в двухэтажных зданиях выходы можно запирать вечером",
+        "Легко испаряющиеся вещества образуют горючую смесь при обычных условиях; в серверных применяют чистые газы вроде FM200; от 2 этажей и 50 человек выходы не запирают",
+        "Легко испаряющиеся вещества горят только медленно без пламени; пожары магния и алюминия тушат напорной водой; пожарные лестницы обязательны только с 5 этажей",
+        "Легко испаряющиеся вещества вспыхивают быстрее при кислороде ниже 16%; в музеях и архивах применяют плотную пену; эвакуационные коридоры допускается заставлять"
+      ],
+      "e": "Вещества с низкой температурой испарения без дополнительного подогрева образуют готовую к вспышке смесь при обычных условиях. Непроводящие и безопасные для озона чистые газы вроде FM200 и Novec 1230 защищают серверные, музеи и архивы, а порошок класса D тушит лёгкие металлы — магний и алюминий. Пути эвакуации обязательны в зданиях от 2 этажей с более чем 50 людьми и не могут запираться или загромождаться, кроме спецучреждений с круглосуточной командой эвакуации.",
+      "h": "Проверьте вместе испарение при обычных условиях, чистые газы для серверных и правило 2 этажей и 50 человек."
+    },
+    "ar": {
+      "q": "في السلامة من الحرائق، أي اقتران بين سلوك التبخّر ومواد الإطفاء الخاصة وقواعد مسارات الهروب يُعد صحيحًا بالكامل؟",
+      "o": [
+        "المواد سريعة التبخّر لا تشتعل إلا بتسخين إضافي؛ وتُستخدم بودرة المعادن D في غرف الخوادم؛ ويجوز إقفال أبواب الهروب ليلًا في مباني الطابقين",
+        "المواد سريعة التبخّر تكوّن خليطًا قابلًا للاشتعال بالجو العادي؛ وتُستخدم غازات نظيفة مثل FM200 بغرف الأنظمة؛ ولا تُقفل المخارج فوق 50 شخصًا بطابقين",
+        "المواد سريعة التبخّر تحترق ببطء دون لهب فقط؛ وتُطفأ حرائق المغنيسيوم والألمنيوم بالماء المضغوط؛ وتُلزم سلالم الهروب في مباني 5 طوابق فأكثر فقط",
+        "المواد سريعة التبخّر تشتعل أسرع عند انخفاض الأكسجين دون 16%؛ وتُفضّل الرغوة الكثيفة في المتاحف والأرشيف؛ ويُسمح بوضع مواد مؤقتة بمسارات الهروب"
+      ],
+      "e": "المواد ذات درجة التبخر المنخفضة أشد خطورة لأنها تشكل خليطًا جاهزًا للوميض في الظروف المناخية العادية دون تسخين. وتُستخدم الغازات النظيفة غير الموصلة والصديقة للأوزون مثل FM200 وNovec 1230 في غرف الأنظمة والمتاحف والأرشيف، بينما تُستخدم بودرة الفئة D لمعادن المغنيسيوم والألمنيوم. كما تُلزم مسارات الهروب في المباني ذات الطابقين فأكثر التي يتجاوز شاغلوها 50 شخصًا، ويُحظر إقفالها أو إعاقتها إلا في منشآت خاصة يتوفر بها فريق إخلاء على مدار 24 ساعة.",
+      "h": "تحقّق معًا من التبخّر في الظروف العادية، والغازات النظيفة لغرف الأنظمة والأرشيف، وقاعدة الطابقين وأكثر من 50 شخصًا."
+    }
+  },
+  {
+    "id": "isg-24",
+    "topic": "isg",
+    "tier": 5,
+    "answer": 3,
+    "source": "İSG - Ergonomik Risk Etmenleri",
+    "tr": {
+      "q": "Bel sağlığını koruyan ergonomik veriler, ergonomik sandalye ölçütleri ve çalışma ortamı tasarım ilkesi açısından hangi bütünlüklü ifade doğrudur?",
+      "o": [
+        "Bel ağrısı daima tek bir ani travmadan kaynaklanır; sandalye dönmeyen sabit gövdeli ve hava geçirmez kaplamalı olmalıdır; ortam konforsuzsa hata çalışanların uyumsuzluğundadır",
+        "Bel ağrısı yaşayanlar yastıksız sırtüstü uyumalıdır; ayakta uzun dururken ayağa tabure koymak omurgayı zorlar; ergonomi eğitimi bel ağrısı maliyetini yalnızca %10 düzeyinde azaltır",
+        "Bel ağrısı korunma ile önlenemez; sandalyenin oturma yüzeyi kalçalara yanlardan sıkı baskı yapmalıdır; ofis egzersizleri keskin ağrı hissedilene kadar zorlanarak sürdürülmelidir",
+        "Bel ağrısı birikimli yanlış kullanımlardan doğar ve ergonomi maliyeti %50 üstünde azaltır; sandalye 360 derece döner, bel destekli ve nefes alan kumaşlıdır; konforsuzluk kötü tasarımdandır"
+      ],
+      "e": "Bel ağrısı çoğunlukla tek ani bir hareketten değil tekrarlamalı, zorlamalı ve yanlış kullanımların birikimli etkisinden doğar; ergonomi eğitimi ve iyileştirmeler bel ağrısı sıklığını ve maliyetini %50'nin üzerinde azaltır. Ergonomik sandalye 360 derece dönebilmeli, bel eğimini desteklemeli ve hava alan kumaşla kaplanmalıdır. Ayrıca bir ortam konforsuz hissediliyorsa hata kişilerde değil kötü tasarımdadır.",
+      "h": "Birikimli zorlanma, %50'yi aşan azalma, 360 derece dönen nefes alan sandalye ve tasarım sorumluluğu ilkesini birleştirin."
+    },
+    "en": {
+      "q": "Which comprehensive statement accurately integrates ergonomic back-health evidence, chair criteria, and workplace design principles?",
+      "o": [
+        "Back pain always stems from one sudden trauma; chairs should stay fixed without swivel in airtight vinyl; if a workplace feels uncomfortable, workers failed to adapt properly",
+        "People with back pain should sleep flat without pillows; resting a foot on a stool during long standing strains the spine; ergonomic training cuts back-pain costs by only 10%",
+        "Back pain cannot be prevented by ergonomics; chair seats must squeeze the sides of the hips firmly; office stretches should push straight through sharp pain for better results",
+        "Back pain builds from repetitive strain and ergonomics cuts cost over 50%; chairs should swivel 360° with lumbar support and breathable fabric; discomfort signals poor design"
+      ],
+      "e": "Back pain usually develops from the cumulative effect of repetitive improper loading rather than one sudden motion, and ergonomic training plus improvements reduce its frequency and cost by over 50%. An ergonomic chair should swivel 360°, support the lumbar curve, and use breathable fabric. Finally, when an environment feels uncomfortable, the flaw lies in poor design rather than in the people.",
+      "h": "Combine cumulative strain, the over-50% reduction from ergonomics, breathable 360° lumbar chairs, and blaming design over people."
+    },
+    "de": {
+      "q": "Welche Gesamtaussage verbindet ergonomische Erkenntnisse zur Rückengesundheit, Stuhlkriterien und das Gestaltungsprinzip korrekt?",
+      "o": [
+        "Rückenschmerzen entstehen stets durch ein einzelnes plötzliches Trauma; Stühle sollten starr ohne Drehung und luftdicht bezogen sein; bei Unbehagen liegt der Fehler beim Personal",
+        "Bei Rückenschmerzen sollte man flach ohne Kissen schlafen; ein Fußhocker bei langem Stehen belastet die Wirbelsäule stark; Ergonomieschulungen senken Kosten lediglich um 10 %",
+        "Rückenschmerzen lassen sich ergonomisch nicht vorbeugen; Sitzflächen müssen seitlich fest auf die Hüften drücken; Büroübungen sollten bis zum deutlichen Schmerz gesteigert werden",
+        "Rückenschmerzen entstehen kumulativ und Ergonomie senkt Kosten über 50 %; Stühle brauchen 360°-Drehung, Lordosenstütze und atmungsaktiven Stoff; Unbehagen zeigt Designfehler"
+      ],
+      "e": "Rückenschmerzen entstehen meist durch wiederholte Fehlbelastung statt durch eine einzelne Bewegung; Ergonomieschulung und Verbesserungen senken Häufigkeit und Kosten um über 50 %. Ein ergonomischer Stuhl muss um 360° drehbar sein, die Lendenwirbelsäule stützen und atmungsaktiv bezogen sein. Fühlt sich ein Arbeitsplatz unkomfortabel an, liegt der Fehler im schlechten Design und nicht bei den Menschen.",
+      "h": "Verbinden Sie kumulative Belastung, über 50 % Rückgang, atmungsaktive 360°-Drehstühle und das Designprinzip."
+    },
+    "fr": {
+      "q": "Quelle affirmation synthétique associe exactement les données sur le mal de dos, les critères du siège ergonomique et le principe de conception ?",
+      "o": [
+        "Le mal de dos résulte toujours d'un seul geste brusque ; le siège doit rester fixe sans rotation et recouvert d'un tissu étanche ; l'inconfort provient d'un manque d'adaptation humaine",
+        "En cas de lombalgie il faut dormir à plat sans oreiller ; un repose-pied en station debout prolongée fatigue la colonne ; la formation ergonomique réduit les coûts de 10 % seulement",
+        "La prévention ergonomique ne réduit pas les lombalgies ; l'assise doit comprimer latéralement les hanches ; les étirements de bureau doivent se poursuivre jusqu'à ressentir une douleur vive",
+        "Le mal de dos vient d'efforts répétés et l'ergonomie réduit les coûts de plus de 50 % ; le siège pivote à 360° avec soutien lombaire et tissu respirant ; l'inconfort traduit un mauvais design"
+      ],
+      "e": "Les douleurs lombaires résultent généralement de l'accumulation de gestes répétitifs inadaptés plutôt que d'un mouvement isolé, et la formation ainsi que les aménagements ergonomiques diminuent leur fréquence et leur coût de plus de 50 %. Le siège doit pivoter à 360°, soutenir les lombaires et posséder un revêtement respirant. Si un milieu paraît inconfortable, l'erreur vient de sa conception, non des personnes.",
+      "h": "Réunissez l'effet cumulatif, la baisse de plus de 50 %, le siège respirant à 360° avec soutien lombaire et la responsabilité du design."
+    },
+    "es": {
+      "q": "¿Qué enunciado integral combina con precisión los datos sobre salud lumbar, los criterios de la silla ergonómica y el principio de diseño laboral?",
+      "o": [
+        "El dolor lumbar surge siempre de un único gesto brusco; la silla debe ser fija sin giro y de tapizado hermético; si el entorno resulta incómodo la culpa recae en el trabajador",
+        "Quien sufre dolor lumbar debe dormir boca arriba sin almohada; usar un apoyo bajo el pie al permanecer de pie daña la columna; la formación ergonómica solo recorta un 10 % los costos",
+        "La ergonomía no puede prevenir los dolores de espalda; el asiento debe oprimir lateralmente las caderas; los estiramientos de oficina deben forzarse hasta sentir dolor intenso",
+        "El dolor lumbar surge por esfuerzo repetido y la ergonomía reduce costos más de un 50 %; la silla gira 360° con soporte lumbar y tela transpirable; la incomodidad revela mal diseño"
+      ],
+      "e": "El dolor de espalda suele deberse al efecto acumulado de movimientos repetitivos e incorrectos, y la educación junto con mejoras ergonómicas reduce su frecuencia y costo en más del 50 %. La silla ergonómica debe girar 360°, apoyar la curva lumbar y llevar tela transpirable. Además, si un espacio se siente incómodo, el fallo no está en las personas sino en un mal diseño.",
+      "h": "Integra el efecto acumulativo, la reducción superior al 50 %, la silla giratoria transpirable y la regla del mal diseño."
+    },
+    "it": {
+      "q": "Quale affermazione completa integra correttamente i dati sulla salute lombare, i requisiti della sedia ergonomica e il principio di progettazione?",
+      "o": [
+        "Il mal di schiena nasce sempre da un singolo trauma improvviso; la sedia va fissa senza rotazione e con rivestimento non traspirante; il disagio dipende dalla scarsa adattabilità umana",
+        "Chi soffre di lombalgia deve dormire supino senza cuscino; un poggiapiedi in piedi a lungo sovraccarica la colonna; la formazione ergonomica taglia i costi soltanto del 10%",
+        "La prevenzione ergonomica non riduce la lombalgia; la seduta deve premere lateralmente sui fianchi; gli esercizi in ufficio vanno spinti oltre la soglia del dolore acuto",
+        "Il mal di schiena nasce da sforzi ripetuti e l'ergonomia riduce i costi oltre il 50%; la sedia ruota a 360° con sostegno lombare e tessuto traspirante; il disagio rivela cattivo design"
+      ],
+      "e": "Il mal di schiena nasce per lo più dall'effetto cumulativo di movimenti ripetuti e scorretti; formazione e interventi ergonomici ne abbattono frequenza e costi di oltre il 50%. La sedia deve ruotare a 360°, sostenere la zona lombare ed essere rivestita in tessuto traspirante. Se un ambiente appare scomodo, l'errore non è nelle persone ma nella progettazione.",
+      "h": "Unisci carico cumulativo, calo oltre il 50%, sedia girevole traspirante con sostegno lombare e principio del cattivo design."
+    },
+    "ru": {
+      "q": "Какое комплексное утверждение точно объединяет факты о здоровье спины, требования к эргономичному креслу и принцип проектирования среды?",
+      "o": [
+        "Боль в пояснице всегда возникает от одной резкой травмы; кресло должно быть неподвижным без вращения и с недышащей обивкой; дискомфорт означает вину сотрудников",
+        "При боли в пояснице нужно спать на спине без подушек; подставка под ногу при долгом стоянии перегружает позвоночник; обучение эргономике снижает затраты лишь на 10%",
+        "Боль в спине невозможно предупредить эргономикой; сиденье должно плотно сдавливать бёдра с боков; офисную разминку следует выполнять до появления резкой боли",
+        "Боль в пояснице копится от повторных нагрузок, а эргономика снижает затраты свыше 50%; кресло крутится на 360° с опорой поясницы и дышащей тканью; дискомфорт — ошибка дизайна"
+      ],
+      "e": "Боль в пояснице чаще вызвана накопительным эффектом повторяющихся неправильных нагрузок, а обучение и эргономические улучшения снижают её частоту и затраты более чем на 50%. Эргономичное кресло должно вращаться на 360°, поддерживать поясницу и иметь дышащую обивку. Если среда ощущается неудобной, ошибка не в людях, а в плохом проектировании.",
+      "h": "Объедините накопительную нагрузку, снижение свыше 50%, дышащее кресло с поворотом 360° и принцип ответственности дизайна."
+    },
+    "ar": {
+      "q": "أي عبارة شاملة تجمع بدقة بين حقائق صحة الظهر ومعايير الكرسي الإرغونومي ومبدأ تصميم بيئة العمل؟",
+      "o": [
+        "ينشأ ألم الظهر دائمًا من حركة مفاجئة واحدة؛ ويجب أن يكون الكرسي ثابتًا بلا دوران وبقماش غير منفذ للهواء؛ وإذا بدا المكان غير مريح فالخطأ في العاملين",
+        "يُنصح مرضى ألم الظهر بالنوم على الظهر بلا وسادة؛ ويُجهد وضع مسند للقدم عند الوقوف الطويل العمود الفقري؛ ويقلّل تدريب الإرغونوميكس التكاليف بنسبة 10% فقط",
+        "لا يمكن الوقاية من ألم الظهر بالإرغونوميكس؛ ويجب أن يضغط مقعد الكرسي بقوة على جانبي الوركين؛ وتُمارس تمارين المكتب مع التحامل حتى الشعور بألم شديد",
+        "ينشأ ألم الظهر من تراكم الإجهاد وتخفض الإرغونوميكس تكلفته فوق 50%؛ ويدور الكرسي 360 درجة بدعم قطني وقماش مسامي؛ وعدم الراحة يعني سوء التصميم"
+      ],
+      "e": "ينجم ألم أسفل الظهر عادةً عن الأثر التراكمي للاستخدام المتكرر الخاطئ لا عن حركة مفاجئة واحدة، وتُظهر الدراسات أن التوعية والتحسينات الإرغونومية تخفض تكراره وتكلفته بأكثر من 50%. كما ينبغي للكرسي الدوران 360 درجة ودعم تقوّس الظهر وتغطيته بقماش يسمح بتبادل الهواء. وإذا شعر الناس بعدم الراحة في البيئة، فالخلل في سوء التصميم لا في الأشخاص.",
+      "h": "اجمع بين الأثر التراكمي، والانخفاض فوق 50%، ومواصفات الكرسي القابل للدوران والقماش المسامي، ومبدأ سوء التصميم."
+    }
+  },
+  {
+    "id": "isg-25",
+    "topic": "isg",
+    "tier": 5,
+    "answer": 2,
+    "source": "İSG - Elektrik Güvenliği",
+    "tr": {
+      "q": "Elektrik çarpmasında akımın hemen kesilemediği acil bir durumda güvenli müdahale sınırları ile topraklamalı aletlerdeki ek koruma önlemi hakkında hangisi doğrudur?",
+      "o": [
+        "Zemin ıslak olsa da kazazede kuru giysisinden hızla çekilebilir; topraklama hattı koptuğunda aletin normal çalışmayı sürdürmesi güvenli ve standart bir durumdur",
+        "Kalın lastik ayakkabı bulunmasa da çıplak elle müdahale yapılabilir; yakın kablolar kısa bir metal çubukla uzaklaştırılır ve ek kontaktör korumasına gerek kalmaz",
+        "Islak ortamda kesinlikle dokunulmaz, kuru zeminde yalıtkan cisimle veya kuru giysiden çekilir, riske girilmez; topraklama kesintisinde devreyi kesen kontaktör geçerlidir",
+        "Kazazedeyi kurtarmak için her koşulda doğrudan fiziksel temas kurulmalıdır; sigorta varsa topraklama devresindeki kesintiyi algılayan ek bir koruma önlemine ihtiyaç kalmaz"
+      ],
+      "e": "Elektrik çarpmasında ortam nemli veya ıslaksa kazazedeye kesinlikle dokunulmamalı, kalın tabanlı lastik ayakkabı olmadan temas edilmemelidir. Akım kesilemiyorsa yalnızca kuru zeminde uzun yalıtkan bir cisimle veya kuru giysisinden arkadan çekilerek uzaklaştırılır; hiçbiri güvenli değilse kurtarıcı kendini tehlikeye atmamalıdır. Ayrıca topraklamalı el aletlerinde topraklama devresi kesildiğinde elektriği kesen bir kontaktör kullanılması da geçerli bir iş güvenliği tedbiridir.",
+      "h": "Islak ortam yasağını, kuru zeminde yalıtkan kurtarma sınırını, kendini riske atmama ilkesini ve topraklama kesintisi kontaktörünü birlikte değerlendirin."
+    },
+    "en": {
+      "q": "When electrical power cannot be cut immediately during a shock emergency, which statement correctly defines safe rescue limits and a valid extra safeguard for grounded tools?",
+      "o": [
+        "Even on a wet floor, pull the victim quickly by dry clothing; if a grounded tool loses its earth circuit, continuing normal operation remains safe and standard",
+        "Even without thick rubber-soled shoes, intervene bare-handed; push nearby cables aside with a short metal rod and skip any contactor disconnect safeguard",
+        "Never touch the victim in wet areas; on dry ground use a long insulator or dry clothes without risking yourself; a contactor cutting power on ground loss is valid",
+        "Always establish direct physical contact to save the victim regardless of conditions; whenever a fuse exists, safeguards detecting a broken grounding circuit are unnecessary"
+      ],
+      "e": "If power cannot be turned off immediately, never touch an electrocuted person in a damp or wet area or without thick rubber-soled footwear. On a dry surface, separate them using a long insulating object or pull their dry clothes from behind—and if neither can be done safely, do not endanger yourself. For grounded tools, a contactor that cuts the circuit upon any break in the grounding circuit is also an accepted safety measure.",
+      "h": "Weigh the strict wet-area ban, dry-ground insulated rescue, self-preservation rule, and ground-fault contactor protection."
+    },
+    "de": {
+      "q": "Welche Aussage beschreibt die sicheren Rettungsgrenzen bei einem Stromunfall ohne sofortige Abschaltung sowie eine zulässige Zusatzsicherung bei geerdeten Werkzeugen korrekt?",
+      "o": [
+        "Auch auf nassem Boden darf die Person rasch an trockener Kleidung weggezogen werden; fällt die Erdung eines Werkzeugs aus, ist Weiterbetrieb normal und sicher",
+        "Selbst ohne dicke Gummisohlen darf man mit bloßen Händen eingreifen; nahe Kabel werden mit einer Metallstange entfernt und ein Schutzschütz ist überflüssig",
+        "Bei Nässe niemals berühren; auf trockenem Boden mit langem Isolator oder trockener Kleidung ohne Eigenrisiko helfen; ein Schütz bei Erdungsbruch ist gültig",
+        "Zur Rettung muss unter allen Umständen direkter Körperkontakt hergestellt werden; existiert eine Sicherung, erübrigt sich jede Abschaltung bei unterbrochenem Schutzleiter"
+      ],
+      "e": "In feuchter oder nasser Umgebung darf eine unter Strom stehende Person niemals berührt werden, und ohne dicke Gummisohlen besteht höchste Gefahr. Nur auf trockenem Boden darf mit einem langen isolierenden Gegenstand oder von hinten an trockener Kleidung geholfen werden; ansonsten darf man sich selbst nicht gefährden. Bei geerdeten Werkzeugen gilt zudem ein Schütz, das bei Unterbrechung des Erdungskreises den Strom abschaltet, als wirksame Maßnahme.",
+      "h": "Prüfen Sie das Berührungsverbot bei Nässe, isolierte Rettung auf trockenem Boden, Eigenschutz und Schütz bei Erdungsausfall."
+    },
+    "fr": {
+      "q": "Lorsque le courant ne peut pas être coupé aussitôt lors d'une électrisation, quel énoncé définit correctement les limites d'intervention sûre et une protection valide des outils mis à la terre ?",
+      "o": [
+        "Même sur sol humide, on peut tirer la victime par ses vêtements secs ; si le fil de terre d'un outil se coupe, son fonctionnement continu reste sûr et conforme",
+        "Même sans semelles épaisses en caoutchouc, on peut agir à mains nues ; on écarte les câbles avec une barre métallique sans recourir à un contacteur de sécurité",
+        "En lieu humide ne jamais toucher ; sur sol sec utiliser un long isolant ou des habits secs sans s'exposer ; un contacteur coupant en cas de rupture de terre est valide",
+        "Il faut établir un contact physique direct quelles que soient les conditions ; la présence d'un fusible dispense de couper le circuit en cas de rupture de la terre"
+      ],
+      "e": "En milieu humide ou mouillé, il ne faut jamais toucher une victime d'électrisation, ni intervenir sans chaussures à semelles épaisses en caoutchouc. Sur sol sec seulement, on l'éloigne avec un long objet isolant ou par ses vêtements secs depuis l'arrière, sans jamais s'exposer au danger. Sur les outils mis à la terre, un contacteur qui coupe le circuit en cas d'interruption du circuit de terre constitue également une mesure valable.",
+      "h": "Associez l'interdiction absolue en milieu humide, le dégagement isolé sur sol sec, la protection du sauveteur et le contacteur de rupture de terre."
+    },
+    "es": {
+      "q": "Cuando no es posible cortar la corriente de inmediato ante una descarga eléctrica, ¿qué enunciado define correctamente los límites de auxilio seguro y una protección adicional válida para herramientas con tierra?",
+      "o": [
+        "Incluso sobre suelo mojado puede tirarse rápido de la ropa seca de la víctima; si se corta la línea de tierra de una herramienta, seguir operando resulta seguro",
+        "Aunque falte calzado de goma gruesa puede actuarse a mano desnuda; los cables cercanos se apartan con una barra metálica y no hace falta ningún contactor",
+        "Jamás tocar en entorno húmedo; en suelo seco usar un aislante largo o ropa seca sin arriesgarse; es válido un contactor que corte el circuito si falla la tierra",
+        "Siempre debe establecerse contacto físico directo para rescatar sin importar el entorno; al haber fusible, sobra cualquier corte automático ante fallo del circuito de tierra"
+      ],
+      "e": "Si el entorno está húmedo o mojado, nunca debe tocarse a quien sufre una descarga eléctrica ni acercarse sin calzado de suela de goma gruesa. Solo en suelo seco puede apartársele con un objeto aislante largo o tirando por detrás de ropa seca, sin ponerse nunca en peligro. Además, en herramientas con puesta a tierra es medida válida un contactor que interrumpa la energía si falla el circuito de tierra.",
+      "h": "Combina la prohibición en zonas húmedas, el rescate aislado en seco, no arriesgar la propia vida y el contactor ante fallo de tierra."
+    },
+    "it": {
+      "q": "Se non è possibile togliere subito tensione durante una folgorazione, quale affermazione descrive correttamente i limiti del soccorso sicuro e una valida protezione aggiuntiva per utensili con messa a terra?",
+      "o": [
+        "Anche su pavimento bagnato si può tirare subito la vittima dagli abiti asciutti; se si interrompe la terra di un utensile, continuare l'uso resta sicuro e regolare",
+        "Anche senza scarpe con spessa suola in gomma si può agire a mani nude; i cavi vicini si spostano con un'asta metallica e non occorre alcun contattore di sicurezza",
+        "Mai toccare al bagnato; su suolo asciutto usare un lungo isolante o abiti asciutti senza esporsi a rischi; è valido un contattore che apre la linea se manca la terra",
+        "Occorre stabilire sempre un contatto fisico diretto indipendentemente dalle condizioni; la presenza di un fusibile rende inutile interrompere la linea in caso di guasto alla terra"
+      ],
+      "e": "In ambienti umidi o bagnati non si deve mai toccare la persona folgorata né intervenire senza scarpe con suola spessa in gomma. Solo su suolo asciutto si allontana la vittima con un lungo oggetto isolante o afferrando gli abiti asciutti da dietro, senza mai esporsi al pericolo. Negli utensili con messa a terra è inoltre valida una protezione tramite contattore che interrompe l'alimentazione se si interrompe il circuito di terra.",
+      "h": "Valuta insieme il divieto in ambiente bagnato, il soccorso isolato su suolo asciutto, l'autoprotezione e il contattore di guasto a terra."
+    },
+    "ru": {
+      "q": "Если при поражении током невозможно сразу отключить питание, какое утверждение верно определяет границы безопасного спасения и допустимую защиту заземлённого инструмента?",
+      "o": [
+        "Даже на мокром полу пострадавшего можно быстро оттянуть за сухую одежду; при обрыве заземления инструмента продолжение его обычной работы остаётся безопасным",
+        "Даже без толстой резиновой подошвы допустимо действовать голыми руками; провода отбрасывают коротким металлическим прутом, а защитный контактор не требуется",
+        "Во влажной среде не прикасаться; на сухом полу отводить длинным изолятором или за сухую одежду без самориска; допустим контактор, размыкающий цепь при обрыве земли",
+        "Для спасения необходимо в любых условиях вступать в прямой физический контакт; наличие предохранителя делает ненужным отключение цепи при обрыве линии заземления"
+      ],
+      "e": "Во влажной или мокрой среде категорически запрещено касаться пострадавшего, как и действовать без обуви на толстой резиновой подошве. На сухом полу допустимо отделить его длинным изолирующим предметом или оттянуть сзади за сухую одежду; если это небезопасно, нельзя рисковать собой. Для заземлённых инструментов также признаётся защитой контактор, размыкающий питание при обрыве цепи заземления.",
+      "h": "Учтите запрет контакта при влажности, изолированное спасение на сухом полу, недопустимость самориска и контактор обрыва заземления."
+    },
+    "ar": {
+      "q": "عندما يتعذّر فصل التيار فورًا أثناء صدمة كهربائية، أي عبارة تحدّد بدقة ضوابط الإنقاذ الآمن وإجراء الحماية الإضافي الصالح للأدوات المؤرّضة؟",
+      "o": [
+        "حتى على أرض مبللة يمكن سحب المصاب سريعًا من ملابسه الجافة؛ وإذا انقطع خط التأريض في أداة فاستمرار عملها المعتاد يُعد آمنًا وقياسيًا",
+        "حتى دون حذاء بنعل مطاطي سميك يمكن التدخل باليد العارية؛ وتُبعد الكابلات القريبة بقضيب معدني قصير ولا حاجة لأي قاطع تلامسي للحماية",
+        "يُمنع اللمس بالرطوبة؛ وعلى أرض جافة يُبعد بعازل طويل أو بملابس جافة دون مخاطرة بالنفس؛ ويُقبل قاطع تلامسي يفصل الدائرة عند انقطاع التأريض",
+        "يجب إنشاء تلامس جسدي مباشر لإنقاذ المصاب في كل الأحوال؛ ومع وجود منصهر كهربائي لا تبقى حاجة لفصل الدائرة عند انقطاع مسار التأريض"
+      ],
+      "e": "إذا كان المكان رطبًا أو مبللًا يُمنع لمس المصاب بالصدمة الكهربائية مطلقًا، كما يُمنع لمسه دون حذاء ذي نعل مطاطي سميك. وعلى الأرض الجافة فقط يُبعد بجسم عازل طويل أو بسحب ملابسه الجافة من الخلف، وإذا تعذّر ذلك بأمان فلا يجوز للمنقذ تعريض نفسه للخطر. كما يُعد وجود قاطع تلامسي يفصل الكهرباء عند انقطاع دائرة التأريض تدبيرًا مقبولًا للأدوات المؤرّضة.",
+      "h": "وازن بين حظر اللمس في الرطوبة، والإنقاذ العازل على الأرض الجافة، وعدم المخاطرة بالنفس، والقاطع التلامسي عند انقطاع التأريض."
+    }
   }
 ]

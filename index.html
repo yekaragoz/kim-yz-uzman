@@ -33,6 +33,66 @@
     </button>
 
     <div class="topbar-controls">
+      <!-- Player Profile Pill (Avatar + Name) -->
+      <button type="button" class="icon-pill profile-pill" id="btn-profile" title="Yarışmacı Profili" data-i18n-title="topProfileTitle">
+        <span class="profile-avatar-mini" id="topbar-avatar">🧠</span>
+        <span class="profile-name-mini" id="topbar-player-name">Yarışmacı</span>
+      </button>
+
+      <!-- Quick Studio Utility Icons -->
+      <div class="studio-icon-group">
+        <button type="button" class="icon-sq-btn" id="btn-rules" title="Kurallar &amp; Kısayollar" data-i18n-title="topRulesTitle" aria-label="Kurallar">
+          <span>?</span>
+        </button>
+        <button type="button" class="icon-sq-btn" id="btn-scores" title="Skorlar &amp; Kariyer" data-i18n-title="topScoresTitle" aria-label="Skorlar">
+          <span>🏆</span>
+        </button>
+        <button type="button" class="icon-sq-btn has-badge" id="btn-notebook" title="Yanlışlarım" data-i18n-title="topNotebookTitle" aria-label="Yanlışlarım">
+          <span>🎯</span>
+          <span class="icon-badge hidden" id="notebook-badge">0</span>
+        </button>
+        <div class="mixer-wrap" id="topbar-mixer-wrap">
+          <button type="button" class="icon-sq-btn" id="btn-mixer" title="Ses &amp; Müzik Mikseri" data-i18n-title="topMixerTitle" aria-expanded="false" aria-haspopup="dialog" aria-label="Mikser">
+            <span>🎛️</span>
+          </button>
+          <!-- Quick Studio Audio & Voice Mixer Popover -->
+          <div class="mixer-popover glass-panel hidden" id="mixer-popover" role="dialog" aria-label="Ses Mikseri">
+            <div class="mixer-head" data-i18n="mixerTitle">🎛️ Stüdyo Ses &amp; Sunucu Mikseri</div>
+            <div class="mixer-section-lbl" data-i18n="mixerStyleLabel">Arka Plan Müziği</div>
+            <div class="mixer-style-pills">
+              <button type="button" class="mixer-style-btn active" id="mix-style-fun" data-music-style="fun">
+                <span>🎻</span><span data-i18n="musicFun">Eğlenceli Drama</span>
+              </button>
+              <button type="button" class="mixer-style-btn" id="mix-style-tension" data-music-style="tension">
+                <span>🎬</span><span data-i18n="musicTension">Gerilim Modu</span>
+              </button>
+              <button type="button" class="mixer-style-btn hidden" id="mix-style-custom" data-music-style="custom">
+                <span>🎵</span><span>MP3</span>
+              </button>
+            </div>
+            <label class="mixer-slider-row">
+              <div class="mixer-slider-head"><span data-i18n="mixerMasterLabel">Ana Ses</span><strong id="mix-val-master">145%</strong></div>
+              <input type="range" id="mix-master" min="0.2" max="2.0" step="0.05" value="1.45">
+            </label>
+            <label class="mixer-slider-row">
+              <div class="mixer-slider-head"><span data-i18n="mixerMusicLabel">Fon Müziği</span><strong id="mix-val-music">62%</strong></div>
+              <input type="range" id="mix-music" min="0.0" max="1.2" step="0.04" value="0.62">
+            </label>
+            <label class="mixer-slider-row">
+              <div class="mixer-slider-head"><span data-i18n="mixerSfxLabel">Efekt &amp; Alkış</span><strong id="mix-val-sfx">120%</strong></div>
+              <input type="range" id="mix-sfx" min="0.0" max="1.8" step="0.05" value="1.2">
+            </label>
+            <label class="mixer-toggle-row">
+              <span data-i18n="mixerVoiceLabel">Soruyu Sesli Oku</span>
+              <input type="checkbox" id="mix-auto-read" checked>
+            </label>
+          </div>
+        </div>
+        <button type="button" class="icon-sq-btn" id="btn-fullscreen" title="Tam Ekran" data-i18n-title="topFullscreenTitle" aria-pressed="false" aria-label="Tam Ekran">
+          <span id="fullscreen-icon">⛶</span>
+        </button>
+      </div>
+
       <!-- Compact "Diller" (Languages) Dropdown Tab with Country Flags -->
       <div class="lang-menu-wrap" id="topbar-lang-wrap">
         <button type="button" class="icon-pill lang-menu-trigger" id="btn-lang-menu" aria-expanded="false" aria-haspopup="menu">
@@ -57,8 +117,8 @@
         <span class="sound-label" id="sound-label-top" data-i18n="soundOn">Ses Açık</span>
       </button>
 
-      <!-- Local Admin Panel Link -->
-      <a href="admin.html" class="icon-pill admin-link-pill" id="link-admin" title="Admin Paneli">
+      <!-- Local-Only Admin Panel Link (revealed strictly on localhost / 127.0.0.1 / file://) -->
+      <a href="admin.html" class="icon-pill admin-link-pill hidden" id="link-admin" title="Admin Paneli">
         <span aria-hidden="true">⚙️</span>
         <span>Admin</span>
       </a>
@@ -419,7 +479,7 @@
             <div class="career-item mastery-col">
               <div class="mastery-head">
                 <span class="career-lbl" data-i18n="careerMastery">Soru Keşfi</span>
-                <strong class="career-val" id="career-mastery-text">0 / 112</strong>
+                <strong class="career-val" id="career-mastery-text">0 / 300</strong>
               </div>
               <div class="mastery-track">
                 <div class="mastery-fill" id="career-mastery-bar" style="width: 0%"></div>
@@ -778,8 +838,10 @@
                   <span class="rankup-badge" id="rankup-badge"></span>
                   <span class="rankup-xp" id="rankup-xp"></span>
                 </div>
+                <div class="rankup-player-line" id="rankup-player-line"></div>
                 <div class="rankup-title" id="rankup-title"></div>
                 <p class="rankup-msg" id="rankup-msg"></p>
+                <div class="rankup-telemetry" id="rankup-telemetry"></div>
                 <div class="rankup-footer">
                   <span class="rankup-next" id="rankup-next"></span>
                   <div class="rankup-bar-track">
@@ -832,13 +894,21 @@
           </div>
           <div class="result-badge-orb" id="result-orb" aria-hidden="true">🏆</div>
           <div class="result-kicker" id="result-kicker"></div>
+          <div class="result-player-greeting" id="result-player-greeting"></div>
           <div class="result-banner-label" id="result-banner-label" data-i18n="rankEarnedBanner">KAZANILAN ÜNVAN</div>
           <h2 class="result-giant-title" id="result-giant-title"></h2>
           <p class="result-sub-message" id="result-sub-message"></p>
-          <button type="button" class="btn-replay-sound" id="btn-replay-result-audio">
-            <span id="replay-audio-icon" aria-hidden="true">👏</span>
-            <span id="replay-audio-label" data-i18n="replayApplause">Alkışı Tekrar Çal</span>
-          </button>
+          <div class="result-telemetry" id="result-telemetry"></div>
+          <div class="result-audio-actions">
+            <button type="button" class="btn-replay-sound" id="btn-replay-result-audio">
+              <span id="replay-audio-icon" aria-hidden="true">👏</span>
+              <span id="replay-audio-label" data-i18n="replayApplause">Alkışı Tekrar Çal</span>
+            </button>
+            <button type="button" class="btn-replay-sound voice-only" id="btn-announce-title-voice">
+              <span aria-hidden="true">🗣️</span>
+              <span data-i18n="replayVoiceOnly">Ünvanı Seslendir</span>
+            </button>
+          </div>
         </div>
 
         <div class="result-heading-secondary" id="result-heading"></div>
@@ -891,6 +961,118 @@
       <div class="modal-actions">
         <button type="button" class="btn-secondary-hero" id="modal-cancel" data-i18n="cancel">Vazgeç</button>
         <button type="button" class="btn-primary-hero sm" id="modal-confirm" data-i18n="confirm">Onayla</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Player Profile & AI Avatar Modal -->
+  <div class="modal-overlay hidden" id="profile-modal" role="dialog" aria-modal="true" aria-labelledby="profile-modal-title">
+    <div class="modal-card studio-modal glass-panel">
+      <div class="studio-modal-head">
+        <h3 class="modal-title" id="profile-modal-title" data-i18n="profileModalTitle">Yarışmacı Profili &amp; AI Avatarı</h3>
+        <button type="button" class="btn-ghost-sm" data-close-modal="profile-modal" aria-label="Close">✕</button>
+      </div>
+      <p class="studio-modal-desc" data-i18n="profileModalDesc">Yarışma boyunca görünecek adını ve yapay zeka avatarını seç; tebriklerde ve skor tablolarında seninle görünsün.</p>
+      <form id="profile-form" class="profile-form">
+        <label class="studio-field-lbl" for="profile-name-input" data-i18n="profileNameLabel">Yarışmacı Adı</label>
+        <input type="text" id="profile-name-input" class="studio-text-input" maxlength="24" autocomplete="off">
+        <div class="studio-field-lbl" data-i18n="profileAvatarLabel">AI Avatarını Seç</div>
+        <div class="avatar-grid" id="avatar-grid"></div>
+        <div class="modal-actions">
+          <button type="button" class="btn-secondary-hero sm-btn" data-close-modal="profile-modal" data-i18n="cancel">Vazgeç</button>
+          <button type="submit" class="btn-primary-hero sm" data-i18n="saveProfile">Profili Kaydet</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Rules & Shortcuts Modal -->
+  <div class="modal-overlay hidden" id="rules-modal" role="dialog" aria-modal="true" aria-labelledby="rules-modal-title">
+    <div class="modal-card studio-modal wide glass-panel">
+      <div class="studio-modal-head">
+        <h3 class="modal-title" id="rules-modal-title" data-i18n="rulesModalTitle">Yarışma Kuralları &amp; Kısayollar</h3>
+        <button type="button" class="btn-ghost-sm" data-close-modal="rules-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="rules-cards">
+        <div class="rule-box">
+          <div class="rule-ico">🏆</div>
+          <div>
+            <h4 data-i18n="rulesClimbTitle">15 Seviye &amp; Güvenli Barajlar</h4>
+            <p data-i18n="rulesClimbDesc"></p>
+          </div>
+        </div>
+        <div class="rule-box">
+          <div class="rule-ico">⚡</div>
+          <div>
+            <h4 data-i18n="rulesLifelinesTitle">4+1 Stratejik Jokerler</h4>
+            <p data-i18n="rulesLifelinesDesc"></p>
+          </div>
+        </div>
+        <div class="rule-box">
+          <div class="rule-ico">⌨️</div>
+          <div>
+            <h4 data-i18n="rulesKeysTitle">Klavye Kısayolları</h4>
+            <p data-i18n="rulesKeysDesc"></p>
+          </div>
+        </div>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary-hero sm" data-close-modal="rules-modal" data-i18n="closeLabel">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scores & Career History Modal -->
+  <div class="modal-overlay hidden" id="scores-modal" role="dialog" aria-modal="true" aria-labelledby="scores-modal-title">
+    <div class="modal-card studio-modal wide glass-panel">
+      <div class="studio-modal-head">
+        <h3 class="modal-title" id="scores-modal-title" data-i18n="scoresModalTitle">🏆 Kariyer &amp; Skor Geçmişi</h3>
+        <button type="button" class="btn-ghost-sm" data-close-modal="scores-modal" aria-label="Close">✕</button>
+      </div>
+      <div class="scores-kpi-grid">
+        <div class="metric-box highlight">
+          <span class="metric-val" id="sc-best-xp">0 XP</span>
+          <span class="metric-lbl" data-i18n="scoresBestXp">Rekor Puan</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val sm-val" id="sc-best-rank">—</span>
+          <span class="metric-lbl" data-i18n="scoresBestRank">En Yüksek Ünvan</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val" id="sc-games">0</span>
+          <span class="metric-lbl" data-i18n="scoresGames">Toplam Oyun</span>
+        </div>
+        <div class="metric-box">
+          <span class="metric-val" id="sc-avg-acc">0%</span>
+          <span class="metric-lbl" data-i18n="scoresAvgAcc">Ort. Doğruluk</span>
+        </div>
+      </div>
+      <h4 class="studio-sub-head" data-i18n="scoresHistoryTitle">Son Tamamlanan Turlar</h4>
+      <div class="studio-scroll-list" id="scores-history-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-primary-hero sm" data-close-modal="scores-modal" data-i18n="closeLabel">Kapat</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mistakes Study Notebook Modal -->
+  <div class="modal-overlay hidden" id="notebook-modal" role="dialog" aria-modal="true" aria-labelledby="notebook-modal-title">
+    <div class="modal-card studio-modal wide glass-panel">
+      <div class="studio-modal-head">
+        <h3 class="modal-title" id="notebook-modal-title" data-i18n="notebookModalTitle">🎯 Yanlışlarım &amp; Tekrar Defteri</h3>
+        <button type="button" class="btn-ghost-sm" data-close-modal="notebook-modal" aria-label="Close">✕</button>
+      </div>
+      <p class="studio-modal-desc" data-i18n="notebookSubtitle"></p>
+      <div class="notebook-actions-top">
+        <button type="button" class="btn-primary-hero sm" id="btn-practice-wrong">
+          <span>🎯</span>
+          <span id="btn-practice-wrong-lbl">Yanlışlarımdan Yarışma Başlat</span>
+        </button>
+        <button type="button" class="btn-secondary-hero sm-btn" id="btn-clear-wrong" data-i18n="notebookClearAll">Listeyi Temizle</button>
+      </div>
+      <div class="studio-scroll-list" id="notebook-list"></div>
+      <div class="modal-actions">
+        <button type="button" class="btn-secondary-hero sm-btn" data-close-modal="notebook-modal" data-i18n="closeLabel">Kapat</button>
       </div>
     </div>
   </div>
