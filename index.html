@@ -110,6 +110,15 @@
         <span class="profile-name-mini" id="topbar-player-name">Yarışmacı</span>
       </button>
 
+      <!-- Google Sign-In Tab in Topbar (Opens Dedicated Google Auth Page) -->
+      <button type="button" class="icon-pill google-nav-pill" id="btn-google-auth-nav" title="Google ile Oturum Aç" data-i18n-title="navGoogleTitle">
+        <span class="google-nav-g" id="topbar-google-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+        </span>
+        <img src="" alt="" class="topbar-google-pic hidden" id="topbar-google-pic" referrerpolicy="no-referrer">
+        <span class="topbar-google-label" id="topbar-google-label" data-i18n="navGoogleSignIn">Oturum Aç</span>
+      </button>
+
       <!-- Quick Studio Utility Icons -->
       <div class="studio-icon-group">
         <button type="button" class="icon-sq-btn" id="btn-rules" title="Kurallar &amp; Kısayollar" data-i18n-title="topRulesTitle" aria-label="Kurallar">
@@ -1169,6 +1178,64 @@
         </div>
       </div>
     </section>
+
+    <!-- ==================== SCREEN 4: DEDICATED GOOGLE SIGN-IN PAGE ==================== -->
+    <section class="screen screen-auth" id="screen-auth" aria-labelledby="auth-page-title">
+      <div class="auth-page-card glass-panel">
+        <div class="auth-top-bar">
+          <button type="button" class="btn-secondary-hero sm-btn" id="btn-auth-back-home" data-i18n="authPageBackHome">← Ana Menüye Dön</button>
+          <span class="auth-kicker-pill" data-i18n="authPageKicker">GOOGLE OAUTH 2.0 • DOĞRULANMIŞ KİMLİK</span>
+        </div>
+
+        <!-- Logged-Out Strict Google OAuth View -->
+        <div class="auth-body" id="auth-page-logged-out">
+          <div class="auth-shield-orb" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="38" height="38"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+          </div>
+          <h2 class="auth-page-title" id="auth-page-title" data-i18n="authPageTitle">Google Hesabı ile Oturum Aç</h2>
+          <p class="auth-page-subtitle" data-i18n="authPageSubtitle">Gerçek Google hesabınla güvenli oturum aç; doğrulanmış kimliğinle siteyi puanla, yorum yap ve oturumunu yönet.</p>
+
+          <ul class="auth-checks-grid">
+            <li><span>🛡️</span><span data-i18n="authCheck1">Resmi Google OAuth 2.0 kimlik doğrulaması</span></li>
+            <li><span>✉️</span><span data-i18n="authCheck2">Doğrulanmış Google e-posta zorunluluğu (email_verified)</span></li>
+            <li><span>🔒</span><span data-i18n="authCheck3">Rastgele veya manuel bilgi girişi kabul edilmez</span></li>
+            <li><span>⭐</span><span data-i18n="authCheck4">Doğrulanmış profilinle puanlama ve yorum yetkisi</span></li>
+          </ul>
+
+          <div class="auth-signin-stage">
+            <div class="fb-google-btn-slot" id="auth-page-google-btn"></div>
+            <div class="fb-google-setup-hint hidden" id="auth-page-public-hint"></div>
+          </div>
+
+          <!-- Local-Only Quick Google OAuth Client ID Configurator (removed on Vercel/public hosts) -->
+          <div class="auth-local-setup hidden" id="auth-local-setup-card">
+            <h3 class="auth-setup-heading" data-i18n="authLocalSetupTitle">🔧 Google OAuth Client ID Kurulumu (Yerel)</h3>
+            <p class="auth-setup-steps" data-i18n="authLocalSetupSteps"></p>
+            <form id="auth-clientid-form" class="auth-clientid-form" novalidate>
+              <input type="text" id="auth-clientid-input" class="studio-text-input compact" autocomplete="off">
+              <button type="submit" class="btn-primary-hero sm" data-i18n="authSaveClientIdBtn">Client ID Kaydet &amp; Etkinleştir</button>
+            </form>
+            <div class="fb-error-msg hidden" id="auth-clientid-error" role="alert"></div>
+          </div>
+        </div>
+
+        <!-- Verified Signed-In Google Account Dashboard -->
+        <div class="auth-body hidden" id="auth-page-logged-in">
+          <div class="auth-verified-card">
+            <img src="" alt="" class="auth-profile-lg hidden" id="auth-profile-pic-lg" referrerpolicy="no-referrer">
+            <span class="auth-verified-pill" data-i18n="authVerifiedBadge">✓ Doğrulanmış Google Hesabı</span>
+            <h2 class="auth-profile-name" id="auth-profile-name-lg"></h2>
+            <p class="auth-profile-email" id="auth-profile-email-lg"></p>
+            <p class="auth-page-subtitle" data-i18n="authSessionActiveDesc"></p>
+            <div class="auth-signed-actions">
+              <button type="button" class="btn-primary-hero sm" id="btn-auth-go-reviews" data-i18n="authGoReviewsBtn">⭐ Puanla &amp; Yorum Yap</button>
+              <button type="button" class="btn-secondary-hero sm-btn" id="btn-auth-go-home" data-i18n="mainMenu">Ana Menü</button>
+              <button type="button" class="btn-secondary-hero sm-btn auth-signout-danger" id="btn-auth-page-signout" data-i18n="fbSignOutBtn">Çıkış Yap</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- ==================== SITE RATING, REVIEWS & CONTACT FOOTER ==================== -->
@@ -1197,6 +1264,7 @@
         <h3 class="fb-auth-title" data-i18n="fbAuthRequiredTitle">Puanlama ve yorum için Google girişi gereklidir</h3>
         <p class="fb-auth-desc" data-i18n="fbAuthRequiredDesc">Yıldız vermek ve yorum paylaşmak için Google hesabınla oturum aç.</p>
         <div class="fb-google-btn-slot" id="fb-google-btn-slot"></div>
+        <button type="button" class="btn-secondary-hero sm-btn" id="btn-open-auth-from-fb" data-i18n="authOpenPageBtn">Google Oturum Açma Sayfasına Git</button>
         <div class="fb-google-setup-hint hidden" id="fb-google-setup-hint"></div>
       </div>
 

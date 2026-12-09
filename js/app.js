@@ -147,6 +147,10 @@
     btnProfile: $("btn-profile"),
     topbarAvatar: $("topbar-avatar"),
     topbarPlayerName: $("topbar-player-name"),
+    btnGoogleAuthNav: $("btn-google-auth-nav"),
+    topbarGoogleIcon: $("topbar-google-icon"),
+    topbarGooglePic: $("topbar-google-pic"),
+    topbarGoogleLabel: $("topbar-google-label"),
     btnRules: $("btn-rules"),
     btnScores: $("btn-scores"),
     btnNotebook: $("btn-notebook"),
@@ -179,6 +183,23 @@
     screenQuiz: $("screen-quiz"),
     screenFlashcards: $("screen-flashcards"),
     screenResult: $("screen-result"),
+    screenAuth: $("screen-auth"),
+    btnAuthBackHome: $("btn-auth-back-home"),
+    authPageLoggedOut: $("auth-page-logged-out"),
+    authPageLoggedIn: $("auth-page-logged-in"),
+    authPageGoogleBtn: $("auth-page-google-btn"),
+    authPagePublicHint: $("auth-page-public-hint"),
+    authLocalSetupCard: $("auth-local-setup-card"),
+    authClientIdForm: $("auth-clientid-form"),
+    authClientIdInput: $("auth-clientid-input"),
+    authClientIdError: $("auth-clientid-error"),
+    authProfilePicLg: $("auth-profile-pic-lg"),
+    authProfileNameLg: $("auth-profile-name-lg"),
+    authProfileEmailLg: $("auth-profile-email-lg"),
+    btnAuthGoReviews: $("btn-auth-go-reviews"),
+    btnAuthGoHome: $("btn-auth-go-home"),
+    btnAuthPageSignout: $("btn-auth-page-signout"),
+    btnOpenAuthFromFb: $("btn-open-auth-from-fb"),
     playFormatGrid: $("play-format-grid"),
     dailyStatusPill: $("daily-status-pill"),
     duelSetupPanel: $("duel-setup-panel"),
@@ -977,6 +998,7 @@
       localStorage.setItem(STORAGE_KEYS.theme, state.theme);
     } catch (_) {}
     syncThemeUI();
+    syncFeedbackAuthUI();
   }
 
   function syncThemeUI() {
@@ -1180,7 +1202,10 @@
     el.screenQuiz.classList.toggle("active", name === "quiz");
     if (el.screenFlashcards) el.screenFlashcards.classList.toggle("active", name === "flashcards");
     el.screenResult.classList.toggle("active", name === "result");
+    if (el.screenAuth) el.screenAuth.classList.toggle("active", name === "auth");
+    if (el.btnGoogleAuthNav) el.btnGoogleAuthNav.classList.toggle("active-tab", name === "auth");
     el.btnMobileLadder.classList.toggle("hidden", name !== "quiz");
+    if (name === "auth") syncFeedbackAuthUI();
     closeMobileLadder();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -2660,13 +2685,29 @@
     }
   }
 
-  /* ==================== GOOGLE IDENTITY SERVICES (REAL SIGN-IN FOR REVIEWS) ==================== */
+  /* ==================== GOOGLE IDENTITY SERVICES (STRICT REAL GOOGLE SIGN-IN) ==================== */
+  function isValidGoogleClientId(id) {
+    return /^[0-9]+-[a-zA-Z0-9_-]+\.apps\.googleusercontent\.com$/.test(String(id || "").trim());
+  }
+
   function loadStoredGoogleUser() {
     try {
       const raw = localStorage.getItem(STORAGE_KEYS.googleUser);
       if (!raw) return null;
       const parsed = JSON.parse(raw);
-      if (parsed && parsed.sub && parsed.name) return parsed;
+      const nowSec = Math.floor(Date.now() / 1000);
+      if (
+        parsed &&
+        parsed.sub &&
+        parsed.name &&
+        parsed.email &&
+        parsed.emailVerified === true &&
+        typeof parsed.exp === "number" &&
+        parsed.exp > nowSec
+      ) {
+        return parsed;
+      }
+      localStorage.removeItem(STORAGE_KEYS.googleUser);
     } catch (_) {}
     return null;
   }
@@ -2685,7 +2726,7 @@
   function decodeGoogleJwt(token) {
     try {
       const parts = String(token || "").split(".");
-      if (parts.length < 2) return null;
+      if (parts.length !== 3) return null;
       const b64 = parts[1].replace(/-/g, "+").replace(/_/g, "/");
       const pad = b64 + "=".repeat((4 - (b64.length % 4)) % 4);
       const bin = atob(pad);
@@ -2698,39 +2739,58 @@
   }
 
   function handleGoogleCredentialResponse(resp) {
+    const clientId = String(getActiveConfig().googleClientId || "").trim();
     const payload = decodeGoogleJwt(resp && resp.credential);
-    if (!payload || !payload.sub || !payload.name) {
-      showStudioToast(t("fbGoogleAuthError"));
+    const nowSec = Math.floor(Date.now() / 1000);
+    const validIssuer = payload && (payload.iss === "https://accounts.google.com" || payload.iss === "accounts.google.com");
+    const validAudience = payload && clientId && payload.aud === clientId;
+    const validExp = payload && typeof payload.exp === "number" && payload.exp > nowSec;
+    const validEmail = payload && payload.email_verified === true && typeof payload.email === "string" && payload.email.includes("@");
+    const validIdentity = payload && typeof payload.sub === "string" && payload.sub.length >= 6 && typeof payload.name === "string" && payload.name.trim().length > 0;
+
+    if (!validIssuer || !validAudience || !validExp || !validEmail || !validIdentity) {
+      showStudioToast(t("authJwtRejected"));
       return;
     }
+
     const user = {
       sub: String(payload.sub),
-      name: String(payload.name).slice(0, 40),
-      email: String(payload.email || ""),
-      picture: String(payload.picture || "")
+      name: String(payload.name).trim().slice(0, 40),
+      email: String(payload.email).trim(),
+      picture: String(payload.picture || ""),
+      emailVerified: true,
+      exp: Number(payload.exp)
     };
     saveStoredGoogleUser(user);
+    // If contestant hasn't picked a custom nickname yet, adopt their real Google name smoothly
+    if (!state.player.name) {
+      savePlayerProfile(user.name.slice(0, 24), state.player.avatar);
+    }
     syncFeedbackAuthUI();
     renderSiteReviews();
     showStudioToast(t("fbGoogleSignedInToast", { name: user.name }));
   }
 
   function renderGoogleSignInButton(clientId) {
-    if (!el.fbGoogleBtnSlot || !clientId) return;
+    const slots = [el.fbGoogleBtnSlot, el.authPageGoogleBtn].filter(Boolean);
+    if (!slots.length || !isValidGoogleClientId(clientId)) return;
     if (window.google && window.google.accounts && window.google.accounts.id) {
-      el.fbGoogleBtnSlot.innerHTML = "";
       try {
         window.google.accounts.id.initialize({
           client_id: clientId,
           callback: handleGoogleCredentialResponse,
-          auto_select: false
+          auto_select: false,
+          ux_mode: "popup"
         });
-        window.google.accounts.id.renderButton(el.fbGoogleBtnSlot, {
-          theme: state.theme === "light" ? "outline" : "filled_black",
-          size: "large",
-          shape: "pill",
-          text: "signin_with",
-          locale: state.lang
+        slots.forEach((slot) => {
+          slot.innerHTML = "";
+          window.google.accounts.id.renderButton(slot, {
+            theme: state.theme === "light" ? "outline" : "filled_black",
+            size: "large",
+            shape: "pill",
+            text: "signin_with",
+            locale: state.lang
+          });
         });
       } catch (_) {}
       return;
@@ -2748,42 +2808,109 @@
     }
   }
 
-  function syncFeedbackAuthUI() {
+  function syncTopbarGoogleNav() {
     const user = state.googleUser;
-    const isSignedIn = Boolean(user && user.sub);
+    const isSignedIn = Boolean(user && user.sub && user.emailVerified);
+    if (el.btnGoogleAuthNav) {
+      el.btnGoogleAuthNav.classList.toggle("signed-in", isSignedIn);
+    }
+    if (el.topbarGoogleIcon) {
+      el.topbarGoogleIcon.classList.toggle("hidden", isSignedIn && Boolean(user.picture));
+    }
+    if (el.topbarGooglePic) {
+      if (isSignedIn && user.picture) {
+        el.topbarGooglePic.src = user.picture;
+        el.topbarGooglePic.classList.remove("hidden");
+      } else {
+        el.topbarGooglePic.classList.add("hidden");
+      }
+    }
+    if (el.topbarGoogleLabel) {
+      el.topbarGoogleLabel.textContent = isSignedIn ? user.name : t("navGoogleSignIn");
+    }
+  }
+
+  function syncFeedbackAuthUI() {
+    syncTopbarGoogleNav();
+    const user = state.googleUser;
+    const isSignedIn = Boolean(user && user.sub && user.emailVerified);
+
     if (el.fbAuthGate) el.fbAuthGate.classList.toggle("hidden", isSignedIn);
     if (el.fbSignedBar) el.fbSignedBar.classList.toggle("hidden", !isSignedIn);
     if (el.siteFeedbackForm) el.siteFeedbackForm.classList.toggle("hidden", !isSignedIn);
+    if (el.authPageLoggedOut) el.authPageLoggedOut.classList.toggle("hidden", isSignedIn);
+    if (el.authPageLoggedIn) el.authPageLoggedIn.classList.toggle("hidden", !isSignedIn);
 
     if (isSignedIn) {
       if (el.fbUserName) el.fbUserName.textContent = user.name || "";
       if (el.fbUserEmail) el.fbUserEmail.textContent = user.email ? `(${user.email})` : "";
-      if (el.fbUserPic) {
+      if (el.authProfileNameLg) el.authProfileNameLg.textContent = user.name || "";
+      if (el.authProfileEmailLg) el.authProfileEmailLg.textContent = user.email || "";
+      [el.fbUserPic, el.authProfilePicLg].forEach((img) => {
+        if (!img) return;
         if (user.picture) {
-          el.fbUserPic.src = user.picture;
-          el.fbUserPic.classList.remove("hidden");
+          img.src = user.picture;
+          img.classList.remove("hidden");
         } else {
-          el.fbUserPic.classList.add("hidden");
+          img.classList.add("hidden");
         }
-      }
+      });
       return;
     }
 
-    const clientId = String((getActiveConfig().googleClientId || "")).trim();
-    if (clientId) {
+    const clientId = String(getActiveConfig().googleClientId || "").trim();
+    const validClient = isValidGoogleClientId(clientId);
+    if (el.authClientIdInput) {
+      el.authClientIdInput.placeholder = t("authClientIdPlaceholder");
+      if (validClient && !el.authClientIdInput.value) el.authClientIdInput.value = clientId;
+    }
+
+    if (validClient) {
       if (el.fbGoogleSetupHint) el.fbGoogleSetupHint.classList.add("hidden");
+      if (el.authPagePublicHint) el.authPagePublicHint.classList.add("hidden");
+      if (el.authLocalSetupCard) el.authLocalSetupCard.classList.add("hidden");
       renderGoogleSignInButton(clientId);
     } else {
-      if (el.fbGoogleBtnSlot) {
-        el.fbGoogleBtnSlot.innerHTML = `<button type="button" class="fb-google-placeholder-btn" disabled>🔒 ${escapeHtml(t("fbGoogleBtnLabel"))}</button>`;
-      }
+      const lockedHtml = `<button type="button" class="fb-google-placeholder-btn" disabled>🔒 ${escapeHtml(t("fbGoogleBtnLabel"))}</button>`;
+      if (el.fbGoogleBtnSlot) el.fbGoogleBtnSlot.innerHTML = lockedHtml;
+      if (el.authPageGoogleBtn) el.authPageGoogleBtn.innerHTML = lockedHtml;
+
+      const localEnv = isLocalEnvironment();
       if (el.fbGoogleSetupHint) {
-        el.fbGoogleSetupHint.textContent = isLocalEnvironment()
+        el.fbGoogleSetupHint.textContent = localEnv
           ? t("fbGoogleConfigHintLocal")
           : t("fbGoogleConfigHintPublic");
         el.fbGoogleSetupHint.classList.remove("hidden");
       }
+      if (el.authPagePublicHint) {
+        el.authPagePublicHint.textContent = t("fbGoogleConfigHintPublic");
+        el.authPagePublicHint.classList.toggle("hidden", localEnv);
+      }
+      if (el.authLocalSetupCard) {
+        el.authLocalSetupCard.classList.toggle("hidden", !localEnv);
+      }
     }
+  }
+
+  async function saveLocalGoogleClientId(clientId) {
+    if (!isLocalEnvironment()) return;
+    const cfg = getActiveConfig();
+    cfg.googleClientId = clientId;
+    try {
+      localStorage.setItem(STORAGE_KEYS.adminConfig, JSON.stringify(cfg));
+    } catch (_) {}
+    // Also persist permanently to js/config.js if local server.py API is running
+    if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+      try {
+        await fetch("/api/config", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(cfg)
+        });
+      } catch (_) {}
+    }
+    syncFeedbackAuthUI();
+    showStudioToast(t("authClientIdSavedToast"));
   }
 
   function signOutGoogleUser() {
@@ -3445,6 +3572,67 @@
       });
     }
 
+    const openGoogleAuthScreen = () => {
+      window.StudioAudio.playClick();
+      if (state.screen === "quiz" && state.phase !== "finished") {
+        openConfirmModal(t("quitModalTitle"), t("quitModalDesc"), () => {
+          stopTimer();
+          window.StudioAudio.stopSpeech();
+          window.StudioAudio.stopMusic();
+          window.StudioAudio.startMusic("lobby", 1);
+          switchScreen("auth");
+        });
+      } else {
+        switchScreen("auth");
+      }
+    };
+
+    if (el.btnGoogleAuthNav) el.btnGoogleAuthNav.addEventListener("click", openGoogleAuthScreen);
+    if (el.btnOpenAuthFromFb) el.btnOpenAuthFromFb.addEventListener("click", openGoogleAuthScreen);
+
+    if (el.btnAuthBackHome) {
+      el.btnAuthBackHome.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        switchScreen("home");
+      });
+    }
+    if (el.btnAuthGoHome) {
+      el.btnAuthGoHome.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        switchScreen("home");
+      });
+    }
+    if (el.btnAuthGoReviews) {
+      el.btnAuthGoReviews.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        switchScreen("home");
+        const sec = $("site-feedback-section");
+        if (sec) window.setTimeout(() => sec.scrollIntoView({ behavior: "smooth" }), 80);
+      });
+    }
+    if (el.btnAuthPageSignout) {
+      el.btnAuthPageSignout.addEventListener("click", () => {
+        window.StudioAudio.playClick();
+        signOutGoogleUser();
+      });
+    }
+    if (el.authClientIdForm) {
+      el.authClientIdForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        const val = el.authClientIdInput ? el.authClientIdInput.value.trim() : "";
+        if (!isValidGoogleClientId(val)) {
+          if (el.authClientIdError) {
+            el.authClientIdError.textContent = t("authInvalidClientId");
+            el.authClientIdError.classList.remove("hidden");
+          }
+          return;
+        }
+        if (el.authClientIdError) el.authClientIdError.classList.add("hidden");
+        window.StudioAudio.playClick();
+        await saveLocalGoogleClientId(val);
+      });
+    }
+
     if (el.siteFeedbackForm) {
       el.siteFeedbackForm.addEventListener("submit", (e) => {
         e.preventDefault();
@@ -3793,16 +3981,21 @@
         closeMobileLadder();
         return;
       }
-      const tag = document.activeElement && document.activeElement.tagName;
-      const isTyping = tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT";
-      if (isTyping) return;
+      const activeEl = document.activeElement;
+      const targetEl = e.target;
+      const isField = (node) => {
+        if (!node || !node.tagName) return false;
+        const tName = node.tagName.toUpperCase();
+        return tName === "INPUT" || tName === "TEXTAREA" || tName === "SELECT" || Boolean(node.isContentEditable);
+      };
+      const anyStudioModalOpen = [el.profileModal, el.rulesModal, el.scoresModal, el.notebookModal]
+        .some((m) => m && !m.classList.contains("hidden"));
+      if (isField(activeEl) || isField(targetEl) || anyStudioModalOpen || e.ctrlKey || e.metaKey || e.altKey) {
+        return;
+      }
 
       if (key === "m") {
         handleSoundToggle();
-        return;
-      }
-      if (key === "f") {
-        toggleFullscreen();
         return;
       }
       if (key === "p") {
@@ -3852,6 +4045,9 @@
       } else {
         el.linkAdmin.remove();
       }
+    }
+    if (!localEnv && el.authLocalSetupCard) {
+      el.authLocalSetupCard.remove();
     }
 
     const cfg = getActiveConfig();
