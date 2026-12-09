@@ -33,23 +33,21 @@
       this.speaking = false;
       this.speechTimer = null;
       this.speechStateCb = null;
+      this._speechGen = 0;
+      this.voiceStyle = "lively"; // "lively" | "natural" | "calm"
+      this.readOptions = false;
       this._voices = [];
       this._initVoices();
     }
 
-    _initVoices() {
-      try {
-        if (!window.speechSynthesis) return;
-        const load = () => {
-          this._voices = window.speechSynthesis.getVoices() || [];
-        };
-        load();
-        if (typeof window.speechSynthesis.addEventListener === "function") {
-          window.speechSynthesis.addEventListener("voiceschanged", load);
-        } else {
-          window.speechSynthesis.onvoiceschanged = load;
-        }
-      } catch (_) {}
+    setVoiceStyle(style) {
+      if (style === "natural" || style === "calm" || style === "lively") {
+        this.voiceStyle = style;
+      }
+    }
+
+    setReadOptions(flag) {
+      this.readOptions = Boolean(flag);
     }
 
     _pickBestVoice(langCode) {
@@ -63,11 +61,61 @@
         }
       }
       const prefix = String(langCode || "tr").toLowerCase();
+      const preferredLocaleMap = {
+        tr: "tr-tr", en: "en-us", de: "de-de", fr: "fr-fr",
+        es: "es-es", it: "it-it", ru: "ru-ru", ar: "ar-sa"
+      };
+      const targetLocale = preferredLocaleMap[prefix] || prefix;
       const matches = voices.filter((v) => v.lang && v.lang.toLowerCase().startsWith(prefix));
       if (!matches.length) return null;
-      // Prefer Natural / Online / Google neural voices when available (e.g. Microsoft Emel Natural on Windows)
-      const preferred = matches.find((v) => /natural|online|google|neural|emel|aria|denise|katja|elena/i.test(v.name));
-      return preferred || matches[0];
+
+      let bestVoice = matches[0];
+      let bestScore = -999;
+      matches.forEach((v) => {
+        const name = (v.name || "").toLowerCase();
+        const vLang = (v.lang || "").toLowerCase();
+        let score = 0;
+        if (vLang === targetLocale) score += 50;
+        else if (vLang.startsWith(prefix)) score += 15;
+        if (/natural|neural/i.test(name)) score += 55;
+        if (/online/i.test(name)) score += 40;
+        if (/google/i.test(name)) score += 38;
+        if (/premium|enhanced|wavenet|siri|emel|ahmet|tolga|filiz|aria|jenny|guy|denise|henri|katja|conrad|elena|elsie|diego|dmitry|hamed|zariyah/i.test(name)) {
+          score += 26;
+        }
+        if (v.localService === false) score += 12;
+        if (/espeak|compact/i.test(name)) score -= 30;
+        if (score > bestScore) {
+          bestScore = score;
+          bestVoice = v;
+        }
+      });
+      return bestVoice;
+    }
+
+    _prepareSpokenText(text) {
+      return String(text || "")
+        .replace(/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu, " ")
+        .replace(/[→•◆◇★☆🔓🔒⚡🎯🏆🛡️🧠]/g, " ")
+        .replace(/×/g, " ")
+        .replace(/\s+/g, " ")
+        .trim();
+    }
+
+    _splitExpressiveClauses(cleanText) {
+      if (!cleanText) return [];
+      const rawParts = cleanText.split(/(?<=[?!.;:])\s+/);
+      const clauses = [];
+      for (const part of rawParts) {
+        const trimmed = part.trim();
+        if (!trimmed) continue;
+        if (clauses.length && clauses[clauses.length - 1].length < 22 && !/[?!]$/.test(clauses[clauses.length - 1])) {
+          clauses[clauses.length - 1] += " " + trimmed;
+        } else {
+          clauses.push(trimmed);
+        }
+      }
+      return clauses.length ? clauses : [cleanText];
     }
 
     setMusicDucked(isDucked) {
@@ -230,7 +278,23 @@
       return buffer;
     }
 
+    _initVoices() {
+      try {
+        if (!window.speechSynthesis) return;
+        const load = () => {
+          this._voices = window.speechSynthesis.getVoices() || [];
+        };
+        load();
+        if (typeof window.speechSynthesis.addEventListener === "function") {
+          window.speechSynthesis.addEventListener("voiceschanged", load);
+        } else {
+          window.speechSynthesis.onvoiceschanged = load;
+        }
+      } catch (_) {}
+    }
+
     stopSpeech() {
+      this._speechGen++;
       if (this.speechTimer) {
         window.clearTimeout(this.speechTimer);
         this.speechTimer = null;
@@ -247,54 +311,98 @@
     }
 
     /**
-     * ALWAYS speaks the contestant's earned rank/title aloud ("ne olursa olsun seslendirilsin ünvanı"),
-     * regardless of autoRead or mute toggle, resuming Web Speech API if needed.
+     * Lively multi-clause speech queue with natural broadcast prosody and generation token safety
      */
-    speakRankAnnouncement(langCode = "tr", text = "", delayMs = 380, onStateChange = null) {
+    _speakSegments(langCode = "tr", segments = [], options = {}) {
+      const { delayMs = 75, forceSpeak = false, excited = false, onStateChange = null } = options;
       if (typeof onStateChange === "function") {
         this.speechStateCb = onStateChange;
       }
-      if (this.speechTimer) {
-        window.clearTimeout(this.speechTimer);
-        this.speechTimer = null;
-      }
-      if (!text || !text.trim()) return false;
+      if (!forceSpeak && !this.enabled) return false;
       if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return false;
 
+      const cleanSegments = (Array.isArray(segments) ? segments : [])
+        .map((seg) => ({
+          text: this._prepareSpokenText(seg && seg.text),
+          rateDelta: (seg && seg.rateDelta) || 0,
+          pitchDelta: (seg && seg.pitchDelta) || 0,
+          pauseMs: (seg && typeof seg.pauseMs === "number") ? seg.pauseMs : 120
+        }))
+        .filter((s) => s.text.length > 0);
+      if (!cleanSegments.length) return false;
+
+      this.stopSpeech();
+      const gen = ++this._speechGen;
       const localeMap = {
         tr: "tr-TR", en: "en-US", de: "de-DE", fr: "fr-FR",
         es: "es-ES", it: "it-IT", ru: "ru-RU", ar: "ar-SA"
       };
-      const cleanText = String(text).replace(/\s+/g, " ").trim();
+      const styleProfiles = {
+        lively: { rate: 1.03, pitch: 1.07 },
+        natural: { rate: 0.98, pitch: 1.01 },
+        calm: { rate: 0.9, pitch: 0.98 }
+      };
+      const profile = styleProfiles[this.voiceStyle] || styleProfiles.lively;
 
-      const dispatchSpeak = () => {
-        try {
-          if (typeof window.speechSynthesis.resume === "function") {
-            window.speechSynthesis.resume();
-          }
-          window.speechSynthesis.cancel();
-        } catch (_) {}
+      const playSegment = (idx) => {
+        if (gen !== this._speechGen) return;
+        if (!forceSpeak && !this.enabled) {
+          this._notifySpeechState(false);
+          this.setMusicDucked(false);
+          return;
+        }
+        if (idx >= cleanSegments.length) {
+          this._notifySpeechState(false);
+          if (this.enabled) this.setMusicDucked(false);
+          return;
+        }
 
-        try {
-          const utter = new SpeechSynthesisUtterance(cleanText);
-          utter.lang = localeMap[langCode] || "tr-TR";
-          utter.rate = 0.96;
-          utter.pitch = 1.03;
-          utter.volume = 1.0;
-          const voice = this._pickBestVoice(langCode);
-          if (voice) utter.voice = voice;
+        const seg = cleanSegments[idx];
+        const isQuestion = /\?$/.test(seg.text);
+        const isExclaim = /!$/.test(seg.text);
+        const utter = new SpeechSynthesisUtterance(seg.text);
+        utter.lang = localeMap[langCode] || "tr-TR";
+        const voice = this._pickBestVoice(langCode);
+        if (voice) utter.voice = voice;
 
-          utter.onstart = () => {
-            if (this.enabled) this.setMusicDucked(true);
-            this._notifySpeechState(true);
-          };
-          const finish = () => {
+        let rate = profile.rate + seg.rateDelta;
+        let pitch = profile.pitch + seg.pitchDelta;
+        if (this.voiceStyle === "lively") {
+          if (isQuestion) pitch += 0.06;
+          if (isExclaim) { pitch += 0.07; rate += 0.03; }
+          if (idx % 2 === 1 && !isQuestion) pitch -= 0.02;
+        }
+        if (excited) {
+          pitch += 0.04;
+          rate = Math.max(0.95, rate);
+        }
+        utter.rate = Math.max(0.72, Math.min(1.38, rate));
+        utter.pitch = Math.max(0.75, Math.min(1.45, pitch));
+        utter.volume = 1.0;
+
+        utter.onstart = () => {
+          if (gen !== this._speechGen) return;
+          if (this.enabled) this.setMusicDucked(true);
+          this._notifySpeechState(true);
+        };
+
+        const advance = () => {
+          if (gen !== this._speechGen) return;
+          if (idx + 1 >= cleanSegments.length) {
             this._notifySpeechState(false);
             if (this.enabled) this.setMusicDucked(false);
-          };
-          utter.onend = finish;
-          utter.onerror = finish;
+          } else {
+            const gap = this.voiceStyle === "calm" ? seg.pauseMs + 90 : seg.pauseMs;
+            this.speechTimer = window.setTimeout(() => {
+              this.speechTimer = null;
+              playSegment(idx + 1);
+            }, Math.max(40, gap));
+          }
+        };
+        utter.onend = advance;
+        utter.onerror = advance;
 
+        try {
           window.speechSynthesis.speak(utter);
         } catch (_) {
           this._notifySpeechState(false);
@@ -302,66 +410,92 @@
         }
       };
 
+      const startQueue = () => {
+        if (gen !== this._speechGen) return;
+        try {
+          if (typeof window.speechSynthesis.resume === "function") {
+            window.speechSynthesis.resume();
+          }
+        } catch (_) {}
+        playSegment(0);
+      };
+
       if (delayMs > 0) {
         this.speechTimer = window.setTimeout(() => {
           this.speechTimer = null;
-          dispatchSpeak();
+          startQueue();
         }, delayMs);
       } else {
-        dispatchSpeak();
+        startQueue();
       }
       return true;
     }
 
     /**
-     * Reads the active quiz question aloud in the selected language,
-     * smoothly ducking the background suspense music while narrating.
+     * ALWAYS speaks the contestant's earned rank/title aloud ("ne olursa olsun seslendirilsin ünvanı"),
+     * regardless of autoRead or mute toggle, with expressive studio anchor prosody.
      */
-    speakQuestion(langCode = "tr", text = "", onStateChange = null) {
-      if (typeof onStateChange === "function") {
-        this.speechStateCb = onStateChange;
+    speakRankAnnouncement(langCode = "tr", text = "", delayMs = 380, onStateChange = null) {
+      const clean = this._prepareSpokenText(text);
+      if (!clean) return false;
+      const clauses = this._splitExpressiveClauses(clean).map((c) => ({
+        text: c,
+        rateDelta: -0.02,
+        pitchDelta: 0.03,
+        pauseMs: 140
+      }));
+      return this._speakSegments(langCode, clauses, {
+        delayMs,
+        forceSpeak: true,
+        excited: true,
+        onStateChange
+      });
+    }
+
+    /**
+     * Speaks the active quiz question (and optionally its 4 choices) in lively multi-clause intonation,
+     * smoothly ducking the background studio groove while narrating.
+     */
+    speakQuestion(langCode = "tr", text = "", onStateChange = null, optionLines = null) {
+      const cleanQ = this._prepareSpokenText(text);
+      if (!cleanQ) return false;
+      const segments = this._splitExpressiveClauses(cleanQ).map((c, idx, arr) => ({
+        text: c,
+        rateDelta: idx === arr.length - 1 ? -0.02 : 0.01,
+        pitchDelta: idx === 0 ? 0.04 : 0,
+        pauseMs: idx === arr.length - 1 ? 220 : 105
+      }));
+
+      if (Array.isArray(optionLines) && optionLines.length > 0 && this.readOptions) {
+        optionLines.forEach((line) => {
+          const cleanOpt = this._prepareSpokenText(line);
+          if (cleanOpt) {
+            segments.push({
+              text: cleanOpt,
+              rateDelta: 0.02,
+              pitchDelta: -0.01,
+              pauseMs: 135
+            });
+          }
+        });
       }
-      this.stopSpeech();
-      if (!this.enabled || !text || !text.trim()) return false;
-      if (!window.speechSynthesis || typeof SpeechSynthesisUtterance === "undefined") return false;
 
-      const localeMap = {
-        tr: "tr-TR", en: "en-US", de: "de-DE", fr: "fr-FR",
-        es: "es-ES", it: "it-IT", ru: "ru-RU", ar: "ar-SA"
-      };
-      const cleanText = String(text).replace(/\s+/g, " ").trim();
+      return this._speakSegments(langCode, segments, {
+        delayMs: 75,
+        forceSpeak: false,
+        excited: false,
+        onStateChange
+      });
+    }
 
-      // Short delay after cancel() avoids Chrome/Edge dropping consecutive utterances
-      this.speechTimer = window.setTimeout(() => {
-        this.speechTimer = null;
-        if (!this.enabled) return;
-        try {
-          const utter = new SpeechSynthesisUtterance(cleanText);
-          utter.lang = localeMap[langCode] || "tr-TR";
-          utter.rate = 0.98;
-          utter.pitch = 1.0;
-          utter.volume = 1.0;
-          const voice = this._pickBestVoice(langCode);
-          if (voice) utter.voice = voice;
-
-          utter.onstart = () => {
-            this.setMusicDucked(true);
-            this._notifySpeechState(true);
-          };
-          const finish = () => {
-            this._notifySpeechState(false);
-            this.setMusicDucked(false);
-          };
-          utter.onend = finish;
-          utter.onerror = finish;
-
-          window.speechSynthesis.speak(utter);
-        } catch (_) {
-          this._notifySpeechState(false);
-          this.setMusicDucked(false);
-        }
-      }, 75);
-      return true;
+    speakQuickHost(langCode = "tr", text = "", delayMs = 120) {
+      const clean = this._prepareSpokenText(text);
+      if (!clean || !this.enabled) return false;
+      return this._speakSegments(langCode, [{ text: clean, rateDelta: 0.04, pitchDelta: 0.05, pauseMs: 80 }], {
+        delayMs,
+        forceSpeak: false,
+        excited: true
+      });
     }
 
     init() {
@@ -905,6 +1039,34 @@
       if (!this.enabled || !this.init()) return;
       const freq = urgent ? 1380 : 920;
       this._synthNote(freq, 0.065, "square", urgent ? 0.3 : 0.2, this.sfxGain, 2800);
+    }
+
+    playComboChime(combo = 2) {
+      if (!this.enabled || !this.init()) return;
+      const shift = Math.pow(1.06, Math.min(8, Math.max(0, combo - 2)));
+      [587.33 * shift, 783.99 * shift, 1046.5 * shift].forEach((f, i) => {
+        this._synthNote(f, 0.16, "triangle", 0.28, this.sfxGain, 3800, i * 0.045);
+      });
+    }
+
+    playBadgeUnlock() {
+      if (!this.enabled || !this.init()) return;
+      this.duckMusic(1.3);
+      [523.25, 659.25, 783.99, 1046.5, 1318.51].forEach((f, i) => {
+        this._synthNote(f, i === 4 ? 0.65 : 0.22, "triangle", 0.34, this.sfxGain, 4200, i * 0.065);
+        this._synthNote(f / 2, 0.32, "sine", 0.2, this.sfxGain, 1500, i * 0.065);
+      });
+    }
+
+    playBlitzAdjust(isPositive = true) {
+      if (!this.enabled || !this.init()) return;
+      if (isPositive) {
+        this._synthNote(880, 0.09, "triangle", 0.3, this.sfxGain, 3400, 0);
+        this._synthNote(1174.66, 0.14, "triangle", 0.34, this.sfxGain, 3800, 0.06);
+      } else {
+        this._synthNote(220, 0.14, "sawtooth", 0.28, this.sfxGain, 900, 0);
+        this._synthNote(174.61, 0.2, "sawtooth", 0.32, this.sfxGain, 700, 0.08);
+      }
     }
 
     playJoker(kind) {

@@ -23,5 +23,6 @@ window.GAME_CONFIG = {
   "defaultLang": "tr",
   "defaultTheme": "dark",
   "pinEnabled": true,
-  "adminPin": "2025"
+  "adminPin": "2025",
+  "googleClientId": ""
 };

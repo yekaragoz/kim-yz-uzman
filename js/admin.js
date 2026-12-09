@@ -44,7 +44,8 @@
     defaultLang: "tr",
     defaultTheme: "dark",
     pinEnabled: true,
-    adminPin: "2025"
+    adminPin: "2025",
+    googleClientId: ""
   };
 
   const state = {
@@ -474,6 +475,7 @@
     $("cfg-default-theme").value = c.defaultTheme || "dark";
     $("cfg-pin-enabled").checked = Boolean(c.pinEnabled);
     $("cfg-admin-pin").value = c.adminPin || "2025";
+    if ($("cfg-google-client-id")) $("cfg-google-client-id").value = c.googleClientId || "";
   }
 
   function readSettingsForm() {
@@ -499,7 +501,8 @@
       defaultLang: $("cfg-default-lang").value || "tr",
       defaultTheme: $("cfg-default-theme").value || "dark",
       pinEnabled: $("cfg-pin-enabled").checked,
-      adminPin: pin.length >= 4 ? pin : "2025"
+      adminPin: pin.length >= 4 ? pin : "2025",
+      googleClientId: ($("cfg-google-client-id") ? $("cfg-google-client-id").value : "").trim()
     };
   }
 
